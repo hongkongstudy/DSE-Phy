@@ -1,0 +1,1472 @@
+{
+  "topic": "FM5 : Momentum",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 1",
+      "question": "When a constant unbalanced force is applied to a particle, which of the following will change with time?\n(1) The acceleration of the particle\n(2) The momentum of the particle\n(3) The kinetic energy of the particle",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "A constant net force produces constant acceleration (so (1) is unchanged), while velocity, momentum (mv), and kinetic energy (½mv²) change with time."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 2",
+      "question": "A ball is dropped from a height h above the ground. Each time it hits the ground, one-half of the original kinetic energy is lost. How high will the ball rise above the ground after the second impact?",
+      "options": [
+        "A. h/8",
+        "B. h/4",
+        "C. h/2",
+        "D. h/√2"
+      ],
+      "answer": "B",
+      "explanation": "After the second impact, KE₂ = ½ × ½ × KE₁ = ¼ KE₁, so maximum PE and height are ¼ of the original: h/4."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 6",
+      "question": "Two objects P and Q of mass 2 kg and 3 kg respectively have the same momentum. They are then subjected to the same constant resisting force and gradually brought to rest. What is the ratio of the stopping distance of P to that of Q?",
+      "options": [
+        "A. 4 : 9",
+        "B. 2 : 3",
+        "C. 3 : 2",
+        "D. 9 : 4"
+      ],
+      "answer": "C",
+      "explanation": "KE = p²/(2m). Since KE = Fs and p, F are the same, s ∝ 1/m. Thus s_P / s_Q = m_Q / m_P = 3 : 2."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 5",
+      "question": "The diagram shows a gas molecule of mass m colliding with the wall of a container at a speed of 2 m s⁻¹ and bounding back with the same speed. Which of the following is/are true?\n(1) The kinetic energy of the particle before and after the collision remains unchanged.\n(2) The velocity of the particle before and after the collision remains unchanged.\n(3) The momentum of the particle before and after the collision remains unchanged.",
+      "image": "images/q4.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Speed is unchanged so KE is unchanged. Velocity and momentum are vectors, so their directions reverse and they change."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 4",
+      "question": "A system consists of two identical masses travelling in opposite directions with equal speed. Suppose they collide elastically at time t₀. Which of the following graphs correctly shows the total momentum of the system before and after the collision?",
+      "image": "images/q5.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "With no external net force, total momentum is conserved: p_total = mv + (−mv) = 0 at all times."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 5",
+      "question": "A trolley of mass 1 kg travelling at 2 m s⁻¹ on a smooth horizontal plane has a lump of plasticine dropped from a height 5 m onto it. If the mass of the plasticine is 2 kg, the velocity of the loaded trolley will be",
+      "options": [
+        "A. 0.67 m s⁻¹",
+        "B. 1.00 m s⁻¹",
+        "C. 1.50 m s⁻¹",
+        "D. 1.33 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "By horizontal momentum conservation: (1)(2) + 0 = (1 + 2)v ⇒ v = 2/3 = 0.67 m s⁻¹."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 10",
+      "question": "A particle is in motion with a constant force acting on it. Which of the following physical quantities will be changing during the time when the force is acting?\n(1) acceleration of the particle\n(2) momentum of the particle\n(3) kinetic energy of the particle",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Constant force means constant acceleration, while velocity, momentum, and kinetic energy change."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 7",
+      "question": "A basketball falls freely from rest and hits the ground. It then rebounds to 1/4 of its original height. Neglecting air resistance, which of the following statements about the basketball is/are correct?\n(1) Its kinetic energy just before collision is four times its kinetic energy just after collision.\n(2) Its potential energy just before collision is four times its potential energy just after collision.\n(3) The speed just before collision is two times the speed just after collision.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (2) & (3) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: Rebounds to ¼ height ⇒ KE after collision is ¼ of KE before.\n(2) False: Same ground level ⇒ same PE.\n(3) True: KE ∝ v² ⇒ speed before is 2× speed after."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 4",
+      "question": "A ball of mass 2 kg drops from rest to the ground from a height 5 m and rebounds to the same height. If the time of duration of the impact between the ball and the ground is 0.2 s, what is the force acting on the ball by the ground? (Take the acceleration due to gravity be 10 m s⁻²)",
+      "options": [
+        "A. 20 N",
+        "B. 100 N",
+        "C. 200 N",
+        "D. 220 N"
+      ],
+      "answer": "D",
+      "explanation": "v² = 2(10)(5) ⇒ v = 10 m s⁻¹. R − mg = (mv − mu)/t ⇒ R − 20 = [2(10) − 2(−10)] / 0.2 = 200 ⇒ R = 220 N."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 3",
+      "question": "What physical quantity does the area of the shaded portion of each of the above graphs represent?",
+      "image": "images/q10.png",
+      "options": [
+        "A. I: acceleration | II: energy",
+        "B. I: distance | II: power",
+        "C. I: acceleration | II: change of momentum",
+        "D. I: distance | II: energy"
+      ],
+      "answer": "D",
+      "explanation": "Area under speed-time graph = distance; area under force-distance graph = work / energy."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 4",
+      "question": "Which of the following is a vector quantity with correct unit?",
+      "options": [
+        "A. speed, km h⁻¹",
+        "B. acceleration, m s⁻¹",
+        "C. power, W",
+        "D. momentum, kg m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Momentum is a vector with unit kg m s⁻¹ (acceleration's unit is m s⁻², while speed and power are scalars)."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 7",
+      "question": "A mass of 3 kg initially at rest explodes into two fragments X and Y of masses 1 kg and 2 kg respectively. What is the ratio of the kinetic energy of X to that of Y just after the explosion?",
+      "options": [
+        "A. 1 : 4",
+        "B. 1 : 2",
+        "C. 2 : 1",
+        "D. 4 : 1"
+      ],
+      "answer": "C",
+      "explanation": "Both fragments have equal magnitude of momentum p. Since KE = p²/(2m) ∝ 1/m, KE_X / KE_Y = m_Y / m_X = 2 : 1."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 2",
+      "question": "Which of the following is/are correct unit(s) for momentum?\n(1) kg m s⁻¹\n(2) kg m s⁻²\n(3) N s",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "p = mv has unit kg m s⁻¹, which equals (kg m s⁻²) s = N s. kg m s⁻² is the unit of force."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 1",
+      "question": "A ball moving in a smooth horizontal plane hits against a wall and rebounds perfectly elastically. Which of the following graphs best represents the variation of kinetic energy with time?",
+      "image": "images/q14.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "During contact with the wall, the ball momentarily comes to rest (KE = 0), then rebounds elastically to its original KE."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 8",
+      "question": "The figure shows a smooth plane on which two blocks A and B are released simultaneously from rest at X and slide down along the plane to Y. Block A is of mass 2M while block B is of mass M. On reaching Y, which of the following statements is/are correct?\n(1) The velocity of block A is double that of block B.\n(2) The momentum of block A is double that of block B.\n(3) The time taken by block A is double that of block B.",
+      "image": "images/q15.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Both have the same acceleration g sin θ, so they take the same time and reach Y with the same velocity. Since m_A = 2m_B, p_A = 2p_B."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 2",
+      "question": "The figure shows two trolleys moving towards each other along a smooth runway. After collision, they stick together. What is the total loss in kinetic energy by the trolleys during the collision?",
+      "image": "images/q16.png",
+      "options": [
+        "A. 3 J",
+        "B. 6 J",
+        "C. 9 J",
+        "D. 12 J"
+      ],
+      "answer": "D",
+      "explanation": "Momentum: (2)(4) + (1)(−2) = (2 + 1)v ⇒ v = 2 m s⁻¹.\nΔKE = ½(2)(4)² + ½(1)(2)² − ½(3)(2)² = 16 + 2 − 6 = 12 J."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 4",
+      "question": "Two metal spheres of unequal masses are released from rest at the same time from a height of 2 m above the ground. When they have fallen 1 m, (neglecting air resistance) they have the same",
+      "options": [
+        "A. speed.",
+        "B. momentum.",
+        "C. weight.",
+        "D. kinetic energy."
+      ],
+      "answer": "A",
+      "explanation": "Both experience the same acceleration g and fall the same distance, so they have the same speed (while momentum, weight, and KE depend on mass)."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 5",
+      "question": "Bullets, each of mass m, are fired at the rate of n bullets per second. They hit a vertical wall with horizontal speed v and rebound from the wall with the same horizontal speed v. Which of the following statements is/are correct?\n(1) The total change in momentum of the bullets is zero.\n(2) The total change in momentum of the bullets in one second is 2mnv.\n(3) The average force exerted on the wall is 2mnv.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Each bullet's momentum changes by 2mv, so n bullets per second have Δp/Δt = 2mnv, which equals the average force on the wall."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 8",
+      "question": "A small metal ball is released from a point above the floor and bounces several times. Which of the following graphs best represents the variation of the velocity of the ball with time?",
+      "image": "images/q19.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "Taking upwards as positive, velocity starts at 0, decreases linearly (slope −g) while falling, jumps to positive on rebound, and repeats with smaller peak speeds."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 7",
+      "question": "Which of the following statements is/are correct when a collision between two particles is elastic?\n(1) None of the original kinetic energy is converted into other forms of energy.\n(2) The linear momentum of each particle is conserved.\n(3) The mechanical energy of each particle is conserved.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "In an elastic collision, total KE and total momentum of the system are conserved, but the momentum and KE of each individual particle change."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 3",
+      "question": "A trolley moves with constant speed along a horizontal surface. A lump of plasticine having the same mass as the trolley is dropped onto the trolley and sticks to it. Which one of the following ticker-tape best represents the motion of the trolley?",
+      "images": [
+        "images/q21a.png",
+        "images/q21b.png"
+      ],
+      "options": [
+        "A. Tape A",
+        "B. Tape B",
+        "C. Tape C",
+        "D. Tape D"
+      ],
+      "answer": "B",
+      "explanation": "By momentum conservation, doubling the mass halves the speed, so the dot spacing decreases after the plasticine sticks to the trolley."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 11",
+      "question": "Two particles A and B of masses 2 kg and 1 kg respectively move in opposite directions. The initial velocity of A is 4 m s⁻¹ towards the right, while that of B is 2 m s⁻¹ towards the left. They collide head on. After the collision, the velocity of A becomes 1 m s⁻¹ towards the right. What would be the velocity of particle B?",
+      "image": "images/q22.png",
+      "options": [
+        "A. 2 m s⁻¹ towards the right",
+        "B. 3 m s⁻¹ towards the right",
+        "C. 4 m s⁻¹ towards the right",
+        "D. 6 m s⁻¹ towards the right"
+      ],
+      "answer": "C",
+      "explanation": "(2)(4) + (1)(−2) = (2)(1) + (1)v_B ⇒ 6 = 2 + v_B ⇒ v_B = 4 m s⁻¹ towards the right."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 8",
+      "question": "A ball collides with a fixed wall and bounces back with the same speed. Which of the following quantities of the ball remain(s) unchanged before and after the collision?\n(1) kinetic energy\n(2) velocity\n(3) momentum",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Same speed ⇒ same KE. Velocity and momentum reverse direction, so they change."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 5",
+      "question": "A trolley of mass 2 kg moves with a uniform speed of 4 m s⁻¹ along a horizontal table. A lump of plasticine having the same mass as the trolley is dropped from a height slightly above the trolley and sticks to it. Find the total loss in kinetic energy.",
+      "image": "images/q24.png",
+      "options": [
+        "A. 0 J",
+        "B. 4 J",
+        "C. 8 J",
+        "D. 12 J"
+      ],
+      "answer": "C",
+      "explanation": "(2)(4) = (2 + 2)v ⇒ v = 2 m s⁻¹. ΔKE = ½(2)(4)² − ½(4)(2)² = 16 − 8 = 8 J."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 1",
+      "question": "Which of the following pairs of physical quantities has/have the same unit?\n(1) Work and potential energy\n(2) Power and momentum\n(3) Specific heat capacity and specific latent heat of fusion",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Work and potential energy both have unit J. Power is W (J s⁻¹) vs momentum N s; specific heat capacity is J kg⁻¹ °C⁻¹ vs specific latent heat J kg⁻¹."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 3",
+      "question": "A stone is thrown vertically upwards and it finally falls back to the starting point. Assume air resistance is negligible. Which of the following statements is/are true throughout the motion?\n(1) The acceleration of the stone is constant.\n(2) The total mechanical energy of the stone is conserved.\n(3) The momentum of the stone is conserved.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Acceleration is constant at g and mechanical energy is conserved. Momentum is not conserved because gravity is an external net force."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 4",
+      "question": "Which of the following physical quantities is not a vector?",
+      "options": [
+        "A. Acceleration",
+        "B. Momentum",
+        "C. Weight",
+        "D. Work"
+      ],
+      "answer": "D",
+      "explanation": "Work is a scalar quantity; acceleration, momentum, and weight are vectors."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 5",
+      "question": "A particle of mass m is thrown vertically upwards with initial speed v. When the particle returns to its starting point, what are the changes in momentum and kinetic energy of the particle?",
+      "options": [
+        "A. Change in momentum: 0 | Change in KE: 0",
+        "B. Change in momentum: 0 | Change in KE: mv²",
+        "C. Change in momentum: 2mv | Change in KE: 0",
+        "D. Change in momentum: 2mv | Change in KE: mv²"
+      ],
+      "answer": "C",
+      "explanation": "On return, speed is still v but velocity reverses: Δp = mv − (−mv) = 2mv, while ΔKE = 0."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 5",
+      "question": "At time t = 0, a table-tennis ball is released from a point above the ground and bounces several times on the ground. The graph shows the variation of the velocity v of the ball with time t. At which of the following points on the graph does the ball reach its maximum height above the ground after the first rebound? (Note: Velocity pointing upwards is taken to be positive.)",
+      "image": "images/q29.png",
+      "options": [
+        "A. Point P",
+        "B. Point Q",
+        "C. Point R",
+        "D. Point S"
+      ],
+      "answer": "D",
+      "explanation": "P is impact, Q is max compression, R is leaving ground upwards, and S is v = 0 when the ball reaches maximum height after rebound."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 3",
+      "question": "A block is pulled by a constant force and moves along a smooth horizontal surface. Which of the following describes the variations of the acceleration and momentum of the block during the time when the force is acting?",
+      "options": [
+        "A. Acceleration: remains unchanged | Momentum: remains unchanged",
+        "B. Acceleration: remains unchanged | Momentum: increases",
+        "C. Acceleration: increases | Momentum: remains unchanged",
+        "D. Acceleration: increases | Momentum: increases"
+      ],
+      "answer": "B",
+      "explanation": "Constant force ⇒ constant acceleration and increasing velocity, so momentum increases."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 8",
+      "question": "A rocket is initially at rest in space. It then explodes and breaks into two parts which move in opposite directions. If the mass of the rear part is larger than that of the front part, which of the following statements is correct?",
+      "options": [
+        "A. The speeds of the two parts are equal.",
+        "B. The speed of the rear part is higher than that of the front part.",
+        "C. The magnitudes of the momentum of the two parts are equal.",
+        "D. The magnitude of the momentum of the rear part is larger than that of the front part."
+      ],
+      "answer": "C",
+      "explanation": "By conservation of momentum, m₁v₁ + m₂v₂ = 0, so both parts have equal magnitude of momentum (and the heavier rear part has lower speed)."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 10",
+      "question": "The graph shows the variation of the kinetic energy E of an object with the square of its velocity v² moving on a straight line. What is the momentum of the object when it is moving at a velocity 4 m s⁻¹?",
+      "image": "images/q32.png",
+      "options": [
+        "A. 4 kg m s⁻¹",
+        "B. 8 kg m s⁻¹",
+        "C. 16 kg m s⁻¹",
+        "D. 32 kg m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "E = ½mv² ⇒ 50 = ½m(25) ⇒ m = 4 kg. At v = 4 m s⁻¹, momentum = 4 × 4 = 16 kg m s⁻¹."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 8",
+      "question": "The figure above shows the variation of the force acting on a car driver with time when the car hits a wall. The driver is not wearing a seat-belt. Which of the following graphs (in dotted lines) best shows the force acting on the driver if he is wearing a seat-belt?",
+      "images": [
+        "images/q33a.png",
+        "images/q33b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "A seat-belt increases the duration of impact and reduces the peak impact force while keeping the area (impulse / change in momentum) the same."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 11",
+      "question": "A rocket of mass 5000 kg is at rest in space. It then explodes and breaks into two parts P₁ and P₂ of mass 1000 kg and 4000 kg respectively. Find the ratio of the kinetic energy of P₁ to P₂.",
+      "options": [
+        "A. 1 : 16",
+        "B. 1 : 64",
+        "C. 4 : 1",
+        "D. 16 : 1"
+      ],
+      "answer": "C",
+      "explanation": "Both parts have equal magnitude of momentum p. KE = p²/(2m) ∝ 1/m, so KE₁ : KE₂ = 4000 : 1000 = 4 : 1."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 12",
+      "question": "Grace and Kitty, of masses 50 kg and 40 kg respectively, stand on light rollers on a smooth horizontal floor. They are initially at rest with Grace holding a 2 kg ball. Grace throws the ball to Kitty and moves backward with a speed 0.8 m s⁻¹ afterwards. After catching the ball, Kitty moves in the opposite direction as shown. Which of the following statements is/are correct?\n(1) The final speed of Kitty is 0.95 m s⁻¹.\n(2) The horizontal momentum of the ball is conserved in this process.\n(3) The total kinetic energy of Kitty and the ball decreases when Kitty catches the ball.",
+      "image": "images/q35.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: 0 = (50)(−0.8) + (40 + 2)v ⇒ v = 0.95 m s⁻¹.\n(2) False: Total momentum of the whole system is conserved, not that of the ball alone.\n(3) True: Catching the ball is an inelastic collision."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 9",
+      "question": "A wooden block of mass M is hanging freely in the air from a light string of length L. A bullet, of mass m travelling at a speed v, hits the block and becomes embedded in it. The block then swings upwards. Which of the following are employed in determining the maximum height reached by the block?\n(1) Newton's first law\n(2) Law of conservation of energy\n(3) Law of conservation of momentum",
+      "image": "images/q36.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "Conservation of momentum applies during the impact, and conservation of energy applies during the upward swing."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 9",
+      "question": "A trolley moves along a smooth horizontal surface. A lump of plasticine is released from a height slightly above the trolley and sticks to it. Which of the following graphs shows the variation of the total horizontal momentum p of the trolley and plasticine with time t?",
+      "image": "images/q37.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "Since there is no external horizontal force, total horizontal momentum p remains constant."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 1",
+      "question": "Three cars P, Q and R move along a straight horizontal road. Their displacement-time graphs are shown above. Which of the cars experience a change in momentum during the motion?",
+      "image": "images/q38.png",
+      "options": [
+        "A. P and Q only",
+        "B. P and R only",
+        "C. Q and R only",
+        "D. P, Q and R"
+      ],
+      "answer": "C",
+      "explanation": "Slope of s-t graph is velocity. Car P has constant slope (constant velocity/momentum), while Q and R have changing slopes (changing momentum)."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 10",
+      "question": "The photograph shows an air-cushioned shoe. Which of the following statements about the air-cushion is/are correct?\n(1) It reduces the time of impact between the foot and the ground during running.\n(2) It reduces the impact force acting on the foot during running.\n(3) It reduces the friction between the shoe and the ground during running.",
+      "image": "images/q39.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "The air-cushion increases impact time, thereby reducing the impact force."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 31",
+      "question": "A car P of mass 1000 kg moves with a speed of 20 m s⁻¹ and makes a head-on collision with a car Q of mass 1500 kg, which was moving with a speed of 10 m s⁻¹ in the opposite direction before the collision. If the two cars stick together after the collision, find their common velocity immediately after the collision.",
+      "options": [
+        "A. 2 m s⁻¹ along the original direction of P",
+        "B. 2 m s⁻¹ along the original direction of Q",
+        "C. 14 m s⁻¹ along the original direction of P",
+        "D. 14 m s⁻¹ along the original direction of Q"
+      ],
+      "answer": "A",
+      "explanation": "(1000)(20) + (1500)(−10) = (1000 + 1500)v ⇒ 5000 = 2500v ⇒ v = +2 m s⁻¹ (along P's original direction)."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 6",
+      "question": "An electric fan is installed at one end of a trolley and a card is fixed at the other end with the plane of the card facing the fan. What happens to the trolley when the electric fan is turned on?",
+      "image": "images/q41.png",
+      "options": [
+        "A. The trolley remains stationary.",
+        "B. The trolley moves to the right.",
+        "C. The trolley moves to the left.",
+        "D. The trolley moves to and fro along the ground."
+      ],
+      "answer": "A",
+      "explanation": "The air pushed by the fan hits the card attached to the same trolley; internal forces cancel and total momentum remains zero, so the trolley remains stationary."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 28",
+      "question": "A body initially at rest, is exploded into two parts. Which of the following correctly describes the change in total momentum and total kinetic energy?",
+      "options": [
+        "A. Total momentum: increases | Total KE: increases",
+        "B. Total momentum: increases | Total KE: remains unchanged",
+        "C. Total momentum: remains unchanged | Total KE: increases",
+        "D. Total momentum: remains unchanged | Total KE: remains unchanged"
+      ],
+      "answer": "C",
+      "explanation": "No external force acts, so total momentum remains unchanged (0), while chemical energy converts into KE so total KE increases."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 29",
+      "question": "Tom and John stand on two trolleys of negligible masses. Both boys are initially at rest and Tom holds a ball of 3 kg. The masses of Tom and John are 30 kg and 27 kg respectively. After Tom has thrown the ball to John, Tom moves backwards with a speed of 1 m s⁻¹. What is the speed of John after he has caught the ball?",
+      "image": "images/q43.png",
+      "options": [
+        "A. 0.90 m s⁻¹",
+        "B. 1.00 m s⁻¹",
+        "C. 1.11 m s⁻¹",
+        "D. 1.22 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Total momentum is 0: 0 = (30)(−1) + (27 + 3)v ⇒ v = 1.00 m s⁻¹."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 31",
+      "question": "Trolleys A and B of masses m_A and m_B respectively travel along a horizontal road in opposite directions as shown. Later they make a head-on inelastic collision and stick together. The graph below shows the velocity-time relationship of the two trolleys before and after the collision. (Ignore the collision time and the friction acting on the trolleys.) What is the ratio m_A : m_B?",
+      "images": [
+        "images/q44a.png",
+        "images/q44b.png"
+      ],
+      "options": [
+        "A. 1 : 2",
+        "B. 2 : 3",
+        "C. 2 : 1",
+        "D. 3 : 2"
+      ],
+      "answer": "D",
+      "explanation": "m_A(4) + m_B(−1) = (m_A + m_B)(2) ⇒ 2m_A = 3m_B ⇒ m_A : m_B = 3 : 2."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 29",
+      "question": "In an explosion, an object is blown into 2 pieces, A and B, which fly off in opposite directions. The mass of A is 0.3 kg. The graph shows the variation of velocity of A and B with time before and after the explosion. What is the mass of B and the estimated magnitude of the average net force acting on B during the explosion?",
+      "image": "images/q45.png",
+      "options": [
+        "A. Mass of B: 0.1 kg | Force: 0.4 N",
+        "B. Mass of B: 0.1 kg | Force: 0.5 N",
+        "C. Mass of B: 0.9 kg | Force: 3.6 N",
+        "D. Mass of B: 0.9 kg | Force: 4.5 N"
+      ],
+      "answer": "D",
+      "explanation": "0 = (0.3)(3) + m_B(−1) ⇒ m_B = 0.9 kg. Average force on B = |m_B Δv / Δt| = |0.9(−1 − 0) / (0.25 − 0.05)| = 4.5 N."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 30",
+      "question": "A block slides along a horizontal smooth surface as shown in the figure above. It collides with a vertical wall and rebounds along its original path. Which of the following graphs below best shows the variation of its momentum p with time t?",
+      "images": [
+        "images/q46a.png",
+        "images/q46b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Before collision, momentum is positive and constant; during collision it reverses to negative and remains constant."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 32",
+      "question": "Ball A and ball B of masses 2 kg and 1 kg respectively collide head-on as shown above. Which of the following diagrams show(s) the possible result(s) after the collision?",
+      "images": [
+        "images/q47a.png",
+        "images/q47b.png"
+      ],
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Initial momentum = 2(6) + 1(−4) = +8 kg m s⁻¹.\n(1) 2(−3) + 1(2) = −4 ≠ 8.\n(2) 2(2) + 1(12) = 16 ≠ 8.\n(3) 2(1) + 1(6) = 8 (and KE decreases from 44 J to 19 J, valid)."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 33",
+      "question": "An egg will probably break if it is released at a height and lands on a hard surface. However, the egg may not break if it is released at the same height but lands on a soft cushion. It is because, when the cushion is used,",
+      "options": [
+        "A. the momentum of the egg just before impact becomes smaller.",
+        "B. the egg rebounds after hitting the cushion.",
+        "C. the rate of change of momentum of the egg becomes smaller during the impact.",
+        "D. the force acting on the egg by the cushion is smaller than the force acting on the cushion by the egg."
+      ],
+      "answer": "C",
+      "explanation": "The soft cushion increases impact duration, reducing the rate of change of momentum and thus the impact force."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 32",
+      "question": "On a horizontal smooth track, two trolleys P and Q are held at rest with a light compressed spring in between as shown in the above figure. The masses of P and Q are m and 2m respectively. When the trolleys are released and separate, trolley Q moves to the right with speed v. Which of the following statements are correct?\n(1) After separation, the total momentum of the two trolleys is 4mv.\n(2) After separation, the kinetic energy of trolley P is twice that of trolley Q.\n(3) The energy initially stored in the compressed spring is at least 3mv².",
+      "image": "images/q49.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: Total momentum is 0.\n(2) True: v_P = 2v, so KE_P = ½m(2v)² = 2mv², KE_Q = ½(2m)v² = mv².\n(3) True: Total KE = 3mv², so initial stored energy ≥ 3mv²."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 35",
+      "question": "In a racing competition, the momentum of each competitor during the race is greater than that before he starts running. Which of the below statements is/are correct?\n(1) This situation violates the law of conservation of momentum.\n(2) The law of conservation of momentum applies only to collisions between two objects.\n(3) A force acts on each competitor to increase his momentum as he starts running.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "External friction from the ground acts on each runner to increase their momentum, so conservation of momentum is not violated."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 3",
+      "question": "Two objects of masses m and 4m move towards each other along a straight line with kinetic energies K and 4K respectively. What is the total momentum of the two objects?",
+      "options": [
+        "A. 3√(2mK)",
+        "B. 4√(2mK)",
+        "C. 5√(2mK)",
+        "D. 15√(2mK)"
+      ],
+      "answer": "A",
+      "explanation": "p = √(2m·KE). For m: p₁ = √(2mK). For 4m: p₂ = √(2(4m)(4K)) = 4√(2mK). Moving in opposite directions ⇒ total momentum = 4√(2mK) − √(2mK) = 3√(2mK)."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 3",
+      "question": "In the absence of external net force, if two bodies undergo an inelastic collision, then",
+      "options": [
+        "A. kinetic energy and momentum are both conserved.",
+        "B. kinetic energy is not conserved but momentum is conserved.",
+        "C. kinetic energy is conserved but momentum is not conserved.",
+        "D. neither kinetic energy nor momentum is conserved."
+      ],
+      "answer": "B",
+      "explanation": "Without external net force, momentum is conserved; in an inelastic collision, kinetic energy is not conserved."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 1986 Paper I - 4",
+      "question": "Ball X moving with velocity u on a smooth horizontal plane makes an elastic collision with ball Y initially at rest. If the two balls have the same mass, which of the following statements is/are correct?\n(1) Kinetic energy is conserved in the collision.\n(2) Linear momentum is conserved in the collision.\n(3) X and Y stick together and move off with the same velocity after the collision.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Elastic collision ⇒ both KE and linear momentum are conserved; sticking together only occurs in perfectly inelastic collisions."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 3",
+      "question": "A box moves at a uniform velocity of 2 m s⁻¹ on a frictionless horizontal surface. Sand falls continuously into the box with negligible speed at a rate of 90 kg per minute. To keep the box moving uniformly at 2 m s⁻¹, the horizontal force needed is",
+      "options": [
+        "A. 0 N",
+        "B. 3 N",
+        "C. 6 N",
+        "D. 90 N"
+      ],
+      "answer": "B",
+      "explanation": "F = (Δm/Δt)(v − u) = (90/60)(2 − 0) = 3 N."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 1995 Paper I - 3",
+      "question": "A trolley travels with constant velocity to the right on a smooth horizontal ground and collides with a light spring attached to a wall fixed to the ground (Earth) as shown in the figure. At the instant that the trolley comes momentarily to rest during collision, what has happened to the initial momentum of the trolley?",
+      "image": "images/q55.png",
+      "options": [
+        "A. The initial momentum has been transferred to the earth.",
+        "B. The initial momentum has been stored in the spring.",
+        "C. The initial momentum has changed into sound and heat.",
+        "D. The initial momentum has been destroyed by the friction due to the ground."
+      ],
+      "answer": "A",
+      "explanation": "Momentum of the trolley–Earth system is conserved, so the trolley's initial momentum is transferred to the Earth."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 1",
+      "question": "Which of the following pairs of quantities of a moving object must be in the same direction?\n(1) acceleration and change in momentum\n(2) displacement and instantaneous velocity\n(3) instantaneous velocity and acceleration",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Acceleration is always in the same direction as net force and change in momentum. Displacement or velocity need not be in the same direction as acceleration or each other."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 6",
+      "question": "X, Y and Z are three balls with masses m, m and 2m respectively. They lie on a smooth horizontal surface with Y and Z in contact as shown. If now X is moving to the right with a velocity of u and it then makes a direct collision with Y, which of the following gives the possible velocities of the three balls after all collisions? Assume all collisions are perfectly elastic. (Take the direction to the right as positive.)",
+      "image": "images/q57.png",
+      "options": [
+        "A. X: 0 | Y: 0 | Z: u/2",
+        "B. X: 0 | Y: u/3 | Z: u/3",
+        "C. X: −u/3 | Y: 0 | Z: 2u/3",
+        "D. X: 0 | Y: −u/3 | Z: 2u/3"
+      ],
+      "answer": "C",
+      "explanation": "X transfers all velocity u to Y (equal masses), then Y (mass m) collides elastically with Z (mass 2m), rebounding at −u/3 and hitting X (at rest) to transfer −u/3 to X while Y stops. Total momentum = mu and total KE = ½mu²."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 6",
+      "question": "A body initially at rest explodes into two parts of unequal mass. The part with smaller mass has a larger\n(1) momentum.\n(2) speed.\n(3) kinetic energy.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Both parts have equal magnitude of momentum p. Since v = p/m and KE = p²/(2m), the smaller mass has larger speed and larger KE."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 3",
+      "question": "The figure shows an open trolley moving an initial speed on a smooth horizontal surface. Rain water falls continuously onto the trolley and accumulates there. What are the effects on the speed, horizontal momentum and kinetic energy of the trolley together with the rain? (Ignore the initial kinetic energy of the rain water.)",
+      "image": "images/q59.png",
+      "options": [
+        "A. speed: decreased | momentum: unchanged | kinetic energy: decreased",
+        "B. speed: decreased | momentum: unchanged | kinetic energy: unchanged",
+        "C. speed: decreased | momentum: decreased | kinetic energy: decreased",
+        "D. speed: unchanged | momentum: unchanged | kinetic energy: unchanged"
+      ],
+      "answer": "A",
+      "explanation": "No external horizontal force ⇒ horizontal momentum is unchanged. Mass increases ⇒ speed decreases, and KE = p²/(2m) decreases."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 5",
+      "question": "The graph shows the variation of kinetic energy (E_K) with the square of velocity (v²) of a moving ball of mass m. What is the momentum of the ball when it is moving at a speed of 2 m s⁻¹?",
+      "image": "images/q60.png",
+      "options": [
+        "A. 1 N s",
+        "B. 2 N s",
+        "C. 4 N s",
+        "D. 8 N s"
+      ],
+      "answer": "C",
+      "explanation": "1 = ½m(1) ⇒ m = 2 kg. Momentum at 2 m s⁻¹ = 2 × 2 = 4 N s."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 6",
+      "question": "Two bodies X and Y of masses m and 2m respectively are initially at rest on a smooth, horizontal surface. If a force of the same magnitude acts on each of them for the same period of time, the ratio of the kinetic energy of X to that of Y is",
+      "options": [
+        "A. 2 : 1",
+        "B. 1 : 2",
+        "C. 1 : 1",
+        "D. 1 : 4"
+      ],
+      "answer": "A",
+      "explanation": "Same impulse Ft ⇒ same momentum p. KE = p²/(2m) ∝ 1/m, so KE_X / KE_Y = 2m / m = 2 : 1."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 26",
+      "question": "David and Candy standing on light skateboards with frictionless rollers are moving towards each other as shown. Both of them have the same mass of 30 kg and move at a speed of 1.2 m s⁻¹. Initially David holds a ball of mass 1.0 kg. He then throws the ball straight towards Candy at a horizontal velocity of 15 m s⁻¹. Determine the velocity of Candy after she catches the ball.",
+      "image": "images/q62.png",
+      "options": [
+        "A. 0.74 m s⁻¹ to the right",
+        "B. 0.74 m s⁻¹ to the left",
+        "C. 0.68 m s⁻¹ to the right",
+        "D. 0.68 m s⁻¹ to the left"
+      ],
+      "answer": "D",
+      "explanation": "(1)(15) + (30)(−1.2) = (1 + 30)v ⇒ v = −21 / 31 = −0.68 m s⁻¹ (to the left)."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements concerning the design of cars is/are correct?\n(1) The front and rear parts of cars are designed to collapse during a serious traffic accident.\n(2) The collapsible parts can reduce the time of collision when the car is involved in a serious accident.\n(3) The collapsible parts can reduce the change of momentum in a serious accident.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Collapsible crumple zones increase the collision time (reducing impact force), while total change in momentum remains the same."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements concerning the air-cushioned sports shoes is/are correct?\n(1) Air-cushioned sports shoes can increase the time of impact between the feet and the ground during running.\n(2) Air-cushioned sports shoes can reduce the change of momentum during jumping and running.\n(3) Air-cushioned sports shoes can reduce the impact force acting on the feet during jumping and running.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Air-cushioned shoes increase the time of impact and thus reduce the impact force, while the change of momentum is unchanged."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "When a lorry makes a head-on collision with a motor-cycle, which of the following statements is/are correct?\n(1) The magnitude of the average force exerted by the lorry on the motorcycle is equal to that exerted by the motorcycle on the lorry.\n(2) The magnitude of the change in momentum of the lorry is equal to that of the motorcycle.\n(3) The magnitude of the change in velocity of the lorry is equal to that of the motorcycle.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "By Newton's third law, forces are equal and opposite, so impulse / change in momentum is equal in magnitude; since masses differ, velocity changes differ."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following concerning the wearing of seat-belts is/are correct?\n(1) Wearing seat-belts can reduce the change in momentum of passengers in a car during a collision.\n(2) Wearing seat-belts can reduce the force acting on passengers in a car during a collision.\n(3) Wearing seat-belts can prevent the passengers from jerking forwards when the car is suddenly stopped.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Seat-belts increase impact time (reducing force) and restrain passengers from jerking forwards due to inertia."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "The graph shows the variation with the time t of the resultant force F acting on a body moving along a straight line. The shaded area represents",
+      "image": "images/q67.png",
+      "options": [
+        "A. the momentum of the body.",
+        "B. the change in momentum of the body.",
+        "C. the change in the velocity of the body.",
+        "D. the change in the kinetic energy of the body."
+      ],
+      "answer": "B",
+      "explanation": "Area under the F–t graph = Ft = Δp (change in momentum)."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Ball A moving with speed u collides head-on with another ball B which is initially at rest on a smooth horizontal surface. After collision, A and B move together with a common velocity v. Which of the following statements concerning the two balls during the collision is/are correct?\n(1) The change of momentum of ball A is equal in magnitude to that of ball B.\n(2) The loss of kinetic energy of ball A is equal to the gain of kinetic energy of ball B.\n(3) The final velocity v is halved of the initial velocity u.",
+      "image": "images/q68.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Total momentum is conserved.\n(2) False: Inelastic collision loses KE.\n(3) False: Masses of A and B may not be equal."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 13",
+      "question": "A car P of mass 1000 kg moves with a speed of 20 m s⁻¹ and makes a head-on collision with a car Q of mass 1500 kg, which was moving with a speed of 10 m s⁻¹ in the opposite direction before the collision. If the two cars stick together after the collision, find their common velocity immediately after the collision.",
+      "options": [
+        "A. 2 m s⁻¹ along the original direction of P",
+        "B. 2 m s⁻¹ along the original direction of Q",
+        "C. 14 m s⁻¹ along the original direction of P",
+        "D. 14 m s⁻¹ along the original direction of Q"
+      ],
+      "answer": "A",
+      "explanation": "(1000)(20) + (1500)(−10) = (2500)v ⇒ v = +2 m s⁻¹ (along P's original direction)."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 13",
+      "question": "A ball of mass 0.2 kg is released from rest. It hits the ground and rebounds. The velocity-time graph of the ball is shown above. Which of the following statements are correct?\n(1) The magnitude of the change in momentum of the ball during the collision is 1.2 kg m s⁻¹.\n(2) The magnitude of the average force acting on the ball by the ground during the collision is 12 N.\n(3) There is mechanical energy loss during the collision.",
+      "image": "images/q70.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: Δp = 0.2(−2) − 0.2(4) = −1.2 kg m s⁻¹.\n(2) False: Normal reaction R = 12 + mg = 14.0 N.\n(3) True: Rebound speed (2 m s⁻¹) < impact speed (4 m s⁻¹)."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 7",
+      "question": "Which of the following graphs (velocity-time and displacement-time) best represent the motion of a ball falling from rest under gravity at a height H and bouncing back from the ground two times? Assume that the collision with the ground is perfectly elastic and neglect air resistance. (Downward measurement is taken to be negative.)",
+      "image": "images/q71.png",
+      "options": [
+        "A. (1) and (3) only",
+        "B. (1) and (4) only",
+        "C. (2) and (3) only",
+        "D. (2) and (4) only"
+      ],
+      "answer": "A",
+      "explanation": "Downward is negative ⇒ initial velocity slope is −g (graph (1)), and displacement starts at H and curves downwards with increasing magnitude of slope (graph (3))."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 10",
+      "question": "Two identical spheres are moving in opposite directions with speeds u and v (with u > v) respectively as shown. They make a head-on collision. Which of the following diagrams show(s) a possible situation of the spheres after collision?",
+      "images": [
+        "images/q72a.png",
+        "images/q72b.png"
+      ],
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Initial momentum = m(u − v) > 0.\n(1) Final momentum = −mv < 0 (impossible).\n(2) Final momentum = m(u − v) (elastic).\n(3) Final momentum = m(u − v) if 2m·v_f = m(u − v) (possible)."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 7",
+      "question": "A sphere P of mass 2 kg makes a head-on collision with another sphere Q of mass 1 kg which is initially at rest. The speed of P just before collision is 6 m s⁻¹. If the two spheres move in the same direction after collision, which of the following could be the speed(s) of Q just after collision?\n(1) 2 m s⁻¹\n(2) 4 m s⁻¹\n(3) 6 m s⁻¹",
+      "image": "images/q73.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) v_Q = 2 ⇒ v_P = 5 > v_Q (impossible, P cannot pass through Q).\n(2) v_Q = 4 ⇒ v_P = 4 (stick together, valid).\n(3) v_Q = 6 ⇒ v_P = 3 (KE decreases from 36 J to 27 J, valid)."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 6",
+      "question": "An object of mass 3 kg is initially at rest on a smooth horizontal ground. A force F is applied horizontally to the object such that the magnitude F varies with time t as shown. What is the speed of the object at t = 3 s? Neglect air resistance.",
+      "image": "images/q74.png",
+      "options": [
+        "A. 2.5 m s⁻¹",
+        "B. 5.0 m s⁻¹",
+        "C. 10 m s⁻¹",
+        "D. 15 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Impulse = area under F–t graph = ½(3)(10) = 15 N s = 3v ⇒ v = 5.0 m s⁻¹."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 7",
+      "question": "A rubber ball bounces vertically up and down from the ground. Which graph best shows the variation of its velocity v with time t if the collisions are elastic? Neglect air resistance.",
+      "image": "images/q75.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "In free fall, v–t is a straight line of constant negative slope (−g), and during elastic ground impact, velocity reverses sign sharply."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 12",
+      "question": "On a smooth horizontal surface, a marble P moving with speed u collides head-on with another marble Q, which is at rest. After collision, P and Q move with different speeds as shown. Which of the following statements about this collision is/are correct?\n(1) During collision, the force acting on Q by P is equal and opposite to that acting on P by Q.\n(2) The total momentum of the two marbles is conserved only when the collision is perfectly elastic.\n(3) The kinetic energy lost by P must be equal to that gained by Q.",
+      "image": "images/q76.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True by Newton's third law.\n(2) False: Total momentum is conserved regardless of elasticity.\n(3) False: KE is only conserved if the collision is elastic."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 12",
+      "question": "Players of 'bubble soccer' wear air-filled plastic 'bubbles' as shown. Which of the following statements best explains why the bubble can reduce the chance of injury during a collision?",
+      "image": "images/q77.png",
+      "options": [
+        "A. The bubble increases the mass of the player, thus the momentum of the player increases.",
+        "B. The bubble increases the air resistance acting on the player.",
+        "C. The bubble lengthens the impact time during a collision.",
+        "D. Like a balloon, the bubble provides a lifting force to the player."
+      ],
+      "answer": "C",
+      "explanation": "Lengthening the impact time reduces the average impact force during a collision."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2019 Paper IA - 11",
+      "question": "On a smooth horizontal surface, sphere X of mass m travels with speed 4 m s⁻¹. It collides head-on with another sphere Y of mass 2m, which is at rest initially. Which of the following can be the speed of Y just after collision?\n(1) 1 m s⁻¹\n(2) 2 m s⁻¹\n(3) 3 m s⁻¹",
+      "image": "images/q78.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "B",
+      "explanation": "By momentum conservation: 4m = mv_X + 2mv_Y ⇒ v_X = 4 − 2v_Y.\n• If v_Y = 1 m s⁻¹: v_X = 2 m s⁻¹ > v_Y (impossible, X cannot pass through Y).\n• If v_Y = 2 m s⁻¹: v_X = 0 m s⁻¹ (valid, KE_after = 4m < KE_before = 8m).\n• If v_Y = 3 m s⁻¹: v_X = −2 m s⁻¹ ⇒ KE_after = ½m(−2)² + ½(2m)(3)² = 11m > 8m (impossible). Thus only (2) is possible."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 8",
+      "question": "On a smooth horizontal surface, two identical blocks P and Q are connected by a light inextensible string. The blocks are at rest and the string is loose initially. Q is given a speed of 4 m s⁻¹ and moves to the right. Find the speeds of the blocks when the string just becomes taut and P starts to move.",
+      "image": "images/q79.png",
+      "options": [
+        "A. block P: 1 m s⁻¹ | block Q: 1 m s⁻¹",
+        "B. block P: 2 m s⁻¹ | block Q: 1 m s⁻¹",
+        "C. block P: 2 m s⁻¹ | block Q: 2 m s⁻¹",
+        "D. block P: 4 m s⁻¹ | block Q: 2 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "When the inextensible string becomes taut, both identical blocks move together at a common speed v. By conservation of momentum: m(4) = (m + m)v ⇒ v = 2 m s⁻¹ for both P and Q."
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 1",
+      "question": "A metal sphere of mass 0.4 kg is released from a height of 0.45 m onto a marble floor. It rebounds to a height of 0.2 m as shown in the figure below. Assume air resistance is negligible.\n(a) Calculate the velocity (magnitude and direction) of the sphere just before and after impact. (4 marks)\n(b) If the sphere is in contact with the floor for 0.01 s, what is the magnitude of the normal reaction force exerted by the floor on the sphere during impact? (3 marks)\n(c) What is the difference in the kinetic energy of the sphere just before and after impact with the floor? Briefly account for this difference. (4 marks)\n(d) Sketch a graph showing the variation of the velocity of the sphere with time, starting at the time that the ball is released to the time that the ball reaches its maximum height after the first impact. No need to mark the values. (Take velocity in the downward direction to be positive.) (4 marks)",
+      "images": [
+        "images/q80.png"
+      ],
+      "marking_scheme": "(a) mgh = ½mv² ⇒ v = √(2gh) [1]\nVelocity before impact = √(2 × 9.81 × 0.45) = 2.97 m s⁻¹ (downwards) [1]\nVelocity after impact = √(2 × 9.81 × 0.2) = 1.98 m s⁻¹ (upwards) [2]\n\n(b) R − mg = (mv − mu)/t [1]\nR − (0.4)(9.81) = [(0.4)(1.98) − (0.4)(−2.97)] / 0.01 [1] ⇒ R = 202 N [1]\n\n(c) ΔKE = ½(0.4)(2.97)² − ½(0.4)(1.98)² [1] = 0.98 J [1]. KE decreases [1] since some kinetic energy changes to internal energy during impact (or collision is inelastic) [1].\n\n(d) Initial portion positive straight line [1], all straight lines [1], changes to negative during impact [1], speed smaller after impact [1].",
+      "marking_scheme_images": [
+        "images/q80_ms.png"
+      ]
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 1",
+      "question": "Trolleys A, B and C, all of the same mass 1 kg, are placed on a horizontal runway with A and B in contact. Trolley A has a compressed spring. When the trigger is tapped, the spring quickly relaxes and the trolleys A and B start to move apart in opposite directions as shown below. The velocity of trolley A is found to be 2 m s⁻¹. (Neglect friction)\n(a) What is the velocity of trolley B? (2 marks)\n(b) Estimate the potential energy stored in the compressed spring. (3 marks)\n(c) Assuming that the time taken for the two trolleys to separate is 0.1 s, find the average force (in magnitude and direction) acting on\n  (i) trolley A, and\n  (ii) trolley B. (4 marks)\n(d) After separation, trolley B collides with C and the two move together.\n  (i) What is the velocity of the two trolleys, B and C, after collision? (2 marks)\n  (ii) Is the kinetic energy conserved in this case? If not, calculate the kinetic energy loss. (4 marks)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(a) 0 = (1)(−2) + (1)v_B [1] ⇒ v_B = 2 m s⁻¹ [1]\n(b) Total KE = ½(1)(2)² + ½(1)(−2)² = 4 J [2] ⇒ PE stored = 4 J [1]\n(c) F_A = (1(−2) − 0) / 0.1 = −20 N (towards the left); F_B = 20 N (towards the right) [4]\n(d)(i) (1)(2) + 0 = (1 + 1)v [1] ⇒ v = 1 m s⁻¹ [1]\n(d)(ii) No [1]. KE before = ½(1)(2)² = 2 J [1]; KE after = ½(2)(1)² = 1 J [1]; KE lost = 2 − 1 = 1 J [1]."
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 1",
+      "question": "The mass of a metal ball is 0.5 kg. It is released from rest at a height of 1 m above the floor. Air resistance is assumed to be negligible.\n(a) Calculate the speed of the ball just before it strikes the floor. (2 marks)\n(b) Calculate the average force the ball would exert on the floor, assuming that the ball was stopped by the floor in 0.1 s and the ball did not rebound. (3 marks)",
+      "marking_scheme": "(a) v² = 0 + 2(9.81)(1) [1] ⇒ v = 4.43 m s⁻¹ [1]\n(b) R − mg = (mv − mu)/t ⇒ R − (0.5)(9.81) = [0 − (0.5)(−4.43)] / 0.1 [1] ⇒ R = 27.1 N [1]. By Newton's 3rd law, average force on floor = 27.1 N [1]."
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 3",
+      "question": "A private car of mass 900 kg travelling at a speed of 70 km h⁻¹ collides head-on with a truck of mass 3000 kg travelling in the opposite direction. Both vehicles are brought to rest by the collision and the duration of the impact is 0.2 s.\n(a) What is the speed of the truck just before the impact? (3 marks)\n(b) State whether the magnitude of force acting on the truck is greater than, equal to or smaller than that acting on the private car during the impact. Explain briefly. (3 marks)\n(c) If the drivers of both vehicles are taken to be 70 kg, what is the average force acting on (1) the driver of the private car, (2) the driver of the truck during the collision? Which driver is likely to be injured more seriously? (6 marks)\n(d) State ONE design on a vehicle which could reduce the degree of the injury of the driver during impact. Explain briefly. (3 marks)",
+      "marking_scheme": "(a) v_c = 70 × 1000 / 3600 = 19.44 m s⁻¹. (900)(19.44) + (3000)u_B = 0 [2] ⇒ speed of truck = 5.83 m s⁻¹ [1].\n(b) Equal magnitude [1] because the two forces form an action-reaction pair by Newton's third law [2].\n(c)(1) F_car = [0 − 70(19.44)] / 0.2 = −6800 N [2]; (2) F_truck = [0 − 70(−5.83)] / 0.2 = 2040 N [2]. Private car driver injured more seriously [2].\n(d) Seat belt [1] to prevent driver from throwing forwards / increase impact time [2] (or collapsible bumper [1] to increase impact time and reduce force [2])."
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 1",
+      "question": "A disc of mass 0.1 kg is set to move on a frictionless horizontal table by a strike of a rod as shown in the figure below. The average force exerted on the disc by the rod is 50 N. The displacement of the disc while it is in contact with the rod is 0.1 m. Afterwards, the disc collides on a vertical wall at a certain speed and rebounds backwards at the same speed. The time of contact between the disc and the wall is 0.2 s.\n(a) (i) Find the work done by the force exerted on the disc by the rod. (2 marks)\n  (ii) Find the speed of the disc on leaving the rod. (3 marks)\n(b) Find the average force exerted on the wall during collision. (4 marks)\n(c) A student makes the following statements concerning the experiment:\nStatement 1: When the disc has left the rod and is moving on the smooth horizontal table, there must be a force driving the disc to keep it moving.\nStatement 2: The faster the disc moves, the greater is the average force exerted on the wall during collision.\nState whether statement 1 and statement 2 are true or false and explain briefly using Newton's Laws in each case. (6 marks)",
+      "images": [
+        "images/q84.png"
+      ],
+      "marking_scheme": "(a)(i) W = Fs = 50 × 0.1 [1] = 5 J [1]\n(a)(ii) ½(0.1)v² = 5 [2] ⇒ v = 10 m s⁻¹ [1]\n(b) F = [0.1(10) − 0.1(−10)] / 0.2 [3] = 10 N [1]\n(c) Statement 1 is false [1]: by Newton's 1st law, the disc continues moving with uniform velocity with no net force [2].\nStatement 2 is true [1]: faster speed ⇒ greater change of momentum ⇒ by Newton's 2nd law, greater force [2]."
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 3",
+      "question": "The figure above shows two trolleys A and B standing at rest on a friction compensated runway. A is then given a push and collides with B. The ticker tapes obtained from the experiment are also shown in the above diagram. It is given that the ticker-tape timers produce 50 dots per second.\n(a) Using the scale on the metre rule as shown above, choose a suitable portion of the tapes and find the speed of (1) A before the collision, (2) A after the collision, and (3) B after the collision. (3 marks)\n(b) Find the ratio of the mass of A to that of B from (a). (4 marks)\n(c) A student reported the following results without doing any experiment:\nA: speed before = 0.2 m s⁻¹, speed after = 0.1 m s⁻¹; B: speed before = 0, speed after = 0.4 m s⁻¹; mass ratio A:B = 4:1.\nIf you were the teacher, how would you show that the results are impossible? (4 marks)",
+      "images": [
+        "images/q85.png"
+      ],
+      "marking_scheme": "(a)(1) u_A = 4.9 / (7 × 0.02) = 35 cm s⁻¹ [1]\n(2) v_A = 1.6 / (8 × 0.02) = 10 cm s⁻¹ [1]\n(3) v_B = 6.5 / (13 × 0.02) = 25 cm s⁻¹ [1]\n(b) m_A(35) + 0 = m_A(10) + m_B(25) [2] ⇒ m_A / m_B = 1 [2]\n(c) Total KE before = ½(4)(0.2)² = 0.08 J [1]; Total KE after = ½(4)(0.1)² + ½(1)(0.4)² = 0.10 J [1]. By conservation of energy, KE after collision cannot exceed KE before collision [2]."
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 2",
+      "question": "The figure above shows a horizontal runway ABC consisting of two parts, a smooth portion AB and a rough portion BC. A block P of mass 0.8 kg undergoes the below motion:\nStep (1): P is pressed against a spring at A and then released. After 0.05 s, P loses contact with the spring and moves with a speed of 1.8 m s⁻¹.\nStep (2): When P moves along AB, a lump of plasticine is dropped from a height slightly above P and sticks to it. The speed of P is reduced to 1.6 m s⁻¹.\nStep (3): P enters the rough portion and stops at point D.\n(a) Calculate (i) the average force acting on the block by the spring in Step (1), (ii) the mass of the plasticine, (iii) the distance BD, given that the frictional force between P and the rough portion is 3 N. (7 marks)\n(b) Describe the energy change in Step (1). (2 marks)\n(c) Is kinetic energy conserved in Step (2)? Explain briefly. (2 marks)\n(d) The above process is repeated with the rough portion BC inclined at an angle 15° to the horizontal. If the frictional force is still 3 N, what happens to P after it reaches the highest point? Explain your answer. (4 marks)",
+      "images": [
+        "images/q86a.png",
+        "images/q86b.png"
+      ],
+      "marking_scheme": "(a)(i) F = [0.8(1.8) − 0] / 0.05 [1] = 28.8 N [1]\n(a)(ii) (0.8)(1.8) = (0.8 + m)(1.6) [1] ⇒ m = 0.1 kg [1]\n(a)(iii) 3s = ½(0.9)(1.6)² [2] ⇒ s = 0.384 m [1]\n(b) Elastic potential energy stored in the spring is changed into kinetic energy of the block [2].\n(c) No, the collision is inelastic and some KE changes into internal energy [2].\n(d) P will stop and remain at rest at the highest point [1], because component of weight along plane = 0.9 × 9.81 × sin 15° = 2.29 N [2], which is smaller than friction (3 N) [1]."
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 2",
+      "question": "A bob P of mass 0.4 kg moves on a smooth horizontal ground with speed 3 m s⁻¹. A bob Q of mass 0.6 kg is suspended by a light inextensible string as shown in the figure below and is initially at rest. After colliding with Q, P comes to a rest.\n(a) Find\n  (i) the momentum of P before the collision,\n  (ii) the speed of Q immediately after the collision,\n  (iii) the average force acting on P during the collision, given that the time of contact is 0.05 s. (5 marks)\n(b) Is the collision elastic? Show your calculation. (3 marks)\n(c) After the collision, bob Q swings upwards.\n  (i) Find the maximum height reached by Q.\n  (ii) The string exerts a tension on Q. Is there any work done by the tension when Q swings upwards? Explain briefly. (5 marks)\n(d) In another experiment, bob P moves towards and sticks to a lump of plasticine, which is fixed to the ground. In this collision, the total momentum of P and the plasticine is not conserved. Explain briefly. (2 marks)",
+      "images": [
+        "images/q87a.png",
+        "images/q87b.png"
+      ],
+      "marking_scheme": "(a)(i) p = 0.4 × 3 = 1.2 kg m s⁻¹ [1]\n(a)(ii) 1.2 + 0 = 0 + 0.6v ⇒ v = 2 m s⁻¹ [2]\n(a)(iii) F = [0 − 0.4(3)] / 0.05 = −24 N [2]\n\n(b) Initial KE = ½(0.4)(3)² = 1.8 J [1]; Final KE = ½(0.6)(2)² = 1.2 J [1]. Since KE is lost, it is not elastic [1].\n\n(c)(i) (0.6)(9.81)h = ½(0.6)(2)² ⇒ h = 0.204 m [3]\n(c)(ii) No work is done [1] because tension is always perpendicular to the motion of the bob [1].\n\n(d) An external force acts on the plasticine by the ground during the collision [2]."
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 2",
+      "question": "(a) A metal ball P of mass 0.5 kg moves with speed 10 m s⁻¹ on smooth horizontal ground. It collides with a heavier metal ball Q, which is initially at rest. After collision, P moves backwards in the opposite direction. The figure below shows the variation of the velocity of P with time.\n  (i) Find (1) the momentum of P before the collision, (2) the change in momentum of P in the collision, (3) the time of contact of P and Q, (4) the average force acting on P during the collision. (6 marks)\n  (ii) Is the average force acting on Q during the collision equal in magnitude to that acting on P? Explain briefly. (2 marks)\n  (iii) Comment on the following statement: \"Momentum and kinetic energy must be conserved in this collision.\" (4 marks)\n(b) For safety reasons, the front and rear parts of cars should not be made of very strong material. Explain briefly. (2 marks)",
+      "images": [
+        "images/q88a.png",
+        "images/q88b.png"
+      ],
+      "marking_scheme": "(a)(i)(1) 0.5 × 10 = 5 kg m s⁻¹ [1]\n(2) Δp = 0.5(−6) − 0.5(10) = −8 kg m s⁻¹ [2]\n(3) Time of contact = 0.1 s [1]\n(4) F = −8 / 0.1 = −80 N [2]\n(a)(ii) Yes [1], action and reaction pair by Newton's 3rd law [1].\n(a)(iii) Momentum must be conserved as no external force acts [2]; KE may or may not be conserved depending on whether the collision is elastic [2].\n\n(b) Very strong material brings the car to rest in a very short time, causing a large impact force and serious injuries [2]."
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 3",
+      "question": "Two metal balls P and Q are suspended by light inextensible strings. Ball P is pulled to a point A which is at a height h above its initial position B and is then released. (See Figure 1.) After colliding at B, the two balls move away in opposite directions. (See Figure 2.)\n(a) Draw a diagram to show all the forces acting on P when it swings from A to B. Label the forces. (2 marks)\n(b) Describe the energy changes in the two balls, from the moment P is released until the balls swing up to their maximum heights after the collision. (3 marks)\n(c) The mass of P is 0.3 kg and its speeds immediately before and after the collision are found to be 1.0 m s⁻¹ and 0.5 m s⁻¹ respectively.\n  (i) Find h. (2 marks)\n  (ii) Find the average force acting on P during the collision, assuming that the time of contact is 0.02 s. (2 marks)\n  (iii) Consider the set of data in the table above: (1) Show that the above set of data obeys the law of conservation of momentum. (2) Explain why the above set of data is impossible. (5 marks)",
+      "images": [
+        "images/q89a.png",
+        "images/q89b.png"
+      ],
+      "marking_scheme": "(a) Tension T along string upwards-right, Weight W (mg) vertically downwards [2].\n(b) P's PE → KE [1]; on collision, some KE transfers to Q [1]; swinging up, KE → PE [1].\n(c)(i) ½(1.0)² = 9.81h [1] ⇒ h = 0.0510 m [1]\n(c)(ii) F = [0.3(−0.5) − 0.3(1.0)] / 0.02 = −22.5 N (magnitude 22.5 N) [2]\n(c)(iii)(1) p_before = 0.3(1.0) = 0.3 kg m s⁻¹; p_after = 0.3(−0.5) + 0.75(0.6) = 0.3 kg m s⁻¹ ⇒ conserved [2].\n(2) KE_before = ½(0.3)(1.0)² = 0.15 J; KE_after = ½(0.3)(0.5)² + ½(0.75)(0.6)² = 0.1725 J. Since KE increases after collision, data are impossible [3].",
+      "marking_scheme_images": [
+        "images/q89_ms.png"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 1998 Paper I - 2",
+      "question": "Figure 1 shows a cannon of mass 1000 kg. It fires a metal ball of mass 10 kg in order to destroy a fixed target. Assume the ball travels with a constant horizontal speed of 100 m s⁻¹ towards the target.\n(a) Suppose that the minimum energy required to destroy the target is 60 000 J. Explain whether the ball will destroy the target. (2 marks)\n(b) The cannon recoils as the ball is fired.\n  (i) Find the recoil speed of the cannon. (2 marks)\n  (ii) To stop the cannon, a smooth plane inclined at 15° to the horizontal is placed behind the cannon as shown in the figure. How far will the cannon move up along the inclined plane? (3 marks)\n(c) Suppose that in firing the ball, 80 000 J of energy is lost as heat, light and sound. Find the efficiency of the cannon in firing the ball. Kinetic energy of the ball is considered as the useful energy output. (3 marks)\n(d) The ball hits the target and becomes embedded in it.\n  (i) If the ball takes 0.05 s to come to a rest inside the target, find the average force exerted by the target on the ball. (2 marks)\n  (ii) A student thinks that as the ball and the target are both at rest after the impact, momentum has been lost. He asks why the law of conservation of momentum does not apply in this process. If you were a teacher, how could you answer this question? (3 marks)",
+      "images": [
+        "images/q90a.png",
+        "images/q90b.png"
+      ],
+      "marking_scheme": "(a) KE = ½(10)(100)² = 50000 J < 60000 J ⇒ cannot destroy the target [2].\n(b)(i) 1000V = 10 × 100 ⇒ V = 1 m s⁻¹ [2]\n(b)(ii) ½(1000)(1)² = 1000(9.81)s sin 15° [2] ⇒ s = 0.197 m [1]\n(c) Total input = ½(1000)(1)² + 50000 + 80000 = 130500 J [2]. Efficiency = (50000 / 130500) × 100% = 38.3% [1].\n(d)(i) F = (0 − 10 × 100) / 0.05 = −20000 N [2]\n(d)(ii) Momentum of ball and target is not conserved because an external force acts on the target by the ground (total momentum of ball + target + Earth is conserved) [3]."
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 3",
+      "question": "A toy car of mass 0.2 kg is moving at a speed 3 m s⁻¹ on a smooth horizontal runway. When the car passes through a point A on the runway, a lump of plasticine of mass 0.1 kg is dropped from a height slightly above it and sticks to it.\n(a) Find the speed of the car after the plasticine sticks to it. (2 marks)\n(b) The runway is curved upwards to a height 0.25 m at point P as shown in the above figure. Can the car pass point P? Show your calculations. (3 marks)",
+      "images": [
+        "images/q91.png"
+      ],
+      "marking_scheme": "(a) (0.2)(3) = (0.2 + 0.1)v [1] ⇒ v = 2 m s⁻¹ [1]\n(b) Total KE = ½(0.3)(2)² = 0.6 J [1]; PE required at P = (0.3)(9.81)(0.25) = 0.736 J [1]. Since KE < PE, the car cannot pass P [1]."
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 4",
+      "question": "A car of mass 1000 kg moves along a straight road with a speed 10 m s⁻¹. It collides with a lorry of mass 3000 kg, which is initially at rest. Immediately after the collision, the lorry moves forward with a speed 4.5 m s⁻¹. The time of contact of the car and the lorry is 0.5 s. Find\n(a) the speed of the car immediately after the collision, (2 marks)\n(b) the average force acting on the lorry during the collision, (2 marks)\n(c) the average force acting on the car during the collision. (1 mark)",
+      "marking_scheme": "(a) (1000)(10) + 0 = (1000)v + (3000)(4.5) [1] ⇒ v = −3.5 m s⁻¹ (speed 3.5 m s⁻¹ backwards) [1]\n(b) F_L = [3000(4.5) − 0] / 0.5 [1] = 27000 N [1]\n(c) F_C = [1000(−3.5) − 1000(10)] / 0.5 = −27000 N [1]"
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 1",
+      "question": "A lump of plasticine of mass 0.2 kg is hanging freely in air from a string as shown in the above figure. A bullet of mass 0.01 kg is fired from an air gun. It hits the plasticine and becomes embedded in it. The plasticine then swings to a maximum height of 0.06 m above its initial position.\n(a) Find the speed of the plasticine immediately after the bullet is embedded in it. (2 marks)\n(b) Hong Kong Ordinance states that the kinetic energy of bullets fired from air guns should not exceed 2 J. By considering the speed of the bullet before it hits the plasticine, explain why the above gun violates the Ordinance. (3 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a) ½mv² = mgh ⇒ v = √(2 × 9.81 × 0.06) [1] = 1.08 m s⁻¹ [1]\n(b) (0.01)u₁ = (0.01 + 0.2)(1.08) ⇒ u₁ = 22.7 m s⁻¹ [1]. KE of bullet = ½(0.01)(22.7)² [1] = 2.58 J > 2 J [1], so it violates the Ordinance."
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 3",
+      "question": "A squash ball of mass 0.024 kg travelling with a horizontal speed of 16 m s⁻¹ is hit by a racket. After the impact, the ball travels with a speed of 20 m s⁻¹ in the opposite direction. Assume the time of contact between the ball and the racket is 0.15 s.\n(a) Find the increase in kinetic energy of the ball. (2 marks)\n(b) Find the average force acting on the ball by the racket during the impact. (3 marks)",
+      "marking_scheme": "(a) ΔKE = ½(0.024)(20)² − ½(0.024)(16)² [1] = 1.728 J [1]\n(b) F = [0.024(20) − 0.024(−16)] / 0.15 [2] = 5.76 N [1]"
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 11",
+      "question": "In 4 July, 1997, the lander 'Mars Pathfinder' landed on the surface of Mars. A teacher presents the following simplified information about the last two stages of the landing process as shown in the above figure.\nStage 1: At 80 m above Mars' surface, it was falling at 75 m s⁻¹. Rockets were fired, exerting a total upward force of 16 900 N and bringing it to instantaneous rest at 15 m above the surface.\nStage 2: At 15 m above the surface, the parachute and rockets separated and the lander fell from rest under Mars' gravity.\n(a) Consider Stage 1:\n  (i) Find the deceleration of the lander. (2 marks)\n  (ii) Draw a labelled diagram to show all the forces acting on the lander. (2 marks)\n  (iii) The mass of the lander was 360 kg. Estimate the acceleration due to gravity on Mars' surface. (3 marks)\n(b) Consider Stage 2:\n  (i) Find the time required for the lander to reach the surface. (2 marks)\n  (ii) Explain how the airbags helped the lander to land on the surface safely. (2 marks)\n  (iii) The lander bounced a few times on the surface before coming to rest. As shown in the below figure, a student draws a sketch of the velocity-time graph of the lander, with t = 0 denoting the instant when the lander was 15 m above the surface. Explain whether the sketch is correct or not. If it is incorrect, draw a correct sketch for the graph. (4 marks)",
+      "images": [
+        "images/q95a.png",
+        "images/q95b.png"
+      ],
+      "marking_scheme": "(a)(i) 0 = 75² + 2a(65) [1] ⇒ a = −43.3 m s⁻² [1]\n(a)(ii) Tension upwards [1], Weight downwards [1].\n(a)(iii) 16900 − 360g = 360(43.27) [2] ⇒ g = 3.67 m s⁻² (accept 3.64 m s⁻²) [1].\n\n(b)(i) 15 = ½(3.64)t² [1] ⇒ t = 2.87 s [1]\n(b)(ii) Elastic airbags increase impact duration [1] and thus reduce impact force [1].\n(b)(iii) Incorrect because velocity should have both positive and negative values during bouncing [1]; correct sawtooth v-t graph [3].",
+      "marking_scheme_images": [
+        "images/q95a_ms.png",
+        "images/q95b_ms.png"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 9",
+      "question": "Figure 1 and Figure 2 show a crash cushion system installed at some junctions on highways. In a pilot test, a car of mass 1600 kg travelling at 27 m s⁻¹ runs through N cushion boxes (thickness 1 m each), giving speeds v:\nN = 1, 2, 3, 4 | v / m s⁻¹ = 25.2, 22.8, 21.1, 18.2.\n(a) Assume that the deceleration of the car remains unchanged in the test.\n  (i) Plot a graph of v² against N in Figure 4, with v² from 0 to 1000 m² s⁻² and N from 0 to 10. Hence or otherwise, estimate (1) the average resistive force exerted by the cushion boxes on the car, and (2) the minimum number of cushion boxes required to stop the car. (8 marks)\n  (ii) If repeated with a heavier car at an initial speed lower than 27 m s⁻¹, sketch the expected graph of v² against N using a dotted line. (2 marks)\n(b) Explain why it is undesirable to replace the cushion boxes with concrete blocks. (2 marks)",
+      "images": [
+        "images/q96a.png",
+        "images/q96b.png"
+      ],
+      "marking_scheme": "(a)(i) Axes/scale/points/line [4].\n(1) When v² = 0, N = 7.4 (stopping distance 7.4 m). ½(1600)(27)² = F(7.4) ⇒ F = 78800 N (70000 to 84800 N) [3].\n(2) Minimum number of boxes = 8 [1].\n(a)(ii) Magnitude of slope is smaller [1], smaller y-intercept [1].\n(b) Collision time becomes smaller, so impact force becomes greater [2].",
+      "marking_scheme_images": [
+        "images/q96_ms.png"
+      ]
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 9",
+      "question": "A golf ball, of mass 40 g and initially at rest, is struck with a club in teeing off as shown in the figure below. The ball leaves the club with a speed of 44 m s⁻¹. Assume that air resistance is negligible.\n(a) (i) Calculate the change in momentum of the golf ball before and after teeing off. (2 marks)\n  (ii) The time of impact between the club and the ball during teeing off is 1 ms. Determine the average force acting on the ball during the impact. (2 marks)\n(b) Robert finds that the club is harder than the golf ball. He claims that the force exerted on the club is smaller than that exerted on the golf ball during teeing off. Explain whether his claim is correct or not. (2 marks)\n(c) When the golf ball is 2.5 m away from the hole, it is given a sharp horizontal push from rest and just reaches the hole as shown below. Estimate the initial speed of the golf ball if the average resistive force exerted on the ball is 0.03 N. (3 marks)",
+      "images": [
+        "images/q97a.png",
+        "images/q97b.png"
+      ],
+      "marking_scheme": "(a)(i) Δp = (0.04)(44) − 0 = 1.76 N s [2]\n(a)(ii) F = 1.76 / (1 × 10⁻³) = 1760 N [2]\n(b) Incorrect [1], action and reaction pair so forces are equal in magnitude [1].\n(c) ½(0.04)u² = (0.03)(2.5) [2] ⇒ u = 1.94 m s⁻¹ [1]."
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 9",
+      "question": "Figure 1 shows a cable car system for transporting passengers from station A to station B on the top of a hill.\n(a) The mass of the cable car C is 600 kg. State the magnitude and the direction of its weight. (2 marks)\n(b) Figure 2 shows cable car C which is suspended by the cable with tensions T₁ and T₂ on two sides, moving at constant velocity towards the top of the hill. Complete the vector diagram in Figure 3 to show T₁, T₂ and their resultant T. (2 marks)\n(c) The cable car C enters terminal B with a constant velocity 4.5 m s⁻¹ horizontally, slows down with constant deceleration after passing X to 0.5 m s⁻¹ at Y in 8 s, then moves at constant velocity again.\n  (i) Sketch the v-t graph for X to Q in Figure 5. (2 marks)\n  (ii) Find the distance between X and Y. (2 marks)\n  (iii) A 60 kg person sits in the cable car. Find the change of momentum of the person between X and Y. (2 marks)\n  (iv) Find the net force acting on the person during the deceleration period. (2 marks)",
+      "images": [
+        "images/q98a.png",
+        "images/q98b.png",
+        "images/q98c.png",
+        "images/q98d.png",
+        "images/q98e.png"
+      ],
+      "marking_scheme": "(a) 6000 N (or 5886 N) downwards [2]\n(b) Tip-to-tail or parallelogram [1]; resultant T is vertical and upward [1].\n(c)(i) Straight line with negative slope from (4, 4.5) to (12, 0.5), then horizontal [2].\n(c)(ii) XY = ½(4.5 + 0.5) × 8 = 20 m [2]\n(c)(iii) Δp = 60(0.5 − 4.5) = −240 N s [2]\n(c)(iv) F = −240 / 8 = −30 N [2]",
+      "marking_scheme_images": [
+        "images/q98a_ms.png",
+        "images/q98b_ms.png"
+      ]
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 10",
+      "question": "A metal cart with some plasticine fixed on it has a total mass of 40 g. It is initially at rest on an inclined smooth track (see Figure 1). A bullet of mass 0.43 g is shot from a gas pistol towards the car. Upon collision, the bullet is embedded in the plasticine, and the car moves along the track and rises to a maximum vertical distance of 5 cm. Neglect air resistance and take g to be 10 m s⁻².\n(a) State the kind of collision between the bullet and the cart. (1 mark)\n(b) Find the speed of the cart just after the collision. (2 marks)\n(c) Find the speed of the bullet just before the collision. (2 marks)\n(d) Suggest two reasons why the maximum potential energy gained by the cart with the embedded bullet is less than the kinetic energy of the bullet just leaving the pistol. (2 marks)\n(e) After the first trial, Peter repeats the experiment with the same set up. He makes an error in aiming (see Figure 2) so that the bullet hits the metal part of the cart (instead of the plasticine) and rebounds backward. Describe and explain how this would affect the maximum vertical distance reached by the cart. (3 marks)",
+      "images": [
+        "images/q99a.png",
+        "images/q99b.png"
+      ],
+      "marking_scheme": "(a) Inelastic collision [1]\n(b) ½v² = (10)(0.05) [1] ⇒ v = 1 m s⁻¹ [1]\n(c) (0.43)u = (0.43 + 40)(1) [1] ⇒ u = 94.0 m s⁻¹ [1]\n(d) Mechanical energy is lost during the inelastic collision [1]; some KE of the bullet changes to PE before hitting the cart [1].\n(e) Maximum height reached increases [1]. As the bullet rebounds, its change of momentum increases [1], so by momentum conservation the cart's momentum increases and it rises higher [1]."
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 9",
+      "question": "Construction workers nowadays must wear safety helmets in construction sites. A safety helmet is made of a hard plastic shell and is held in place on the worker's head by elastic bands as shown in Figure (a). During a safety test as shown in Figure (b), a small object of mass 5 kg is released from rest at 1 m above the helmet. Impact time is 0.03 s.\n(a) Figure (c) shows the forces acting on the object during the impact. Is R and W an action and reaction pair? Explain. (2 marks)\n(b) (i) Find the speed of the object just before the impact. (1 mark)\n  (ii) Hence, find the magnitude of the average force acting on the plastic shell by the object during the impact. (4 marks)\n(c) The safety test is repeated with elastic band removed as shown in Figure (d). It is found that the force acting on the plastic shell by the object becomes much larger during the impact. Hence, explain the function of the elastic band. (2 marks)",
+      "images": [
+        "images/q100a.png",
+        "images/q100b.png",
+        "images/q100c.png"
+      ],
+      "marking_scheme": "(a) Not an action and reaction pair [1] because they act on the same object / have different magnitudes / are different types of force [1].\n(b)(i) v = √(2 × 9.81 × 1) = 4.43 m s⁻¹ [1]\n(b)(ii) R − 5(9.81) = [0 − 5(−4.43)] / 0.03 ⇒ R = 787 N [3]. By Newton's 3rd law, force on shell = 787 N [1].\n(c) The elastic band extends during impact, lengthening the impact time and reducing the average force [2]."
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKAL 2005 Paper I - 6",
+      "question": "A spacecraft is launched by a rocket. The rocket and the spacecraft have a total initial mass of 4.80 × 10⁵ kg at take-off. The rocket engine propels hot exhaust gas at a constant speed of 2600 m s⁻¹ in a downward direction. Assume that 2.30 × 10³ kg of gas is expelled in the first second. (Neglect air resistance.)\n(a) Calculate the average force acting on the rocket due to the exhaust gas during the first second. (3 marks)\n(b) Assuming that the change of mass of the rocket during the first second is negligible, estimate the acceleration of the rocket. (2 marks)\n(c) If the rocket keeps on expelling exhaust gas at the same rate for the first 20 s, explain how the acceleration of the rocket will change. (2 marks)",
+      "images": [
+        "images/q101.png"
+      ],
+      "marking_scheme": "(a) F = (2.30 × 10³)(2600 − 0) / 1 = 5.98 × 10⁶ N [2]. By Newton's 3rd law, upward force on rocket = 5.98 × 10⁶ N [1].\n(b) 5.98 × 10⁶ − (4.80 × 10⁵)(9.81) = (4.80 × 10⁵)a [1] ⇒ a = 2.65 m s⁻² [1]\n(c) Since thrust is unchanged while the mass of the rocket gradually decreases, the acceleration will gradually increase [2]."
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 11",
+      "question": "A spacecraft with an astronaut on board is launched on a rocket. The rocket with the spacecraft has an initial mass of 4.80 × 10⁵ kg at take-off. The rocket engine propels hot exhaust gas at a constant speed of 2600 m s⁻¹ downwards relative to the rocket. Assume that 1.15 × 10³ kg of gas is expelled in the first 0.5 s. (Neglect air resistance.)\n(a) Calculate the average force acting on the exhaust gas by the rocket during the first 0.5 s. (2 marks)\n(b) In the figure shown, draw and label an arrow for each force acting on the rocket. Assuming that the change in mass of the rocket during the first 0.5 s is negligible, estimate the acceleration of the rocket. (3 marks)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "(a) F = (1.15 × 10³)(2600 − 0) / 0.5 [1] = 5.98 × 10⁶ N [1]\n(b) Upward force F and downward weight Mg [1]. F − Mg = Ma ⇒ 5.98 × 10⁶ − (4.80 × 10⁵)(9.81) = (4.80 × 10⁵)a [1] ⇒ a = 2.65 m s⁻² [1].",
+      "marking_scheme_images": [
+        "images/q102_ms.png"
+      ]
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 4",
+      "question": "Train A initially travels at a speed of 60 m s⁻¹ along a straight horizontal railway. Another identical train B travels ahead of A in the same direction on the same railway. Due to mechanical failure, B is only travelling at 20 m s⁻¹. At time t = 0, A and B are x m apart, the captain of A receives a stopping signal and immediately A decelerates at 4 m s⁻² while B continues to travel at 20 m s⁻¹. A eventually collides with B after 5 s. Neglect air resistance.\n(a) (i) Find the speed of A just before collision. (2 marks)\n  (ii) The graph below shows how the speed of B varies with time within this 5 s. Sketch on the same graph the variation of the speed of A within the same period. (1 mark)\n  (iii) Based on the above information, determine the separation x of the two trains at t = 0. (3 marks)\n(b) A and B locked together after collision.\n  (i) Find the speed of them just after collision. (2 marks)\n  (ii) If the collision time between the trains is 0.2 s and the mass of each train is 5000 kg, find the magnitude and direction of the average impact force acted on A during collision. (3 marks)",
+      "images": [
+        "images/q103a.png",
+        "images/q103b.png"
+      ],
+      "marking_scheme": "(a)(i) v = 60 + (−4)(5) [1] = 40 m s⁻¹ [1]\n(a)(ii) Straight line from (0, 60) to (5, 40) [1].\n(a)(iii) x = ½(40 + 60)(5) − 20(5) = 250 − 100 = 150 m [3]\n\n(b)(i) m(40) + m(20) = 2mv [1] ⇒ v = 30 m s⁻¹ [1]\n(b)(ii) F_A = [5000(30) − 5000(40)] / 0.2 [1] = −250000 N [1] (magnitude 250 000 N, backward / leftward [1]).",
+      "marking_scheme_images": [
+        "images/q103_ms.png"
+      ]
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 6",
+      "question": "Read the following description about 'Bungee jumping' and answer the questions that follow. When answering the following questions, neglect the effects of air resistance.\n(a) (i) Describe the acceleration of the bungee jumper during the first downward fall to the lowest point. (3 marks)\n  (ii) State the energy change during the period from the beginning of the jump to the moment when the bungee jumper is at the lowest point of his first downward fall. (2 marks)\n(b) In terms of the net force acting on the bungee jumper, explain why the cord has to be elastic. (2 marks)\n(c) In terms of contact area, explain why a 'full body harness' is less likely to cause injuries to or detach from the bungee jumper than a simple 'ankle attachment' during a fall. (2 marks)",
+      "images": [
+        "images/q104.png"
+      ],
+      "marking_scheme": "(a)(i) Before the cord stretches, acceleration equals g [1]. As it stretches, acceleration decreases [1]. When tension > mg, the jumper decelerates until coming to rest [1].\n(a)(ii) Gravitational potential energy → kinetic energy → elastic potential energy of the cord [2].\n(b) Elastic cord increases stopping time, reducing the force acting on the jumper [2].\n(c) Larger contact area ⇒ smaller pressure during the fall, less likely to cause injuries [2]."
+    },
+    {
+      "id": 105,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 4",
+      "question": "A person wears a water jetpack which enables him to stay 'afloat' in equilibrium in the air as shown in the above figure. A pump on the sea surface continuously pumps water to the jetpack via a hose and the water is then ejected downwards.\n(a) Referring to the above figure, water enters the U-shape hose inside the jetpack with a certain speed and is then ejected out vertically downwards. Use Newton's law(s) of motion to explain why a lifting force acting on the person is produced. (3 marks)\n(b) Draw and label all the forces acting on the person wearing the jetpack as a whole in the free-body diagram below. Neglect the pulling force due to the hose connected to the jetpack. (1 mark)\n(c) Suppose that water enters the jetpack with a speed of 10 m s⁻¹ vertically upwards and is then ejected out at the same speed vertically downwards. Take g = 9.81 m s⁻².\n  (i) Just by considering the change of momentum of the water, estimate how much water, in kg, has to be ejected per second to provide a lifting force of 1000 N needed. (2 marks)\n  (ii) Water is pumped continuously to the water jetpack at a height of 7.5 m above sea surface and then ejected from it. By considering the gain in mechanical energy of the water, estimate the minimum output power of the pump. (3 marks)\n(d) The person changes to stay 'afloat' in equilibrium at a higher position. If the speed by which water enters and is ejected from the jetpack remains the same, would the amount of water ejected per second be greater than, equal to or smaller than the result found in (c)(i)? Explain. (Neglect the weight of the hose.) (2 marks)",
+      "images": [
+        "images/q105a.png",
+        "images/q105b.png"
+      ],
+      "marking_scheme": "(a) By Newton's 2nd law, a force acts on the water to change its momentum from upwards to downwards [1]. By Newton's 3rd law [1], water exerts an upward reaction on the jetpack [1].\n(b) Upward lifting force and downward weight (W or mg) [1].\n(c)(i) 1000 = (m/t)[10 − (−10)] [1] ⇒ m/t = 50 kg s⁻¹ [1]\n(c)(ii) In 1 s: W = mgh + ½mv² = 50(9.81)(7.5) + ½(50)(10)² = 6180 J ⇒ P = 6180 W [3].\n(d) Same lifting force is required, so amount of water ejected per second is the same [2].",
+      "marking_scheme_images": [
+        "images/q105_ms.png"
+      ]
+    },
+    {
+      "id": 106,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 2",
+      "question": "The following experimental items are provided to set up an experiment to estimate the speed of a bullet fired from an air gun: a smooth track, a trolley, a motion sensor used to measure the speed of the trolley, some plasticine, an air gun and bullets, an electronic balance. The set-up is shown in the following figure.\nDescribe the procedures of the experiment. State the physical quantities to be measured and an equation for finding the speed of the bullet. Write down ONE precaution for getting a more accurate result. (5 marks)",
+      "images": [
+        "images/q106.png"
+      ],
+      "marking_scheme": "Measure the mass of a bullet m and the mass of the trolley with plasticine M [1]. Fire the bullet towards the plasticine [1]. Read the speed v of the trolley immediately after the bullet hits the plasticine [1]. By conservation of momentum, mu = (M + m)v ⇒ u = [(M + m)/m] v [1].\nPrecaution (any ONE): Fire the bullet close to the plasticine / fire along the direction of travel of the trolley / ensure the track is horizontal [1]."
+    }
+  ]
+}

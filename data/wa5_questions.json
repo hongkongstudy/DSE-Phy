@@ -1,0 +1,1202 @@
+{
+  "topic": "WA5 : Wave Nature of Light",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 35",
+      "question": "An electromagnetic wave has a frequency of the order of 10^16 Hz. What should be the type of the electromagnetic wave? Given that the speed of light in vacuum is 3 × 10^8 m s^-1.",
+      "options": [
+        "A. infra-red rays",
+        "B. visible light",
+        "C. ultra-violet rays",
+        "D. X-rays"
+      ],
+      "answer": "C",
+      "explanation": "v = fλ => 3 × 10^8 = 10^16 λ => λ = 3 × 10^-8 m, which is in the range of ultra-violet rays."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 23",
+      "question": "Given the following types of electromagnetic waves:\n(1) radio waves\n(2) yellow light\n(3) green light\nThe waves listed in ascending order of their wavelengths are:",
+      "options": [
+        "A. (1), (3), (2)",
+        "B. (2), (1), (3)",
+        "C. (3), (1), (2)",
+        "D. (3), (2), (1)"
+      ],
+      "answer": "D",
+      "explanation": "Wavelengths in ascending order: green light, yellow light, radio waves."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 14",
+      "question": "Arrange the following electromagnetic waves in descending order of their wavelengths:\n(1) visible light\n(2) X-rays\n(3) radio waves",
+      "options": [
+        "A. (1), (2), (3)",
+        "B. (1), (3), (2)",
+        "C. (2), (3), (1)",
+        "D. (3), (1), (2)"
+      ],
+      "answer": "D",
+      "explanation": "Wavelengths in descending order: radio waves, visible light, X-rays."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 18",
+      "question": "Which of the following statements about the properties of light is/are correct?\n(1) The speed of light in vacuum is independent of its wavelength.\n(2) The wavelength of light will change when it enters a less dense medium.\n(3) The frequency of light will change when it enters a less dense medium.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True. (2) True: change in medium changes speed and thus wavelength. (3) False: frequency remains unchanged."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 21",
+      "question": "Given that the approximate wavelength of red light is 7 × 10^-7 m, what is the approximate wavelength of an FM radio wave?",
+      "options": [
+        "A. 3 × 10^2 m",
+        "B. 3 × 10^-3 m",
+        "C. 3 × 10^-7 m",
+        "D. 3 × 10^-9 m"
+      ],
+      "answer": "A",
+      "explanation": "The wavelength of FM radio wave is of the order of 10^2 m (or longest among options, ~3 m to 10^2 m)."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 22",
+      "question": "When light travels from air to glass, which of the following statements is/are true?\n(1) The speed of the light changes.\n(2) The wavelength of the light increases.\n(3) The frequency of the light remains unchanged.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: speed decreases. (2) False: wavelength decreases. (3) True: frequency unchanged."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 23",
+      "question": "A short pulse of microwave travelling at 3 × 10^8 m s^-1 was used to detect the position of a stationary weather balloon. It was found that the microwaves reflected from the balloon were picked up 2 × 10^-4 s after the pulse had been emitted from the station. The distance of the balloon from the station was",
+      "options": [
+        "A. 1.5 × 10^4 m",
+        "B. 3.0 × 10^4 m",
+        "C. 1.5 × 10^5 m",
+        "D. 3.0 × 10^5 m"
+      ],
+      "answer": "B",
+      "explanation": "d = 1/2 v t = 1/2 (3 × 10^8)(2 × 10^-4) = 3.0 × 10^4 m."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 24",
+      "question": "Which of the following is in the correct order of increasing wavelengths?",
+      "options": [
+        "A. infra-red rays, X-rays, radio waves",
+        "B. infra-red rays, radio waves, X-rays",
+        "C. X-rays, radio waves, infra-red rays",
+        "D. X-rays, infra-red rays, radio waves"
+      ],
+      "answer": "D",
+      "explanation": "Increasing wavelength: X-rays < infra-red rays < radio waves."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 26",
+      "question": "Which of the following is/are transverse wave(s)?\n(1) water waves\n(2) sound waves\n(3) X-rays",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Water waves and X-rays are transverse; sound waves are longitudinal."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 15",
+      "question": "Which of the following has the shortest wavelength?",
+      "options": [
+        "A. X-rays",
+        "B. Microwaves",
+        "C. Radio waves",
+        "D. Visible light"
+      ],
+      "answer": "A",
+      "explanation": "X-rays have the shortest wavelength among the four."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 12",
+      "question": "The figure above shows the electromagnetic spectrum. Which of the following statements about Y is/are true?\n(1) The frequency of Y is lower than that of visible light.\n(2) Y is emitted by hot bodies.\n(3) Y can be deflected by electric and magnetic field.",
+      "image": "images/q11.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Y is infra-red, which has lower frequency than visible light and is emitted by hot bodies, but cannot be deflected by electric or magnetic fields."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 28",
+      "question": "If the speed of radio waves in air is v1 and the speed of light in air is v2, which of the following is correct?",
+      "options": [
+        "A. v2 > 2v1",
+        "B. 2v1 > v2 > v1",
+        "C. v1 = v2",
+        "D. 2v2 > v1 > v2"
+      ],
+      "answer": "C",
+      "explanation": "Both radio waves and visible light are electromagnetic waves, so they have the same speed in air."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 29",
+      "question": "When a light ray travels from air to water, how do the speed, the frequency and the wavelength change?",
+      "options": [
+        "A. Speed: remains the same | Frequency: remains the same | Wavelength: remains the same",
+        "B. Speed: becomes smaller | Frequency: becomes greater | Wavelength: remains the same",
+        "C. Speed: becomes smaller | Frequency: remains the same | Wavelength: becomes smaller",
+        "D. Speed: becomes greater | Frequency: remains the same | Wavelength: becomes smaller"
+      ],
+      "answer": "C",
+      "explanation": "From air to water, speed decreases, frequency remains the same, and wavelength decreases."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 13",
+      "question": "A pulse of microwave of speed 3 × 10^8 m s^-1 is sent out to detect the position of a stationary weather balloon. The reflected microwave was picked up in 2 × 10^-4 s after emission. What is the distance of the balloon from the station?",
+      "options": [
+        "A. 1.5 × 10^4 m",
+        "B. 3.0 × 10^4 m",
+        "C. 6.0 × 10^4 m",
+        "D. 1.5 × 10^12 m"
+      ],
+      "answer": "B",
+      "explanation": "d = 1/2 v t = 1/2 (3 × 10^8)(2 × 10^-4) = 3.0 × 10^4 m."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 27",
+      "question": "Which of the following descriptions about the nature of light is/are correct?\n(1) The speed of light in a vacuum is independent of its wavelength.\n(2) There cannot be total internal reflection when light is travelling from air to water.\n(3) Light travels faster in glass than in air.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True. (2) True: air is optically less dense than water. (3) False: light travels slower in glass than in air."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 28",
+      "question": "Arrange the following in ascending order of wavelengths.\n(1) X-rays\n(2) Microwaves\n(3) Visible light\n(4) Ultra-violet rays",
+      "options": [
+        "A. (1), (2), (3), (4)",
+        "B. (2), (3), (4), (1)",
+        "C. (1), (4), (3), (2)",
+        "D. (2), (1), (3), (4)"
+      ],
+      "answer": "C",
+      "explanation": "Ascending order of wavelengths: X-rays, ultra-violet rays, visible light, microwaves."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 29",
+      "question": "The diagram shows part of the electromagnetic spectrum. Which of the following statements is/are true?\n(1) The wavelength of P is longer than that of Q.\n(2) The velocity of P in a vacuum is smaller than that of Q.\n(3) Q can be deflected by an electric field.",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: wavelength decreases towards the right. (2) False: all EM waves have same speed in vacuum. (3) False: EM waves cannot be deflected by electric field."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 11",
+      "question": "What happens to the wavelength and frequency of a ray of light if it passes from water to air?",
+      "options": [
+        "A. Wavelength: increases | Frequency: decreases",
+        "B. Wavelength: decreases | Frequency: remains unchanged",
+        "C. Wavelength: remains unchanged | Frequency: increases",
+        "D. Wavelength: increases | Frequency: remains unchanged"
+      ],
+      "answer": "D",
+      "explanation": "Speed increases from water to air so wavelength increases, while frequency remains unchanged."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 25",
+      "question": "Which of the following graphs correctly shows the variation of speed v against frequency f of the electromagnetic waves in vacuum?",
+      "image": "images/q19_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Speeds of all electromagnetic waves in vacuum are constant and independent of frequency."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 28",
+      "question": "Which of the following is an application of microwaves in everyday life?",
+      "options": [
+        "A. Radar",
+        "B. Carbon-14 dating",
+        "C. Radiotherapy",
+        "D. Detecting cracks in railway track"
+      ],
+      "answer": "A",
+      "explanation": "Radar uses microwaves to send pulses to detect flying objects."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 27",
+      "question": "Given that the wavelengths of visible light range from 4 × 10^-7 m to 7 × 10^-7 m, which of the following combinations of wavelengths for infrared, red and violet lights is possible?",
+      "options": [
+        "A. Infrared: 1 × 10^-4 m | Red light: 7 × 10^-7 m | Violet light: 4 × 10^-7 m",
+        "B. Infrared: 1 × 10^-7 m | Red light: 7 × 10^-7 m | Violet light: 4 × 10^-7 m",
+        "C. Infrared: 1 × 10^-4 m | Red light: 4 × 10^-7 m | Violet light: 7 × 10^-7 m",
+        "D. Infrared: 1 × 10^-7 m | Red light: 4 × 10^-7 m | Violet light: 7 × 10^-7 m"
+      ],
+      "answer": "A",
+      "explanation": "Infrared > 7 × 10^-7 m; red = 7 × 10^-7 m; violet = 4 × 10^-7 m."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 26",
+      "question": "Which of the following statements is/are true?\n(1) Light is a transverse wave.\n(2) Light does not undergo diffraction.\n(3) Light transmits energy.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) True. (2) False: light undergoes diffraction. (3) True."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 24",
+      "question": "A radio station broadcasts at a frequency of 94 MHz. Find the wavelength of the radio waves.",
+      "options": [
+        "A. 0.31 m",
+        "B. 3.19 m",
+        "C. 31.91 m",
+        "D. 3191 m"
+      ],
+      "answer": "B",
+      "explanation": "v = fλ => 3 × 10^8 = (94 × 10^6) λ => λ = 3.19 m."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 22",
+      "question": "Which of the following statements concerning infra-red radiation is correct?",
+      "options": [
+        "A. Infra-red is red in colour.",
+        "B. Infra-red can be detected by a Geiger-Muller counter.",
+        "C. Infra-red can be used to sterilize drinking water.",
+        "D. Warm objects emit infra-red."
+      ],
+      "answer": "D",
+      "explanation": "Warm or hot bodies emit infra-red radiation."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 21",
+      "question": "Arrange the following electromagnetic waves in ascending order of frequencies.\n(1) X-rays\n(2) Ultra-violet rays\n(3) Radio waves",
+      "options": [
+        "A. (1), (2), (3)",
+        "B. (2), (1), (3)",
+        "C. (3), (1), (2)",
+        "D. (3), (2), (1)"
+      ],
+      "answer": "D",
+      "explanation": "Ascending order of frequencies: radio waves, ultra-violet rays, X-rays."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 28",
+      "question": "Which of the following is not an application of the corresponding electromagnetic wave?",
+      "options": [
+        "A. Ultra-violet | Camera autofocusing",
+        "B. Infra-red | Detecting survivors buried in landslides",
+        "C. Microwaves | Satellite communication",
+        "D. X-rays | Detecting weapons hidden in suitcases"
+      ],
+      "answer": "A",
+      "explanation": "Infra-red radiation or ultrasonic wave is used for camera autofocusing, not ultra-violet."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 26",
+      "question": "Part of the electromagnetic spectrum is shown above. Which of the following statements is/are correct?\n(1) P is ultra-violet and Q is infra-red.\n(2) The wavelength of P is shorter than that of Q.\n(3) The speed of P in vacuum is higher than that of Q.",
+      "image": "images/q27.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True. (2) True. (3) False: all EM waves travel with the same speed in vacuum."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 26",
+      "question": "Which of the following is an application of ultra-violet radiation?",
+      "options": [
+        "A. Camera auto-focusing",
+        "B. Detecting cracks in railway tracks",
+        "C. Detecting survivors buried in landslides",
+        "D. Sterilization of drinking water"
+      ],
+      "answer": "D",
+      "explanation": "Ultra-violet radiation is used to sterilize drinking water."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 24",
+      "question": "Which of the following equipment emit(s) waves which are electromagnetic in nature?\n(1) a television remote control\n(2) a microwave oven\n(3) an ultrasonic scanner for examining foetuses (babies not yet born)",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Infrared (EM). (2) Microwave (EM). (3) Ultrasonic waves (sound waves, not EM)."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 25",
+      "question": "Scientists have discovered that ozone molecules in the earth's atmosphere are being destroyed. Which of the following electromagnetic waves is mainly responsible for causing hazard to human health as a result of the damaging of the ozone layer?",
+      "options": [
+        "A. gamma radiation",
+        "B. visible light",
+        "C. infra-red",
+        "D. ultra-violet"
+      ],
+      "answer": "D",
+      "explanation": "Ozone layer absorbs most ultra-violet radiation; damaging it increases UV exposure, which may cause skin cancer."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 27",
+      "question": "Which of the following is/are the reason(s) for not over-using ultra-violet lamps to produce a suntan effect?\n(1) Ultra-violet radiation is highly penetrating and will damage body tissue.\n(2) Ultra-violet radiation has a strong heating effect and will damage body tissue.\n(3) Over exposure to ultra-violet radiation may cause skin cancer.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: UV does not penetrate human body deeply. (2) False: IR has heating effect. (3) True."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 30",
+      "question": "The photograph shows a digital video camera recorder. The recorder has a night-shot function of capturing images in the dark. Which of the following electromagnetic waves is employed by the recorder in capturing images in the dark?",
+      "image": "images/q32.png",
+      "options": [
+        "A. radio waves",
+        "B. infra-red",
+        "C. ultra-violet",
+        "D. X-rays"
+      ],
+      "answer": "B",
+      "explanation": "Infra-red enables images to be captured in the dark."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 24",
+      "question": "A ship is equipped with certain devices. Which device is not an application of electromagnetic waves?",
+      "options": [
+        "A. the radar system",
+        "B. the sonar system",
+        "C. the infra-red system for night navigation",
+        "D. the wireless telecommunication system"
+      ],
+      "answer": "B",
+      "explanation": "The sonar system makes use of ultrasound (sound waves), not electromagnetic waves."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 16",
+      "question": "Which of the following shows the correct order of the relative positions of five electromagnetic waves in the electromagnetic spectrum, in the order of decreasing wavelength?",
+      "options": [
+        "A. microwaves, infra-red, visible light, ultra-violet, X-rays",
+        "B. microwaves, ultra-violet, visible light, infra-red, X-rays",
+        "C. X-rays, infra-red, visible light, ultra-violet, microwaves",
+        "D. X-rays, ultra-violet, visible light, infra-red, microwaves"
+      ],
+      "answer": "A",
+      "explanation": "Decreasing wavelength: microwaves > infra-red > visible light > ultra-violet > X-rays."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 17",
+      "question": "Which of the following phenomena demonstrate(s) that light is an electromagnetic wave?\n(1) Light bends when it travels across a boundary from one medium into another.\n(2) Light reflects when it meets a polished metal surface.\n(3) Light can travel from the Sun to the Earth.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Travelling through the vacuum between Sun and Earth demonstrates that light is an electromagnetic wave."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 16",
+      "question": "Which of the following graphs showing the relationship among velocity (v), frequency (f) and wavelength (λ) of electromagnetic waves in vacuum is/are correct?",
+      "image": "images/q36.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "v is constant regardless of f or λ, so (1) and (3) are horizontal lines, while f and λ are inversely proportional so (2) is wrong."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 37",
+      "question": "In the figure, a laser speed gun is used to check for speeding. A car is approaching the speed gun. The speed gun emits a laser pulse. The speed gun receives the reflected pulse from the car after 3.6 × 10^-7 s. After 0.2 s, the speed gun emits another laser pulse. The speed gun receives the reflected pulse from the car after 3.1 × 10^-7 s. What is the estimated speed of the car? Given that speed of the laser pulse is 3 × 10^8 m s^-1.",
+      "image": "images/q37.png",
+      "options": [
+        "A. 15.0 m s^-1",
+        "B. 20.1 m s^-1",
+        "C. 37.5 m s^-1",
+        "D. 40.2 m s^-1"
+      ],
+      "answer": "C",
+      "explanation": "Initial distance = 0.5 × 3×10^8 × 3.6×10^-7 = 54 m. Final distance = 0.5 × 3×10^8 × 3.1×10^-7 = 46.5 m. Speed = (54 - 46.5) / 0.2 = 37.5 m s^-1."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 13",
+      "question": "Compare the time taken for the following waves to travel a distance of 100 m.\nT1: Water waves with frequency 0.5 Hz and wavelength 2 m\nT2: Sound waves travelling at 340 m s^-1\nT3: Microwaves emitted by an artificial satellite\nThe time taken in descending order is",
+      "options": [
+        "A. T1 > T2 > T3",
+        "B. T2 > T3 > T1",
+        "C. T3 > T2 > T1",
+        "D. T1 > T3 > T2"
+      ],
+      "answer": "A",
+      "explanation": "v_water = 1 m/s < v_sound = 340 m/s < v_microwave = 3×10^8 m/s. Smaller speed => longer time => T1 > T2 > T3."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 43",
+      "question": "In Young's double slit experiment, which of the following can increase the separation of the interference fringes on the screen?\n(1) Increase the distance between the double slits and the screen.\n(2) Increase the wavelength of the light.\n(3) Increase the distance between the light source and the double slits.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "By Δy = λD / a, increasing D or λ increases Δy. Source-to-slit distance does not affect Δy."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 22",
+      "question": "When light of wavelength λ is incident normally on a diffraction grating with p lines per millimetre, the second-order maximum is at an angle θ from the central position. When light of wavelength 5λ/4 is incident normally on another grating with 3p lines per millimetre, the first-order maximum is formed at an angle φ from the central position. Which of the following relations is correct?",
+      "options": [
+        "A. sin φ = (5 sin θ) / 12",
+        "B. sin φ = sin(5θ / 12)",
+        "C. sin φ = sin(15θ / 4)",
+        "D. sin φ = (15 sin θ) / 8"
+      ],
+      "answer": "D",
+      "explanation": "(10^-3 / p) sin θ = 2λ and (10^-3 / 3p) sin φ = 1(5λ/4). Dividing gives sin φ = (15/8) sin θ."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 14",
+      "question": "In Young's double-slit experiment, which of the following combinations of monochromatic light, the slit-separation and the slit-to-screen distance would produce the greatest fringe separation on the screen?",
+      "options": [
+        "A. red light | 1 mm | 1 m",
+        "B. red light | 1 mm | 2 m",
+        "C. red light | 2 mm | 1 m",
+        "D. blue light | 1 mm | 2 m"
+      ],
+      "answer": "B",
+      "explanation": "By Δy = λD / a, longest λ (red), smallest a (1 mm), largest D (2 m) gives greatest Δy."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 12",
+      "question": "When light travels from glass to air, the emergent light would show an increase in\n(1) frequency.\n(2) wavelength.\n(3) velocity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Frequency remains unchanged; both wavelength and velocity increase."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 15",
+      "question": "In a Young's double-slit experiment, the light source gives out a monochromatic light of wavelength 400 nm. If the path difference of light from the two slits X and Y at point P on the screen is 3000 nm, which of the following is/are correct?\n(1) At point P, the 7th dark fringe is observed.\n(2) If the light source is moved closer to the slits, the fringe separation on the screen will increase.\n(3) If light of wavelength 500 nm is used, point P will become a bright fringe.",
+      "image": "images/q43.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) 3000/400 = 7.5λ => 8th dark fringe. (2) Fringe separation is independent of source-to-slit distance. (3) 3000/500 = 6λ => bright fringe."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 13",
+      "question": "A student prepares a double-slit interference experiment as shown. a is the slit separation and b is the slit width. However, no interference fringe can be observed on the screen. Which of the following improvements should be taken?",
+      "image": "images/q44.png",
+      "options": [
+        "A. decrease x",
+        "B. decrease D",
+        "C. increase b",
+        "D. decrease a"
+      ],
+      "answer": "D",
+      "explanation": "a = 0.01 m is too large for light (λ ~ 10^-7 m); decreasing a increases Δy = λD / a to make fringes observable."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 15",
+      "question": "When a monochromatic light passes through a diffraction grating, a pattern of maxima and minima is observed as shown. Which of the following combinations would produce the largest angle θ between the two first-order maxima?",
+      "image": "images/q45.png",
+      "options": [
+        "A. 200 | green",
+        "B. 200 | red",
+        "C. 400 | green",
+        "D. 400 | red"
+      ],
+      "answer": "D",
+      "explanation": "By d sin θ = λ, smaller d (400 lines/mm) and larger λ (red) produce the largest angle."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 19",
+      "question": "A plane diffraction grating having a ruling of 5000 lines per cm. When monochromatic light of wavelength 500 nm is incident normally onto it, which of the following descriptions is/are correct?\n(1) The spacing between the rulings is 2000 nm.\n(2) The second-order maximum occurs at an angle of 30° from the central line.\n(3) There is no third-order maximum in the diffracted pattern.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) d = 10^-2 / 5000 = 2000 nm. (2) sin θ2 = 2×500/2000 = 0.5 => θ2 = 30°. (3) sin θ3 = 0.75 => θ3 = 48.6°, so 3rd order exists."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 11",
+      "question": "In a Young's double-slit experiment, a monochromatic light source is used. Which of the following methods would increase the fringe separation on the screen?\n(1) Use a monochromatic light source of longer wavelength.\n(2) Use a double slit with greater slit separation.\n(3) Use a double slit with larger slit width.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "By Δy = λD / a, longer λ increases Δy, greater a decreases Δy, and slit width does not affect Δy."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 10",
+      "question": "A beam of monochromatic light is incident normally on a diffraction grating. The third-order maxima are found at angles of 45° from the central line. What is the highest order of diffracted maximum that can be observed?",
+      "image": "images/q48.png",
+      "options": [
+        "A. 3rd order",
+        "B. 4th order",
+        "C. 5th order",
+        "D. 6th order"
+      ],
+      "answer": "B",
+      "explanation": "d sin 45° = 3λ => n_max = d / λ = 3 / sin 45° = 4.24 => 4th order."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 11",
+      "question": "In a Young's double-slit experiment, monochromatic light of wavelength 550 nm is used. The fringes are formed on a screen placed at 1.0 m from the double slits. If the separation between the first and the fifth dark fringes is 5.0 mm, calculate the slit separation of the double slits.",
+      "options": [
+        "A. 0.3 × 10^-4 m",
+        "B. 1.1 × 10^-4 m",
+        "C. 4.4 × 10^-4 m",
+        "D. 5.5 × 10^-4 m"
+      ],
+      "answer": "C",
+      "explanation": "Δy = 5.0 / 4 = 1.25 mm. a = λD / Δy = (550 × 10^-9 × 1.0) / (1.25 × 10^-3) = 4.4 × 10^-4 m."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 15",
+      "question": "Which of the following statements about a transmission diffraction grating are correct when monochromatic light is incident onto the grating?\n(1) The grating produces diffraction pattern on both sides of the central line.\n(2) The angle of diffraction of the same order is directly proportional to the wavelength of the incident light.\n(3) A grating with smaller grating spacing gives greater diffracted angle of the first maxima.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True. (2) False: sin θ ∝ λ, not θ ∝ λ. (3) True: smaller d gives larger sin θ."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 13",
+      "question": "A student used the above set-up to produce a diffraction pattern on a screen. The filament lamp gives out white light. It was found that part of the second-order spectrum overlapped with the third-order one. The student suggested the following changes to eliminate the overlapping so as to obtain a pure second-order spectrum. Which of the following may be possible?\n(1) Move the screen closer to the grating.\n(2) Replace the grating by one with smaller grating spacing.\n(3) Insert a single slit between the filament lamp and the grating.",
+      "image": "images/q51.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. None of the above"
+      ],
+      "answer": "D",
+      "explanation": "Because 2 λ_red > 3 λ_violet regardless of grating spacing d or screen distance, the 2nd and 3rd order spectra always overlap."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A diffraction grating ruled with 500 lines per mm is illuminated normally by white light. If the wavelengths for yellow light and violet light are 600 nm and 400 nm respectively, which of the following statements are correct?\n(1) In the first order spectrum, the violet end is closer to the central bright fringe than the red end.\n(2) The second-order image of yellow light coincides with the third-order image of violet light.\n(3) There is no fourth-order image for violet light.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: smaller λ => smaller θ. (2) True: 2×600 = 3×400 = 1200 nm. (3) False: d = 2000 nm, 4×400/2000 = 0.8 < 1, so 4th order exists."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following correctly gives the order of magnitude of the wavelengths of infra-red radiation and ultra-violet radiation in air?",
+      "options": [
+        "A. 10^-2 m | 10^-8 m",
+        "B. 10^-5 m | 10^-8 m",
+        "C. 10^-2 m | 10^-10 m",
+        "D. 10^-5 m | 10^-10 m"
+      ],
+      "answer": "B",
+      "explanation": "Typical wavelength in air: infra-red ~ 10^-5 m, ultra-violet ~ 10^-8 m."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Two identical monochromatic light sources cannot give interference pattern. The reason(s) is/are\n(1) the two light sources have different amplitudes.\n(2) the two light sources have different frequency.\n(3) the two light sources do not have constant phase relationship.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Two independent light sources are not coherent (no constant phase relationship)."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "The above figure shows how the electric field of a monochromatic light wave varies with distance in air. Which description about the colour of the light and its frequency is correct?",
+      "image": "images/q55.png",
+      "options": [
+        "A. violet | 5.0 × 10^14 Hz",
+        "B. violet | 7.5 × 10^14 Hz",
+        "C. orange | 5.0 × 10^14 Hz",
+        "D. orange | 7.5 × 10^14 Hz"
+      ],
+      "answer": "B",
+      "explanation": "λ = 10 × 10^-7 × (2/5) = 4 × 10^-7 m (violet). f = c / λ = 3×10^8 / (4×10^-7) = 7.5 × 10^14 Hz."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A diffraction grating of 4000 lines per cm is placed at a distance of 0.75 m from a screen. A monochromatic light is directed perpendicularly onto the grating. The two second-order fringes on the screen are at a separation of 68.6 cm. Calculate the wavelength of the monochromatic light.",
+      "options": [
+        "A. 460 nm",
+        "B. 520 nm",
+        "C. 545 nm",
+        "D. 572 nm"
+      ],
+      "answer": "B",
+      "explanation": "tan θ2 = (0.686/2) / 0.75 => θ2 = 24.58°. (10^-2 / 4000) sin 24.58° = 2λ => λ = 520 nm."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 20",
+      "question": "A Young's double-slit experiment was performed using a monochromatic light source. Which change would result in a greater fringe separation on the screen?\n(1) Using monochromatic light source of longer wavelength\n(2) Using double slit with greater slit separation\n(3) Using double slit with larger slit width",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "By Δy = λD / a, longer λ increases Δy; greater a decreases Δy; slit width does not affect Δy."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 23",
+      "question": "When monochromatic light is passed through a diffraction grating, a pattern of maxima and minima is observed as shown. Which combination would produce the largest angle θ between the first-order maxima?",
+      "image": "images/q58.png",
+      "options": [
+        "A. 200 | blue",
+        "B. 200 | red",
+        "C. 400 | blue",
+        "D. 400 | red"
+      ],
+      "answer": "D",
+      "explanation": "400 lines/mm (smaller d) and red light (longer λ) produce the largest angle θ."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 23",
+      "question": "Yellow light of wavelength 590 nm is incident normally on a diffraction grating with 400 lines per mm. Find the difference in angular positions for the third order and the fourth order bright fringes.",
+      "options": [
+        "A. 13.7°",
+        "B. 25.7°",
+        "C. 45.1°",
+        "D. 70.7°"
+      ],
+      "answer": "B",
+      "explanation": "θ4 = arcsin(4 × 590×10^-9 / 2.5×10^-6) = 70.73°. θ3 = arcsin(3 × 590×10^-9 / 2.5×10^-6) = 45.07°. Δθ = 25.7°."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 22",
+      "question": "In a Young's double slit experiment, a monochromatic light source of wavelength 600 nm is used. The fringe separation is 5 mm on the screen. If the slit separation is halved and a monochromatic light source of wavelength 450 nm is used instead, what is the new fringe separation?",
+      "image": "images/q60.png",
+      "options": [
+        "A. 1.9 mm",
+        "B. 3.3 mm",
+        "C. 7.5 mm",
+        "D. 13.3 mm"
+      ],
+      "answer": "C",
+      "explanation": "Δy' = 5 × (450/600) × 2 = 7.5 mm."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 16",
+      "question": "Which of the following phenomena demonstrates that light is an electromagnetic wave?",
+      "options": [
+        "A. Light carries energy.",
+        "B. Light reflects when it meets a polished metal surface.",
+        "C. Light bends when it travels across a boundary from one medium into another.",
+        "D. Light can travel from the Sun to the Earth."
+      ],
+      "answer": "D",
+      "explanation": "Light can travel through the vacuum of space from the Sun to the Earth."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 19",
+      "question": "Which of the following statements is INCORRECT?",
+      "options": [
+        "A. In air, the wavelength of infra-red radiation is shorter than that of ultra-violet radiation.",
+        "B. Visible light travels faster in air than in glass.",
+        "C. Microwaves travel at the speed of light in a vacuum.",
+        "D. Both light and sound exhibit diffraction."
+      ],
+      "answer": "A",
+      "explanation": "The wavelength of infra-red radiation is longer than that of ultra-violet radiation."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 20",
+      "question": "For a diffraction grating of 600 lines per mm, the diffracted red light (657 nm) coincides with the diffracted violet light (438 nm) at an angle of diffraction of 52°. What are the respective orders of the diffracted red light and violet light?",
+      "options": [
+        "A. red: 2 | violet: 3",
+        "B. red: 3 | violet: 4",
+        "C. red: 3 | violet: 2",
+        "D. red: 4 | violet: 3"
+      ],
+      "answer": "A",
+      "explanation": "d = 10^-3 / 600 = 1667 nm. d sin 52° = 1313 nm. 1313/657 = 2 (red), 1313/438 = 3 (violet)."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 23",
+      "question": "When monochromatic light passes through a diffraction grating, a pattern of bright fringes is formed. Which arrangement would produce the greatest angle θ between the central and first-order bright fringes?",
+      "image": "images/q64.png",
+      "options": [
+        "A. 400 | green",
+        "B. 400 | blue",
+        "C. 200 | green",
+        "D. 200 | blue"
+      ],
+      "answer": "A",
+      "explanation": "400 lines/mm (smaller d) and green light (longer λ than blue) produce the greatest angle θ."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 17",
+      "question": "Which diagrams below correctly show the spectra formed from white light by a glass prism and a diffraction grating respectively? It is known that red light travels faster than violet light in glass. (R = red, V = violet, W = white)",
+      "image": "images/q65.png",
+      "options": [
+        "A. (1) & (3) only",
+        "B. (1) & (4) only",
+        "C. (2) & (3) only",
+        "D. (2) & (4) only"
+      ],
+      "answer": "A",
+      "explanation": "In a prism, red light is deviated least (1). In a diffraction grating, red light has longer wavelength so larger diffraction angle (3)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 20",
+      "question": "Which of the following gives the order of magnitude of the wavelengths of ultra-violet radiation and microwave in a vacuum?",
+      "options": [
+        "A. 10^-8 m | 10^-2 m",
+        "B. 10^-8 m | 10^-5 m",
+        "C. 10^-10 m | 10^-2 m",
+        "D. 10^-10 m | 10^-5 m"
+      ],
+      "answer": "A",
+      "explanation": "Ultra-violet ~ 10^-8 m; microwave ~ 10^-2 m."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 19",
+      "question": "Diffraction will occur when light\n(1) passes through a pinhole.\n(2) passes by a sharp edge.\n(3) passes through a slit.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Diffraction occurs in all three cases."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 20",
+      "question": "The figure below shows some of the bright fringes formed when monochromatic light passes through a diffraction grating. Which of the following is/are correct?\n(1) θ1 = θ2\n(2) The maximum order of bright fringe is 4 if θ1 = 20°.\n(3) θ1 will decrease if the experiment is performed in water but not in air.",
+      "image": "images/q68.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: θ2 > θ1. (2) False: n_max = 1 / sin 20° = 2.92 => 2nd order. (3) True: λ decreases in water so θ1 decreases."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 14",
+      "question": "A light beam consisting of wavelengths λ1 and λ2 is incident normally on a diffraction grating. The third-order diffraction of wavelength λ1 coincides with the fourth-order diffraction of wavelength λ2 in the resulting pattern. If λ1 is 680 nm, find λ2.",
+      "options": [
+        "A. 510 nm",
+        "B. 680 nm",
+        "C. 907 nm",
+        "D. It cannot be determined because the grating spacing is unknown."
+      ],
+      "answer": "A",
+      "explanation": "3 λ1 = 4 λ2 => λ2 = (3/4)(680) = 510 nm."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE 2019 Paper IA - 15",
+      "question": "The figure shows a typical set-up of Young's double slit experiment. Which combination below is the best setting for displaying an observable fringe pattern on the screen?",
+      "image": "images/q70.png",
+      "options": [
+        "A. w: 0.1 mm | d: 1 mm | L: 10 m",
+        "B. w: 0.1 mm | d: 1 mm | L: 1 m",
+        "C. w: 1 mm | d: 0.1 mm | L: 1 m",
+        "D. w: 1 mm | d: 0.1 mm | L: 0.1 m"
+      ],
+      "answer": "A",
+      "explanation": "Narrow single slit w (0.1 mm) for coherence, small double-slit separation d (1 mm), and large screen distance L (10 m) for wide, observable fringes."
+    },
+    {
+      "id": 71,
+      "type": "long",
+      "year": "HKCE 1986 Paper I - 6",
+      "question": "(a) The below figure shows an experimental set-up to study the interference of 3 cm microwave. Microwaves emitted from a transmitter at T pass through two narrow slits A and B where TA = TB. The microwaves are picked up by a receiver at X where XA = XB. The receiver is connected to a loudspeaker through an amplifier. The loudness of sound from the loudspeaker indicates the intensity of the microwaves received.\n(i) What is the frequency of the microwaves? (3 marks)\n(ii) What is the path difference of the microwaves from A and B at X? (1 mark)\n(iii) Are the waves at constructive or destructive interference at X? (1 mark)\n(iv) Would the sound from the loudspeaker be loud or soft? (1 mark)\n(v) Describe briefly the variation of the loudness of the sound from the loudspeaker when the receiver is being moved along XY. (2 marks)\n(b) The following figure shows another experimental set-up using the same microwave transmitter and receiver. 3 cm-microwaves are emitted from the transmitter. A metal plate M is then moved from P to Q. Describe the variation of the loudness of the sound from the loudspeaker. Explain briefly with the aid of a diagram. (5 marks)\n(c) Give two examples of applications of microwaves. (2 marks)",
+      "images": [
+        "images/q71_1.png",
+        "images/q71_2.png"
+      ],
+      "marking_scheme": "(a)(i) v = fλ => 3×10^8 = f(0.03) => f = 10^10 Hz [3]. (ii) path difference = 0 [1]. (iii) constructive interference [1]. (iv) loud [1]. (v) Along XY, loud and soft sounds are heard alternately [2].\n(b) As M moves, intensity increases to a maximum and then decreases as it approaches Q [2]. When M is mid-way between P and Q (i = r), microwaves emitted from transmitter are reflected by M and collected by receiver [2]. Diagram [1].\n(c) Any TWO: Radar / Microwave oven / Satellite communication / Mobile phone [2].",
+      "marking_scheme_images": [
+        "images/q71_ms.png"
+      ]
+    },
+    {
+      "id": 72,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 4",
+      "question": "The figure above shows a set-up to investigate the interference of microwaves. Microwaves emitted from a transmitter T pass through two narrow slits A and B, which are equidistant from T. The receiver is then connected to a meter, which indicates the intensity of microwaves received. The graph above then shows the variation of the meter reading as the receiver is moved from X to Y. X is equidistant from A and B.\n(a) Explain briefly why the meter shows maximum and minimum readings. (3 marks)\n(b) What type of interference is observed at P? (1 mark)\n(c) If AP = 36 cm, BP = 33 cm, find the wavelength and frequency of the microwaves. (4 marks)\n(d) Sketch a graph to show the variation of the meter reading as the receiver is moved from X to Z (XZ is perpendicular to XY). Explain briefly why the reading varies in this way. (4 marks)",
+      "images": [
+        "images/q72_1.png",
+        "images/q72_2.png"
+      ],
+      "marking_scheme": "(a) Interference of microwaves from A and B occurs due to different path difference [1]. Maximum at constructive interference [1] and minimum at destructive interference [1].\n(b) Constructive interference [1].\n(c) Path difference at P = 1λ => λ = 36 - 33 = 3 cm [2]. v = fλ => 3×10^8 = f(0.03) => f = 10^10 Hz [2].\n(d) Graph showing decreasing curve from X to Z [2]. Interference is always constructive along XZ, so reading is always a maximum, but intensity decreases with distance [2].",
+      "marking_scheme_images": [
+        "images/q72_ms.png"
+      ]
+    },
+    {
+      "id": 73,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 10",
+      "question": "Peter lives in a house A on one side of a hill. A transmitting station T1 is located at site P on the other side of the hill. (See the above figure.) The station transmits radio waves of frequency 600 kHz and TV waves of frequency 500 MHz.\n(a) Find the wavelengths of the radio waves and TV waves. (3 marks)\n(b) (i) Name the wave phenomenon which enables the waves transmitted by T1 to reach Peter's house. (1 mark)\n(ii) Peter finds that the radio reception is better than the TV reception. Explain this phenomenon. (2 marks)\n(c) Peter is watching TV in his house. He finds that the reception is affected when an aeroplane flies overhead. Explain this phenomenon. (2 marks)\n(d) Another transmitting station will be built at site Q. (See the above figure.) Mary lives in a house B such that BP = 3.95 km and BQ = 3.20 km.\n(i) Find the path difference at B from P and Q. (1 mark)\n(ii) Mary listens to the radio in her house. How will the reception be affected if both stations transmit identical radio waves at 600 kHz? Explain your answer. (Neglect the reflection of waves from the hill.) (3 marks)\n(e) The table below shows the broadcasting frequencies of RTHK Radio 1 (FM) in different districts: ... State one advantage of broadcasting at different frequencies in different districts. (2 marks)",
+      "images": [
+        "images/q73_1.png",
+        "images/q73_2.png"
+      ],
+      "marking_scheme": "(a) Radio waves: λ = 3×10^8 / (600×10^3) = 500 m; TV waves: λ = 3×10^8 / (500×10^6) = 0.6 m [3].\n(b)(i) Diffraction [1]. (ii) Wavelength of radio waves is longer than TV waves [1], so radio waves are diffracted more by the hills [1].\n(c) Aeroplane reflects TV waves [1], causing interference between direct waves and reflected waves [1].\n(d)(i) Path difference = 3.95 - 3.20 = 0.75 km = 750 m [1]. (ii) 750 m = 1.5λ [1], destructive interference occurs [1], so radio reception becomes poorer [1].\n(e) Destructive interference of signals from 2 neighbouring transmitters can be avoided [2]."
+    },
+    {
+      "id": 74,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 4",
+      "question": "The Figure above shows the display panel of a radio and the broadcasting frequencies of two radio channels R1 and R2.\n(a) Find the wavelength of the radio waves used by channel R1. (2 marks)\n(b) Anita's house is surrounded by hills and at her house, the reception of one of the two radio channels is better. For which radio channel is the reception better? Explain your answer. (3 marks)",
+      "images": [
+        "images/q74.png"
+      ],
+      "marking_scheme": "(a) 3×10^8 = (1000×10^3)λ => λ = 300 m [2].\n(b) Channel R1 is better [1]. Since wavelength of R1 is longer than R2 [1], radio waves of R1 diffract more than R2 [1]."
+    },
+    {
+      "id": 75,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 1",
+      "question": "RADAR (RAdio Detecting And Ranging) is a useful device in air traffic control. In Figure 1, an aircraft is flying near a radar station. A pulse of electromagnetic wave with a speed of 3 × 10^8 m s^-1 and a frequency of 1.2 × 10^9 Hz is emitted from the radar station towards the aircraft.\n(a) Find the wavelength of the electromagnetic wave. (2 marks)\n(b) The electromagnetic wave pulse emitted is reflected by the aircraft back to the radar station. The emitted and reflected pulses are displayed on the screen of a CRO as shown in Figure 2. The time-base setting of the CRO is 5 μs per division. Estimate the distance between the radar station and the aircraft. (3 marks)",
+      "images": [
+        "images/q75.png"
+      ],
+      "marking_scheme": "(a) λ = 3×10^8 / (1.2×10^9) = 0.25 m [2].\n(b) Δt = 6.5 × 5 × 10^-6 = 3.25 × 10^-5 s [1]. d = 0.5 × 3×10^8 × 3.25×10^-5 = 4880 m (accept 4875 m) [2]."
+    },
+    {
+      "id": 76,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 2",
+      "question": "Read the passage about a stealth bomber (see Figure 1).\n(a) (i) In Figure 2 below, draw a ray to show how a wave from the radar is reflected at the bottom of the stealth bomber. (1 mark)\n(ii) If the stealth bomber flies horizontally to a particular position around the radar, it can be detected by the radar. Mark this position with a symbol X in Figure 2. (1 mark)\n(b) All of the exhausts in a stealth bomber pass through cooling vents before flowing out of the plane. Explain how this can help the stealth bomber to hide away from enemy detection. (2 marks)\n(c) Apart from the above designs which help prevent the stealth bomber being detected by radar and infrared sensors, state two other essential features which are important in building the stealth bomber so that it can hide away from enemy detection. (2 marks)",
+      "images": [
+        "images/q76_1.png",
+        "images/q76_2.png"
+      ],
+      "marking_scheme": "(a)(i) Incident and reflected ray drawn with i = r [1]. (ii) X marked vertically above the radar station [1].\n(b) Lower the temperature of exhausts [1] and reduce emission of infra-red radiation [1].\n(c) Engine is very quiet [1]; aircraft blends in with background visually [1].",
+      "marking_scheme_images": [
+        "images/q76_ms.png"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "long",
+      "year": "HKAL 1981 Paper IIB - 3",
+      "question": "Student A views a line filament lamp with a yellow filter through a diffraction grating with its lines parallel to the filament as shown. The grating is held at one end of a metre rule which is directed towards the lamp. At the other end of the metre rule, a second rule is placed at right angles to the first rule. The diffraction grating has 6.0 × 10^5 lines per metre.\n(a) Student B was told to move a pencil held vertically along the second rule until it coincides with the yellow band in the first image of the lamp as seen through the grating. If the distance between the first rule and the pencil is x = 0.37 m as shown in the figure, calculate the wavelength of the yellow light. (2 marks)\n(b) If student B keeps moving the pencil along the second metre rule in the same direction, how many more yellow bands will be encountered? Explain. (You may extend the length of the second metre rule by using more metre rules.) (2 marks)\n(c) If the filter is removed, sketch the pattern seen by student A on both sides of the filament, up to the second order, on the figure below. Label the significant features. (4 marks)",
+      "images": [
+        "images/q77_1.png",
+        "images/q77_2.png"
+      ],
+      "marking_scheme": "(a) tan θ = 0.37 / 1 => θ = 20.3° [1]. (1 / 6.0×10^5) sin 20.3° = 1 × λ => λ = 5.78 × 10^-7 m [1].\n(b) n_max = (1/6.0×10^5) sin 90° / (5.78×10^-7) = 2.9 [1], so one more yellow band will be observed [1].\n(c) Diagram showing white zero-order, continuous spectra (V-R) in 1st and 2nd orders on both sides, 2nd order wider and further apart [4].",
+      "marking_scheme_images": [
+        "images/q77_ms.png"
+      ]
+    },
+    {
+      "id": 78,
+      "type": "long",
+      "year": "HKAL 1994 Paper I - 6",
+      "question": "(a) A student views a green light source through a double slit. The pattern observed is shown in the Figure below. How would the pattern be affected if red light is used instead? (1 mark)\n(b) To observe the light spectrum of the sodium lamp, a student places a diffraction grating on a platform such that the incident light falls normally on the grating. There is a protractor scale on the platform from 0° to 180°. The sodium lamp produces a yellow light of a certain wavelength. The student uses the second-order images and records the angular position readings of the yellow line on each side of the central line (Left: 45.67°, Right: 134.37°).\n(i) Give the grating spacing to be 1684 nm, calculate the wavelength of the yellow light produced by the sodium lamp. Give your answer to 4 significant figures. (2 marks)\n(ii) Suggest ONE reason for making measurements by using the second-order images instead of the first-order ones. (1 mark)",
+      "images": [
+        "images/q78_1.png",
+        "images/q78_2.png",
+        "images/q78_3.png"
+      ],
+      "marking_scheme": "(a) The fringe separation increases [1].\n(b)(i) 1684 × sin((134.37° - 45.67°)/2) = 2λ [1] => λ = 588.6 nm [1]. (ii) Larger diffraction angle gives smaller percentage error [1]."
+    },
+    {
+      "id": 79,
+      "type": "long",
+      "year": "HKAL 2010 Paper I - 2",
+      "question": "An LED (Light Emitting Diode) emitting monochromatic light of wavelength λ is viewed through a diffraction grating of 160 lines per mm as shown in Figure 1. With the aid of a pencil and two mutually perpendicular metre rules, several positions of images corresponding to the maxima are located in the way shown. Figure 2 shows the observation through the diffraction grating.\n(a) Find the angular position θ of the image of the fourth maximum according to the above observation. Hence determine the wavelength λ of the light emitted by the LED. (3 marks)\n(b) Calculate the maximum order of the LED image that may be observed for the above grating. (2 marks)",
+      "images": [
+        "images/q79_1.png",
+        "images/q79_2.png"
+      ],
+      "marking_scheme": "(a) For 4th order: x = 49.2 cm, tan θ = 0.492 / 1 => θ = 26.2° (accept 26.0°-26.4°) [1]. (10^-3 / 160) sin 26.2° = 4λ => λ = 6.90 × 10^-7 m (accept 6.8-7.0 × 10^-7 m) [2].\n(b) n_max = 1 / sin 26.2° × 4 = 9.06 => maximum order is 9 [2]."
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "HKAL 2011 Paper I - 3",
+      "question": "Monochromatic light of wavelength 570 nm from a laser is directed normally onto a diffraction grating as shown. A screen is placed at a distance 1 m behind the grating. The central part of the resulting diffraction pattern is shown in the figure. The separation between the second-order bright spots on both sides of the pattern is 1.02 m.\n(a) Calculate the grating spacing d of the diffraction grating. (3 marks)\n(b) State one safety precaution in using the laser light. (1 mark)\n(c) State one precaution in performing the above experiment. (1 mark)",
+      "images": [
+        "images/q80.png"
+      ],
+      "marking_scheme": "(a) tan θ = (1.02/2) / 1.00 => θ = 27.02° [1]. d sin 27.02° = 2(570×10^-9) [1] => d = 2.51 × 10^-6 m (accept 2.5 × 10^-6 m) [1].\n(b) Do not view laser light directly with eyes / Do not point laser towards human bodies [1].\n(c) Grating should be perpendicular to incident light / Screen should be parallel to grating [1]."
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 5",
+      "question": "The Figure above shows the display panel of a radio and the broadcasting frequencies of two radio channels R1 and R2.\n(a) Find the wavelength of the radio waves used by channel R1. (1 mark)\n(b) Anita's house is surrounded by hills and at her house, the reception of one of the two radio channels is better. For which radio channel is the reception better? Explain your answer. (2 marks)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(a) 3×10^8 = (1000×10^3)λ => λ = 300 m [1].\n(b) Channel R1 is better [1], since wavelength of R1 is longer so it diffracts more [1]."
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 6",
+      "question": "A double-slit set-up is used for the demonstration of the interference of light in which the separation between slits S1 and S2 is 0.5 mm and the screen is at 2.5 m from the slits. Calculate the average separation between adjacent bright fringes on the screen for a monochromatic light of wavelength 550 nm. (2 marks)",
+      "marking_scheme": "Δy = λD / a = (550×10^-9)(2.5) / (0.5×10^-3) [1] = 2.75 × 10^-3 m [1]."
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 7",
+      "question": "The Figure above shows a set-up for the study of interference of microwaves. Microwaves of wavelength 2 cm emitted from a transmitter T pass through two slits A and B formed by metal plates. The slits are separated by 6 cm as shown. A probe R connecting to a meter is moved from X to Y to detect the intensity of microwaves received. Transmitter T and point X are equidistant from A and B.\n(a) Calculate the frequency of the microwaves. (2 marks)\n(b) (i) The meter shows alternate maxima and minima when R moves along XY. Explain. (2 marks)\n(ii) The second minimum is found at position P where AP = 1.24 m. Find BP. (2 marks)\n(iii) When R is moved along XY from X towards Y and beyond, explain whether or not it is possible to detect more than three maxima. (2 marks)\n(c) Microwaves can be used in radar. Why are radio waves of lower frequencies not suitable for use in radar? (2 marks)",
+      "images": [
+        "images/q83.png"
+      ],
+      "marking_scheme": "(a) f = 3×10^8 / 0.02 = 1.5 × 10^10 Hz [2].\n(b)(i) Path difference varies along XY [1]; constructive and destructive interference occur alternately [1]. (ii) BP - AP = 1.5λ => BP - 1.24 = 0.03 => BP = 1.27 m [2]. (iii) Path difference < AB = 6 cm = 3λ [1], so path difference can never reach 3λ; impossible to detect > 3 maxima [1].\n(c) Radio waves have longer wavelength and greater diffraction effect [1], so they by-pass small obstacles / cannot be reflected by small obstacles [1]."
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 7",
+      "question": "The Figure below shows an experimental set-up to determine the wavelength of monochromatic light emitted from the vertical narrow slit of a discharge lamp. A, B are two mutually perpendicular metre rules on the bench with rule A pointing towards the lamp. A diffraction grating with vertical lines is placed at one end of rule A. A vertically mounted pin P is moved along rule B until the pin is in line with the diffracted image of the second-order to the observer. The corresponding distance x is measured for finding the diffraction angle θ. The grating has 300 lines per mm and x is found to be 0.38 m for the second-order image.\n(a) (i) Calculate the diffraction angle θ. (1 mark)\n(ii) Hence find the wavelength of the light from the lamp. (3 marks)\n(iii) Give ONE advantage of measuring the position of the second-order image instead of the first-order one. (1 mark)\n(b) In the experiment, the illuminated slit may not be well aligned along metre rule A. Suggest one way to reduce this error. (2 marks)",
+      "images": [
+        "images/q84.png"
+      ],
+      "marking_scheme": "(a)(i) tan θ = 0.38 / 1 => θ = 20.8° [1]. (ii) d = 10^-3 / 300; d sin 20.8° = 2λ => λ = 5.92 × 10^-7 m (accept 5.90-5.97 × 10^-7 m) [3]. (iii) Larger θ / x gives smaller percentage error [1].\n(b) Locate the 2nd order images on both sides and take the average value of x [2]."
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 7",
+      "question": "(a) A laser light beam of wavelength 650 nm is incident normally on a pair of slits separated by a = 0.325 mm. Interference pattern is observed on a screen at a distance D = 3.0 m from the slits as shown in Figure 1. What is the separation between adjacent first- and second-order bright fringes? (2 marks)\n(b) Figure 2 shows a set-up with two small LEDs separated by 6 mm and both LEDs emit light of wavelength 650 nm. State and explain what you would expect to see on the screen. (2 marks)\nFigure 3 shows circular water waves in a ripple tank. The two point sources S1 and S2, separated by 40 mm, are driven by the same vibrator. The solid lines represent the wave crests from S1 and the dotted lines represent the wave crests from S2. The wavelength of the waves is 10 mm.\n(c) Sketch on Figure 3 two lines to indicate all points P with path difference |PS1 - PS2| equals to 10 mm (L1) and 20 mm (L2). State the kind of interference that occurs at these points P. (3 marks)\n(d) (i) If the interference pattern is observed along line XY at 50 mm from the source as shown, measure the separation between adjacent first- and second-order maxima Δy. (1 mark)\n(ii) However, using the calculation method in (a) would obtain 12.5 mm for this separation. Why does this calculated value differ with the measurement in (d)(i)? (2 marks)",
+      "images": [
+        "images/q85_1.png",
+        "images/q85_2.png",
+        "images/q85_3.png"
+      ],
+      "marking_scheme": "(a) Δy = (650×10^-9)(3.0) / (0.325×10^-3) = 6 × 10^-3 m (6 mm) [2].\n(b) Screen is uniformly illuminated (no fringes) [1] because lights from LEDs are not coherent [1].\n(c) L1 (1λ) and L2 (2λ) drawn [2]; constructive interference [1].\n(d)(i) Δy = 17 mm (accept 15-19 mm) [1]. (ii) Formula applies only for small angle close to central line [1]; D >> a is not satisfied [1].",
+      "marking_scheme_images": [
+        "images/q85_ms.png"
+      ]
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 6",
+      "question": "(a) A laser beam is directed perpendicularly towards a double slit of separation a = 0.3 mm. The pattern of bright spots projected on a screen 1.8 m away from the slits is shown in the Figure below.\n(i) Find the wavelength of the laser beam. (3 marks)\n(ii) Explain why the slit width has to be very narrow in order for the above pattern to be observed. (2 marks)\n(b) The double slit is now replaced by a diffraction grating of 500 lines per mm.\n(i) Find the separation between the central bright spot and first-order bright spot of the pattern on the screen for the same experimental settings. (3 marks)\n(ii) Sketch the pattern, up to the second-order, that you would expect to see on the screen when using this diffraction grating. A first-order bright spot has already been drawn for you. (2 marks)",
+      "images": [
+        "images/q86_1.png",
+        "images/q86_2.png"
+      ],
+      "marking_scheme": "(a)(i) Δy = (4.0 - 0)/10 = 0.4 cm (0.39-0.41 cm) [1]. λ = Δy·a / D = (0.4×10^-2)(0.3×10^-3) / 1.8 = 6.67 × 10^-7 m (6.5-6.7 × 10^-7 m) [2]. (ii) To ensure large diffraction [1] so the two diffracted beams overlap/interfere [1].\n(b)(i) (10^-3 / 500) sin θ = 6.67×10^-7 => θ = 19.5° [2]; x = 1.8 tan 19.5° = 0.637 m [1]. (ii) 5 symmetric spots with 2nd-to-1st separation larger than 1st-to-0th [2].",
+      "marking_scheme_images": [
+        "images/q86_ms.png"
+      ]
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKDSE 2018 Paper IB - 7",
+      "question": "(a) Figure 1 above shows a set-up for measuring the wavelength λ of light emitted by a laser pointer. Several bright dots of average separation about 2 mm can be seen on the screen.\n(i) For the same set of apparatus, suggest a way to increase the average separation between the bright dots on the screen. (1 mark)\nThe double slit is now replaced by a diffraction grating with 400 lines per mm.\n(ii) Briefly explain why the accuracy of the experiment can be improved. (1 mark)\n(iii) Only five bright dots are observed on the screen such that the separation between the 1st and 5th dots is 1.56 m. Find λ. (3 marks)\n(b) To measure the speed of sound in air, a student connects two loudspeakers, A and B, to a signal generator as shown in Figure 2. The separation of A and B is 1 m. A microphone is used to pick up the sound along the line XY at a distance of 2 m from the loudspeakers. The central maximum is at point O while the next maximum is at point P.\n(i) With reference to the above settings, use the fringe separation equation Δy = λD / a in double-slit interference to find the wavelength λ of sound is not accurate. Explain briefly. (1 mark)\n(ii) The distance between O and P is found to be 1 m when the signal generator is set at 750 Hz. By considering the path difference PB - PA, use the results of the experiment to find the speed of sound in air. (3 marks)",
+      "images": [
+        "images/q87_1.png",
+        "images/q87_2.png",
+        "images/q87_3.png"
+      ],
+      "marking_scheme": "(a)(i) Increase separation D between double slit and screen [1]. (ii) Separation of bright dots becomes larger, percentage error is smaller [1]. (iii) tan θ2 = (1.56/2)/1.40 => θ2 = 29.1° [1]; d = 2.5×10^-6 m [1]; d sin 29.1° = 2λ => λ = 6.08 × 10^-7 m [1].\n(b)(i) The equation can only be applied for a << D [1]. (ii) Δ = sqrt(1.5^2 + 2^2) - sqrt(0.5^2 + 2^2) = 1λ => λ = 0.438 m [2]; v = 750 × 0.438 = 329 m s^-1 [1]."
+    }
+  ]
+}

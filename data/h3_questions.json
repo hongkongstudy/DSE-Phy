@@ -1,0 +1,1442 @@
+{
+  "topic": "HG3 : Change of State",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 14",
+      "question": "Two liquids A and B are cooled in air. Their cooling curves are shown. If A and B have the same mass, which of the following statements is/are true ?\n(1) A has a higher freezing point than B.\n(2) A has a greater specific latent heat of fusion than B.\n(3) Liquid A has a greater specific heat capacity than liquid B.",
+      "image": "images/q1.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) The temperature of the horizontal line is the freezing point, thus A has a higher freezing point.\n(2) A has a greater specific latent heat of fusion because it takes a longer time for the process of freezing.\n(3) E = Pt = mcΔT => slope = ΔT/t = P/(mc). Liquid A has a smaller absolute value of slope, thus A has the greater specific heat capacity."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 10",
+      "question": "A liquid placed inside an insulated vessel is kept boiling by a heating coil immersed in it. When the power supplied to the coil is 42 W, the liquid boils away at a rate of 10^-4 kg s^-1. What is the specific latent heat of vaporization of the liquid ?",
+      "options": [
+        "A. 4.2 x 10^1 J kg^-1",
+        "B. 2.1 x 10^4 J kg^-1",
+        "C. 4.2 x 10^5 J kg^-1",
+        "D. 2.1 x 10^6 J kg^-1"
+      ],
+      "answer": "C",
+      "explanation": "E = m lv => P = (m/t) lv => 42 = (10^-4) lv => lv = 4.2 × 10^5 J kg^-1."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 13",
+      "question": "0.10 g of steam at 100°C is mixed with 0.10 g of ice at 0°C. No heat is lost to the surroundings. Which of the following describes the final mixture ?\nGiven: specific heat capacity of water = 4.2 kJ kg^-1 °C^-1\nspecific latent heat of ice = 336 kJ kg^-1\nspecific latent heat of steam = 2260 kJ kg^-1",
+      "options": [
+        "A. A mixture of water and steam at 100°C",
+        "B. Water at 0°C",
+        "C. Water at 50°C",
+        "D. Water at 100°C"
+      ],
+      "answer": "A",
+      "explanation": "As specific latent heat of steam is much greater than the specific latent heat of ice, part of the latent heat of steam can melt the ice and heat it to become 100°C water, leaving a mixture of water and steam at 100°C."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 10",
+      "question": "A solid substance of mass 2 kg and specific heat capacity 1000 J kg^-1 °C^-1 is heated uniformly by a constant heat source. The temperature-time graph of the substance is shown in the graph. Assuming that no heat is lost, find from the graph the specific latent heat of fusion of the substance.",
+      "image": "images/q4.png",
+      "options": [
+        "A. 1000 J kg^-1",
+        "B. 20000 J kg^-1",
+        "C. 30000 J kg^-1",
+        "D. 50000 J kg^-1"
+      ],
+      "answer": "D",
+      "explanation": "P t1 = m lf and P t2 = m c ΔT. Since t1 = t2 = 100 s, m lf = m c ΔT => lf = c ΔT = (1000)(70 - 20) = 50 000 J kg^-1."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 22",
+      "question": "The following data shows the thermal properties of four substances P, Q, R and S. When the temperature of each substance is increased from 250 K to 400 K, which one will absorb the greatest amount of energy ?",
+      "image": "images/q5.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "S absorbs the greatest amount of energy because S undergoes both fusion and vaporization when temperature increases from 250 K to 400 K, and S has higher specific latent heats of fusion and vaporization."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 15",
+      "question": "It is given that : the specific latent heat of fusion of ice = 3.3 x 10^5 J kg^-1\nthe specific latent heat of vaporization of water = 2.3 x 10^6 J kg^-1\nIf 1 kg of ice at 0°C and 1 kg of steam at 100°C are mixed in a well insulated vessel, the result will be",
+      "options": [
+        "A. a mixture of ice and ice-cold water.",
+        "B. a mixture of steam and boiling water.",
+        "C. water at 0°C.",
+        "D. water at 50°C."
+      ],
+      "answer": "B",
+      "explanation": "As specific latent heat of steam is much greater than that of ice, part of latent heat released by steam melts the ice and heats it to 100°C water, giving a mixture of steam and boiling water."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 11",
+      "question": "A cooling curve for liquid naphthalene is shown above. From the graph, which of the following statement(s) is/are true ?\n(1) The melting point of naphthalene is around 70°C.\n(2) In the period BC, only liquid naphthalene is present.\n(3) In the period BC, no energy is given by naphthalene to the surroundings.",
+      "image": "images/q7.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Constant temperature is maintained around 70°C at which solidification occurs.\n(2) Upon state change, liquid and solid are both present.\n(3) Energy is lost to the surroundings during solidification."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 10",
+      "question": "If an immersion heater takes 10 minutes to bring a cup of water to its boiling point 100°C from the room temperature of 20°C, what will be the time taken for the boiling water to vaporize completely ?\n(Specific heat capacity of water = 4.2 kJ kg^-1 °C^-1 ; specific latent heat of steam = 2268 kJ kg^-1.)",
+      "options": [
+        "A. 33.75 minutes",
+        "B. 54.00 minutes",
+        "C. 67.50 minutes",
+        "D. 75.40 minutes"
+      ],
+      "answer": "C",
+      "explanation": "P t1 = m c ΔT and P t2 = m lv => t1 / t2 = c ΔT / lv => 10 / t2 = (4.2)(100 - 20) / 2268 => t2 = 67.5 minutes."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 13",
+      "question": "Heat is needed to keep water boiling because energy is required to\n(1) increase the potential energy of the water molecules.\n(2) increase the kinetic energy of the water molecules.\n(3) increase the average speed of the water molecules.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Supplied energy is used for state change to increase the potential energy of molecules only.\n(2) Since the temperature does not change, the kinetic energy of molecules is unchanged.\n(3) Since the kinetic energy is unchanged, the average speed is also unchanged."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 21",
+      "question": "The graph shows the cooling curve of liquid naphthalene. In which region has naphthalene completely solidified ?",
+      "image": "images/q10.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "Region P: liquid cooling; Region Q: liquid and solid exist together; Region R: solidification completes; Region S: solid only."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 26",
+      "question": "Arrange the following in ascending order.\nE1 = Energy required to melt 1 kg of ice at 0°C\nE2 = Energy required to raise the temperature of 1 kg of copper by 1°C\nE3 = Energy required to vaporize 1 kg of water at 100°C\nE4 = Energy required to raise the temperature of 1 kg of water by 1°C",
+      "options": [
+        "A. E2 < E4 < E1 < E3",
+        "B. E2 < E1 < E3 < E4",
+        "C. E3 < E1 < E4 < E2",
+        "D. E4 < E2 < E3 < E1"
+      ],
+      "answer": "A",
+      "explanation": "c_copper < c_water < lf_ice < lv_water => E2 < E4 < E1 < E3."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 11",
+      "question": "Five different solids, each of mass 1 kg, are heated by identical immersion heaters for 10 minutes. The following graphs show their heating curves. Assuming no loss in heat, which solid has the greatest specific latent heat of fusion ?",
+      "image": "images/q12_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "Longest horizontal region corresponds to greatest amount of latent heat of fusion."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 18",
+      "question": "The figure shows an experiment to determine the specific latent heat of fusion of ice. The result obtained is lower than the one expected. The main reason could be that",
+      "image": "images/q13.png",
+      "options": [
+        "A. there is heat gain from the surroundings.",
+        "B. there is heat loss to the surroundings.",
+        "C. there is some water remaining in the funnel, not falling into the beaker.",
+        "D. the temperature of ice is below 0°C."
+      ],
+      "answer": "A",
+      "explanation": "By lf = E / m: A. Heat gain causes more ice to melt, thus m is larger and lf is smaller."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 21",
+      "question": "The apparatus shown is used to find the specific latent heat of vaporization of water. Which of the following is NOT correct ?",
+      "image": "images/q14.png",
+      "options": [
+        "A. Cover the beaker with a lid.",
+        "B. Use a suitable heater to prevent boiling the water too vigorously.",
+        "C. Surround the beaker with some cotton.",
+        "D. Repeat the experiment several times and take the mean of the results."
+      ],
+      "answer": "A",
+      "explanation": "If the beaker is covered with a lid, the water vapour cannot escape from the beaker and thus the experiment does not work."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 22",
+      "question": "A 20 W heater is used to melt a solid. A graph of temperature θ against time t is plotted as shown above. If a heater of 40 W is used, which graph (using the same scale) would be obtained ?",
+      "images": [
+        "images/q15.png",
+        "images/q15_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "By E = Pt, t = E/P proportional to 1/P. If P is doubled, then the time taken t is halved while the melting point remains unchanged."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 18",
+      "question": "A 400 W electric heater is used to heat 0.4 kg of a solid. The graph shows the temperature against time of the substance. The specific latent heat of fusion of the substance is",
+      "image": "images/q16.png",
+      "options": [
+        "A. 64 kJ kg^-1",
+        "B. 160 kJ kg^-1",
+        "C. 400 kJ kg^-1",
+        "D. 500 kJ kg^-1"
+      ],
+      "answer": "C",
+      "explanation": "Pt = m lf => (400) × (500 - 100) = (0.4) lf => lf = 400 kJ kg^-1."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 17",
+      "question": "An immersion heater is used to heat a cup of water. It takes 10 minutes to bring the water from 20°C to its boiling point 100°C. Find the time taken for the heater to vaporize the boiling water completely.\n(Given : specific heat capacity of water = 4200 J kg^-1 °C^-1, specific latent heat of vaporization of water = 2.268 x 10^6 J kg^-1)",
+      "options": [
+        "A. 54 minutes",
+        "B. 60 minutes",
+        "C. 67.5 minutes",
+        "D. 77.5 minutes"
+      ],
+      "answer": "C",
+      "explanation": "P t1 / (P t2) = mcΔT / (m lv) => 10 / t2 = (4200)(100 - 20) / (2.268 × 10^6) => t2 = 67.5 min."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 17",
+      "question": "The above apparatus is used to find the specific latent heat of fusion of ice. Which of the following is an essential precaution to ensure an accurate result ?",
+      "image": "images/q18.png",
+      "options": [
+        "A. Crushed ice should be used.",
+        "B. The ice used should be just taken from the refrigerator so that its temperature is well below 0°C.",
+        "C. The amount of ice used in funnel X should be larger than that in Y.",
+        "D. The two funnels should be wrapped in insulating material."
+      ],
+      "answer": "A",
+      "explanation": "A. Crushed ice increases the contact area of ice with the heater, ensuring good thermal contact."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 19",
+      "question": "Which of the following substances is a liquid at room temperature (about 20°C) ?\nSubstance | Melting point / °C | Boiling point / °C",
+      "options": [
+        "A. P | 25 | 444",
+        "B. Q | -39 | 357",
+        "C. R | 44 | 280",
+        "D. S | -218 | -183"
+      ],
+      "answer": "B",
+      "explanation": "Substance Q, at 20°C, is in between its melting point (-39°C) and boiling point (357°C), thus it is a liquid at room temperature."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 22",
+      "question": "The melting point of copper is 1080°C and its specific latent heat of fusion is 2.1 x 10^5 J kg^-1. How much energy is needed to melt 0.5 kg of copper at its melting point ?",
+      "options": [
+        "A. 2.1 x 10^5 / 0.5 J",
+        "B. 0.5 x 2.1 x 10^5 J",
+        "C. 2.1 x 10^5 / (0.5 x 1080) J",
+        "D. 0.5 x 2.1 x 10^5 / 1080 J"
+      ],
+      "answer": "B",
+      "explanation": "E = m lf = (0.5) × (2.1 × 10^5) J."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 21",
+      "question": "Two solid substances X and Y of equal mass are separately heated by two identical heaters. The above figure shows the variation of the temperatures of the substances with time. Which of the following statements is/are correct ?\n(1) The melting point of X is higher than that of Y.\n(2) The specific heat capacity of X is smaller than that of Y.\n(3) The specific latent heat of fusion of X is smaller than that of Y.",
+      "image": "images/q21.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Horizontal part of X occurs at a lower temperature, so X has a lower melting point.\n(2) Greater slope means smaller specific heat capacity, so X has the smaller one.\n(3) Shorter horizontal part of X means smaller specific latent heat of fusion of X."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 19",
+      "question": "The following apparatus is used to find the specific latent heat of vaporization of a liquid. When the liquid boils, the reading of the balance is taken. After 200 s, the reading of the balance decreases by 0.02 kg. The power output of the heater is 150 W. If 20% of the energy supplied is lost to the surroundings, find the specific latent heat of vaporization of the liquid.",
+      "image": "images/q22.png",
+      "options": [
+        "A. 120 J kg^-1",
+        "B. 480 J kg^-1",
+        "C. 3.0 x 10^5 J kg^-1",
+        "D. 1.2 x 10^6 J kg^-1"
+      ],
+      "answer": "D",
+      "explanation": "Pt(1 - 20%) = m lv => (150)(200)(0.8) = (0.02) lv => lv = 1.2 × 10^6 J kg^-1."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 20",
+      "question": "Which of the following can improve the accuracy of the experiment ?\n(1) covering the beaker with a lid\n(2) completely immersing the heating coil in liquid\n(3) stirring the liquid throughout the experiment",
+      "image": "images/q22.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) The experiment does not work if covered with a lid since steam cannot come out.\n(2) If the heating coil is not immersed completely, some heat is lost to surrounding air.\n(3) Boiling water has uniform temperature, so no need to stir."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 20",
+      "question": "The above set-up can be used to find the specific latent heat of fusion of ice. Which of the following is not an essential precaution to ensure an accurate result ?",
+      "image": "images/q24.png",
+      "options": [
+        "A. covering the funnels with lids",
+        "B. using melting ice in the experiment",
+        "C. inserting the immersion heater into the ice completely",
+        "D. using the same amount of ice in both funnels"
+      ],
+      "answer": "A",
+      "explanation": "The control experiment can find out the heat gained from surroundings, thus there is no need to cover with lids."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 22",
+      "question": "A block of melting ice with mass 0.02 kg is put into a polystyrene cup containing 0.3 kg of water with initial temperature 20°C. After the mixture is stirred well, the ice block melts completely and the final temperature of the water becomes 14°C. Which of the following equations can be used to find the specific latent heat of fusion of ice, L ?\n(Given : Specific heat capacity of water = 4200 J kg^-1 °C^-1)",
+      "options": [
+        "A. 0.3 x 4200 x 6 = 0.02 L + 0.02 x 4200 x 14",
+        "B. 0.3 x 4200 x 6 = 0.02 L - 0.02 x 4200 x 6",
+        "C. 0.3 x 4200 x 6 = 0.02 L + 0.02 x 4200 x 6",
+        "D. 0.3 x 4200 x 6 = (0.02 L + 0.02 x 4200) x 14"
+      ],
+      "answer": "A",
+      "explanation": "Heat gained by ice = Heat lost by water => 0.02 L + 0.02 × 4200 × (14 - 0) = 0.3 × 4200 × (20 - 14)."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 17",
+      "question": "The above apparatus is used to find the specific latent heat of vaporization of a liquid. Which of the following can improve the accuracy of the experiment ?",
+      "image": "images/q26.png",
+      "options": [
+        "A. Wrapping the beaker with cotton wool",
+        "B. Covering the beaker with a lid",
+        "C. Stirring the liquid throughout the experiment",
+        "D. Using shorter wires to connect the heater and the power supply"
+      ],
+      "answer": "A",
+      "explanation": "Wrapping the beaker with cotton wool can reduce heat lost to surrounding air, thus improving the accuracy."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 18",
+      "question": "A cup of fruit juice is of mass 0.2 kg and temperature 70°C. If the specific heat capacity of the fruit juice is 4000 J kg^-1 °C^-1, find the minimum amount of ice at 0°C that should be added to the juice in order to lower its temperature to 0°C.\n(Note : Specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1)",
+      "options": [
+        "A. 0.17 kg",
+        "B. 0.20 kg",
+        "C. 0.37 kg",
+        "D. 0.84 kg"
+      ],
+      "answer": "A",
+      "explanation": "(0.2)(4000)(70 - 0) = m_ice (3.34 × 10^5) => m_ice = 0.17 kg."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 21",
+      "question": "The above apparatus is used to find the specific latent heat of vaporization of water lv. Which of the following factors will cause the result obtained to be larger than the true value of lv ?\n(1) Some energy is lost to the surroundings.\n(2) Some steam condenses and drips back into the beaker.\n(3) Some boiling water inside the beaker splashes out of the beaker.",
+      "image": "images/q28.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "By lv = E/m: (1) If energy is lost, E is greater, so lv is larger. (2) If steam condenses back, m decreases, so lv is larger. (3) If water splashes out, m increases, so lv is smaller."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 16",
+      "question": "A melting ice block of mass 0.05 kg is mixed with x kg of water at 0°C in a well-insulated container. If 25 000 J of energy is supplied to the mixture, the mixture changes to water at 4°C. Find the value of x.\n(Given : specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1, specific heat capacity of water = 4200 J kg^-1 °C^-1)",
+      "options": [
+        "A. 0.37",
+        "B. 0.44",
+        "C. 0.49",
+        "D. 1.44"
+      ],
+      "answer": "B",
+      "explanation": "E = m lf + m_total c ΔT => 25000 = (0.05)(3.34 × 10^5) + (0.05 + x)(4200)(4 - 0) => x = 0.44 kg."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 30",
+      "question": "A cup of liquid P and a cup of liquid Q of equal mass are heated at the same rate. It is found that the temperature of P is rising at a rate faster than that of Q. Which of the following deductions is/are correct ?\n(1) P has a lower specific latent heat of vaporization than Q.\n(2) P has a lower boiling point than Q.\n(3) P has a lower specific heat capacity than Q.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "By E = mcΔT, if c is lower, ΔT is greater, thus the rise of temperature for P is faster."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 18",
+      "question": "The figure shows the cooling curve of a substance which is initially in the liquid state. The temperature of the substance remains unchanged during the period PQ. Which of the following statements about the substance during the period PQ is/are correct ?\n(1) The substance is not losing any energy to the surroundings.\n(2) Latent heat is absorbed by the substance.\n(3) The average potential energy of the molecules of the substance is decreasing.",
+      "image": "images/q31.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) It loses energy to surroundings. (2) Latent heat is released during solidification. (3) Potential energy decreases when changing from liquid to solid."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 19",
+      "question": "A certain amount of crushed solid is heated and the variation of its temperature T with time t is shown above. If the same heater is used to heat a smaller amount of the solid, which of the following graphs (in dash lines) best shows the variation of the temperature of the solid ?",
+      "images": [
+        "images/q32.png",
+        "images/q32_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "A smaller amount of the same solid has the same melting point, reaches the melting point in a shorter time (steeper slope), and melts in a shorter time."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 21",
+      "question": "As shown in Figure (a), some liquid in a beaker is heated by a 1000 W immersion heater. Figure (b) shows the variation of the reading of the electronic balance with time t. Which of the following statements about the liquid is incorrect ?",
+      "image": "images/q33.png",
+      "options": [
+        "A. It starts to boil at t = t1.",
+        "B. Its temperature increases during the period t = 0 to t1.",
+        "C. Its specific heat capacity can be estimated by 1000 t1 / m2.",
+        "D. Its specific latent heat of vaporization can be estimated by 1000(t2 - t1) / (m2 - m1)."
+      ],
+      "answer": "C",
+      "explanation": "The specific heat capacity should be found by c = E / (m ΔT) = 1000 t1 / (m2 ΔT), which requires the temperature rise ΔT."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 19",
+      "question": "The following set-up is used to measure lv, the specific latent heat of vaporization of a liquid. The result of the experiment is as follows:\nInitial reading of the balance = 1.60 kg\nFinal reading of the balance = 1.45 kg\nEnergy supplied as measured by the kWh meter = 0.10 kWh\nFind the measured value of lv.",
+      "image": "images/q34.png",
+      "options": [
+        "A. 2.25 x 10^5 J kg^-1",
+        "B. 2.48 x 10^5 J kg^-1",
+        "C. 2.40 x 10^6 J kg^-1",
+        "D. 6.67 x 10^6 J kg^-1"
+      ],
+      "answer": "C",
+      "explanation": "Mass vaporized = 1.60 - 1.45 = 0.15 kg. Energy = 0.10 × 3.6×10^6 = 360000 J. lv = 360000 / 0.15 = 2.40 × 10^6 J kg^-1."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 20",
+      "question": "How will the value of lv obtained in the experiment be affected if the following measures are taken separately ?\nI. replacing the beaker with a polystyrene container which is a better insulator\nII. adding more liquid into the beaker until the heater is completely immersed",
+      "image": "images/q34.png",
+      "options": [
+        "A. I: decreases | II: increases",
+        "B. I: decreases | II: decreases",
+        "C. I: increases | II: increases",
+        "D. I: increases | II: decreases"
+      ],
+      "answer": "B",
+      "explanation": "Both measures reduce heat loss to the surrounding air, so measured E decreases and lv = E/m decreases."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 18",
+      "question": "The graph shows the variation in temperature of equal masses of two substances P and Q when they are separately heated by identical heaters. Which of the following deductions is correct ?",
+      "image": "images/q36.png",
+      "options": [
+        "A. The melting point of P is lower than that of Q.",
+        "B. The specific heat capacity of P in solid state is larger than that of Q.",
+        "C. The specific latent heat of fusion of P is larger than that of Q.",
+        "D. The energy required to raise the temperature of P from room temperature to boiling point is more than that of Q."
+      ],
+      "answer": "B",
+      "explanation": "As slope of P at solid state is smaller, P has a larger specific heat capacity."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 9",
+      "question": "When Joanne gets off from an air-conditioned bus in the summer, her glasses become misty (see Figure (a)). After a while, the glasses become clear again (see Figure (b)). Which of the following physical processes are involved in the above phenomena ?",
+      "image": "images/q37.png",
+      "options": [
+        "A. condensation followed by evaporation",
+        "B. condensation followed by fusion",
+        "C. solidification followed by evaporation",
+        "D. solidification followed by fusion"
+      ],
+      "answer": "A",
+      "explanation": "Mist is condensation of water vapour into liquid on the cold surface. Evaporation is vaporization of liquid into vapour below boiling point."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 33",
+      "question": "If equal masses of boiling water and melting ice cubes are mixed, which of the following best describes the state of the mixture ? (Specific heat capacity of water = 4200 J kg^-1 °C^-1 ; Specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1)",
+      "options": [
+        "A. water at 0°C",
+        "B. water at a temperature higher than 0°C",
+        "C. a mixture of water and ice at 0°C",
+        "D. It cannot be determined since the masses of the water and ice are not given."
+      ],
+      "answer": "B",
+      "explanation": "lf + c(θ - 0) = c(100 - θ) => 3.34×10^5 + 4200 θ = 4200(100 - θ) => θ = 10.2°C > 0°C."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 10",
+      "question": "A space shuttle is covered by 'heat shields' over its body so as to protect the interior from getting too hot while entering the atmosphere of the Earth. Which of the following thermal properties is/are desirable for the material of the 'heat shields' ?\n(1) It should be a good conductor of heat.\n(2) It should have a very high melting point.\n(3) It should have high specific heat capacity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) It should be a poor conductor. (2) High melting point prevents melting. (3) High specific heat capacity keeps temperature rise smaller."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 11",
+      "question": "A substance X is heated at a constant rate and its changing temperature over a time period is recorded. The data are plotted below. Which of the following statements about the substance X is incorrect ?",
+      "image": "images/q40.png",
+      "options": [
+        "A. X is in liquid state at 0°C.",
+        "B. The boiling point of X is 80°C.",
+        "C. The specific heat capacity of X in the solid state is smaller than that of X in the gas state.",
+        "D. The specific latent heat of fusion of X is larger than the specific latent heat of vaporization of X."
+      ],
+      "answer": "D",
+      "explanation": "The time taken for fusion is shorter than that for vaporization, thus specific latent heat of fusion is smaller than specific latent heat of vaporization."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 12",
+      "question": "The initial temperature of a jar of juice is 80°C and the mass of the juice is 2 kg. Susan adds ice cubes into the jar in order to cool down the juice to 20°C. What is the minimum number of ice cubes at 0°C required ?\n(Neglect the heat capacity of the jar and assume there is no heat exchange with the surroundings.)\nGiven: Mass of each ice cube = 0.15 kg\nSpecific heat capacity of juice = 4700 J kg^-1 °C^-1\nSpecific heat capacity of water = 4200 J kg^-1 °C^-1\nSpecific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1",
+      "options": [
+        "A. 9",
+        "B. 10",
+        "C. 11",
+        "D. 12"
+      ],
+      "answer": "A",
+      "explanation": "mi (3.34×10^5 + 4200×20) = 2×4700×60 => mi = 1.35 kg. Number = 1.35 / 0.15 = 9."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 7",
+      "question": "Water has a very high value of specific latent heat of vaporization. Which of the following statements can be illustrated by this fact ?\n(1) Water is used as the coolant in car engines.\n(2) Coastal region has milder climate as comparing with inland region.\n(3) Steam at 100°C causes more serious injury to skin than boiling water.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) and (2) are due to high specific heat capacity. (3) Steam releases a large amount of latent heat of vaporization when condensing on skin."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 34",
+      "question": "Which of the following statements about evaporation are correct ?\n(1) Evaporation occurs only on the surface of the liquid.\n(2) The rate of evaporation is higher when the temperature is higher.\n(3) After evaporation, the average kinetic energy of the remaining liquid molecules will increase.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(3) Since more energetic molecules escape, the average kinetic energy of remaining molecules decreases."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 8",
+      "question": "In an experiment, 2 kg of water at 20°C is heated inside a boiler for 20 minutes. Water is boiled to 100°C and 1.7 kg of water remains after boiling. What is the estimated power of the boiler ?\nGiven: Specific heat capacity of water = 4200 J kg^-1 °C^-1\nSpecific latent heat of vaporization = 2.26 x 10^6 J kg^-1",
+      "image": "images/q44.png",
+      "options": [
+        "A. 565 W",
+        "B. 649 W",
+        "C. 1125 W",
+        "D. 3762 W"
+      ],
+      "answer": "C",
+      "explanation": "P(20×60) = (2)(4200)(100 - 20) + (2 - 1.7)(2.26 × 10^6) => P = 1125 W."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 34",
+      "question": "Which of the following has the highest average speed of the molecules ?",
+      "options": [
+        "A. 1 g of ice cube at -10°C",
+        "B. 10 g of melting ice cube",
+        "C. 100 g of water at room temperature",
+        "D. 0.1 g of steam at 100°C"
+      ],
+      "answer": "D",
+      "explanation": "Steam at 100°C has the highest temperature, thus the molecules have the highest average speed."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 11",
+      "question": "Which of the following statements is/are correct ?\n(1) Energy transfers from an object with higher internal energy to an object with lower internal energy.\n(2) An object must absorb energy when it changes its state.\n(3) Energy transfers from an object with higher temperature to an object with lower temperature.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Heat transfers from higher temperature to lower temperature."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 12",
+      "question": "In an experiment, a kilowatt-hour meter is used to measure the energy supplied to an immersion heater. An electronic balance is used to measure the change of the mass. The data obtained is used to estimate the specific latent heat of vaporization of water (l).\nIf the following experimental error arise :\n(I) Water splashes out of the polystyrene cup as the boiling is too vigorous.\n(II) Water vapour condenses on the upper part of the heater and drips back into the polystyrene cup.\nHow would the calculated value of l be affected ?",
+      "image": "images/q47.png",
+      "options": [
+        "A. (I): increases | (II): decreases",
+        "B. (I): increases | (II): increases",
+        "C. (I): decreases | (II): decreases",
+        "D. (I): decreases | (II): increases"
+      ],
+      "answer": "D",
+      "explanation": "(I) Splashing increases measured m, so l = E/m decreases. (II) Condensation dripping back decreases measured m, so l increases."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 10",
+      "question": "Some ice cubes at 0°C are added to 0.3 kg of soft drink at 20°C. What is the minimum amount of ice needed to cool the soft drink to 0°C ?\nGiven : specific heat capacity of the soft drink = 5300 J kg^-1 °C^-1\nspecific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1",
+      "options": [
+        "A. 0.08 kg",
+        "B. 0.10 kg",
+        "C. 0.26 kg",
+        "D. 0.32 kg"
+      ],
+      "answer": "B",
+      "explanation": "m (3.34 × 10^5) = (0.3)(5300)(20 - 0) => m = 0.0952 ≈ 0.10 kg."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 11",
+      "question": "When a certain mass of a solid substance is heated by a heater of constant power, the variation of its temperature with time is shown in the figure above. If a greater mass of the same substance is heated by the same heater, which of the following graphs best represents how its temperature varies with time ? (Assume no heat lost to the surroundings.)",
+      "images": [
+        "images/q49.png",
+        "images/q49_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Longer time is needed to heat greater mass from 30°C to 60°C, and melting still occurs at 60°C."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 8",
+      "question": "Three different solids, initially at 20°C, are heated at the same power.\nsolid | heat capacity / J °C^-1 | melting point / °C\nP | 300 | 218\nQ | 500 | 132\nR | 900 | 84\nWhich solid will start melting first ?",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. cannot be determined as the mass is unknown"
+      ],
+      "answer": "B",
+      "explanation": "Heat required: P = 300(218-20) = 59400 J; Q = 500(132-20) = 56000 J; R = 900(84-20) = 57600 J. Q requires least heat so melts first."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 9",
+      "question": "A paper tray contains some water. The tray is heated by a gentle flame from below as shown. The water in the tray starts to boil while the paper does not catch fire. Which of the following statements are correct in this situation ?\n(1) Water can transfer heat away from the paper tray very quickly.\n(2) Water remains at 100°C when it is boiling.\n(3) There is no heat transfer between the paper tray and the flame.",
+      "image": "images/q51.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (2) & (3) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Heat conducts through paper to water quickly. (2) Water stays at 100°C, below paper's ignition point. (3) Heat transfers continuously from flame to paper."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 11",
+      "question": "Figure (a) shows a beaker of water heated by an immersion heater. Figure (b) shows the variation of the reading of the balance with time. What is the estimated output power of the heater ?\n(Assume no heat lost to the surroundings.)\nGiven : specific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1\nspecific heat capacity of water = 4200 J kg^-1 °C^-1",
+      "image": "images/q52.png",
+      "options": [
+        "A. 175 W",
+        "B. 269 W",
+        "C. 377 W",
+        "D. 700 W"
+      ],
+      "answer": "C",
+      "explanation": "P(7 - 2)×60 = (0.5 - 0.45)(2.26 × 10^6) => P = 377 W."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 10",
+      "question": "People feel cooler when they get out of water after swimming. Which of the following is/are the reason(s) ?\n(1) The water on the skin evaporates.\n(2) The water on the skin absorbs latent heat of fusion.\n(3) The water on the skin releases latent heat of vaporization to the surrounding air.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Water on skin evaporates and absorbs latent heat of vaporization from the skin."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 9",
+      "question": "The setup in Figure (a) is used to determine the specific latent heat of fusion of ice. At time t = 0, 0.15 kg of ice cubes at 0°C are added into 1 kg of hot water. The initial temperature of water is 60°C. Figure (b) shows the variation of the water temperature with time. At Q, the mixture achieves the thermal equilibrium.\nWhat is the specific latent heat of fusion of ice estimated from this experiment ?\nGiven : specific heat capacity of water = 4200 J kg^-1 °C^-1",
+      "image": "images/q54.png",
+      "options": [
+        "A. 3.34 x 10^5 J kg^-1",
+        "B. 3.92 x 10^5 J kg^-1",
+        "C. 4.48 x 10^5 J kg^-1",
+        "D. 5.60 x 10^5 J kg^-1"
+      ],
+      "answer": "B",
+      "explanation": "(0.15) lf + (0.15)(4200)(40 - 0) = (1)(4200)(60 - 40) => lf = 392000 J kg^-1 = 3.92 × 10^5 J kg^-1."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 10",
+      "question": "Which of the following statements about the experiment is correct ?",
+      "image": "images/q54.png",
+      "options": [
+        "A. Between P and Q, the water is absorbing latent heat of fusion from the ice.",
+        "B. Between P and Q, the temperature of the ice is increasing.",
+        "C. Between Q and R, the water is absorbing energy from the surroundings.",
+        "D. The temperature of the surroundings is 20°C."
+      ],
+      "answer": "D",
+      "explanation": "As the temperature of the water tends to 20°C, the temperature of the surroundings is 20°C."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "",
+      "question": "An ice-making machine extracts energy at a rate of 500 W. The specific latent heat of fusion of ice is 334 kJ kg^-1. How long does it take to change 10 kg of water at 0°C to become ice at 0°C ?",
+      "options": [
+        "A. (10 x 334) / 500 s",
+        "B. (10 x 500) / 334 s",
+        "C. (10 x 334 x 1000) / 500 s",
+        "D. (10 x 500) / (334 x 1000) s"
+      ],
+      "answer": "C",
+      "explanation": "Pt = m lf => (500) t = (10)(334 × 1000) => t = (10 × 334 × 1000) / 500 s."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "",
+      "question": "An immersion heater rated at 150 W is fitted into a large block of ice at 0°C. How long does it take to melt 30 g of ice ?\n(Given : Specific latent heat of fusion of ice is 334 000 J kg^-1.)",
+      "options": [
+        "A. 33.4 seconds",
+        "B. 66.8 seconds",
+        "C. 66800 seconds",
+        "D. 66.8 minutes"
+      ],
+      "answer": "B",
+      "explanation": "(150) t = (0.03)(334000) => t = 66.8 s."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements correctly describe the difference between evaporation and boiling of a liquid ?\n(1) Evaporation occurs at all temperatures but boiling occurs at one temperature only.\n(2) Evaporation occurs at surface of the liquid but boiling occurs throughout the liquid.\n(3) Evaporation does not absorb latent heat of vaporization but boiling absorbs latent heat of vaporization.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "Both evaporation and boiling absorb latent heat of vaporization."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following would enable wet clothes to dry more quickly ?\n(1) Spread the clothes to increase the surface area.\n(2) Increase the temperature of the environment.\n(3) Blow air over the clothes.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Increasing surface area, temperature, and air flow all increase the rate of evaporation."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "",
+      "question": "The above diagram shows a beaker containing ether which is a volatile liquid. The beaker stands on a wooden board. A thin film of water is put between the board and the base of the beaker. Air is then blown through the tube so that it bubbles out from the immersed end. Which of the following would happen ?\n(1) Ether evaporates from the beaker.\n(2) Mist forms at the outer surface of the beaker.\n(3) The water cools down and freezes.",
+      "image": "images/q60.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Ether evaporates rapidly as air is blown, cooling the beaker so mist forms outside and water beneath freezes."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "",
+      "question": "David sweats 0.1 kg of water in 10 minutes after the athlete meet. What is the rate of cooling of his body by sweating ?\n(Specific latent heat of vaporization of water is 2.26 x 10^6 J kg^-1)",
+      "options": [
+        "A. 377 J s^-1",
+        "B. 754 J s^-1",
+        "C. 22600 J s^-1",
+        "D. 37700 J s^-1"
+      ],
+      "answer": "A",
+      "explanation": "Rate = (0.1 × 2.26×10^6) / (10 × 60) = 377 J s^-1."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "",
+      "question": "In a refrigerator, the liquid Freon is pumped around the pipes in a circuit. Which of the following are correct ?\n(1) As the Freon evaporates, it removes energy from the food.\n(2) As the Freon condenses, it gives out energy.\n(3) The energy removed from the food is given out at the back of the refrigerator.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Freon evaporates absorbing heat from food, condenses releasing heat at the cooling fins at the back."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "",
+      "question": "A cup of water is placed at the room temperature of 25°C. At which temperatures would evaporation and boiling start to occur respectively ?",
+      "options": [
+        "A. Temperature at which evaporation starts: 25°C | Temperature at which boiling starts: 50°C",
+        "B. Temperature at which evaporation starts: 25°C | Temperature at which boiling starts: 100°C",
+        "C. Temperature at which evaporation starts: 50°C | Temperature at which boiling starts: 50°C",
+        "D. Temperature at which evaporation starts: 100°C | Temperature at which boiling starts: 100°C"
+      ],
+      "answer": "B",
+      "explanation": "Evaporation occurs at room temperature 25°C; boiling starts at 100°C."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "",
+      "question": "When a liquid evaporates, some of the molecules escape from the surface and the temperature of the liquid change. Which of the following best describes the energy of the escaping molecules and the change in temperature of the liquid ?",
+      "options": [
+        "A. Energy of escaping molecules: low | Temperature of the liquid: increase",
+        "B. Energy of escaping molecules: low | Temperature of the liquid: decrease",
+        "C. Energy of escaping molecules: high | Temperature of the liquid: increase",
+        "D. Energy of escaping molecules: high | Temperature of the liquid: decrease"
+      ],
+      "answer": "D",
+      "explanation": "High energy molecules escape, lowering the average K.E. and temperature of the remaining liquid."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "",
+      "question": "The melting points and boiling points of four elements are listed below. Which element is a liquid at 1000°C ?\nElement | Melting point / °C | Boiling point / °C",
+      "options": [
+        "A. Aluminium | 660 | 2470",
+        "B. Mercury | -39 | 357",
+        "C. Chlorine | -101 | -35",
+        "D. Iron | 1540 | 2750"
+      ],
+      "answer": "A",
+      "explanation": "1000°C is between Aluminium's melting point (660°C) and boiling point (2470°C)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "",
+      "question": "When Paul goes out from an air-conditioned shopping mall, he found that his glasses become misted-up. Which of the following statements are correct ?\n(1) Water vapour condenses onto the glass surfaces.\n(2) Cold air holds less water vapour than warm air.\n(3) Latent heat of vaporization is absorbed when mist is formed.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(3) Latent heat is released when water vapour condenses."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "",
+      "question": "If we come out from a swimming pool and do not dry ourselves, we would feel cool. What is the main reason ?",
+      "options": [
+        "A. Water is a good conductor of heat.",
+        "B. Water is colder than the air.",
+        "C. Water has a high specific heat capacity.",
+        "D. Water evaporates in air."
+      ],
+      "answer": "D",
+      "explanation": "As water evaporates, it absorbs latent heat of vaporization from our bodies."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "",
+      "question": "What is the process that causes water molecules to escape from the surface of the sea to the sky ?",
+      "options": [
+        "A. boiling",
+        "B. convection",
+        "C. evaporation",
+        "D. radiation"
+      ],
+      "answer": "C",
+      "explanation": "Water molecules evaporate from the sea surface."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "",
+      "question": "When water is heated steadily, its temperature stops to rise when the water starts to",
+      "options": [
+        "A. release water vapour",
+        "B. evaporate.",
+        "C. freeze.",
+        "D. boil."
+      ],
+      "answer": "D",
+      "explanation": "When water boils, temperature remains at 100°C."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "",
+      "question": "Mary hangs the wet clothes in a room for drying. Which of the following can help the clothes to dry more quickly ?\n(1) Close the window.\n(2) Switch on the dehumidifier.\n(3) Switch on the heating radiator.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "Dehumidifier reduces humidity and radiator raises temperature, both speeding up evaporation."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "",
+      "question": "Peter puts a few drops of alcohol in his right hand and a few drops of water in his left hand at the same time. He feels that his right hand is cooler than his left hand. Which of the following may be the reason ?\n(1) Alcohol has evaporation but water does not have evaporation.\n(2) The heat conduction of alcohol is better than that of water.\n(3) Alcohol has a greater rate of evaporation than water.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Alcohol has a greater rate of evaporation than water, absorbing latent heat faster."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements are correct when a liquid is boiling ?\n(1) When the liquid is boiling, large amounts of energy are absorbed.\n(2) The average kinetic energy of its molecules is increased during boiling.\n(3) The average potential energy of its molecules is increased during boiling.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "During boiling, temperature and average K.E. remain unchanged while P.E. increases."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "",
+      "question": "When a gas is heated, which of the following statements must be correct ?\n(1) The temperature of the gas must increase.\n(2) The kinetic energy of the gas molecules must increase.\n(3) The molecules of the gas must move faster.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Heating a gas increases its temperature, average kinetic energy, and molecular speed."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements is/are correct when a vapour condenses into a liquid at its boiling point ?\n(1) When the vapour condenses, its temperature decreases.\n(2) The vapour releases energy to the surroundings during condensation.\n(3) The average potential energy of the molecules decreases.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "During condensation, temperature remains unchanged, latent heat is released, and P.E. decreases."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "",
+      "question": "When a body is heated, which of the following statements must be correct ?",
+      "options": [
+        "A. The internal energy of the body always increases.",
+        "B. The temperature of the body always increases.",
+        "C. The average kinetic energy of the molecules in the body always increases.",
+        "D. The average potential energy of the molecules in the body always increases."
+      ],
+      "answer": "A",
+      "explanation": "Internal energy always increases when heat is absorbed by the body."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 2",
+      "question": "The graph shows the variation in temperature of equal masses of two substances P and Q when they are separately heated by identical heaters. Which deduction is correct ?",
+      "image": "images/q76.png",
+      "options": [
+        "A. The melting point of P is lower than that of Q.",
+        "B. The specific heat capacity of P in solid state is larger than that of Q.",
+        "C. The specific latent heat of fusion of P is larger than that of Q.",
+        "D. The energy required to raise the temperature of P from room temperature to boiling point is more than that of Q."
+      ],
+      "answer": "B",
+      "explanation": "As slope of P at solid state is smaller, P has a larger specific heat capacity."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 4",
+      "question": "The sprinkler system on a rooftop is able to spray small water droplets onto the rooftop which can lower the temperature of the rooftop on hot sunny days. Which of the following explanations about the sprinkler system is/are reasonable ?\n(1) Water is a good conductor, which conducts heat quickly.\n(2) Water has a high specific heat capacity, absorbing a lot of energy when its temperature rises.\n(3) Water has a high specific latent heat of vaporization, absorbing a lot of energy when it evaporates.",
+      "image": "images/q77.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Water is a poor conductor. (2) High specific heat capacity and (3) high specific latent heat of vaporization absorb lots of energy."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 4",
+      "question": "Which of the following descriptions is correct ?",
+      "options": [
+        "A. When water at 25°C is heated to 50°C, both the kinetic energy and potential energy of the water molecules increase.",
+        "B. When water at 25°C is heated to 50°C, only the potential energy of the water molecules increases.",
+        "C. When water boils at 100°C and turns into steam, the kinetic energy of the water molecules increases.",
+        "D. When water boils at 100°C and turns into steam, the potential energy of the water molecules increases."
+      ],
+      "answer": "D",
+      "explanation": "When water boils at 100°C and turns into steam, temperature is constant so only potential energy increases."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 2",
+      "question": "When a patient's arm is wiped by a piece of cotton soaked with alcohol, the wiped area will feel cool as that patch of alcohol on the skin evaporates. Which statement explains this phenomenon ?",
+      "options": [
+        "A. The evaporation of alcohol absorbs heat from the patient's arm.",
+        "B. The alcohol on the skin releases latent heat to the surrounding air.",
+        "C. The motion of all the molecules in the patch of alcohol slows down.",
+        "D. Air molecules remove heat from the patch of alcohol by conduction."
+      ],
+      "answer": "A",
+      "explanation": "Evaporation absorbs latent heat from the skin, making it feel cool."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 1",
+      "question": "Which of the following statements about boiling and evaporation of a liquid is/are correct ?\n(1) A liquid absorbs energy when it boils but does not absorb energy when it evaporates.\n(2) Boiling occurs at a definite temperature while evaporation takes place above room temperature.\n(3) Boiling occurs throughout the liquid while evaporation only takes place at the liquid's surface.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Both absorb energy. (2) Evaporation occurs at any temperature. (3) Boiling occurs throughout the liquid while evaporation occurs at the surface only."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 2",
+      "question": "In an experiment to measure the specific latent heat of vaporization of water, a beaker of water is boiled off using an electric heater. Which of the following sources of error would lead to an experimental result smaller than the standard value ?",
+      "options": [
+        "A. Energy is lost to the surroundings.",
+        "B. Water splashes out of the beaker.",
+        "C. Steam condenses on the cooler part of the heater and drops back to the beaker.",
+        "D. The heater is not completely immersed in water."
+      ],
+      "answer": "B",
+      "explanation": "By lv = E/m, splashing increases measured mass m, making lv smaller."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 2",
+      "question": "An electric heater of constant power is used to heat a solid substance X which is insulated from the surroundings. The variation of its temperature θ with time t is shown. X has a specific heat capacity of 800 J kg^-1 °C^-1 in its solid state. What is the specific latent heat of fusion of X ?",
+      "image": "images/q82.png",
+      "options": [
+        "A. 144 kJ kg^-1",
+        "B. 192 kJ kg^-1",
+        "C. 202 kJ kg^-1",
+        "D. Answer cannot be found as both the mass of X and the power of the heater are not known."
+      ],
+      "answer": "A",
+      "explanation": "P(2) = m(800)(80 - 20) and P(6) = m lf => lf = 3 × 800 × 60 = 144 000 J kg^-1 = 144 kJ kg^-1."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 2",
+      "question": "0.3 kg of water at temperature 50°C is mixed with 0.2 kg of ice at temperature 0°C in an insulated container of negligible heat capacity. What is the final temperature of the mixture ?\nGiven: specific heat capacity of water = 4200 J kg^-1 °C^-1\nspecific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1",
+      "options": [
+        "A. -1.8°C",
+        "B. 0°C",
+        "C. 1.8°C",
+        "D. 3.0°C"
+      ],
+      "answer": "B",
+      "explanation": "Energy needed to melt all ice = 0.2 × 3.34×10^5 = 66800 J. Max energy from water cooling to 0°C = 0.3 × 4200 × 50 = 63000 J < 66800 J. Thus ice is not completely melted and final temperature is 0°C."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 2",
+      "question": "Same mass of solids P and Q are heated at the same rate. The temperature-time graphs of the two substances are shown below. Which of the following comparisons about their melting points and specific latent heats of fusion is correct ?",
+      "image": "images/q84.png",
+      "options": [
+        "A. higher melting point: P | larger specific latent heat of fusion: P",
+        "B. higher melting point: P | larger specific latent heat of fusion: Q",
+        "C. higher melting point: Q | larger specific latent heat of fusion: P",
+        "D. higher melting point: Q | larger specific latent heat of fusion: Q"
+      ],
+      "answer": "C",
+      "explanation": "Q has a higher horizontal line (higher melting point), while P has a longer horizontal line (larger specific latent heat of fusion)."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 3",
+      "question": "Which of the following statements about the internal energy of a substance are correct ?\n(1) When a solid melts, the latent heat of fusion absorbed becomes potential energy of the molecules in the substance.\n(2) When a vapour condenses, its internal energy decreases.\n(3) When a liquid evaporates, the internal energy of the remaining liquid increases.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Latent heat becomes P.E. (2) Condensation releases energy so internal energy decreases. (3) Evaporation cools remaining liquid so internal energy decreases."
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 1979 Paper I - 4",
+      "question": "(a) Two solids A and B of the same mass are placed in a hot bath and their temperatures are plotted against time as shown in the below figure. Assume that the rates of heat supplied to A and B are the same.\n(i) Which of the solids A and B has a higher melting point ? (1 mark)\n(ii) Making use of the figure, explain why A should have a higher specific latent heat of fusion than B. (2 marks)\n(b) A student carried out an experiment to find the specific latent heat of fusion of ice by the method of mixtures. He placed 0.02 kg of ice at 0°C into a plastic cup (of negligible heat capacity and with good insulation) containing 0.05 kg of water at 20°C. (Specific latent heat of fusion of ice = 336000 J kg^-1.)\n(i) What is the amount of heat required for the ice to change into water at 0°C ? (2 marks)\n(ii) What is the amount of heat supplied by the water in the cup as it is cooled from 20°C to 0°C ? (Specific heat capacity of water = 4200 J kg^-1 °C^-1). (2 marks)\n(iii) What is the final temperature of the mixture ? (1 mark)\n(iv) The student found that he could not obtain a value for the specific latent heat of fusion of ice from the experiment. Why ? Explain briefly. (2 marks)",
+      "images": [
+        "images/q86.png"
+      ],
+      "marking_scheme": "(a) (i) B has a higher melting point. [1]\n(ii) The time taken by A to melt is longer than that of B. [1] Therefore, A requires larger heat (OR greater energy) for melting. [1]\n(b) (i) E = m l = (0.02) × (336000) [1] = 6720 J [1]\n(ii) E = mcΔT = (0.05) × (4200) × (20 - 0) [1] = 4200 J [1]\n(iii) The final temperature of the mixture is 0°C. [1]\n(iv) The student has used too much ice (OR too little water). [1] Therefore, the ice would not melt completely after the experiment. [1]"
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 1985 Paper I - 6",
+      "question": "The below figure shows an experimental set-up to determine the specific latent heat of fusion of ice. The ice used is crushed and melting. In the left hand side, A, the electrical energy consumed by the heater is measured by a joulemeter. The water from the melted ice was collected in a beaker. In the right hand side, B, shows a control experiment of A set up without power supply to the heater.\n(a) What is the purpose of the control experiment in B ? (2 marks)\n(b) Why should the ice used in the experiments be (i) crushed, and (ii) melting ? (4 marks)\n(c) Calculate the specific latent heat of fusion of ice from the following experimental data:\nInitial joulemeter reading = 39428 J\nFinal joulemeter reading = 50328 J\nMass of water collected in A = 0.04 kg\nMass of water collected in B = 0.01 kg (5 marks)\n(d) Would you expect the latent heat of fusion of ice obtained to be higher than, equal to or lower than the result you have obtained in (c), if the experiment were repeated\n(i) neglecting the control experiment ?\n(ii) using ice at -5°C ?\nExplain briefly in each case. (4 marks)",
+      "images": [
+        "images/q87.png"
+      ],
+      "marking_scheme": "(a) To find out the mass of ice melted due to the heat gained from the surroundings (OR mass of ice actually melted by the heater). [2]\n(b) (i) Crushed to increase surface area and ensure good contact with heater. [2]\n(ii) To ensure the temperature of the ice is at 0°C. [2]\n(c) Energy transfer = 50328 - 39428 = 10900 J [1]; Mass melted by heater = 0.04 - 0.01 = 0.03 kg [1]; By E = ml [1] => 10900 = 0.03 l [1] => l = 3.63 × 10^5 J kg^-1 [1]\n(d) (i) Lower [1], since mass of ice melted is larger than the actual value. [1]\n(ii) Higher [1], since extra amount of energy is used to raise the ice from -5°C to 0°C. [1]"
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 4",
+      "question": "The below figure shows the cooling curve of a substance changing from liquid to solid state.\n(a) Given a boiling tube half filled with this substance in its solid state, describe, with the help of a diagram, an experiment to obtain the cooling curve of the substance. (5 marks)\n(b) Read from the above cooling curve the melting point of the substance. (1 mark)\n(c) Explain why the temperature remains constant as the substance solidifies at its melting point, even though heat is lost to the surroundings. (2 marks)\n(d) If the mass of substance used is 0.05 kg and the rate of heat loss to the surroundings is 25 W at its melting point, find the specific latent heat of fusion of the substance. (3 marks)",
+      "images": [
+        "images/q88.png"
+      ],
+      "marking_scheme": "(a) Heat the substance until all changes into liquid and is about 10°C above the melting point. [1]\nAllow the tube to cool in air. [1]\nRecord the temperature at 1 minute interval [1] until a few degrees below the melting point. [1] <diagram> [1]\n(b) 59.2°C [1]\n(c) The substance is losing latent heat of fusion in changing from liquid to solid state (OR Potential energy is lost when molecules come close together). [2]\n(d) Time = 9.2 - 4 = 5.2 min <5.2 to 5.6 acceptable> [1]; Pt = ml [1] => (25)(5.2 × 60) = (0.05) l => l = 1.56 × 10^5 J kg^-1 <1.56 to 1.68 acceptable> [1]",
+      "marking_scheme_images": [
+        "images/q88_ms.png"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 4",
+      "question": "A student performs an experiment to find the specific latent heat of vaporization of water. A beaker containing water is placed on an electronic balance. The water is heated by a 100 W immersion heater, which is immersed in the water such that it does not touch the beaker, as shown in the figure above.\n(a) It is found that there is a slight decrease in the mass of water in the beaker before the water boils. Explain briefly in terms of molecular motion. (3 marks)\n(b) When the water boils, the reading of the balance is taken. After 240 s, the reading of the balance is taken again. The following results are obtained :\nInitial reading of the balance = 525.4 g\nFinal reading of the balance = 515.2 g\nCalculate (i) the energy supplied by the heater in 240 s, (ii) the specific latent heat of vaporization of water. (4 marks)\n(c) The value obtained in (b)(ii) is found to be higher than the actual specific latent heat of vaporization of water. Suggest a reason for this and explain briefly. (3 marks)\n(d) If the student covers the beaker with a lid, how would the result of the experiment be affected ? Explain briefly. (3 marks)\n(e) Suggest TWO improvements on the set-up to increase the accuracy of the experiment. (2 marks)",
+      "images": [
+        "images/q89.png"
+      ],
+      "marking_scheme": "(a) Kinetic energy (or speed) of the water molecules increases with temperature. [1] Some fast moving molecules [1] then escape from the water, so the mass of water decreases. [1]\n(b) (i) E = Pt = (100)(240) [1] = 2.4 × 10^4 J [1]\n(ii) l = E/m = (2.4 × 10^4) / ((525.4 - 515.2) × 10^-3) [1] = 2.35 × 10^6 J kg^-1 [1]\n(c) There is heat loss to the surrounding [1] so energy supplied by heater is greater than energy absorbed by water. [2] OR Some water vapour condenses on the beaker [1] so change in mass measured is smaller. [2]\n(d) The experiment does not work [1] as water vapour cannot escape freely [1] so actual mass vaporized cannot be measured. [1] (OR higher value as vapour condenses on lid).\n(e) Completely immerse the heating coil into the water. [1] Wrap the beaker with insulating material / Use a plastic beaker / polystyrene cup. [1]"
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 1997 Paper I - 4",
+      "question": "A student uses the apparatus shown in the above figure to perform an experiment to measure the specific latent heat of fusion of ice. He uses a joulemeter to measure the energy required to melt a certain amount of ice.\n(a) Draw a diagram to show how the apparatus can be set up for the experiment. (3 marks)\n(b) The following data are obtained in the experiment :\nInitial joulemeter reading = 28 000 J\nFinal joulemeter reading = 40 400 J\nMass of water collected in the beaker = 0.045 kg.\nCalculate the specific latent heat of fusion of ice. (3 marks)\n(c) Why should the ice used in the experiment be crushed ? (2 marks)\n(d) A teacher comments that the result of this experiment is not accurate. He points out that a control experiment is required in order to improve the accuracy of the experiment.\n(i) Describe how the control experiment can be set up and explain its function. (4 marks)\n(ii) After setting up the control experiment, the student repeats the above experiment. Would you expect the specific latent heat of fusion obtained to be higher or lower than that obtained in (b) ? Explain your answer. (2 marks)",
+      "images": [
+        "images/q90.png"
+      ],
+      "marking_scheme": "(a) <heater and ice in the funnel> [1] <beaker under the funnel> [1] <connection of joulemeter> [1]\n(b) Energy supplied = 40400 - 28000 = 12400 J [1]; l = E/m = 12400 / 0.045 [1] = 2.76 × 10^5 J kg^-1 [1]\n(c) To ensure good contact / increase surface area of contact between ice and heater / enable temperature to be closer to 0°C. [2]\n(d) (i) Identical set-up except heater is not connected to power supply. [2] Measures amount of ice melted due to energy gained from surrounding air. [2]\n(ii) Higher than that in (b), as true amount of ice melted by heater is smaller than that collected. [2]",
+      "marking_scheme_images": [
+        "images/q90_ms.png"
+      ]
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 2",
+      "question": "0.1 kg of melting ice is added to 0.5 kg of water at 30°C in a foam cup. Find the final temperature of the mixture.\n(Specific heat capacity of water = 4200 J kg^-1 °C^-1 , Specific latent heat of fusion of ice = 3.4 x 10^5 J kg^-1.) (4 marks)",
+      "marking_scheme": "Energy gained by the ice = Energy lost by the water [1]\nm_i l + m_i c ΔT_i = m_w c ΔT_w\n0.1 × 3.4 × 10^5 + 0.1 × 4200 × θ = 0.5 × 4200 × (30 - θ) [2]\nθ = 11.5°C [1]"
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 6",
+      "question": "Explain the following phenomena :\n(i) Steam at 100°C causes more severe burns to human skin than boiling water. (2 marks)\n(ii) A cup of water gradually loses his weight when it is placed at room temperature. (2 marks)\n(iii) We feel cold when we get out of the swimming pool without drying our body. (2 marks)",
+      "marking_scheme": "(i) Steam will give out a large amount of latent heat of vaporization [1] when it condenses. [1]\n(ii) Evaporation occurs [1] since high energy water molecules escape from the surface of water. [1]\n(iii) Evaporation occurs [1] and latent heat of vaporization is absorbed from the body. [1]"
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 9",
+      "question": "Yunnan Guoqiao-mixian is a famous Chinese food. In preparing the food, the first step is to cook a pot of chicken soup : A pot of water containing chickens is heated over a high flame until boils. A low flame is then used to keep the soup boiling for 3 hours.\n(a) Explain why the temperature of the boiling soup remains unchanged, even though it is being heated. (2 marks)\n(b) (i) The power output of the low flame is 300 W. If 70% of the energy supplied is lost to the surroundings, calculate the mass of soup that would be vaporized after being heated for 3 hours. Assume that the specific latent heat of vaporization of the soup is 2.26 x 10^6 J kg^-1. (3 marks)\n(ii) Explain why it is undesirable to use a high flame to keep the soup boiling. (1 mark)\n(c) Customers ordering the food are served with the following : a bowl of hot soup with a layer of oil on the surface, a dish of thin slices of raw meat, and a bowl of pre-cooked mixian (noodles). The meat is first put into the soup. Later, the mixian is also added.\n(i) Explain why the meat has to be sliced into thin pieces. (1 mark)\n(ii) What is the purpose of adding a layer of oil to the bowl ? (2 marks)\n(iii) The following data are given : Mass of the soup = 1 kg; Mass of each slice of meat = 0.02 kg; Initial temperature of the soup = 97°C; Initial temperature of the meat = 27°C; Specific heat capacity of the soup = 4200 J kg^-1 °C^-1; Specific heat capacity of the meat = 3500 J kg^-1 °C^-1. For health reasons, the meat has to be heated to a minimum temperature of 82°C. Estimate the maximum number of slices of meat that can be added to the soup. State one assumption in your calculation. (4 marks)\n(iv) A customer places the mixian into the soup before adding the meat. Explain why this is undesirable. (2 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a) The soup is absorbing latent heat of vaporization in changing its state. [2]\n(b) (i) E = Pt = 300 × 3 × 3600 = 3 240 000 J [1]; (3240000 × 30%) = m (2.26 × 10^6) [1] => m = 0.430 kg [1]\n(ii) A large amount of soup will be vaporized in 3 hours. [1]\n(c) (i) To increase the contact area between the meat and the soup. [1]\n(ii) The layer of oil reduces the heat lost to the surrounding air [1] due to evaporation. [1]\n(iii) (1)(4200)(97 - 82) = (0.02 n)(3500)(82 - 27) [2] => n = 16.4 => max 16 slices [1]. Assumption: No heat lost to surroundings. [1]\n(iv) The temperature of the soup would largely drop, [1] thus the soup may not have sufficient energy to cook the meat. [1]"
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 8",
+      "question": "The Figure above shows a travel steam iron with a rated power output of 1100 W. The water tank in the iron is filled with water. When the iron is turned on, water drips continuously from the tank to a hot plate inside the iron, generating steam for ironing clothes. Assume the initial temperature of the water drops is 20°C.\nGiven : Specific heat capacity of water = 4200 J kg^-1 °C^-1, specific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1.\n(a) Calculate the energy required to vaporize 1 kg of water at 20°C into steam. (2 marks)\n(b) Assume that 80% of the power output of the iron is used to generate steam. Estimate the maximum mass of steam that can be generated by the iron in 1 s. (2 marks)",
+      "images": [
+        "images/q94.png"
+      ],
+      "marking_scheme": "(a) E = mcΔT + m lv = (1)(4200)(100 - 20) + (1)(2.26 × 10^6) [1] = 2 596 000 J [1]\n(b) Useful energy in 1 s = (1100)(1) × 80% = 880 J [1]; Max mass = 880 / 2596000 = 3.39 × 10^-4 kg [1]"
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 8",
+      "question": "The Figure above shows a microwave oven. Mary wants to conduct an experiment to estimate the useful output power of the oven. She is provided with the apparatus and material shown in the Figure below.\n(a) Describe how Mary should conduct the experiment. Specify all measurements that Mary has to take and write down an equation for calculating the useful output power. (4 marks)\n(b) The value obtained by Mary is found to be smaller than the specified power of the oven. Suggest one possible reason to account for this difference. (1 mark)\n(c) Mary suggests that the following measures would improve the accuracy of the experiment : 1. Replacing the beaker with a container with a smaller heat capacity. 2. Increasing the mass of water used in the experiment. Explain whether each of the above measures would work. (3 marks)\n(d) Mary uses the oven to defrost a piece of meat of mass 0.2 kg. The meat is taken from a freezer, the temperature of which is maintained at -20°C. Assume that 70% of the mass of the meat is made up of water.\nGiven: specific heat capacity of the frozen meat = 1700 J kg^-1 °C^-1, specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1.\n(i) Find (1) the energy required to raise the temperature of the meat from -20°C to 0°C, and (2) the energy required to change the ice in the meat at 0°C to water. (4 marks)\n(ii) Sketch a graph to show the variation of the temperature of the meat with time during the defrosting process. (2 marks)",
+      "images": [
+        "images/q95_1.png",
+        "images/q95_2.png",
+        "images/q95_3.png"
+      ],
+      "marking_scheme": "(a) Measure initial temp T1, heat in oven for time t, measure final temp T2. P = 0.2 × c × (T2 - T1) / t. [4]\n(b) Energy absorbed by beaker / lost to surrounding air / lost to evaporation. [1]\n(c) 1. Energy absorbed by container smaller => improves accuracy. [1] 2. Percentage energy lost smaller => improves accuracy. [2]\n(d) (i) (1) E = mcΔT = (0.2)(1700)(20) [1] = 6800 J [1]; (2) E = ml = (0.2 × 70%)(3.34 × 10^5) [1] = 46760 J [1]\n(ii) <Temp rises from -20°C to 0°C> [1] <Remains at 0°C for a period> [1]",
+      "marking_scheme_images": [
+        "images/q95_ms.png"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 3",
+      "question": "William makes a glass of hot tea (as shown in Figure 1). After a while, he adds some ice cubes into the tea. William uses a temperature sensor to measure the temperature of the tea. Figure 2 shows the temperature-time graph obtained.\n(a) William stirs the tea throughout the experiment. Why does he need to do this ? (1 mark)\n(b) P, Q, R and S are four points on the graph. State the point which corresponds to each of the following :\n(i) The instant at which the ice cubes are added. (1 mark)\n(ii) The instant at which all the ice cubes melt. (1 mark)\n(c) Explain why the temperature of the tea increases from R to S. (2 marks)\n(d) Estimate the temperature of the surroundings. (1 mark)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a) To ensure uniform temperature of the tea. [1]\n(b) (i) point Q [1] (ii) point R [1]\n(c) Since the temperature of the tea is lower than the surroundings, [1] heat flows from the surroundings to the tea. [1]\n(d) 28°C <26°C to 29°C acceptable> [1]"
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 11",
+      "question": "The above hairdryer can generate warm air. Carmen uses the above dryer to dry her wet hair. Explain, in terms of molecular motion, how the dryer can speed up the rate of evaporation of water from wet hair. (2 marks)",
+      "images": [
+        "images/q97.png"
+      ],
+      "marking_scheme": "The average kinetic energy of the water molecules in the hair will increase, thus more water molecules at the water surface gain enough energy to escape from the water. [1]\nMoreover, the water molecules escaped from the water surface will be blown away by the wind from the dryer. [1]"
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 10",
+      "question": "Dehumidifiers (see Figure 1) are used to lower the humidity of air. Wet air flows into Part A of the dehumidifier and dry air flows out from Part B of the dehumidifier as shown in Figure 2. A liquid called the refrigerant circulates through the coiled tube. The refrigerant absorbs heat from the wet air and evaporates inside the coiled tube in Part A. The vapour of the refrigerant is then pumped to the coiled tube in Part B where it is compressed and condenses into a liquid. The liquid refrigerant then passes back to the coiled tube in Part A and the process is repeated.\n(a) In terms of molecular motion, explain why the temperature of the refrigerant drops when it evaporates inside the coiled tube in Part A. (2 marks)\n(b) Explain why the coiled tube in Part A is designed in a coiled shape. (2 marks)\n(c) In the coiled tube in Part B, the vapour of the refrigerant is compressed and condenses into liquid. State the change of the average potential energy of the refrigerant molecules during this process of changing state. (1 mark)\n(d) When the dehumidifier is in operation, the coiled tube in Part B gives out heat. State and explain two designs that could prevent the dehumidifier from overheating. (2 marks)\n(e) The dehumidifier is turned on for a few hours in a closed room. Water vapour in the incoming wet air condenses and 1.5 kg of water is collected in the water tank (see Figure 2).\n(i) Estimate the total energy released by the water vapour. Given that the specific latent heat of vaporization of water is 2.26 x 10^6 J kg^-1. (2 marks)\n(ii) Using the data and the formula in the below Table, estimate the increase in temperature of the air in the room, assuming that all the energy released in Part B is used to raise the temperature of the air inside the room. (3 marks)",
+      "images": [
+        "images/q98_1.png",
+        "images/q98_2.png"
+      ],
+      "marking_scheme": "(a) When the fast moving molecules escape from the liquid, [1] the average kinetic energy of the molecules in the liquid decreases, thus temperature drops. [1]\n(b) It can increase the area of contact with air [1] and thus help to condense the water vapour in the air. [1]\n(c) Average potential energy is decreased. [1]\n(d) Any TWO: Tube in dark colour to increase radiation / Air fan increases flow of air / Metal fins carry away heat by conduction / Vent hole increases flow of air. [2]\n(e) (i) E = ml = (1.5)(2.26 × 10^6) [1] = 3 390 000 J [1]\n(ii) Mass of air = 400 × 1.3 = 520 kg [1]; By E = mcΔT [1] => 3390000 = (520)(1030)ΔT => ΔT = 6.33°C [1]"
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 4",
+      "question": "Karen puts 0.12 kg of water at room temperature T1 into the freezer of a refrigerator to make ice cubes. The cooling curve of the water is shown in the Figure below.\nGiven: specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1\n(a) State the physical meaning of temperature T2. (1 mark)\n(b) Find the latent heat released in the above process. (2 marks)\n(c) If an ice cube from the freezer is placed at room temperature T1, sketch a graph in the figure below to show the expected change in temperature of the ice cube. (3 marks)",
+      "images": [
+        "images/q99_1.png",
+        "images/q99_2.png"
+      ],
+      "marking_scheme": "(a) T2 is the melting point of ice / freezing point of water. [1]\n(b) E = ml [1] = (0.12)(3.34 × 10^5) = 40100 J [1]\n(c) <Temp rises from T3 to T2 and stays at T2> [1] <Temp stays at T2 and then rises to T1> [1] <Temp stays at T1> [1]",
+      "marking_scheme_images": [
+        "images/q99_ms.png"
+      ]
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 3",
+      "question": "At time t = 0, Mary adds several ice cubes at 0°C into a glass of warm water. The temperature-time graph of the water is shown in the Figure below.\n(a) State the instant at which all ice cubes melt. (1 mark)\n(b) Explain why there is no change in temperature\n(i) from Q to R, (2 marks)\n(ii) from S to T. (1 mark)",
+      "images": [
+        "images/q100.png"
+      ],
+      "marking_scheme": "(a) R [1]\n(b) (i) Water temperature decreases to the melting point of 0°C. [1] Ice at 0°C is still melting. [1]\n(ii) Water reaches the room temperature. [1]"
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 4",
+      "question": "The figures below show an electric steam iron. The iron is automatically switched off when the ironing plate is heated to 200°C. When the 'jet steam' button is pressed once, 20 g of water at 28°C will be pumped onto the heated plate at 200°C and the water is converted into steam at 100°C instantly.\nGiven: specific heat capacity of water = 4200 J kg^-1 °C^-1\nspecific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1\n(a) (i) Estimate the energy required to produce 20 g of steam from water at 28°C. (3 marks)\n(ii) Given that the heat capacity of the ironing plate is 637 J °C^-1. Estimate the temperature of the plate after producing 20 g of steam. (2 marks)\n(b) The iron cannot convert 40 g of water at 28°C to steam when the button has been pressed twice quickly. Explain why. (2 marks)",
+      "images": [
+        "images/q101.png"
+      ],
+      "marking_scheme": "(a) (i) E = mcΔT + ml [2] = (0.02)(4200)(100 - 28) + (0.02)(2.26 × 10^6) = 51248 J <accept 51200 J> [1]\n(ii) (51248) = (637)(200 - T) [1] => T = 120°C [1]\n(b) To produce 40 g of steam, the temperature of the plate will be decreased by 160°C. [1] It will then be lower than the boiling point of water. [1]"
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 4",
+      "question": "The Figure shows an electric kettle connected to the mains supply.\nPower of the kettle = 1500 W\nMass of water in the kettle = 1.3 kg\nInitial temperature of water in the kettle = 25°C\nSpecific heat capacity of water = 4200 J kg^-1 °C^-1\nSpecific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1\nThe kettle is switched on and it takes 5 minutes for the water to start boiling. Assume all electrical energy supplied is transferred to the kettle and water inside, and their temperatures are the same.\n(a) Estimate the heat capacity of the kettle. (4 marks)\n(b) The kettle is kept switched on for 10 more minutes after boiling. Estimate the mass of water remaining in the kettle. Assume all the steam produced escapes from the kettle. (2 marks)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "(a) Pt = mcΔT + CΔT [3] => (1500)(5 × 60) = (1.3)(4200)(100 - 25) + C(100 - 25) => C = 540 J °C^-1 [1]\n(b) Pt = ml [1] => (1500)(10 × 60) = m(2.26 × 10^6) => m = 0.398 kg. Mass remaining = 1.3 - 0.398 = 0.902 kg [1]"
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 4",
+      "question": "Figure (a) shows a fish tank heater that is used to regulate the temperature of water in the fish tank. It is fully immersed in the water as shown in Figure (b).\nGiven : specific heat capacity of water = 4200 J kg^-1 °C^-1\nspecific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1\n(a) Explain why the heater should be placed near the bottom of the tank. (2 marks)\n(b) The mass and initial temperature of water inside the tank are 90 kg and 25°C respectively. The heater is switched on to heat the water.\n(i) The power of the heater is 100 W. Estimate the time required for the heater to heat the water to 27°C. (3 marks)\n(ii) In practice, there is heat loss to the surroundings during heating. Explain how this would affect the time calculated in (b)(i). (2 marks)\n(c) After a few days, it is found that the amount of water inside the tank decreases due to evaporation.\n(i) Suggest a method to reduce the rate of evaporation of the water inside the tank. (1 mark)\n(ii) On average, the mass of water inside the tank decreases by 0.2 kg in one day. Estimate the energy carried away by evaporation in one day. (2 marks)",
+      "images": [
+        "images/q103.png"
+      ],
+      "marking_scheme": "(a) By convection, [1] the temperature of water in the tank will become uniform faster. [1]\n(b) (i) Pt = mcΔT [1] => (100) t = (90)(4200)(27 - 25) [1] => t = 7560 s [1]\n(ii) More energy needs to be supplied to compensate the heat lost. [1] So it takes a longer time to heat up the water. [1]\n(c) (i) Covering the top of the tank. [1]\n(ii) E = ml [1] = (0.2)(2.26 × 10^6) = 452000 J [1]"
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 1",
+      "question": "Cappuccino is an Italian style coffee topped with a layer of frothy milk (Figure 1). Frothy milk is made by bubbling steam through milk, which is held in a metallic jug (Figure 2). Steam is ejected from the steam wand of a cappuccino machine (Figure 3).\nGiven : specific latent heat of vaporization of water = 2.26 x 10^6 J kg^-1\nspecific heat capacity of water = 4200 J kg^-1 °C^-1\nspecific heat capacity of steam = 2000 J kg^-1 °C^-1\nspecific heat capacity of milk = 3900 J kg^-1 °C^-1\n(a) Calculate the total amount of heat released when 20 g of steam at 110°C cools to 100°C and condenses to water at 100°C. (3 marks)\n(b) 20 g of steam at 110°C is bubbled through 200 g of milk at 15°C to make frothy milk. Using the result in (a), calculate the temperature of the frothy milk. (2 marks)\n(c) Would the actual temperature of frothy milk be higher than, equal to or lower than the value found in (b) ? Explain. (2 marks)",
+      "images": [
+        "images/q104_1.png",
+        "images/q104_2.png"
+      ],
+      "marking_scheme": "(a) E = mcΔT + ml [1] = 0.020×2000×(110-100) + 0.020×2.26×10^6 [1] = 45600 J [1]\n(b) E + m_w c_w ΔT_w = m_m c_m ΔT_m => (45600) + (0.02)(4200)(100 - θ) = (0.200)(3900)(θ - 15) [1] => θ = 76.0°C [1]\n(c) Lower. [1] Some heat is lost to the surrounding air (or metallic jug). [1]"
+    }
+  ]
+}

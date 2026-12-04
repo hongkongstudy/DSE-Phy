@@ -1,0 +1,2465 @@
+{
+  "topic": "Elective 3 Energy and Use of Energy",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "SP",
+      "question": "Inthe figure, a light source is a perpendicular distance A above light source\ng a  a horizontal surface. The amount of illuminance (unit : lux) & .\nae of a point on the surface at a distance R from the source is a\na directly proportional to H wee R",
+      "image": "images/q1.png",
+      "options": [
+        "A. cos’@ sR” he wea 2 - 1 7s Pe B. cos’6/7 : ' _— Hy Cc. cosa / A* A . we",
+        "B.",
+        "C.",
+        "D. cos’ sR? point of measurement"
+      ],
+      "answer": "C",
+      "explanation": "a 1 Cc\na Assume that it is a point light source with luminous flux of ®.\ni Uluminance at the point ;\na E= _© _cosg= P0080. @oos'G , cos’?\n4nR* 4n(hicosO 4 h® w\n2 8B\nThe function of a heat pump is to supply as much heat as possible to the hot body. .\nCoefficient of a heat pump is defined as :\ncop = Qa ;\n2 W\nThus, COP is the heat energy rejected to the hot reservoir per unit work done, ‘"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "SP",
+      "question": "The Coéfficient of Performance (COP) of a heat pump is\npS 4 .  A. the ratio of energy absorbed from the cold reservoir to the energy rejected to the hot reservoir.\nB. the heat energy rejected to the hot reservoir per unit work done.\nC. the ratio between the total energy input to the useful work done.\nD. the ratio between the extra work input to the total energy input.\ni\n3 ‘The following questions marked with {PP} are the Practice Paper questions of the new DSE Examination.",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "PP",
+      "question": "A 100 W filament light bulb and a 22 W compact fluorescent lamp both produce a luminous flux of 1600 lm. Which of the\nfollowing statements about the two light sources is/are correct 7 :\ncat (1) Both light sources give out the same amount of energy in the form of electromagnetic waves in 1 s.\noo (2) 78 J of electrical energy is converted to heat in the filament light bulb in 1 5.\nAi (3) Both light sources have the same brightness to the human eye when observed from the same distance,",
+      "options": [
+        "A. (l)only",
+        "B. @)only ‘",
+        "C. ()&@) only .",
+        "D. @)&(3)only"
+      ],
+      "answer": "B",
+      "explanation": "B\n(i) Although both light sources give the same amount of visible light, *\nthey also give out infra red radiation that is ‘also electromagnetic wave.\nAs the amount of infra-red radiation are not the same, .\nthey give out different amount of energy in the form of electromagnetic waves in 1s,\n7 * “Q) Since the compact fluorescent lamp would also give out heat,\ni ' thus the electrical energy converted to light is less than 22 Jin 1s.\nit For the filament light bulb, the electrical energy converted to light is also less than 22 J in 1s,\ni é thus the electrical energy converted to heat should be more than 78 J in 1s.\n(3) Since the luminous flux of the two light sources is the same, they give the same brightness, ~\nak\nTiumination at point P :\nE£= E,cos@\nan\na cos ‘\n2 4nr?\n3. Cc\nv (1) Electric hotplate makes use of the heating effect of the current through the resistive element.\ni Induction cooker makes use of the heating effect of the eddy current induced in the cookware.\n{ * 2) Every type of cooking pots can be used for electric hotplate, such as glass or ceramic pots. :\nhad Only metal cooking pots or cooking pots containing metal can be used for induction cooker.\nis v @) Since the induction cooker itself is not heated to high temperature, less heat is wasted,\nthus induction cooker is more energy efficient."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "PP",
+      "question": "A point light source with luminous flux F is illuminating a point P on a table surface as shown in the figure below. The\nM  illumination at point P is\nFoosé",
+      "image": "images/q4.png",
+      "options": [
+        "A. tar . @, point light source pg Foose _ 4ar Nt oO ; \"Ne c. Fcos(90\"-8) oe 4nr P be - -p,  Fsos*(60°-@) - oe 4zr* foe i",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "PP",
+      "question": "Which of the following statements about an electric hotplate and an induction cooker is/are correct ?\n(1) Both cookers make use of the heating effect of a current.\n4 (2) Only metal cooking pots can be used for both cookers. j\n(3) In general, an induction cooker has a higher energy efficiency than an electric hotplate.",
+      "options": [
+        "A. (only",
+        "B. (2) only",
+        "C. () &@) only",
+        "D. (2) &(3) only aa ge i ‘The following questions marked with { } are the past DSE questions. The number inside the brackets represents the year HE) ofthe examination. i.\" ."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "2012",
+      "question": "Which of the following lamps has the greatest end-use energy efficiency ?\nluminous flux power rating",
+      "image": "images/q6_opts.png",
+      "options": [
+        "A. 750 im 18 W",
+        "B. 900 tm 30W mn c. 750 im 60 W",
+        "C.",
+        "D. 600 Im 90 W"
+      ],
+      "answer": "A",
+      "explanation": "A\nConsidering the efficacy of each lamp :\nA. 750/15 = 50Im/W\nB. 900/30 = 30Im/W .\nBS) Cc. 750/60 = 12.5 lm/W\nD. 600/90 = 6.67 m/s W\naa Since the efficacy of lamp A is the greatest, lamp A has the greatest end-use energy efficiency.\nal\nMone\nTiluminance obeys inverse-square law : :\na Bat\nareal oa E+4e :\nef 2\nBe\nHy c.\n4 | 8 B ; oe\nTotal mass of air inside the room = 1.2 29.0 = 34.8 kg\nrs A Heat need to be extracted from.the room = mc AT = (34.8) (1000) (37 — 24) = 4524003 .\nju\nAe By E=Pr .\net 1. (452400) = (2.2 x 10°)\noe f= 206s . ,\noan |\n1 98 A .\ni .\nv (1) The kinetic energy of the motor can-help to produce vacuum effect to draw the dirt.\n4 : x (2) The sound energy output gives the unnecessary noise.\nae * @) The heat produced causes the decrease of efficiency.\nwe . .\nar ” we . = . - .d a .\n10. 8D :\nv q@ TV set gives out light on the screen.\nQ) TV set gives out sound in the loudspeakers.\nvy @) Heat energy must be produced when current flows, but the heat generated is useless,\na, IA\nf : ¥ Q) All electrical appliances would give out heat as current has heating effect when flowing through resistor,\nie (2) Some electrical appliance would not give out sound, e.g. lamps.\nx @) The heat given out by heaters is useful.\nei 2 OB\nee Pow * 60 x 35% = 21W\nfe Egy = 21% 8x 60x 60 = 604800 » 605 KI\nBOA\na ¥ (1) _ Incandescent lamp is the cheaper than CFL.\na x (2) Incandescent lamp has short life, due to the evaporation of the filament at high temperature.\ne * (3) The end-use energy efficiency of incandescent lamp is lower than CFL,\nms 4 OB\na 2 ;\nPa = Zi = 220\" = soaw\nR (960)\nProny = 50.4 x (1 = 8%) = 46.4 W\nae Fie = 46.4 x 12. x 3600 = 2.0 MT ,"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "2012",
+      "question": "Below is a diagram of a room, the illuminance at corner P is E under the illumination of a point light source S$ as shown.\nNeglect the reflections from the room surfaces.\nok\na H .\nBe | 4 \\\na nn\nY “ ‘\nfe vo \\ ;\nP . .\nThe illuminance at point 9 midway between P and Sis .\n4\ni A BE\nI cos@\nB. 2Ecosé.\nY | Cc. 4&, .\nD. 8£",
+      "image": "images/q7.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "2012",
+      "question": "Estimate the time required to cool an insulated room of interior volume 29.0 m? from. 37°C to 24°C by an air conditioner of\n277)  cooling capacity 2.2 kW. :\nan | Given : density of air = 1.2 kg m™ ; specific heat capacity of air = 10003 kg\" K™",
+      "options": [
+        "A. 171s",
+        "B. 206s",
+        "C. 380s",
+        "D. 586s 7 PartD: ; : a 1 a The following questions are designed to give supplemental exercise for this chapter."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following form of energy given out by a vacuum cleaner is useful ?\nst (1) kinetic energy\nL. : (2) sound energy\ni (3) heat",
+      "options": [
+        "A. (only",
+        "B. (3) only i",
+        "C. {1} & (2) only",
+        "D. @)& (3) only"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following form of energy may be given out by a TV set?\n(1) light energy\n(2) sound energy\nBa (3) heat energy",
+      "options": [
+        "A. (1) &(Q) only",
+        "B. (1) & (3) only",
+        "C. (2) & 3) only",
+        "D. (1), (2) & 3)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "",
+      "question": "gt MIL. Which of the following concerning electrical appliances at home is/are correct ?\n2 (1) All electrical appliances would give out heat during operation. ’ : :\nBe (2) All electrical appliances would give out sound during operation.\nee (3) The heat given out by all electrical appliances is useless,",
+      "options": [
+        "A. Q)only",
+        "B. (3) only",
+        "C. (1) & @) onty Ee D. (2) & (3) only",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "",
+      "question": "The end-use energy efficiency of a lamp is 35%, If the power rating of the emp is 60 W, how much useful energy is given\nout in 8 hours ? ;",
+      "options": [
+        "A. 575 ki :",
+        "B. 605k7",
+        "C. 792k Jk D. 848kT .",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the advantages of incandescent lamp, compared with the compact fluorescent lamp ?\na: (1) Incandescent lamp is cheaper.\n(2) Incandescent lamp has longer life.\na (3) Incandescent lamp has higher end-use energy efficiency. :",
+      "options": [
+        "A. (Donly .",
+        "B. @) only BAL Cc. M& @) only .",
+        "C.",
+        "D. @)&@) only"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "",
+      "question": "A filament lamp has a resistance of 960 Q. An a.c, voltage of rms. value 220 V is applied to it for 12 hours. If the end-use\nal energy efficiency is 8%, how much heat is released to the surroundings during the time of operation ?",
+      "options": [
+        "A. LSMI !",
+        "B. 2.0MI Pa C. 25MI",
+        "C.",
+        "D. 3.0MI . a"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning a CFL is NOT correct ?",
+      "options": [
+        "A. The tube inside contains mercury. Hl a B, The phosphor coating converts ultra-violet radiation to visible light.",
+        "B.",
+        "C. During its operation, no heat is produced.",
+        "D. Radiation is emitted by mercury atoms after they are excited."
+      ],
+      "answer": "C",
+      "explanation": "C\nSome heat is still preduced in CFL. ."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the disadvantages of CFL, compared with the conventional incandescent lamp ?\nee (1) CFL is more expensive.\nae (2) CFL has shorter life.\nz a (3) kmproper disposal of CFL would cause the pollution of environment.",
+      "options": [
+        "A. (1) & (2) only Be | B. () & (3) only .",
+        "B.",
+        "C. @)& G) omly",
+        "D. (),@)&@) eM"
+      ],
+      "answer": "B",
+      "explanation": "B  ‘\n{) CFL is more expensive than incandescent lamp. .\noe x {2) CFL has longer life.\n(3) CFL contains mercury, thus improper disposal would pollute the environment, .\noe 1. B\na v (i) LED consists of a p-type semiconductor and a n-type semiconductor,\ns * (2) LED can only be operated by d.c. supply.\nan ¥ (3) LED has very small size, convenient to be used in electronic cirucits."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning a LED is/are correct ?\n(1) LED consists of two layers of semiconductor.\ni (2) LED can be operated by dc. or a.c. supply.\n5 (3) LED is usually installed in electronic circuit due to its small size.\nA ()&@)only\nB. (1) &@) only\nEt Cc. (2) &(3) only\nD. (1), @)&@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "",
+      "question": "To which wavelength does the human eye response most sensitively ? :\nKA A. 500nm\nB. 550nm\nC. 600 nm\nD. 650nm ;",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B  .\n2 Human eye is most sensitive towards the electromagnetic wave of wavelength 550 nm"
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following affect the cost effectiveness of a lamp ? .\nay (1) price’of the jamp\na | (2) end-use energy efficiency of the lamp\nee (3) size of the lamp :\naS A. (1) & (2) only\nB. (1) &(3) only\noa Cc. @)&(3) only :\nD, (1), &@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A\nv qa) The lower the price, the higher the cost effectiveness,\n(2) ‘The higher the end-use energy efficiency, the higher the cost effectiveness.\n(3) The size of the lamp has no relation with the cost effectiveness.\n20. «=&B |\nwf Luminous flux = 61 x 18 = 1100 lm\na\noa oc\nA luminous flux = 20x 62 = 1240 1m\nB. _ luminous fx = 40x36 = 1440 1m\nSa\nRee c. Jominous flux = 60 x 25 = 1500 Im: brightest\nD. luminous flux = 100x 12 = 1200 im ,\ni\ni"
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "",
+      "question": "ep | Mp0, A CEL basa power rating of 18 W, It gives out light at a rate of 61 Im/W. What is the juminous flux thet can be emitted by\nvote | this CFL in normal working condition ?",
+      "options": [
+        "A. 1000 in",
+        "B. 1100 im .",
+        "C. 1200 Im",
+        "D. 1300 im q |"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following lamps can give out the greatest brighmess in normal condition ? |\nY, A. alamp of power rating 20 W with 62 In/W j\nB. a lamp of power rating 40 W with 36 Im/W\nC. a lamp of power rating 80 W with 25 im/W\nA D. a lamp of power rating 100 W with 12 In/W i",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "",
+      "question": "A smail light bulb gives out light steadily in all directions, If the illuminance at a point 4 m from the lamp is 12 Ix, what is\nat the illuminance at a point 6 m from the lamp ?\nA 53k\nB. 56k\nCc 5.9% |\nL D. 62k . :\naa |\nBE ‘ j",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A\nae | By inverse square law,\ni 1 E. Ao = Ade =\nEe “ 22 = ay o B= 12x Hp = 53k\naac eo)\ni"
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "",
+      "question": "The power rating of a lamp is 60 W. it emits light at 18 Im/W. If the lamp is installed at a height of 2.5 m above the desk, |\ni what is the illuminance at the desk ?\nAo 10k\nB. 121k\nCc. kk\nD. 16k .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "C\n1\ni Total luminous flux = 60x 18 = 1080 im\ned Hluminance = —2. = _1080_ = 14\na ane? 4x (2.5)\nvug'l\nB24 B\nLuminous flux = Ex 47? = 25 x47(1.6)' = 804 im\ni v 804 = 45xP P= I8W\nnt aro a\n4 THuminance does not depend on the area of the surface. ; :\noll . .\na ! 2%. OD ; .\nv qd) ‘The inverse square law assumes that the light is emitted from a point\n4 v (2) Reflection (diffuse reflection) of light from walls would increase the illuminance. ;\n23 ¥ @) ‘The inverse square law assumes light is emitted evenly in all directions.\nay\nOAH 27. =D\na E= cose x. (26.8) = 2 __cos30°, @ = 984 im\noe 4ur7 4n(1.6)\""
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "",
+      "question": "a iiminance af point 1.6 m from a lamp is 25 ix. If the lamp emits light at 45 hn/W, what is the power rating of the\nA 12W\nB 18W ;\nCc. 2W\nD. 36W",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "",
+      "question": "A small light source emits visible Hight in all directions. Which of the following would NOT affect the illuminance on a\nte certain surface ?",
+      "options": [
+        "A. power of the light source",
+        "B. orlentation of the surface ‘",
+        "C. area of the surface :",
+        "D. distance of the surface from the light source ;"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "",
+      "question": "The illuminance at a point in a room due to a small lamp can be found the Inverse square law and the Lambert's cosine law.\nae However, the actual illuminance is usually higher than the calculated value. Which of the following may be a factor to\na : account for this deviation ?\nte (1) The lamp is not a point source.\nwet (2) There is reflection of light by the surrounding walls. . -\nof (3) The light is not emitted evenly in all directions.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) &(3) only .",
+        "C. (2) & (3) only",
+        "D. (1), (2) & G)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "",
+      "question": "A small book is placed vertically below a lamp as shown in the figure.\nTf the illuminance on the book is 26.5 Ix, what is the luminous flux ®\nemitted by the lamp ?",
+      "image": "images/q27.png",
+      "options": [
+        "A. 679m 4 16m",
+        "B. 725 Im : aS | C. 8461n Be 307",
+        "C.",
+        "D. 9841m"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "",
+      "question": "10m |\na\nh | 32m\n2\nee\noF\na ; 4m e\niy in the above figure, P is a point vertically below the lamp at the ceiling, If the luminous flux given out by the lamp is\nwf 1800 Ina, what is the iuminance at the point O ?",
+      "image": "images/q28.png",
+      "options": [
+        "A. 281k",
+        "B. 34k Lye Cc. 42h",
+        "C.",
+        "D. 56k"
+      ],
+      "answer": "B",
+      "explanation": "B  , |\nr= (G2) +@% = 512m |\n7 tad = 4 @ = 513° |\n7 3.2 |\nJ E= © cosq = _(1800)__ cos 53.30 = 3.4 x\n4nr 4265.12) i\na | |\nSk\nr= (@e(.6F = 431m |\nmoe =16  » 9 = 218°\nae 4 ; ;\nme E= 2 coq = 0350) c05 23.89 = 5.371x :\nfs 4ar? 4n(4.31\" |"
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "",
+      "question": "2 . ' 6m\n3.2 mI\nx\nos In the above figure, a small Jamp given out a total luminous flux of 1350 Im is installed at the middle of the ceiling. What is\n4 = the illuminance at the point?",
+      "image": "images/q29.png",
+      "options": [
+        "A. 537k",
+        "B. 6.25 ix",
+        "C. 7.35",
+        "D. 7.95 1x f"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "",
+      "question": "The end-use energy efficiency of an induction cooker is 78%. If the cost of electricity is $0.95 per kWh, what is the |\nexpenditure to heat 1.5 kg of water from the room temperature of 25°C to boiling. Given that the specific heat capacity of\nwater is 4200 J kg? °C,",
+      "options": [
+        "A. $0.12",
+        "B. $0.14",
+        "C. $0.16 :",
+        "D. $0.18 oe H"
+      ],
+      "answer": "C",
+      "explanation": "C\nRe Faq = me AT = (1.5) (4200) (100-25) = 472500 J ‘\na Bq = 472500 ~ 6057603 .\nae 78%\nEy cost = 605769 x $9.95 = $0.16\na: 3600000\na ;\nHe 3B\nit * Q) Magnetic field should be produced by the high voltage of a.c. supply. |\na x (Q) The cover of the induction cooker is not made of metal, and thus no current can be induced. .\nbe Y  @)_ Ferrous metal (iron) is a good magnetic material,\nar magnetic field can easily penetrate through the metal to induce eddy currents there.\n2 ae\nYe ¥ (1) The naked flame would lose much heat to the surrounding air. ,\na v (2) Since eddy current is induced in the cookware but not in the cooker, the cooker does not get hot.\nx @) There is still heat lost to the surrounding air and heat Jost to heat up the cooker material.\na 33. ,\nEon = mec aT = (1.2) 4200) (100 - 25) = 378 000]\n7 E,, = 378000 = 999 0003 -\n42%\ncost = 200000 . $9.25 = $0,225:\n1x10*\nae Only cookware made of metal can be used is the disadvantage of an induction cooker, ."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the operation of an induction cooker is/are correct ? :\n7 (1) Magnetic field is produced by the high voltage of d.c. supply. i\n(2) The change of magnetic field induces eddy current at the cover of the cooker.\na 3) Only cookware with ferrous metal can be used on an induction cooker. :\n3 A Qonly |\nB. (3) only : . ; 4\ncet Cc. )& Qonly\nD. @)&@)ealy",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can account for the reason that a gas cooker is much lower efficient than an induction cooker ? :\nif (1) Large amount of beat is lost to the surroundings with a gas cooker, :\nE {2) The material of the induction cooker would not get hot during cooking. :\nmS (3) All the electrical energy supplied to an induction cooker would convert to the internal energy of the food. i\nF A. ()only |\nB. @)only :\nC. &Q) aly 4\nD. (2)&G)only i\ne",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "",
+      "question": "The end-use energy efficiency of a gas cooker is 42%. If the cost of gas is $0.25 per MJ, find the expenditure to heat 1.2 kg\nit of water from the room temperature of 25°C to boiling. Given that the specific heat capacity of water is 4200 Jkg™ °C\".\nSa A. 30.225 .\nES B. $0.250\nMe C. $0.275\nGs D. $0.300",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is NOT an advantage of an induction cooker for cooking food, compared with a gas cooker ?",
+      "options": [
+        "A. An induction cooker does not produce naked flame that may catch fire. .",
+        "B. An induction cooker would not bum off the oxygen in the room.",
+        "C. Acookware made of metal should be used for an induction cooker.",
+        "D. The end-use energy efficiency of an induction cooker is high. u"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following correctly compare(s) the cooking by conventional ovens and by microwave ovens ?\n() Conventional ovens cook food by infrared radiation but microwave ovens cook food by microwave radiation.\n(2) Conventional ovens can cook food with a crispy surface but microwave ovens cannot.\ni” (3) Conventional ovens cook food by transferring heat from surface to the interior but microwave ovens cook food by\nte transferring heat from the interior to the surface,",
+      "options": [
+        "A. (1)&(2) only : Ee B. (1) & (3) only",
+        "B.",
+        "C. (2) & (3) only",
+        "D. (1,2) & @)"
+      ],
+      "answer": "A",
+      "explanation": "A\n7 ¥ 03) Conventional cookers cook food by heat radiation.\nx : ¥ (2) Since the outside of the food is cooked first, a crispy surface can form for conventional cookers. :\n(3) Microwaves would penetrate evenly to the food,\nthus the interior and the exterior can be cooked at the same time.\nee\n2) Egy = mi CAT = (1.2) (4200) (90 ~ 20) = 352800 3\ni ;\nEy = Pt = (1600) (7.5 x 60) = 720000 J\n4 n = 352800 , 100% = 49% .\n720000\n4] 372, «=D ,\ni 4 A refrigerator tries to absorb heat from the cold reservoir as much as possible,\nrd thus the COP is defined as the heat absorbed from the cold reservoir per unit work done\na are\n4 W = 3000-2500 = 5003 ;\niss i cop = Qu = 3000 =6\na Ww 300\na a)\ns | . Cooling capacity = 1500 x2.85 = 4290 W"
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "",
+      "question": "Suppose 1.2 kg of water is heated from 20°C to 90°C by an electric hotplate of power rating 1600 W in 7.5 minutes. Specific\na heat capacity of water is known to be 4200 Ike! °C. What is the end-use energy efficiency of the cooker ?\nA 37™% : !\nB. 49% |\nC. 56% .\nD. 62%",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "",
+      "question": "The Coefficient of Performance (COP) of a refrigerator is",
+      "options": [
+        "A. the ratio of energy absorbed from the cold reservoir to the energy rejected to the hot reservoir.",
+        "B. the ratio between the total energy input to the useful work done.",
+        "C. the ratio between the extra work input to the total energy input.",
+        "D. The heat enorgy absorbed from the cold reservoir per unit work done. ca |"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "",
+      "question": "A heat pump can extract a heat of 2500 J from a cold reservoir and deliver a heat of 3000 J to a hot reservoir in 1 minute.\nned What is its coefficient of performance ?\nBe A 4\nB. 5\nna c 6\nD. 8",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "",
+      "question": "An air-conditioner of rating power of 1500 W is installed inside a room. If the coefficient of performance is 2.86, what is the\nay cooling capacity of the air-conditioner ?\nas 1 A 524W\noe\nce | Cc. 2145 W .\nD. 4290W",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "",
+      "question": "An air-conditioner of power 850 W is installed inside a room of size $m x 4m x 2.8 m. Density of air is 12 kg m® and the\nay specific heat capacity of air is 1006 J ke\" °C™', If the time taken to cause the temperature of the room to drop from 32°C to\noe \"25°C is 4 minutes after switching on the air-conditioner, what is the coefficient of performance of the air-conditioner ?",
+      "options": [
+        "A. 23 ; BS B. 26",
+        "B.",
+        "C. 29 :",
+        "D. 32 - ;"
+      ],
+      "answer": "A",
+      "explanation": "A\nOc = me AT = (Sx4x28 x 1.2) (1006) (32-25) = 473000 ;\nes W = Pr = 850%4%60 = 2040003\na5 cop = Zc = 473000 . 23\na W 204000 on\nyl mo,\n1 4 .\nThe heat rejected to the hot reservoir is the sum of heat absorbed from the cold reservoir and the work done input,\n4 . he. Qu= Oct W > Qu> Qc .\n2. 2B\nThe power rating and the voltage rating are not put on the label of the EELS. . .\noe\nNo. of washes per year = 260\nBe Average time per wash = 1.8 hours +. Total operating time = 260 x 1.8 = 468 hours\na “By B= Pt — .. (250kWh) = (4681) 1 P= 0534KW = 534W ;\nwe\nra 44. =D , |\n(1) The lights are still on but without usage.\nY @) Incandescent lamps give out much useless heat when operating. |\ni\nvs ¥ (3) The setting temperature is too low, thus waste much energy of the air-conditioner. |\nma 45. 0~«\nv () The power rating of fans is much lower than air-conditioners.\nA : . v Q) Ifthe clothes are washed one by one by the machine, '\nthen the machine would operate many times and thus much energy is used. i\ni\nEquipments in standby mode still uses energy, thus energy is wasted. i\nv (1H Electrical energy are generated by using fossil fuels.\naad ¥ (2) Burning fossil fuels would give out carbon dioxide. .\nte ¥ @) Save energy can reduce global warming, thus protect the Earth, :\nue 4. =D\nue COP ofa heat pump = Gz = Ga = __8500_ = 495\nee Ww Q-Q@, 8500-6500\noS a. oC\nam Money saved = (100-22) x a «3x 365 x24h x 8 1/KWh + ($106 - $32) = 82078\n1\nBO |\neS Distance between light source and P: r = (2.57 +(4)7 = 4.717 m\ni tmg= 4, @ = 5B\n25\nTminance at P: E = © gosg = ——2400__posgge = 4.55 nx ‘\n4nr? 4n(471T9\n500A\nan ¥ A. In an induction cooker, high frequency alternating magnetic field induces eddy current in the cookware,\nEss the eddy current then gives out heat by the heating effect of current. .\nB. Since the cookware would become hot, there is still some heat lost to the surroundings.\nx Cc. Eddy current is induced in the cookware, not in the cooker.\no # D. Since our body is not made of metal, no eddy current can be induced in our bady.\nvk 51D ;\nxr v GQ) ByE=Pt_ +. (1080kWh) = P(1200h) P= 0.9 kW = 900W /\nrt ¥ 2) Cooling capacity = 2.25kW  ... Heat removed in 1 hour = 2.25kWx 1h = 2.25 kWh\nv GB) Qc = 2.25KW x 1200h- = 2700kKWh . COP = Oc/ W = 2700/1080 = 2.5\nJ"
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning an air-conditioning system is correct ? ;",
+      "options": [
+        "A. Conservation of energy cannot be applied. . .",
+        "B. The flow of heat is from high temperature region to low temperature region. .",
+        "C. The heat rejected to the hot reservoir must be greater than the heat absorbed from the cold reservoir.",
+        "D. Work done on the system is equal to the heat absorbed from the cold reservoir."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the grading types of EELS is correct ? . :",
+      "options": [
+        "A. The more efficient an electrical appliance, the more expensive is the appliance.",
+        "B. The label does not include the data of the power rating of the electrical appliance.",
+        "C. The Annual energy consumption assumes the continuous use of the electrical appliance in one year.",
+        "D. Allelectrical appliances are under the scheme of EELS."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "",
+      "question": "SSS\na -Brond BEF . [xx | .\nModel BBR | xx |\nFE Baaut esceny\nSecre aen geneee\nml FACLTPRAOH ARENA EMIT §\nEy Taasen nen\nbgt Boengy Eflicloncy Grado\nory HS\noye\nRe The figure shows the energy label of a washing machine. If the average working time per wash is 1.8 hours, estimate the\nne average electric power consumed by the machine.",
+      "image": "images/q43.png",
+      "options": [
+        "A. 450 W",
+        "B. 534W",
+        "C. 962 W ;",
+        "D. 17310"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following would cause a waste of energy at home ?\no (1) Leave the home without switching off the lights.\na (2) Use incandescent light instead of CFL.\nae (3) Set the indoor temperature to 20°C in using the air-conditioner.\nSa A. ()&Q) only\nB. (1) & (3) only\n4 * C. (2)&() only\nA D. (1), @)& 3)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following would save energy at home 7 . .\noa (1) Use fans instead of air-conditioners.\n(2) Don’t use the washing machine until a full toad of clothes has been accumulated.\nme (3) Leave the entertainment equipments in standby mode. ,",
+      "options": [
+        "A. (1) & (2) only _",
+        "B. (1) & (3) only",
+        "C. @&@) only :",
+        "D. (1), (2) & B)"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "",
+      "question": "Why should we save energy ? ,\n{1) To reduce the use of fossil fuels which have limited supply.\n(2) Toreduce the release of carbon dioxide which is one of the greenhouse gases that cause global warming.\n(3) To protect the Earth and our environment. . .",
+      "options": [
+        "A. (1&2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (),@&G) :"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "",
+      "question": "7  'Ma7. Suppose a heat pump can deliver a heat energy of 8500 J to the hot reservoir by absorbing 6500 J of heat energy from the\ncold reservoir, what is its coefficient of performance 7\nA 131\nB. 2.25\nC. 3.25\nD, 4.25\nl",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "",
+      "question": "A 100 W filament light bulb and a 22 W compact fluorescent Jamp can produce the same luminous flux in normal use, The\nta price of a filament light bulb is $10 and its duration life is 6 months. The price of a compact fluorescent lamp is $32 and its\nduration life is 3 years. Caleulate the money saved in 3 years if the flament light bulb is replaced by the compact fluorescent\n2 lamp, assuming the lamp is used continuously in 3 years without switching off, and the cost of electricity is $1 per kWh.",
+      "options": [
+        "A. 4.55 lox",
+        "B. 6.33 lux",
+        "C. 7.28 lux",
+        "D. i62hx"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "",
+      "question": "at . as",
+      "image": "images/q49.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements conceming an induction cooker is correct ?",
+      "options": [
+        "A. Am induction cooker makes use of the heating effect of the eddy current to give out heat.",
+        "B. No heat is lost to the swroundings by the induction cooker during cooking.",
+        "C. During operation, eddy current is induced in the cocker to generate heat.",
+        "D. It is dangerous to touch the surface of the cooker as eddy current may be induced in our body."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "",
+      "question": "2] MSL. ‘\noh ENERGY LABEL\ns 6B CRB\nAnnual Energy Consumption kWh/year 4080 .\neR AER .\nBased on 1200 hr/yr operation. :\nUSER OEAR L200, RFETE +\nRoom cooler Category EHH 1\nA Cooling capacity (KW) BSE 2.25 .\n7 The above figure shows the energy label of an air-conditioner. Which of the following statements is/are correct ?\nod (1) The average power rating of the air-conditioner is 900 W.\n(2) The amount of heat that can be removed from the room by the air-conditioner in | hour is2.25kWh. -\ni (3) The coefficient of performance of the air-conditioner is 2.5",
+      "image": "images/q51.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (@) &@)only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & @)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "SP",
+      "question": "(a) Gas cookers and induction cookers are common domestic cooking devices. Their typical conversion efficiencies and\ncosts are tabulated below :\nH\na (Explain how an induction cooker generates heat ina cooking vessel placed on it. (2 marks)\nawe Nee ee ee dE EEEEEEEEEEEEEEES RT\ni\nhe —— TO OOervOleoOOcEN STN\nma\nad a\n3 = Gi) Give a reason why the conversion efficiency of gas cookers js much lower than that of induction cookers.\na2 (1 mark)\nfad .\nrs\nee (iii) Ifa gas cooker and an induction cooker are used to heat up 1 kg of water at room temperature of 25°C to boiling.\nCalculate the cost of doing this for each cooker. (4 marks)\nPe Given : specific heat capacity of water = 4200 Jkg™* °C™’. . .\ni\na\na PrN TIT\n4 NN NE\n(b) The European Commission is preparing to replace incandescent light bulbs across most of Europe by compact\nfluorescent bulbs (CFLs) or light emitting diodes (LEDs). State TWO advantages and TWO disadvantages of such a\nmove. (3 marks)\na nT\na .\na\na nn one\nOT",
+      "images": [
+        "images/q52.png"
+      ],
+      "marking_scheme": "(a) i) The mduction cooker’s coil produces a high frequency alternating magnetic field, ea)\nThe field penetrates the metal of ferrous cooking vessels and induces eddy currents\ni to circulate in the metal for heat generation. ti]\nee GA considerable amount of energy is lost to the surroundings with a gas cooker\nas the temperature difference between the heating source and the environment is very high. (9\ne (ii) B= mc AT= (1) (4200) (100-25) = 3.15 x 10°3 Ly\ns For the gas cooker :\n5\ncost = $0.25x 315x101 ny\n40% Ix10®\n0197 i]\n5 For the induction cooker :\naS $\ncost = $0.90x 215x101\nBs 1% 1000x3600\nve = 80.105 11}\noe (b) Advantages (any TWO) : < 1 mark for one correct; 1.5 mark for two correct >\nCFLs and LEDs are energy efficient than incandescent light bulbs\nes - To reduce the emission of green-house gases from power plants\na -  Tosave fossil fuels, which are non-renewable.\nfee Disadvantages (any TWO) : < | mark for one correct; 1.5 mark for two correct >\nHigh initial capital for replacement of incandescent light bulbs by CFLs and LEDs\nIe - improper disposal of CFLs can cause pollution due to the mercury inside them.\n5 ~ Improper disposal of CFLs and LEDs poses the problem of electronic waste :\nAccept other reasonable answers > .\nwh ‘"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "",
+      "question": "The rating values of an electric boiler are ‘220 V, 1.8kW”.\nBs (a) Ifthe end-use energy efficiency of the boiler is 72%, how long will it take to heat 1.5 kg of water from 25°C to the\nhe boiling point ? (Specific heat capacity of water = 4200 J ke! °C) (3 marks)\nMA TTT I\na\neee\na OO\na (b) Give two reasons why the efficiency of the boiler is not 100%. (2 marks)\nOe\nns re\noan A  ,\nS (©) Ifthe cost of electricity is $1.05 per kWh, how much does this heating process cost ? (2 marks)\nRad\npa A\nG nme",
+      "marking_scheme": "(a) Fey = mc AT = (1,5) (4200) (100 - 25) = 4725003 mM\nKy = 472500 ~ 569503 . 0\n72%\nBy B= Pr -. (656250) = (1800) +. t= 365s <accept3645> [1]\n(b) Some heat is lost to the surrounding air. , ]\nSome heat is Jost to raise the temperature of the boiler. : W\na (©) cost = 18x 36 x 1.05 Mm\noe 3600\n0,192 <accept $0.191> (]\nT :\ngs @ B= 22 nwx3 «365 24h = 315 kWh i\n1900\nTotal cost = 315% $1.04 + $28 = $356 Fe\nB= 90. Kwx3x365x24h = 1577kWh (\n1000\nTotal cost = 1577 x $1.04 + $8x6 = $1688 ti |\nu (©) Difference in total cost = 1688 — 356 = $1332 1\noe Using CFL can save a total money of $ 1332 in three years. Ui] '"
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "",
+      "question": "A CFL has rating power of 12 W and its duration life-time is 3 years, it gives the same light output as a 60 W incandescent\nBe light bulb, which can last for 6 months for contimmous use. The price of the CFL is $28 while that of the incandescent light\nee bulb is $8, Current cost of electricity is $1.04,\ni {@) Find the total cost of using CFL in 3 years continuously without switching off (2 marks)\n(b) Find the total cost of using incandescent light bulbs in 3 years continuously without switching off. (2 marks)\neee\nStn\n(c) Hence compare the total cost in using these two types of lamps in 3 years. (2 marks)\n7 7 A et ———\ni een :\na eens eee\n1\nos, .\nENERGY LABEL\na, Ze\n4 fell €) ER\noe Brand HE\nAnnual Energy Consumption kWh/year 1260\nSpee | SET RUNE\nBased on 1200 br/yr operation.\nDASSSRNE FR 1200/ ETE +\nee Energy Efficiency Grade 1 .\na . Room cooler Category BHR! 1\noh Cooling capacity (kW) SUE 32 |\n4 EEL Registration Number SER EUECRHE | xx /\na The above label is found on a certain brand of an air-conditioner, .\nS 4 (a) Calculate the average power rating of the air-conditioner. (2 marks)\noe\n4 NN\noat\ni\na (b) Calculate the coefficient of performance of the air-conditioner. (2 marks)\nyl ;\naA we\noe ea\na {c) Ifthe curtent cost of electrical energy is $1.05 per kWh, what is the expenditure for using the air-conditioner in 1 month,\nca operating 10 hours per day in summer ? (Assume a 30 day month.) . (2 marks)\na\ncan\na] Te\nTe",
+      "marking_scheme": "gs @ B= 22 nwx3 «365 24h = 315 kWh i\n1900\nTotal cost = 315% $1.04 + $28 = $356 Fe\nB= 90. Kwx3x365x24h = 1577kWh (\n1000\nTotal cost = 1577 x $1.04 + $8x6 = $1688 ti |\nu (©) Difference in total cost = 1688 — 356 = $1332 1\noe Using CFL can save a total money of $ 1332 in three years. Ui] '\nSi Qh @ By B= Pt\n(1260 kWh) = P (1200 h) ; Q"
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "",
+      "question": "1\nos, .\nENERGY LABEL\na, Ze\n4 fell €) ER\noe Brand HE\nAnnual Energy Consumption kWh/year 1260\nSpee | SET RUNE\nBased on 1200 br/yr operation.\nDASSSRNE FR 1200/ ETE +\nee Energy Efficiency Grade 1 .\na . Room cooler Category BHR! 1\noh Cooling capacity (kW) SUE 32 |\n4 EEL Registration Number SER EUECRHE | xx /\na The above label is found on a certain brand of an air-conditioner, .\nS 4 (a) Calculate the average power rating of the air-conditioner. (2 marks)\noe\n4 NN\noat\ni\na (b) Calculate the coefficient of performance of the air-conditioner. (2 marks)\nyl ;\naA we\noe ea\na {c) Ifthe curtent cost of electrical energy is $1.05 per kWh, what is the expenditure for using the air-conditioner in 1 month,\nca operating 10 hours per day in summer ? (Assume a 30 day month.) . (2 marks)\na\ncan\na] Te\nTe",
+      "images": [
+        "images/q55.png"
+      ],
+      "marking_scheme": "@ By B= Pt\n(1260 kWh) = P (1200 h) ; Q\nBe 1 P= 105KW (1050 W) mW\nte (by Total heat absorbed in 1200 hours = 3.2 kW x 1200h = 3840kKWh (4\na cop = & = 3840 ~ 397 im\na w 1250\nay () E= Pt = (.05kW) (10x 30) =-315kWh WwW\na Cost = 315x105 = $331 , :\nby ."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "SP",
+      "question": "Which of these actions reduces the heat gained in the summer by buildings im Hong Kong ?",
+      "options": [
+        "A. Increase the OTTV values of the building envelop.",
+        "B. Apply solar films on windows to reduce solar heat gain.",
+        "C. Minimize intemal heat gain from indoor activities.",
+        "D. Improve the air-tightness of the building envelope. AS PartB: ae The following question marked with {PP} Is the Semple Paper question of the new DSE Examination."
+      ],
+      "answer": "B",
+      "explanation": "2 LB\nA. _ Increase the OTTV values of the building envelop would increase the heat gained by the building,\na v B. By applying solar films on windows, some infrared radiation would be blocked,\nthus the heat gained is reduced,\nCc The heat gained by buildings should be from the outside environment, not by inside activities.\nD. The air-tighmess has no ‘elation with the heat gained by buildings."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "PP",
+      "question": "The table below shows the data of'a house. Calculate the Overall Thermal Transfer Value of the house.\net Rate ofheattransfer/W | \"6200 s[| Sia 8600.\nTotal area /m= 730 80 10",
+      "image": "images/q57.png",
+      "options": [
+        "A. 30Wm?",
+        "B. 127Wm?",
+        "C. 310Wm? ;",
+        "D. 381Wm? a examination. ."
+      ],
+      "answer": "A",
+      "explanation": "A  .\nOTTy = Qit = 6200+4400+8600 © 49 war?\nA 20+480+140\n2 oC ;\n4 Total area of the metallic material = 6x22x3 + 2.2x22x2~-2x1 = 47.28m°\na Rate of heat transfer through the metallic material = UA (7,—T.) = (26.2) (47.28) (7).= 8671 W\nse Area of the window = 2x1 = 2m :\nSY Rate of heat transfer through the window = UA (T,~ 7) = (1.8) (2)(7) = 25.2 W\na oTTv = Q/t = 86714252 - ing swt\nBo A 47.2842 L .\nay\noF . _\nHg, A\nie\nuF Q . pACre —Tova)\nay t da\n1a o unit ofk: Wm? K7\n8 B ,\nSince the heat flow by conduction through the two metals must be the same,\nAs 2 = AG ~ Tow) 5, pCa — Taw) = constant\nt d d\nj\n{ . , (00-25) _ , (25-0) 22.3 a9.\naa cp, 00> 25) Bor) kash = 223\nq | a EO)\nts 6 OA ;\na Since the heat flow by conduction through the two metals must be the same, ,\na ty 2 = pAGunTaw) |\na3 t d\npay k (Thot — Teora) = constant ; since 4 and d are the same.\ni  A-0) = 0) 00-7)\nuse 1. T= 20°C\n7 oD ;\na gQ_ pA Ger = Feau? . ‘\na t d ,\nhid y\ned 4\na = (2529x107 20) = o625W = 0.63\nue (0.40)\nS 8 A\n2 Since the rod is well lagged, all the heat must flow along the rod,\nea thus the rate of heat flow across every point is the same,\na\n8\nof The tank has 6 faces.\nel Rate of heat loss through each face = (900 -60)/6 = 140 W\n3 Rate of heat loss if one face is left ulagged =.140 + 60 = 200 W\na , 1. A\nay 2. Aaa) |\ne a\nay since copper has greater thermal conductivity, ri\na thus the temperature difference across the copper is smaller.\na : '\non li. 6B\nfe 2 = UA (Trot — Testt) .\nms the unit for Vis Wm? xX\"),\nne Cane) uc\n5, pet\nd\n2 U-value should depend op :\ne ® thermal conductivity k (3) is correct\na @ thickness of the building material ¢ (2) is correct\n4g. OB ;\nre Q = 4 Gin ~ Fens)\na 1 d\nThe rate of heat conduction O/t depends on : :\na ® the U-value 7\nia ; @ the area A .\nae ® the temperature difference across the material (Th. ~ Teata)\now OB :\naa ‘Thermal conductivity of a wall depends on the building material only. :\ncn It is not affected by the thickness and area of the wall.\nf 1S. iB\ng_ pA Ge ae)\ntied t d\na 1. 38) = (0.25) x 48)G2— Tove)\n3 (0.16)\noS cs Tewa = 20°C\nLo 16 B\na5 Let the temperature of the interface be . . : ;\na By Qe pA Gee —Tea) jp Fin = Fens) = constant\na r d d\nSS . 2-8) = yo (0-20), ga 242°\nBea (0.96) qgyZo es G6 = 24.2°C\na 09a = 02\nEe gba ~Fsn) (2532-242)\naS @ _ ,AGa~Te) 2 (9.9 PE“) = 1560 w\nSy ri d 0.96) 0.12)\nFy) oon B ae ; ;\n2 = GA Chea ~ Toe)\nai\nval] . (380) = U(S x 6) (7.5) ;\nid UF LIWo? kt :\nwT 1A . .\nu=%\ne | a=\na 0.08\n4 k= 02Wo'kt\na 1. =D : |\nInstall a sun shade to block the direct sunlight can reduce the heat gained by the building, :\n7 thus lower the OTTV. , |\na 20. «OD\na Y A Change the orientation of the building would affect the amount of sunlight entering the building. |\nv 8B. Increase the total area of windows would increase the heat entering the building by radiation,\nQ v Cc. Use building material with lower U-value cen reduce the heat entering the building by conduction.\ni * Dd. The use heat pump inside a building does not affect the heat entering the building. i\nee A\n2 Average rate of transfer through the walls = 18 x 5400 = 97200 W\nAverage rate of transfer through the windows = 86 x 800 = 68800 W\nbe OTTV = 27200 + 68800 «96 9 Won? we 27 Wm?\nBa 5400+800"
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "2012",
+      "question": "A container is modified into an office as shown. A window of 1 m x 2m is installed on the front side of the container. Apart\nfrom the bottom, assume that all the five surfaces of the container are under sunlight. On all the five surfaces, the equivalent\ntemperature difference between the interior and the exterior of the container is 7°C.\nGiven : :\nU-value of metallic material of the container = 26.2 Wm? K*! Lf si“‘é élé“ :\nU-value of glass of the window = 1.8 Wm? K7 os ex!\n2 fess 22m\nEstimate the Overall Thermal Transfer value (OTTY) in Wm? : ZZ YY ‘im . S|\na of the container office. LLL, BS",
+      "image": "images/q58.png",
+      "options": [
+        "A. 252 VA2 nm",
+        "B. 26.2 ry 7a",
+        "C. 176.5 : .",
+        "D. 183.4 i i PartD:. !"
+      ],
+      "answer": "C",
+      "explanation": "2 C\nBs x A. This type of window transmits both visible light and infiared radiation well,\ni 3 x B. This type of window reflects and thus blocks both visible light and infrared radiation.\nBg v ion ‘This type of window selectively transmits visible light well and blocks infrared radiation well.\nBe ® D. This type of window blocks both visible light and infrared radiation. 2\nfe 3 OB\nS Qli= UA(%-7)\neo 1+ (270) = U(5 x3) 37-25)\nU2 15s Week"
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "",
+      "question": "The SI unit for thermal conductivity is .",
+      "options": [
+        "A. Wm k! i BO Wm?K\" . |",
+        "B.",
+        "C. Jm?K\" H",
+        "D. Ske? kK? q"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "",
+      "question": "|\n80 cm 40 on i\nee 25°C ‘\nse ‘Two metal rods, A and B, have lengths 80 cm and 40 om, identical cross-sectional areas and are joined end-to-end as shown\nin the above figure. One end of metal 4 is maintained at 100°C and the opposite end of metal B is kept in melting ice. When\nsteady conditions have been reached with the bars well lagged, the temperature of the junction is found to be 25°C. The ratio\nof the thermal! conductivity of metal A to that of metal B is\na A £:6-\nB. 2:3\nss Cc. 3:2 .\nD. 6:1",
+      "image": "images/q60.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "",
+      "question": "7 Ms lageing\nx .\nPhe orc 100%\nca The above figure shows two rods of the same size made of two different materials X and Y placed end-to-end in thermal\nsie contact and heavily lagged at their sides. The outer ends of X and Y are kept at 0°C and 100°C, respéctively. The\nBa conductivity of X is four times that of Y. The steady state temperature of the interface is",
+      "image": "images/q61.png",
+      "options": [
+        "A. 20°C BE c. 50°C :",
+        "B.",
+        "C.",
+        "D. 75°C i"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "",
+      "question": "yet = = —s “3 sy = ~~ ar\n4 a hotter Pecscuneempecnnmnre a cansicee cooler\nye block (ae a Hs block :\na: Scape Nasal Rca .\nha ES Hii tennant Abn inane neues\nie . Two thermally conducting blocks ate maintained at temperatures which differ by 20 K and are joined by two cylindrical bars\nus of length 0.40 m and of thermal conductivity 25 W mK\", The cross-sectional areas of the bars are 1 cm? and 4 om?\nae respectively. The remainder of the space between the blocks is filled with insulating materials as shown in the below figure.\n7 The rate of heat flow between the two blocks is . id .",
+      "image": "images/q62.png",
+      "options": [
+        "A. 0.13W",
+        "B. 0.25 W",
+        "C. 031W",
+        "D. 0.63 W"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "",
+      "question": "The ends of a well-lagged cylindrical rod of 2 metal are maintained at temperatures 7, and 7>, where T,>T7>, The rate of\nflow of heat across unit cross-sectional area of the rod at different points along the rod is",
+      "options": [
+        "A. the same at all points,",
+        "B. proportional to the temperature at that point.",
+        "C. inversely proportional to the temperature at that point.",
+        "D. proportional to the distance of that point prom the hotter end."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "",
+      "question": "An unlagged cubic tank containing hot water loses heat to its surroundings at a rate of 900 W. This loss is reduced to 60 W if\nad all the faces of the tank are covered with a layer of lagging. What will be the rate of loss of heat if one face is left unlagged ?\nue, (The temperatures of the water and surroundings are unaltered. You may assume that heat is lost only from the faces and that\nthe rate of loss of heat from a face is unaffected by whether it is vertical or horizontal, top or bottom.)",
+      "options": [
+        "A. 210W",
+        "B. 200W",
+        "C. 190W",
+        "D. 160W"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "",
+      "question": "A composite rod of uniform cross-section has copper and aluminium sections of the same length in good thermal contact.\nThe ends of the rod, which is well-lagged, are maintained at 100°C and at 0°C as shown in the diagram below.\nq PoeiaNninn cuunmcaneeamunuaunnany\nan L L oe\nbs —\n4 Lee\ni x\nThe thermal conductivity of copper is twice that of aluminium. Which one of the following graphs represents the variation of\nion temperature @ with distance x along the rod in the steady state ? .\nB.\ne: A af°c efect\n100 100\noa 0 x 0 x\nca L 2b L 2%\nD\nc 81°C 61°C ‘\nBO 100 100\n0 x 0 x\nL 2k. L 2L",
+      "images": [
+        "images/q65.png",
+        "images/q65_opts.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "",
+      "question": "The SI unit for thermal transmittance is",
+      "options": [
+        "A. Wak\" EA BO Wa?Kt",
+        "B.",
+        "C. Jm?*Kt DL ket Kt",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following factors would affect the U-value of a building material ?\n7 (1) the area of the building material\n1 (2) the thickness of the building material\nme (3) the thermel conductivity ofthe building material",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & @only",
+        "D. (2) &(3) only"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following factors would affect the rate of heat conduction through a building material 7\nag : (1) the temperature difference across the building material\n2 (2). the area of the building material\noe\n4 (3) the U-value of the building material",
+      "options": [
+        "A. (1) &@)only",
+        "B. (1)&@) only",
+        "C. @)&@) only Se D. (),2)&@) id",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following factors would affect the thermal conductivity of a wall ?\ns (1) the thickness of the wall\n(2) the.area of the wall\nFares!\noe (3) the building material of the wall",
+      "options": [
+        "A. (only",
+        "B. @)only :",
+        "C. G)&@) only :",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "",
+      "question": "81M, A wall is made of a building material thot has the thermal conductivity of 0.25 W mm? KY The area of the wall is 18 m? and\nHe the thickness of the wall is 16 cm. The outdoor temperature is 32°C. If the rate of heat transfer by conduction through the\nBe wall is 338 W, what is the indoor temperature ?",
+      "options": [
+        "A. 18°C",
+        "B. 20°C",
+        "C. 22°C . ;",
+        "D. 24°C ."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "",
+      "question": "A composite wall of cross-sectional area of25 m? consists of two different materials 4 and B as shown below.\na <— en —+— Son —\nwe TE oon Pam ‘\na SS) p2096 Watt? SE ke12wert |\na _ 32°C) RESSEeieuotiocugsniics saananutenageeted 20°C\ni Ee. 4 BEE B Gee,\nwhe Calculate the rate of heat conduction through the wail.",
+      "image": "images/q71.png",
+      "options": [
+        "A. 1280 W",
+        "B. 1560 W ; Bea Cc. 1640 W",
+        "C.",
+        "D. 1920W"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "",
+      "question": "M1. A wall of'size 5 m x 6 m conducts heat at a rate of 380 W. The temperature across the wall is 7.5°C, What is the U-value of\nthe wall ?",
+      "options": [
+        "A. LiWm?k7",
+        "B. 13Wm?K?",
+        "C. 15 Wm? Kt",
+        "D. 17 Wm?K? ."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "",
+      "question": "Ifthe U-value of a building material is 2.5 Wm? K™ and the thickness of the material is 8 om, find its thermal conductivity.\nA 02Wm'K*\nB. 04Wm'k\"\nei Cc 06WmtK\"\nD. 08Wm'K? :",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can lower the OTTV of a building envelop ?",
+      "options": [
+        "A. Use a higher efficiency air-conditioning system.",
+        "B. Replace the incandescent lamps by fluorescent lamps.",
+        "C. Use an automatic control system to switch off the facilities ifno one is there,",
+        "D. Install a sun shade to block the direct sunlight shining into the building,"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following would NOT affect the OTTV of a building ?\nEe A. change the orientation of the building\nBe B. increase the total area of windows\nC. use building material with lower U-value .\nD. use heat pump to supply warm water",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "",
+      "question": "In a certain building, the total area of walls is 5400 m’ and the total area of windows is 800 m?, If the average rate of heat\na transfer into the building through the walls is 18 W m2 and the average rate of heat transfer into the building through the\nEo Windows is 86 Wm, calculate the OTTV of the building envelop.\nce A 27 Wm?\nEs B. 30Wm? :\naS Cc. 33 Wm? ;\nD. 36Wm? ,",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following windows can transmit the most visible light but block most infrared radiation ?",
+      "options": [
+        "A. double glazing clear window .",
+        "B. double glazing reflective window .",
+        "C. double glazing low-e window",
+        "D. double glazing low-e reflective window :"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "",
+      "question": "In summer with outdoor temperature of 37°C, a wall of size 5 m x 3 m with thickness 30 om conducts heat at a rate of 270 W\na when the indoor temperature is 25°C. Find the thermal transmittance U-value of the wall,",
+      "options": [
+        "A. 045Wm?kKt",
+        "B. 15 Wm?k? ; c. 30Wm?k\"",
+        "C.",
+        "D. 5.0Wm? Kt :"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 79,
+      "type": "long",
+      "year": "PP",
+      "question": "(a) The heat transfer through a window can be reduced by using double-glazed glass, The table below shows some .\ninformation of two types of windows, both made from the same type of glass.\nltpe | inglotayer | Doubtogomed\nae [awiewess form | 0.031 (0.01 m foreach tye\niy\n() Suggest two reasons why the thermal transmittance of the double-glazed window is smaller than that of the single\naad layer window. (2 marks)\na ‘\ni Gi) On a hot sunny afternoon, the temperatures outside and inside a room are 36°C and 24°C respectively.\n(1) If the double-glazed window is used in the room and the area of the window is 2 m’, estimate the rate of heat\ntransfer due to conduction through this window. : (1 mark)\n4 (2) Briefly explain whether the actual rate of heat transfer will be higher or lower than your answer in part (1) ?\nJ (2 marks)\nGif) Other than using double-glazed windows, suggest one methed to reduce the heat flow through windows. (1 mark)\nQ1. (b) Anair-conditioner is installed in a room to keep the room cool.\nBriefly explain how the refrigerant in an air-conditioner absorbs heat from the room. (2 marks)\n3 eee\neee\neo (i The energy label of the air-conditioner is shown in the Figure below.\nre aie\nig -- iss Teas\nEe eee |\nse | | ,\nz, = == 4 Annual energy consumption (kWh) (cooling)\neae ceed EG, .\n2 Ssamee \"| 18 4 Based on 1200 brs/yr operation = 1106\noA Gay oecyecmaace| Bd\n[eegpeesoe\na er Be Cooling capacity (kW) = 2.54 |\ne mmxeio nein\nes\n4 Estimate the amount of heat that can be removed from the room by the air-conditioner in 5 minutes. (2 marks)\nay ee\nA :\nSs PartB:",
+      "images": [
+        "images/q79_1.png",
+        "images/q79_2.png"
+      ],
+      "marking_scheme": "@ (i) © Theairinthe double-glazed glass has a much lower thermal transmittance than glass, 1\n7 OR\nThe air in the double-glazed glass isa poor conductor. [1]\nwe @ The double glazed glass is thicker than the single layer window, ty\nwhe @ (1) 2 = UA (Ty -T,)\nie = (2.8) (2) (G6~24) = 672 W . 0)\n7 (2) The actual rate of heat transfer is higher ff}.\nsince heat can also be transferred by radiation through the window. wm -\na (ii) Any ONE of the followings : on\ne : ** Use solar control window film\ne *K Use reflective windows\na ** Use low-e windows\nUse drawing blinds\no () @ The refrigerant evaporates ie]\nFs Fs and absorbs latent heat of vaporization from the room. 0]\nae\nvai\na Gi) Heat that can be removed = (2.54 x 10\") x (5 x 60) 0)\nFa = 7.62103 , (1"
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "",
+      "question": "‘\nwe oe =e\nis . VAs m\nLG Ym\nThe above figure shows the simplified sketch of a house. A window of 3 m x 2 m is installed on the front side of the house.\nBet Apart from the bottom, assume that all the five surfaces of thé house are under sunlight. The temperature inside is kept at\ni constant value of 25°C. The outside temperature of the environment has an average value of 34°C,\n2 Given : .\nee U-value of building material of the house = 1.5 Wm? Kt\nrh ‘U-value of glass of the window = 4.2 Wm?K7T :\n3 =\nQ2. (a) Calculate the rate of heat transfer through the walls of the building. (2 marks)\ne. eee |\n(b) Calculate the rate of heat transfer through the window. (2 marks) |\naA\nP —— |\nbe ————— i\noo\no SO  —eB05™m—0——_—1 |\ntig (0) Ifthe average thickness of the walis is 0.36 m, find the thermal conductivity of the walls. : (2 marks) :\nwe —_——\ns (a) Hence, determine the overall thermal transfer value of the house. (2 marks)\n1 & On\na 2 ann\n2 (e) Suggest TWO methods to reduce the OTTV value of the house. (2 marks)\ni ; .\nad\naE rer OOo\nBa . i\nfA veneer\ni. ec",
+      "images": [
+        "images/q80.png"
+      ],
+      "marking_scheme": "(@) Total area of the A walls and the roof:\nBuh\nES A= 12x38x2 + 12x35 4+38x35x2—-3x2= 153.8m? ey\n3 2 = UA(Tq~Te)\n3 = (1.5) (153.8) 34-25) ;\na = 2076W  <accept 2080 W> . W\nS. oe) 2 = var\nad .\nae = (4.2) 2x3) G4—25) fu\nO - = 227W  <accept 226.8 W> : .\niE _k\nSe ¢ ==\nQ © u-%\nk\n(15) = Oy\nF a)\nQ54. Wot ko -\nSQ @ orry = Bit = 20764227 i]\nA 153.846\n144Wm? a\nvi {e) @ Any ONE of the followings : (accept other reasonable answers) (WJ\nDecrease the U-value of the building ruaterial of the wall.\nai % Increase the thickness of the walls,\nAny ONE of the followings : (accept other reasonable answers) [J\na ** Decrease the U-value of the windows\nES & Use double-glazed windows.\nBie\na % — Install solar control window film to the windows,\na % Use reflective windows.\noA * Use low-e windows."
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "",
+      "question": "(a) Explain what is meant by thermal transmittance of a building material. (2 marks)\ni i\n(b) State TWO factors that affect the thermal transmittance of a building material. (2 marks)\n4 i\nol ns\nel\nS . T\n4 TO",
+      "marking_scheme": "(2) Thermal transmittance is the rate of heat conduction through a unit cross-sectional area {1} .\nie per unit temperature difference across the building material. {y\nig (@) The thickness of the building material a ;\nie The thermal conductivity of the building materiel, a\nad\ney"
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "SP",
+      "question": "Which of these is NOT an advantage of Battery Electric Vehicle ?",
+      "options": [
+        "A. zero emission Jap B. low energy cost per kilometer covered",
+        "B.",
+        "C. Jong mileage range",
+        "D. energy security by diversifying energy sources a Part B: : Be The folowing question marked with { } is the past DSE question. The number tnside the bracket represents the year of the ae examination, :"
+      ],
+      "answer": "C",
+      "explanation": "Pen\nee v A. Battery Electric vehicle does not emit gas pollutant.\nB. The cost per kilometre is lower by using electricity from the power plant.\nPe * c. Battery Electric Vebicle cau only travel short range of distance before the next charging process.\nBe v D. By using the energy supply from the power plants that use different energy sources,\nba energy sources can be diversified. :\na 2 oD\n4 Kinetic energy of the vehicle ~+ electrical snergy produced by the generator > chemical energy of the battery\na ,\nES 30 OB\nci 3 An electric vehicle contains electric motor and rechargeable battery pack, but'no combustion engine"
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "2012",
+      "question": "Which sequence best describes the energy Conversion in an electric vehicle’s regenerative braking system during braking ?",
+      "options": [
+        "A. kinetic energy — electrical energy",
+        "B. kinetic energy —> chemical energy",
+        "C. Kinetic energy + chemical energy ~> electrical energy ,",
+        "D. Kinetic energy -> electrical energy -> chemical energy PartC:"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the main components of the power system of an electric vehicle 2\nBee (1) electric motor\nFa (2) rechargeable battery pack =.\na (3) combustion engine :\nno A @G)only : ‘\nB. (1) & (2) only . .\not Cc. (1) & (3) only\nD. (1), @) & @)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are comect concerning an electric vehicle ?\n2 ° (1) An electric vehicle is quieter in operation,\na (2) Am electric vehicle usually takes a long time for recharging of the battery pack. .\na . (3) The motor of an electric vebicle can give much more power than a petrol engine, .",
+      "options": [
+        "A. (3) only . : He : B. (1) &() only .",
+        "B.",
+        "C. (1) & (3) only HH D. @)(2)&@) .",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B\npoe ¥ (1) Since an electric vehicle does not contain combustion engine, it does not produce large noise,\nv Q@) \" The battery pack takes a Jong time for each charging process, :\nis ® @) Petrol engine is usually more powerful. :\nS ‘\nBL Be ;\na Total energy consumes for each charging = 2.25 x 10°x 120 = 2.7x 10°}\noe ‘ &\nPa Cost of electricity = _2-7%10\" 1 95 = 573-95 = $79 .\n3600x1060\nas ‘6 oD ; .\nAll the three information are included in the Label,\na 7 c\nx (i) A hybrid car is charged by the generator inside the car and no need to go to the charging station. .\nye . ¥ (2) During braking, part of the kinetic energy of the car would drive the generator to charge the battery.\nv GB) ‘When large force is required, the motor and the engine would work together.\naf 8 D\nme A diesel combustion engine would produce all of the emissions from (1) to (6). :\nbe 9 Dd .\nLPG is the short form of liquefied petroleum gas. ,\na)\noo KE = dmv? = 1. (200 x 60) (72 x 1000 = 2.400. 0003 = 2.4 MJ '\nu 3600 :\nra in OB ; ,\na v (1) A Maglev train uses electricity and does not have emission in travelling.\nLP / x @) As the train travels with high speed, large air resistance acts on the train, and work is done against it. :\na ¥ (3) A MagLev train can carry large number of passengers,\nOe\nse Diesel engine is also known as compression engine that uses compression to ignite the diesel.\nPE = mgh = (15000 +50 x 60) (10) (40) = 72000003 = 72 MI\nEa .\nnr are\nNearly all taxis in Hong Kong are now using LPG for the fuel.\neu D .\n4 ¥ (lj People are more convenient to reach their destination by interchanging suitable route at the station.\no] Y Q) it is cheaper by using this scheme.\ni ¥ Q) It encourages people to use,more mass transportation, . ;\nei 46D\neo | v 40} By using mass transportation and reducing the use of private cars, .\nBy less pollutant is emitted and thus the air quality can be improved. .\n2 v Q) As less private cars are used, less fuel is consumed.\n7 | x G) As less private cars are on the road, traffic jam can be reduced,\na) : hoo cee\n8 ! y (2) Diésel contains more pollutants. :\nha v (2) ‘These are the ignition method of the two engines.\na v fo) Diesel engines are mainly used in commercial vehicles such as lorries and buses."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "",
+      "question": "An electric vehicle uses Lithium-ion batteries that consumes about 2.25 MJ per each kilometre. If the range of the vehicle is\ncm 120 km for each full charging of batteries, and the cost of electricity is $1.05 per kWh, calculate the cost of electricity for\neach charging process. |\nh A $71 .\nB. $75 :\none c. $79 :\na: D. $84 :",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 87,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following are included on an Energy Label for petrol passenger cars 7 .\na (1) urban fuel consumption\n(2) highway fuel consumption\n(3) estimated annual fuel consumption",
+      "options": [
+        "A. (3) only : | iS B. (1) & (2) only aS C. (1) &(3) only",
+        "B.",
+        "C.",
+        "D. (1), 2) & @) :"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 88,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning an electric-petrol hybrid car is/are correct ?\ni (1) The car has to go to the charging station regularly for charging of the battery inside the car. ,\nae . (2) The regenerative brake converts part of the kinetic energy of the car into electrical energy by the generator.\na (3) During acceleration, the engine end the motor work together to provide a large propulsion force.",
+      "options": [
+        "A. () & Q) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only Ba D. (1), @)&@)",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 89,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following are emissions produced by diesel vehicles ?\nele (1) carbon dioxide\nte (2) nitrogen oxides\n(3) carbon monoxide .\nso : (4) hydrocarbons ;\nBi (5) water vapour\nBea (6) particulates",
+      "options": [
+        "A. (1)&() only : gl te . A B. (1), (6) & 6) only",
+        "B.",
+        "C. liquid petroleum gas",
+        "D. liquefied petroleum gas ;"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 90,
+      "type": "mc",
+      "year": "",
+      "question": "gl te .\nA B. (1), (6) & 6) only\nC. (1), @) & (6) only - oo\niE D. All of the above :\n1, MQ, What does LPG stands for? : Lo\nae A liquid petrol gas .\nHE B. liquefied petroleum gasoline\nC. liquid petroleum gas\nD. liquefied petroleum gas ;\n2 a M10. A train travelling at a consiant speed of 72 km per hour is carrying 200 passengers each with an average mass of 60 kg.\nne ‘What is the total kinetic energy of all the passengers ?",
+      "options": [
+        "A. 240K)",
+        "B. 8644) : c 48MI .",
+        "C.",
+        "D. 24™MI"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 91,
+      "type": "mc",
+      "year": "",
+      "question": "A train travelling at a consiant speed of 72 km per hour is carrying 200 passengers each with an average mass of 60 kg.\nne ‘What is the total kinetic energy of all the passengers ?",
+      "options": [
+        "A. 240K)",
+        "B. 8644) : c 48MI .",
+        "C.",
+        "D. 24™MI"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 92,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning MagLev is/are correct ? . :\noa (1) A MagLev train has zero emission in travelling,\n(2) A MagLev train does not have to do work against air resistance.\nsi @) A MagLev train is one of the mass transportation system.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. @)& (3) only",
+        "D. (1),(2)& (3)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 93,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following about a vehicle diesel engine is generally true ?",
+      "options": [
+        "A. The burning of diesel inside the engine produces only carbon dioxide and water vapour. :",
+        "B. Spark ignition is usually used.",
+        "C. Airis compressed to high temperature in the engine to ignite the diesel.",
+        "D. _ Diesel is bumed to heat water to produce steam to drive the engine."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 94,
+      "type": "mc",
+      "year": "",
+      "question": "What is the increase in gravitational potential energy for a bus of mass 15000 kg and carrying 50 people each with an average\nel amass of 60 kg to climb up a hill of height 40 metres ? (Take the acceleration due to gravity to be 10 ms)",
+      "options": [
+        "A. 18M)",
+        "B. 1800 MJ",
+        "C. 72MI ;",
+        "D. 7200 MI"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 95,
+      "type": "mc",
+      "year": "",
+      "question": "a .\nHe MIA. What is currently the main fuel for taxis in Hong Kong ?\nFe A. Petroi\nB. Natural gas\noi Cc. LPG .\nD. Diesel",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 96,
+      "type": "mc",
+      "year": "",
+      "question": "MLS. Which of the following can promote mass transportation ?\neo (1) Set up the Bus-bus Interchange Scheme at some specific places, :\nEs (2) Set up the Park-and:ride Scheme at some specific railway stations, ‘\no (3) Give free ticket to passengers who have used the mass transportation for a certain number of times. *",
+      "options": [
+        "A. (1)& @)only ;",
+        "B. (1) & @) only",
+        "C. (2)&(3) only",
+        "D. (1), @) & G) ."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 97,
+      "type": "mc",
+      "year": "",
+      "question": "Why should the mass transportation be promoted 7\n(1) To improve the air quality of the city.\n5 , (2) To reduce the consumption of fossil fuels as they have limited supply.\na ° (3) To reduce the traffic jam in the urban areas.\nA (1) & @) only :\nB. (1) & (3) only\nCc Q)& G) only\nD. @,@)&@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 98,
+      "type": "mc",
+      "year": "",
+      "question": "M7. Which of the following are true about diesel and petrol engines ?\n7 (1) Diesel engine generally emits more particulates than petrol engine.\n(2) Diesel engine generally uses compression ignition while petrol engine generally uses spark ignition.\n(3) In Hong Kong, private cars mainly use petrol engines while lorries and buses mainly use diesel engines.",
+      "options": [
+        "A. (1) & (2) only ;",
+        "B. (1) &(3) only",
+        "C. (2) & (3) only",
+        "D. 0), &G)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 99,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can help improve the energy efficiency of vehicles in Hong Kong ?\n(1) Reduce congestion on roads.\n(2) People using more mass transportation and less small scale transportation.\nint (3) People driving to work instead of using railway. :\nHe A. (2) only\nB. (1) & (2) only\na Cc. (1) & G) only\nD. (1),@) &@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B  oo\nv (1) Congestion of roads would cause many vehicles to waste much energy in waiting. :\nY (2) Maas transportation is more energy efficient. . : .\nx @) Driving to work consumes much fuel and thus not energy efficient. 7\noot"
+    },
+    {
+      "id": 100,
+      "type": "mc",
+      "year": "",
+      "question": "i... _M19. Which of the following about a vehicle petrol engine is generally true 7",
+      "options": [
+        "A. A spark plug is usually used for ignition.",
+        "B. The burning of petrol inside the engine produces only carbon dioxide and water vapour.",
+        "C. The petrol engine is a steam engine that uses petrol as fuel.",
+        "D. Compression ignition is usually used. cf Ad Deas ."
+      ],
+      "answer": "A",
+      "explanation": "A  Lo\nPetrol engine uses spark ignition, an\ned\nod\n7\nJa\na\nfy ‘ :\nmon : ."
+    },
+    {
+      "id": 101,
+      "type": "mc",
+      "year": "SP",
+      "question": "If each fission of uranium-235 Hiberates 200 MeV of energy, how much uranium-235 must undergo fission per second to | |\ngenerate a power of 1000 MW ? fai",
+      "options": [
+        "A. 2.0% 107 kg he",
+        "B. 22x10 kg no",
+        "C. 5.010% ke ,",
+        "D. 12x10%kg | . A 0 PartB: | a f 1:"
+      ],
+      "answer": "D",
+      "explanation": "hi\ni b |\now D i\na . In 1 s, the energy generated is 1000 MJ. . I\nj ; . . 1000x108 19\nih Number of fission required = _.—___-\"_______ > 3.125 x 10 : . :\na . are 200x108 «1.6107 . : _\nf . sed x 3125%10\" _ -s :\nue Number of mole of uranfum-235 required = “-—°\"—_. = $.19x 107 mol i\n2 6.0210\"\nie Mass of uranium-235 required = 5.19 x 10% x 235 x 107 = 12x 10%kg [\n2 8B ne\nS Binding energy = 1.88482%°931 = 1754.77 MeV :\neg Binding energy per nucleon = 1754.77 — = 7.37 MeV 2 |\nae : |"
+    },
+    {
+      "id": 102,
+      "type": "mc",
+      "year": "PP",
+      "question": "The difference in mass between a vranium-238 nucleus and its constituent nucleons is 1.88482 u., Detecnine the binding : |\naS  energy per nucleon ofa uranium-238 nucleus. . : |\niB A. 2.08 MeV ; , |\nB. 737MeY he\nC. 448.59 MeV a\nD. 1754.77 MeV E",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 103,
+      "type": "mc",
+      "year": "PP",
+      "question": "OMB. Which of the following is the fanction of the control rods in a fission reactor ? ' |\nEk  A. They slow down neutrons. t\nB. They absorb neutrons. . 1 \\\nC. They absorb heat from the reactor. :\nD. They transfer heat to the generator, |\nPartC: . . ;\nso ‘The following question marked with { } is the past DSE question. The number inside the bracket represents the year of the\nwhe examination.",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B  : i\ne Control rods are used to absorb neutrons, . : , }\nthus control the rate of nuclear fission reaction. |\n4 ; !\n7 |"
+    },
+    {
+      "id": 104,
+      "type": "mc",
+      "year": "2012",
+      "question": "What would happen if the moderator of a nuclear fission reactor fuils to function ? :",
+      "options": [
+        "A. The chain reaction might stop eventually. ‘",
+        "B. Neutrons cannot be absorbed by the moderator.",
+        "C. Heat cannot be transferred to the steam generator.",
+        "D. The fuel rods might melt down. '"
+      ],
+      "answer": "A",
+      "explanation": "A  i\nThe moderator is used to slow down the fast fission neutrons to increase the chance of capture by the U-235 nuclei. i\nPo Jf the moderator fails to function, the fast fission neutrons cannot be captured by the U-235 nuclei, i\noe and thus chain reaction might stop eventually. , [\nve |\nT"
+    },
+    {
+      "id": 105,
+      "type": "mc",
+      "year": "",
+      "question": "a —\nPertD:  - ad\nof the examination. .\n2M. Given: the mass of a proton is 1.6733 x 107 kg\n[st] the mass ofa neutron is 1.6744 x 1077 kg\nfhe mass of an alpha particle is 6.6443 x 107” kg\nthe electronic charge ¢ is -1.6 x 107°C .\nthe speed of light in vacuum is 3.00 x 10° ms ;\nThe binding energy per nucleon in a helium nuclens is\nSe A LISK10VF\nB. 230x107 7 .\nC 4.60x1077 J\nD. 1.44% 107 eV",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A . ;\nfn (1.6733 x 10°77) x2 + (1.6744 x 102) x2 = 6.6443 x 10°” + mass defect :\nea . <. Mass defect = 5.11 x 107 kg .\nQ . Binding energy = energy equivalent of mass defect = mc? = (5.11 10) x (3.x 10°) = 4,599 x 1077\na ’. Binding energy pernucleon = 450i\" = 115x107 5\nLISx10\" oy = 719 10 eV\n1.6x10?\n7\nee\nie For fusion to be possible, energy must be released after the fusion.\nThus, the binding energy per nucleon of the element must increase after the fusion reaction ‘\nMoreover, after fusion, the mass number must increase:\nFrom the graph, P and Q are possible but F is impossible.\nB18\na 938.3 x2 + 939.6 x1 = 2808.5 + mass defect\nmass defect = 7.7 MeV/c?\nBinding energy = energy equivalent of the mass defect = mc? = (7.7 Mevic?) (?) = 7.7 MeV\noa | 7\na Slow neutrons increase the chance of capture by the U-235 nuclei for fission to occur\n9B .\na * @) The nuclei produced are not stable as they would then undergo radioactive decay.\no x (2) For all nuclei except hydrogen H-1 or helium He-3, 2 p.\ni : YB) Fission ; energy is released => more stable => the product must have more binding energy per nucleon\n0 A ‘\ni Speed of fission neutrons is controlled by moderator. :\nan Control rods would absorb the neutrons but cannot slow down the neutrons.\n4 B\nMass defect ofa helium atom = 1.008ux2 + 1,009ux2 - 4.003 = 0.033 u\nMass equivalent of the binding energy = 0.031 u\nSa A ;\nv @ Properties of moderator\nbe * 2) _- Properties of control rod\n(3) Moderator : made of graphite (Boron steel is used as control rods)\nJ |"
+    },
+    {
+      "id": 106,
+      "type": "mc",
+      "year": "",
+      "question": "‘he binding energy per nucleon varies with mass number as shown below:\nBaa\ni 13] . Binding energy / nucleon\na R\na @\nnd P .\ni Mass number .\nIf nuclear energy were to be generated by the fusion of the nuclei of an element X, which of the points P, Q and R would\nrepresent possible positions of X on the graph ?\n9\nre @) R",
+      "image": "images/q106.png",
+      "options": [
+        "A. Q)only",
+        "B. @)only :",
+        "C. (1) & (2) only",
+        "D. (2) &@) only ‘"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 107,
+      "type": "mc",
+      "year": "1984",
+      "question": "? 3He is an isotope of helium. Given that the masses of a proton, 8 neutron and a? He nucleus are 938.3 MeV/c?, 939.6 MeV/c?\nand 2808.5 MeV/c\" respectively, the binding energy of” He is\ni A zero. . : .,\nB. 7.7 MeV.\nC, . 9.0 MeV.\nD. 930.6 MeV. ; .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 108,
+      "type": "mc",
+      "year": "1984",
+      "question": "Ina controlled thermal fission reactor, the function of the moderator is to reduce *",
+      "options": [
+        "A. the speed of the neutrons released on fission.",
+        "B. the rate of production of the neutrons. :",
+        "C. the energy generated in the nuclear reactor.",
+        "D. the amount of radioactive radiation produced in the nuclear reactor."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 109,
+      "type": "mc",
+      "year": "1986",
+      "question": "When fission occurs in a heavy nucleus, the two nuclei produced i\n(1) arestable. , ad\n(2) contain more protons than neutrons. . : f\ni (3) have more binding energy per somcleon than the original nucleus. le",
+      "options": [
+        "A. Q)only Li",
+        "B. G)oaly r",
+        "C. (1) & (2) only . 7",
+        "D. (2)&@) only i"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 110,
+      "type": "mc",
+      "year": "1988",
+      "question": "MLO. Ina controlled thermal fission reactor, the use of the control rods will NOT affect , i .",
+      "options": [
+        "A. the speed of the neutrons released on fission. i",
+        "B. the rate of production of the neutrons. . i ;",
+        "C. the energy generated in the nuclear reactor. L |",
+        "D. the amount of radioactive radiation produced in the nuclear reactor. Is aT 1"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 111,
+      "type": "mc",
+      "year": "1989",
+      "question": "A helium atom, a hydrogen atom and a neutron, have masses of 4,003 u, 1.008 u and 1.009 u respectively. Assuming that : :\nhydrogen atoms and neutrons can fuse to form helium, the binding energy of a helium nucleus is ‘",
+      "options": [
+        "A. 0.0031 u. i",
+        "B. 0.031u. i ae Cc, 1017n if",
+        "C.",
+        "D. 2.014u. t LA ."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 112,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements concerning a moderator in a nuclear fission reactor is/are correct?\nms pu (1) It is used to slow down the neutrons released during fission. oe , ‘\nee (2) It is used to absorb excess peutrons.\nSi (3) Boron steel is a snitable material. :",
+      "options": [
+        "A. Q)only ;",
+        "B. (3) only :",
+        "C. (1) & (2) only ; ;",
+        "D. (2)&(3) only _"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 113,
+      "type": "mc",
+      "year": "1992",
+      "question": "The main reason why a chain reaction can occur in a nuclear reactor using uranium is that ‘",
+      "options": [
+        "A. alarge quantity of enorgy is evolved in each fission. ‘",
+        "B. the products of nuclear fission are highly radioactive, ‘ ee ©, plutonium is produced and it undergoes further fission, ,",
+        "C.",
+        "D. neutrons are produced when a nacleus undergoes fission. :"
+      ],
+      "answer": "D",
+      "explanation": "D  |\nNeutrons can trigger the further fissions of the remaining U-235 nuclei, thus maintain the chain reaction\n1.0073 x 82 + 1.0087 x (206 — 82) = 205.969 + mass defect <. Tass defect = 1.7084 u |\n4 Binding energy per nucleon = 41,7086 x931 = 7.72MeV :\nE] ‘ 206\n6. OB\n2 . Mass equivalence = ae = 0.0305u\nS| 1.0073 x2 + 1.0087 «2 = mg + 0.0305 1\neB ce Mg = 4.0015 1 |\ngd ."
+    },
+    {
+      "id": 114,
+      "type": "mc",
+      "year": "",
+      "question": "Given: mass of proton = 1.0073 u\nvege fo4] mass of neutron = 1.0087 u : .\nee mass of 8S Pb = 205.969 0\nUy, 1 ucorresponds to 931 MeV\nFind the binding energy per mucleon for a.\"gy Pb nucleus.",
+      "options": [
+        "A. 7.46MeV",
+        "B. 7,72 MeV",
+        "C. 12.39 MeV",
+        "D. 12.83 MeV - a"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 115,
+      "type": "mc",
+      "year": "1996",
+      "question": "Given : mass of proton = 1.0073 u\nmass of neutron = 1.0087 u °\no binding energy of an alpha particle = 28.396 MeV .\na 1 vis equivalent to 931 MeV\ni Tho mass of an alpha particle is\nSi A 3.91000,\nTB. 4.0015 a.\n4 Cc. 4.0320u.\nD. 4.0625 u. .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "type": "mc",
+      "year": "",
+      "question": "sHMi6. Which of the following statements about a typical nuclear reactor in a power plant are correct ?\n197] (1) The percentage of *°U isotope in fel rods is higher than that in natural uranium,\nSan ’\nBe (2) Boron-coated steel rods are used to contro} the rate of neutron production.\nEe (3) Pressurised water is used as coolant inside the reactor core.\nEA. ()& @)only\nHA B. (1) &(3) only\nae Cc. @)&() only\nD. (1), @)&@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nea v (1) The fuel rod has to be enriched with U-235 so that chain reaction can occur.\noe -j\nte v (2) Boron steel rod : control rod = control the number of fission neutrons :\na v Q) Water can carry large amount of heat when it is used as coolant\nY qq) Forming a stable nucleus = energy content decreases => energy is released\nv @) Energy released => mass decreases => mass defect\na v (3) There exists strong nuclear force between proton and proton inside the nucleus, 7\nwhich is much greater than the electrostatic repulsive force between two protons 2\n1B :\n8 * (1) High energy neutrons have too high speed and thus they are less likely to be captured by U-235,\niM They need moderator to slow them down to increase the chance of capture.\nBe x (2) Control rod, made of boron steel, is used to absorb excess neutrons. ;\nBS Graphite is used as moderator to slow down the neutrons\nee v 3) After fission, fission neutrons (may be 2 or-3) are emitted,\nthus the percentage of total number of neutrons in the two nuclei of the product\nis smailer than the percentage of neutrons in the U-235 nucleus, - .\noa DB Cc,\nMass defect ofa deuteron = 1.0078 + 1.0087 ~ 2.0146 = 0.0019 u\n2 Energy equivalent of the mass defect = binding energy = 0.0019 931 = 1.7689 MeV\na Binding energy per nucleon of the deuteron = 1.7689/2 = 0.88 MeV ; .\n20. AL !\nv e}) Small nuclei ; H combining to form large nuclei 3 He is a fusion process. }\nn i * (2) Since energy is Teleased, there must be mass defect. Thus the total mass of the product should be smaller.\na ¥  @) 23H > 2He+ {Xs Xisaneutron.\nEa\nos * qQ) Since Fe-56 has the greatest binding energy per nucleon, it is the most stable.\na v Q) Since Al-27 has greater binding energy per nucleon, it needs greater energy to split into the nucleons.\ne v (3) Energy is released in nuclear fission when U-235 is split. : .\ni\npo22 OD ; :\nNumber ofneutrons = 4-Z Number of protons = Z mass equivalent of binding energy = 5\n2\n4 . Nucleus + binding energy > neutrons + protons\ney «. Mass ofnucleus = (A—Z)m, + Zm, —- 5 ;\n4/23. oD\nal :\na ¥ (1) Due to their electrostatic repulsion, their speed or KE must be high enough for them to fuse.\nee ¥Y @ 7H+3H - fHet gn\nae v 3) After fusion, energy is released and the product becomes more stable,\nBe thus the binding energy per nucleon is greater.\ney :"
+    },
+    {
+      "id": 117,
+      "type": "mc",
+      "year": "1998",
+      "question": "When several neutrons and protons come together to form a stable nucleus, which of the following statements is/are correct ?\n(1) Energy is released.\n(2) The mass of the nucleus is smaller than the sum of the mass of the individual nucleons. .\na (3) Inthe nuclens, the electrostatic repulsion between two protons is overcome by the nuclear force between them.",
+      "options": [
+        "A. Q)only ;",
+        "B. ()&(@) only",
+        "C. (2) &(3) only ae Dd. 0@&@)",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 118,
+      "type": "mc",
+      "year": "1998",
+      "question": "In a nuclear reactor, the =U nucleus is fissioned by a neutron into two muclei and a few neutrons are produced. Which of\nthe following statements about this process is/are correct ? :\nPe (2) High energy neutrons are most likely to produce nuclear fission than low energy neutrons,\nsh (2) Graphite can be used to absorb excess neutrons. ‘\nve (3) The two nuclei produced have smaller neutron-to-proton ratios than that of the uranium nucleus.\nAa A. (only .\nB. (3) only\nC. (1) & 2) only\nS D. (2) & (3) only oo . : .\nIME19, Given : mass of proton = 1.0078 u\n01} mass ofneutron = 1.00872 :\ni! mass of deuteron 7H= 2.0146 u\na 1 wis equivalent to 931 MeV\nj . . : .\nge Caloulate the binding energy per nucleon, in MeV, of 2 deuteron.",
+      "options": [
+        "A. 95x10",
+        "B. 19x10? . ;",
+        "C. 88x10\"",
+        "D. 94x10\""
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 119,
+      "type": "mc",
+      "year": "",
+      "question": "ve (3) The two nuclei produced have smaller neutron-to-proton ratios than that of the uranium nucleus.\nAa A. (only .\nB. (3) only\nC. (1) & 2) only\nS D. (2) & (3) only oo . : .\nIME19, Given : mass of proton = 1.0078 u\n01} mass ofneutron = 1.00872 :\ni! mass of deuteron 7H= 2.0146 u\na 1 wis equivalent to 931 MeV\nj . . : .\nge Caloulate the binding energy per nucleon, in MeV, of 2 deuteron.",
+      "options": [
+        "A. 95x10",
+        "B. 19x10? . ;",
+        "C. 88x10\"",
+        "D. 94x10\""
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 120,
+      "type": "mc",
+      "year": "2004",
+      "question": "The following nuclear reaction represents the two denterons, 2H, which combine to form a helium isotope, 3 He , with the ties\nrelease of energy. — i ;\n2°H -» jHe + X + energy (|\nWhich of the following statements are correct ? “i\n(i) This is an example of nuclear fasion.\n(2) The total mass of 2 He and X is greater than thet of the two 1H. | i |\n(3) X is aneutron. . jet |",
+      "options": [
+        "A. ()&G) only | 7",
+        "B. (1) &(Q) only Va |",
+        "C. (2)&G)only . . iid",
+        "D. 0@&@) i"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 121,
+      "type": "mc",
+      "year": "",
+      "question": "ae E\n[08 per nieon /McV “exe\n9 eee fil\nCeres P|\nfee te ; a\nELE CE |:\nCee a\nwe ey be\nere TTP Tt . i\nPoP Pry rt\nECL ECE CC. | '\ni PEE EE TT TY sates\n0 20 40 60 80 100 120 149 160 180 200 220 240 i’\n4 F\n4 ‘The diagram is a plot of binding energy per muoleon for a number of naturally occurring nuclides against their mass number. i\nS Which of the following statements are correct ? :\nFe (1) Ofthe five molides plotted, 35 Fe is the most unstable, Es\ny (2) Comparing to 7}'Na, it takes more energy to split 27 Al into its individual nucleons. a\n(3) Bnorgy is roleased if 35.U is spilt into two nuclei of comparable masses.\nFE A. ()&(2) only ‘ y\nB. (1)&(3) only ' .\nC. (2) &(3) only : 1\nD. (),@)&G) (",
+      "image": "images/q121.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 122,
+      "type": "mc",
+      "year": "2008",
+      "question": "A nucleus has mass number A, atomic number Z and binding energy of magnitude B (i.e. B is positive). |\nLet m, = mass ofa neutron : . i\nm, = Tass of a proton i\nc = speed of light in vacuum :\nWhich of the following expressions correctly gives the mass of the nucleus 7\nnh A Anig + Zm, + 2\na c\nB. dm+Zm,- 2 ; i\ne :\nmM C. 4-Dm + m+ i\nobs ¢\nD. (A-Z) my, t+ Zim - B '",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 123,
+      "type": "mc",
+      "year": "",
+      "question": "7 ‘ya. Ina nuclear reaction, deuterium, 7 H, fuses with tritium, 341, to form a helium mucleus, He. Which statements are correct ?\n{11 i¢3) 3 Hand H H should possess high enough kinetic energy jn order to ovércome their repulsion and undergo fusion.\n(2) Aneutron is released in the reaction. : ,\n(3) The magnitude of the binding energy per nucleon of ; He is greater than that of ; Hor iH.\ni AG) & Q)only\nB. (1) & (3) only . .\nC. @)&@) only\nSD. h@&@)\ni The following questions are designed to give supplemental exercise for this chapter. .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is the advantage of nuclear power using uranium 7 |",
+      "options": [
+        "A. The energy source is renewable. | Te B. it does not emit any greenhouse gas.",
+        "B.",
+        "C. Ithas unlimited supply. .",
+        "D. It does not cause adverse environmental impact."
+      ],
+      "answer": "B",
+      "explanation": "B\nEe * A. ‘Uranium has limited supply, not renewable.\na ¥ B. The use of uranium fuel for fission would not produce any greenhouse gas such as CO;, ‘\nc. Uranium would be used up eventually. &\nD. To the environment, the public would worry about the leakage of radiation. :\nos The disposal of radioactive waste is also a problem. .\na , .."
+    },
+    {
+      "id": 125,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following about nuclear power generation is correct ?",
+      "options": [
+        "A. Ituses renewable energy source for electricity generation.",
+        "B. It does not cause any adverse impact to the environment. ‘",
+        "C. Nuclear power stations do not have to be refueled.",
+        "D. It does not require the buming of fossil fuels. :"
+      ],
+      "answer": "D",
+      "explanation": "D\n7 By using nuclear source for power generation, there is no burning of fossil fuel.\n2%. 2B . ; .\ni Uranium-235 is used as the fuel source for fission to release energy for generation of electricity.\n2 OD ; ;\neo Town gas consists of hydrogen, methane, carbon dioxide and carbon monoxide, in descending order of proportion.\n2\n1\ntt\nre: 7\nNaphtha is used to produce town gas. / i"
+    },
+    {
+      "id": 126,
+      "type": "mc",
+      "year": "",
+      "question": "The Guangdong Nuclear Power Station uses the fission of ‘which nuclide as the energy source 2\nEe A. polonium-210\nBs B. uranikm-235\nC. uranium-238\nFe D.  platonium-239",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "type": "mc",
+      "year": "",
+      "question": "Town gas contains which of the following? .",
+      "options": [
+        "A. carbon particulates, bydrogen peroxide, propane, butane } Hh B, carbon monoxide, nitrogen oxide, water vapour, methanol",
+        "B.",
+        "C. carbon dioxide, nitrogen dioxide, sulphur dioxide, ethanol ‘",
+        "D. carbon monoxide, hydrogen, methane, carbon dioxide :"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 128,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following fraction of petroleum is used in Hong Kong to produce town gas ?",
+      "options": [
+        "A. kerosene .",
+        "B. diesel Lo C. naphtha",
+        "C.",
+        "D. petrol . . a ."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 129,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following are true about fossil fuels 2\n(1) They came from organisms living millions of years ago. , .\nLf (2) They are non-renewable.\ney (3) Their consumption by humans causes pollution.",
+      "options": [
+        "A. (2) &(Q) only .",
+        "B. (1) & (3) only",
+        "C. @)&() only",
+        "D. (),@)&@) i roe"
+      ],
+      "answer": "D",
+      "explanation": "D  '\n(1) Fossil fuels are the remains of plants or smal] animals living millions of years ago. : |\ny v (2) Fossil fuels have limited supply, they are not renewable, : '\n4 v (3) The burning of fossil fuels give out many air pollutants. i |\ns \" i\n30. «OC i\nE Landfill gas CBS) is not used in domestic cooking in HK. i\nEi Natural gas is only used for generation of electricity, but not used in domestic cooking in HK. | .\n2 Charcoal is not a common source, though some houses may stil! use it for cooking. : |"
+    },
+    {
+      "id": 130,
+      "type": "mc",
+      "year": "",
+      "question": "The common sources of energy used for domestic cooking in Hong Kong includes : id",
+      "options": [
+        "A. landfill gas, natural gas, town pas ti]",
+        "B. natural gas, coal, kerosene i",
+        "C. town gas, electricity, LPG !",
+        "D. landfill gas, charcoal, hydrogen gas . : ie"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 131,
+      "type": "mc",
+      "year": "",
+      "question": "The 2002, the total amount of energy used by end-users in Hong Kong is about 283 922 terajoules, How many megajoule is f :\na terajoule ? hl",
+      "options": [
+        "A. 10MI Be",
+        "B. 1 billion MI ny",
+        "C. 1000 MJ : ey",
+        "D. 1 million MJ I i oH . |"
+      ],
+      "answer": "D",
+      "explanation": "D  uot :\n4 mega: M = 10° :\ntera: T= 107 - i\n2 LTI = 10°MJ = 1 million MI i\ns _\nee) i\nA Nuclear power plant makes use of the fission of uranium for the release of energy to generate electricity.\nee) |\ne v (1) Accident involving nuclear power plant is usually very serious, : i\nEY due to the widespread of radioactive substance to the environment. :\nv (2) The spent fuel is still highly radioactive, and has to be treated with great care. i\nne v Q) The product produced in a nuclear plant include high level and low level radioactive wastes. :\nMOA\ne The power plants in HK use mainly coal. : ,\noy Some systems use natural gas.\ne : Part of the electricity used in HK is bought from the Daya Nuclear power plant which uses uranium as fuel.\niS .\n7 35, «c\nMost private cars use petrol. .\nLorries and buses use diesel. : .\nie Taxis and mini-buses use LPG. _\nMTR and KCR use electricity. :\no 36, c .\ni. Fractional distillation can separate the crude oil into different fractions due to their different boiling points. ."
+    },
+    {
+      "id": 132,
+      "type": "mc",
+      "year": "",
+      "question": "What happens inside the reactor core of a nuclear power plant for the release of energy ? f\nEi A. Uranium fuel rods and hydrogen are burnt inside the reactor core to release energy. L\nB. Hydrogen nuclei in the water combine to form heavier nucleus releasing energy. r, |\nC. Hydrogen is burnt inside the reactor core to release energy. a\nD. Uranium aucleus absorbs a neutron and split into two lighter nuclei with the emission of 2 or 3 neutrons and the release =;\nHy of energy. . |",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 133,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the disadvantage(s) of nuclear power 2 7\n(1) [fan accident happens in a nuclear power station, the consequences can be potentially very serious. 7\noy (2) The spent fuel is highly radioactive and needed to be handled with great care.\n(3) Apart from spent fuel, naclear power stations also produce low-level radioactive waste. f",
+      "options": [
+        "A. (1) &(@) only an",
+        "B. (1)&() only j",
+        "C. (2) & (3) only . . i",
+        "D. (1), @)&@) :"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 134,
+      "type": "mc",
+      "year": "",
+      "question": "The electricity consumed in Hong Kong comes from which of the following sources ? |",
+      "options": [
+        "A. coal, natural gas, uranium : {",
+        "B. coal, hydrogen gas, LPG : |",
+        "C. town gas, landfill gas, uranium a AE D, naphtha, petrol, natural gas",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 135,
+      "type": "mc",
+      "year": "",
+      "question": "The common sources of energy used for Jand transportation in Hong Kong includes : {",
+      "options": [
+        "A. hydrogen gas, electricity, kerosene, natural gas ‘ | BE B, petrol, town gas, LPG, landfill gas ; i",
+        "B.",
+        "C. petrol, diesel, LPG, electricity H",
+        "D. petrol, diesel, kerosene, natural gas i"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 136,
+      "type": "mc",
+      "year": "",
+      "question": "The process for separating petroleum into different fractions is called: |\n4. fermentation j\nB. hydrogenation i\nC. fractional distillation : _ i\nD. pasteurization : !",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following are all coming from fossil fuel 7 |",
+      "options": [
+        "A. landfill gas, petrol, kerosene !",
+        "B. coal, uranium, natural gas |",
+        "C. town gas, natural gas, diesel :",
+        "D. landfill gas, LPG, hydrogen gas i t"
+      ],
+      "answer": "C",
+      "explanation": "C\nTown gas is made from naphtha, which is a fraction of petroleum, and petroleum is one of the fossil fuels.\nNatural gas is one of the fossil fuel. : :\nDiesel is one of the fraction of petroleum.\n38 oC\nof Most power plants in HK use coal as the fuel for power generation."
+    },
+    {
+      "id": 138,
+      "type": "mc",
+      "year": "",
+      "question": "What is the main energy source for electricity generation in Hong Kong 7",
+      "options": [
+        "A. natural gas .",
+        "B. uranium",
+        "C. coal . fA BD. fuel oil e Ld ; .",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 139,
+      "type": "mc",
+      "year": "",
+      "question": "If each fission of uranium-235 liberates 200 MeV of energy, how much uranium-235 must undergo fission per second to\n18 generate a power of 5000 MW 7?\nay A 10x10 kg ;\nBL x 10Pkg ;\nC. 26x 10 kg\nD. 6.1% 10% kg ;",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nge In 1 second, 5000 MJ of energy is generated. .\n3 Each U-235 nuclei can give out 200 McV of energy. 7\n6\nNumber of U-235 nuclei needed in] s = 00010\" _ = 3.5625 x 10\nue 300%10° x1.6x10\nMolar mass of U-235 is 235 g or 0.235 kg.\nrh 20\na Mass of U-235 needed ints = 1562510\" 4 9.035 = 61x 10% kg\nre 6.02x 107\nOR\ngf Mass of one U-235 nuclet is about 235 u, and I wis equal to 1.661% 10” ke\na Mass of U-235 needed in 1s = 1.3625 x 10 x 235 x 1.661 « 10% = 6.1 x 10? kg\n4\nB By burning coal, the three pollutants would ail be emitted.\na"
+    },
+    {
+      "id": 140,
+      "type": "mc",
+      "year": "",
+      "question": "Mao. Which of the following air pollutant() is/are emitted in a coal-fired power plant for genération of electricity 7 .\non (1) carbon dioxide\nne (2) sulphur dioxide ; -\ns (3) nitrogen oxides :",
+      "options": [
+        "A. (1) &Q) only",
+        "B. (1) & (3) only Hg C. (2) & (3) only",
+        "C.",
+        "D. (1,2) &@) se a"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "type": "long",
+      "year": "1990",
+      "question": "8\nUse the following data wherever necessary : -\nAvogadro constant . Na = 6.02 x 107 mol i\nSpeed of light in vacuum c=3x10'ms? :\ncl Charge of an electron > @ = 1,60x10PC :\nvt i\nElectron rest mass Me = 9.11 x 1071 kg ;\nAtomic mass unit w= 1661x107’ ke (1 wis equivatent to 931 MeV) :\ni i :\n4 Part A: :\n2 ‘The following questions marked with | ] are the past HIKAL questions. The number inside the brackets represents the year :\nfad of the examination. =~ . Be\n2 wh ‘|\nbinding energy 9 . oe . |\n8 pernucleon ™Ba :\nal msy :\na 7 “He :\n5 é .\nie 5 :\na at }\nat fy .\na ae . |\na 0 nucleon number ©” :\nThe figure above shows the variation of the average binding energy per nucicon with nucleon number. .\ne {a) Consider the following 2 nuclear reactions : :\nEs Fission reaction: 2U + 3n —> '4Ba + BKr + 2 jn i\n2 Fusion reaction: 7H + 7H —> }He + jn :\nPa Explain, with reference to the Figure above, why these two reactions are possible. (2 marks)\ns\nee. OO\ni\nA Lea\n7 (b) What is the significance of the two neutrons produced in the fission reaction ? (2 marks)\na : . ‘\nA A TT\n(c) Make arough estimate of the energy {in MeV) released in the fission of a uranium-235 nucleus. .\nGiven: Binding energy of 73; U = 7.50 MeV/aucleon :\nBinding energy of {¢Ba= 8.30 MeV/nucleon :\ni Binding energy of 3% Kr = 8.65 MeV/nucleon (2 marks)\na\na = =",
+      "images": [
+        "images/q141.png"
+      ],
+      "marking_scheme": "(@) The two reactions produce nuclides with more binding energy per nucleon than the original ones, fl] :\nEnergy is released during the process and the resulting nuclides are more stable. {] :\n(b) The fission neutrons are significant to cause further fission of the other U-235 auclei 84]\ni so that the ‘chain reaction’ can continue. ea !\n(c) Energy released = (8.30 x 144 + 8.6590 ~ 7.50 x 235) . {1]\n211.2 MeV 78"
+    },
+    {
+      "id": 142,
+      "type": "long",
+      "year": "",
+      "question": "(a) The following equation represents a possible nuclear reaction in a fission reactor : : |\nos) BU + in ——> Kr + BBae 3) :\nGiven : the mass of one nucleus of ied U = 235.0439 u,\noy\nHl (2 = 1.0087 u,\nny Sr = 90.9234u,\nby Ba = 14191640,\n(According to the above equation, what is the mass defect between the reactants and products when one aU\n7 nucleus undergoes fission ? (2 marks)\nna\nee\nQ0. x 10° kg of 3 U splits per second, calculate the rate of energy production. (3 marks)\noF\na\nae enn\nEl .\n4] en rc\nme (b) Explain how energy can be extracted from the core of a fission reactor for producing electricity. ; \"(3 marks)\na ee\na OT a —\ncr A\na — _ a.\nia °\nuy",
+      "marking_scheme": "(a) @) Mass defect = (235.0439 u + 1.0087 u) - (90.9234u + 141.9164 + 3x 1.00870) - 0) :\nae = 0.18672 ] |\n5\n(i) Number of U-235 nuclei split per second = —__400x107 sy 246 x 1029 u]\n235.0439x1.661x10\"” . i\ni\na Rate of energy production = [0.1867 x 1.661 x 10°” x (3 x 10°] x (1.0246 x 10”) 1]\n7\n2,86x10°W Q] i\nA |\nOR |\nRate of energy production = {0.1867 x 931 x 10x 1.6 x 107°] x (1.0246 x 10) 1]\nms ; = 2.83 x 10° W ie\n(0) The gas coolant absorbs heat as it flows around the reactor core, and tj\nthe thermal energy is transferred to the water which is then converted to steam. {J\ngi ‘The turbine is then driven by steam to rotate and drive the generator to produce electricity. {lj\na ; 1.0x104 '"
+    },
+    {
+      "id": 143,
+      "type": "long",
+      "year": "",
+      "question": "A reaction which takes place in the core of a nuclear reactor is describsd by the following equation : .\npp] Bu 4n + “pa + Kr + Sin + 1744 MeV |\nMass of one nuclide of BS U = 235.0439 u\nMass of one nuclide of ‘$2 Ba = 141.9164u .\nMass of one nuclide of 3! Kr = 90.92340\n(@) The fel rods in the reactor contain 1.0 x 10\" kg of U-235 isotope, Calculate the total energy released from the complete\nwe fission of all the U-235 nuclei in tlie fuel rods. (3 marks)\nt . we . .\nm A\nLo\nen\nfe\nQ3. (b) Ifthe mean power output of the reactor is 500 MW and the efficiency of conversion of nuclear energy to electrical = i\nenergy is 40%, estimate the time for which the fuel rods can be used, (2 marks) _\na I\neee\neee\n7\nit, (¢) Explain why the fuel rods are usually replaced well before the time estimated in (b) has elapsed. (2 marks) . |\na ; . |\nFA\nbd ,\ne () Inan emergency, explain how the reactor can, be shut down immediately. (2 marks) 4\neee .\naf\ngi na :\na Part B: : .\nThe following question is designed to give supplemental exercise for this chapter.",
+      "marking_scheme": "(@) Number of U-235 nuclei = —__ IS 2 56) x10” » TY\n235.0439 »1,661 x10 *t\nEnergy released = 2.561 x 10° x'174.4 MeV ; “ty\nLo = 4.47 x 10° MeV <OR 7.15% 10\" I> ah\n4.47 10°\" x 108 x L6x 107 x 04 - a\nTime = . 1\n500x 10° : t\n5.72x10°s <OR 159x10°hours or 6620days or 18.1 years> [1]\n(c) The percentage of U-235 in the fuel rods will decrease as time goes on. {1]\nChain reaction cannot be maintained when the concentration of U-235 is below a certain level. ion}\nae (b) Insert all the control rods into the reactor core : 16)\n80 as to absorb all the fission neutrons. ied]"
+    },
+    {
+      "id": 144,
+      "type": "long",
+      "year": "",
+      "question": "The figure below shows a fission reactor used to generate electrical energy by fission of uranium-235.\nconcfete'shield - - : :\ncounol ods <i igtila ,\nSs = steam generator\nfuel rods = =e\nmE 2 ee cS\nmn, pressurized water circuit _\no (2) @) State the meaning of the binding energy of a nucleus. (1. mark)\n2 ee\nQa. G@_ Gi’ The binding energy of the muclens FU is found to be 7.391 MeV/nucleon. Calculate the mass of one nucleus :\na _ ‘ i\nas of 3 U , in atomic mass unit. Give your answer to three decimal places, @ marks) |\nGiven : mass ofa proton = 1.00728 u; mass of a neutron = 1,00867 u\nEs ree\nee\na\n(b) One of the possible fission reaction of U-235 is given by the following equation :\noy By bp > \"gBa + kr + 390\nge\nes .\nrae Given : Mass of one nucleus of '{Ba = 140.917 u; mass of one nucleus of %Kr = 91,923 u.\nroa (@) There are three fission netitrons released in each fission of U-235 nuclide. What is the importance of these fission\n4 neutrons ? (C. mark)\naf\n8 (i) Calculate the energy release in the fission of one U-235 nucleus, express your answer in joule. (2 marks)\na\nie Gil) Hence calenlate the total energy that cau be released from the complete fission of 1 kg of pure U-235 fuel rod.\noy ; (2 marks)\nTo\nae (c) In the above fission reactor, the total mass of pure U-235 in the fuel rods is 1200 kg. The fuel rods have te be replaced\nof once a year. ‘The mean power output of the reactor is 700 MW.\nnt (What is the efficiency of conversion of nuclear energy to electrical energy ? (2 marks)\n7 , _ __\nos\n7 | : (ii) Moderator has to be put into the reactor in pridtice. Wiiat is ‘the fimetion of the moderator ? (1 mark) .\ni Je Ue\n(iii) In case of emergency, what action should be taken to shit down the reactor 7 (1 mark)\n(d) Do you support the development of nuclear energy ? Give TWO reasons for your answer. (2 marks)\nggg\nhs DUNO Orr ea\noa",
+      "images": [
+        "images/q144.png"
+      ],
+      "marking_scheme": "@ @ Binding energy of a nucleus is the energy required to completely separate all the nucleons in the nucleus. a3)\nwl (i) Mass defect in forming a nucleus of 23U = 7.391 x 235 x a = 186560 i) -\na Mass of one nuclous of 738 U = (235 ~ 92) x 1.00867 + 92x 1.00728 ~ 1.8656 = 235.0440 [1]\na (b) (The fission neutrons ensure that the chain reaction can be sustained. IW\n(il) Mass defect : Am = 235.044 - 140.917 - 91.923 — 2x 1.00867 = 0.18666 u [i]\na\nal Energy released: E = 0.18666 x 931 x 10°x 16x10 = 2.78 x 107 WwW\nOR :\nEnergy released : E = 0.18666 x 1,661 x 10° x (3 x 10°Y = 2,79 x 10M ty\nBe (i) Number of U-235 nuclei = —____._!____\"_ = 2.5614 x 10 mM -\n235,050x1.661x10-\"\na Total energy released = 2.5614 x 10% x 2.78 x 10! = 7.12x10%J <eccept 7.15 x 10 J> f)\n(©) @ Total nuclear energy that can be released = 1200 x7.12'« 107 = 8.54x 10S <nccept 8.58 x 10\" T>\nTotal electrical energy generated = 700 x 10°x 1 x 365 x24 x 3600 = 221 x 10 J 11)\nEfficiency = = x 100% = 25.9%  <accept 25.5% to 26.1%> tu]\nFa -\nis (i) Moderator is used to slow down the fission neutrons\nay 80 as to increase the probability of neutron capture by the U-235 nuclei. f1]\nES Gii) AI the control rods would be inserted into the reactor\ne to absorb alll the fission neutrons and stop all the reactions. {1}\na\nBel, .\nFa (®  Leupport with reasons : (any TWO) +1]\nE * Nuclear energy does not produce air pollution, thus cause less harm to our environment.\n2 * Nuclear energy provides an alternative source of energy since fossil fuel has limited supply. , .\nds * Nuclear energy does not release greenhouse gases, thus reduce the global warming of the earth. ,\nThe running cost of a nuclear power plant is lower, thus nuclear energy is cheaper. .\ni oR\n1 do not support with reasons : (any TWO) . O+\nvo * Once accident occurs in nuclear power plant, it would be very serious,\nThe capital investment of nuclear power plant is very high.\nThe disposal of radioactive waste causes a serious problem.\nis * There are still other sources of renewable energy that can be developed."
+    },
+    {
+      "id": 145,
+      "type": "mc",
+      "year": "SP",
+      "question": "The solar constant is 1367 W m™ (power per unit area from the Sun reaching the outer atmosphere) and the Earth-Sun |\ndistance is 1.50 x 10\"' m (Le. 1 AU), estimate the total radiation power of the Sun, H\nPs A. 39x 10° W i\nB. 3.2x 107 W\nC. 23x10\" w ;\nD. 7.7x 10\" W",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ". . ii\nz ii\nH i\nRoch |\nTotal radiation power of the Sun = 1367 x4 ax (1.5 x 109)? = 3.9 x 10% W\nE v qd) The density of air p is assumed constant to give the constant maxinmum power.\n4 ¥ (2) The direction of wind is assumed constant, otherwise, the maximum power would change. :\nA ¥ @) The area swept by the turbine 4 is assumed constant to give the constant maximum power.\n2 P = 1x 10? x cos 30° x 20 x 12% = 2078 W ;\nEe\n4 P= Lpdv?x30%\n2 (360 x 10°) = £(4.2) (er4 (10)? x 30%\nr= 252m"
+    },
+    {
+      "id": 146,
+      "type": "mc",
+      "year": "SP",
+      "question": "In estimating the maximum power available from a wind turbine, what is assumed to be true ? .\n(1). The density of air is constant.\na (2) The direction of wind relative to the orientation of the turbine is unchanged. .\na (3) The area swept by the turbine is constant.",
+      "options": [
+        "A. ()&Q)only",
+        "B. (1) &@) only Be Cc. @&G)ocaly ,",
+        "C.",
+        "D. (1), @) &@) Part B;: 4 The following questions marked with {PP} are the Practice Paper questions of the new DSE Examination. ; . Bae a i"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 147,
+      "type": "mc",
+      "year": "PP",
+      "question": "Estimate the electrical power output ofa 20 m” solar panel when it is . . ,\nilluminated with sunlight of intensity 1 kW m at an angle of 30° to sunlight\niy the vertical. Given : efficiency of the solar panel = 12%",
+      "image": "images/q147.png",
+      "options": [
+        "A. 1200W si Ca :",
+        "B. 1386 W",
+        "C.",
+        "D. 2400 W : ."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 148,
+      "type": "mc",
+      "year": "PP",
+      "question": "A wind turbine has an overall efficiency of 30% and its output power is 360 kW when the wind blows normally at the turbine\nwith a constant velocity of 10 m s“', Find the length of the blades of the wind turbine. Given : density of air = 1.2 ke ma\ne A 41m\nB. 7.6m\nBE C. 138m\nD. 252m\nTh PartC:\nme ‘The following question marked with { } is the past DSE question. The number inside the bracket represents the year of the\nof examination, I",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 149,
+      "type": "mc",
+      "year": "2012",
+      "question": "The blades of a wind turbine are 5 m long, whicH are set to rotate when wind blows nommally at 12 ms\". The overall\ni i  efficiency of the wind nmrbine is 25%, Estimate the number of wind turbines required to generate an electrical power output\nof 1 MW. -\noH Given : density of air = 1.2 kgm.\nahi A 12\noy\nB. 49\nvd Cc, 122\nD.. 196",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B  l\na P= dpAvixI%xn\n(1x 105 = 41.2) x0 5)? x (12)? x 25% xen .\nn= 49.2 « 49"
+    },
+    {
+      "id": 150,
+      "type": "mc",
+      "year": "2012",
+      "question": "The difference in water levels of a hydroelectric power plant is 50 m. Water passes through the turbine of the power plant at\nthe lower water level at a rate of 3600 kgs‘, Estimate the efficiency of the turbine if its output power is 1 MW.",
+      "options": [
+        "A. 32%",
+        "B. 60% ;",
+        "C. 68%",
+        "D. 75% Bh | a PartD: Hae . Be | The following question marked with [ ] is the past HKAL question. The number inside the bracket represents the year of Bed the examination. . i"
+      ],
+      "answer": "C",
+      "explanation": "C  ;\nse Pa = Meh = (3000) (9.81) (50) = 1.47x 10°W :\nwe t .\nie . P, 1xi0*\nes Efficiency: = tou = 1X10\" yo0% = 68%\nne iclency : 7] 2, Ta7xi0® x cy 4 ;"
+    },
+    {
+      "id": 151,
+      "type": "mc",
+      "year": "2006",
+      "question": "The intensity of the solar radiation falling normally on the earth’s surface due to the overhead sum is about 500 W m”. Itis\nknown that about z of the solar radiation reaching the earth is absorbed by the atmosphere. Estimate the total power output\na ofthe sun. (Given : earth - sun separation =- 1,5 x 10° lan) ,\nPas A. 1x1? W\nBac B. 4x10\" W\npoe c 1x 10% W\nAa D. 4x 10% w i\nSa PartE: ;\nPhe ‘The following questions are designed to give supplemental exercise for-this chapter. .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nnh Intensity of solar radiation reaching the top of atmosphere = 500 x3 = 1500 W m?\nTotal power output ofthe sun = 1500x4\"x(15x10\"Y = 4,24x10%W= 4x1 wo -"
+    },
+    {
+      "id": 152,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can be classified as renewable energy ?\nB ~ (1) tidal energy\nso (2) wind energy\nit 2 _(3) nuclear energy .",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only ied 2) & G) only",
+        "C.",
+        "D. (1), 2) & @)"
+      ],
+      "answer": "A",
+      "explanation": "A\ni Tidal energy and wind energy are renewable,\nNuclear energy is not renewable."
+    },
+    {
+      "id": 153,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following energy sources is/are duc to the origin of solar radiation 7\ni (1) wind energy\n(2) hydroslectric energy\n(3) tidal energy",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & @) only",
+        "C. (2) &(3) only",
+        "D. ),@&@)"
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) The sum heats the air, warm air rises up, the convection of air then gives the wind.\nial v (2) The sun evaporates the water in oceans to form clouds, the clouds give rain,\nfl and the rain water at high level rans down to give hydroelectric energy.\nTidal energy is due to the gravitational attraction force of the Moon and the self-rotation of the Earth. .\nOD\ni v qd) Different latitude would receive different sunlight, the latitude closer to the equator would receive more.\nf i v (2) Places at different altitude absorb different amount of sunlight. ”\n3 ¥ (3) Weather of the day would affect the sunlight, as cloudy days have little sunlight.\n1. 6D\n4 v qi) Some street lamp systems use solar cells to absorb sunlight to give out electricity,\nwhich then stored in batteries and to be used at night.\n4 i v (2) The weather stations at some remote places where electricity is not available, solar cells are used.\nba! Y @) Artificial satellites use solar cells for its operation in space.\ne! | 2 86D ;\ns Y — (t)_ The tracking system helps to absorb direct sunlight.\n1 v Q@) Lenses can converge and concentrate sunlight to the effective area of the solar cells. i\nThe anti-reflecting coating can increase the absorption of the solar radiation.\naE ‘\nBUA\nA. ‘The electric field in the p-n junction of the semiconductor should direct from n-type to p-type. .\ni y B. Light gives energy to create the pairs of electrons and holes. ,\nC. The holes are treated as positive charges and movable along the direction of the electric field.\nv dD The free electrons are negatively charged, thus move in the opposite direction of the electric field.\nba Be _\n240 Kgs\netl\nPow = wel x = (240) x (9.81) (120) x 84% = 237KW"
+    },
+    {
+      "id": 154,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following would affect the amount of solar radiation falling on the surface of the Barth's surface ? ‘\na (1) the latitude of the place :\n(2) the altitude of the place i\nigs (3) weather of the day\na A Q)&Qonly -\nB. (1) &@) only\nC. @)&(3) only\nD. 0), &G)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 155,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following areas are the solar cells being used in Hong Kong 7\nae (1) street lamp systems\nPe (2) weather stations\n(3) artificial satellites",
+      "options": [
+        "A. ()&Q) only",
+        "B. (1) &@) only .",
+        "C. (2) & (3) only : :",
+        "D. @e&@)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 156,
+      "type": "mc",
+      "year": "",
+      "question": "What facilities are installed to increase the solar tadiation absorbed by a solar cell panel ?\nFa (1) A tracking system rotates the solar panel to face the Sun.\nef (2) Lenses are used to concentrate direct Sunlight to the effective area of the solar cells,\n4 @) There is an anti-reflection coating on the top of the solar cell.\nBe A. (1) & (2) only :\nB. (1) &(3) only\nC. (2)& (3) only .\nae D (),.Q&@)",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 157,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements concerning a solar cell is NOT correct 7",
+      "options": [
+        "A. The electric field in the p-n junction of the solar cell directs from the P-type to the n-type. .",
+        "B. When light is incident on the p-n junction of the solar cell, pairs of electrons and holes are created.",
+        "C. The holes act as positive charges and move in the direction of the electric field.",
+        "D. The free electrons move in the opposite direction of the electric field, ."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 158,
+      "type": "mc",
+      "year": "",
+      "question": "In a hydroslectric power plant, water falls for 120 m at a rate of 240 kg per second pass the turbine generator, what is the\nad electrical power generated by the generator. Assume an overall energy conversion efficiency of 84%. .",
+      "options": [
+        "A. 148kW ;",
+        "B. 237kW",
+        "C. 368kW ; ; .",
+        "D. 584kW . 7"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 159,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the flat-plate collector of a solar heater is/are correct ?\no i (1) Large number of flow tubes is used to increase the thermal contact with the absorber plate,\noa (2) The absorbér plate has white colour to reduce the emission of radiation.\n(3) The heat insulating box can reduce heat loss to the surroundings by conduction and by convection.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1)&(3) only i",
+        "C. (2) & (3) only",
+        "D. (1), @)&@) ."
+      ],
+      "answer": "B",
+      "explanation": "B\n(1)_Large number of flow tubes can increase the thermal contact areas, ;\n3 * (2) The absorber plate should be dark in colour to absorb more radiation as blac colour is @ good absorber.\n4 v Q) The box ean reduce heat lost to the surroundings when the water is heated up to a higher temperature,\nA\nBo 6\nBe ; v (1) When there is no sunlight in cloudy or rainy days, the furnace cennot operate,\nY (2) Large area is needed to place thousands of mitrors for collecting sunlight.\noe v (3) The building of equipments is expensive.\na v w The reflectors are concave in shape for collecting and reflecting sunlight.\ncn ¥ Q) The sunlight would be reflected to the focus at the focal plane, thus the receiver is placed there.\na ¥ (3) ‘The tracking system can absorb more direct sunlight to increase its power output.\na |"
+    },
+    {
+      "id": 160,
+      "type": "mc",
+      "year": "",
+      "question": "A solar furnace consists of thousands of mirrors to track the sunlight and produces a very high temperature to heat water into\ni steam, which then used to drive turbine generators to give out electricity. What is/are the disadvantage(s) of using solar\n4 furnace for generation of electricity 7 ,\n4a \\ (1) The output is not steady.\ni (2) The furnace requires a very large land area to place the thousands of mirrors.\nit | (3) The capital vost of building the furnace is very high.",
+      "options": [
+        "A. ()& Q)only Sy B. (1)& (G)only",
+        "B.",
+        "C. (2)&@) only",
+        "D. (1),@7&G)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 161,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the concentrating collector of a solar heater is/are correct ?\na i (1) The concave reflectors can reflect sunlight to the receiver.\ni (2) The receiver is placed at the focal line of the reflectors.\nj | (3) The collector is controlled by a tracking system to follow the direct sunlight.,",
+      "options": [
+        "A. (1) &(@) only ;",
+        "B. (1) &@) only",
+        "C. @)&G) only ahs DBD (@&G@) .",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 162,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can increase the efficiency ofa solar cooker ? .\nSe (1) The reflector is covered with aluminium foil to increase the reflection of solar radiation. :\nma (2) The metal container is painted black to increase the absorption of solar radiation. :\ni | (3) The container is placed inside a sealed glass bottle to reduce heat loss by conduction and convection.\nzl A (1) & Q)only .\nB. (1) &(3) only\nC. (2) &(@) only\nD. (),@)&@) : - . .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\ne ¥ (@1)_—_ Aluminium has silvery surface to increase the reflection of solar radiation.\na ¥ (2) Black colour body is good absorber.\nnd ¥ @) The sealed bottle can reduce heat lost to the surroundings. ‘\no OA\na fi v (1) ‘Hydroelectric power is a renewable energy source that has unlimited supply.\na v (2) The use of hydroelectric power would not give out greenhouse Bases to cause global warming.\nee * @) ‘The building of dam causes many environmental problems,\na 200A 2\na Intensity of solar radietion on the Barth's surface = 1360 x 42% = $71.2 Wav\ne Total solar energy arriving at the Hong Kong land in 1 s = $71.2 «1100 x 10° = 6.28 x 10\" w\nS Total solar energy arriving at the Hong Kong land in 1 hour = 6.28 x 10\" x 3600 = 2.3.x 10%3\nA. Solar cooking does not use fossil fuels, thus no smoke and polluted air are emitted.\nB. WEsolar cookers are used instead of burning trees or charcoals, plenty trees can be saved,\nx c. Solar cookers cook food much slower, as it takes a long time to accumulate the energy of the sunlight.\nb v Dd. Burning woods give out smoke and poisonous gases that infects the respiratory system of’ children,\n2 Generation of electricity is by solar cells.\nye) '\nBy P= $pAvxn\na . Pav\noP = 200x2? = 1600 W ;\n24 OB .\nwf !\nA P=tpavxn= 41.3) (wx 20°) (12)? x 35% = 4.94x10°W = 494kW :\n2. «=«=&B\noa Photovoltaic cells have efficiency of about 10% to 20%.\n96, B\nca v qi) The extraction of fuels from underground has to remove the trees for the installation of large machines..\n(2) The mining process does not emit greenhouse gases.\nsf ¥ @) The mining process may disturb the wildlife habitat,"
+    },
+    {
+      "id": 163,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the advantage(s) of using hydroelectric power ?\n(1) Ithas unlimited supply. .\nBh “ | (2) It would not cause global warming.\nbs hb | 3) It would not have any adverse impact on the environment. : .",
+      "options": [
+        "A. (1) & (2) only S| B, (1) &@) only",
+        "B.",
+        "C. (2) & (3) only Bane D. (),@)&@) ued)",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 164,
+      "type": "mc",
+      "year": "",
+      "question": "Take the solar constant as 1360 W m®, and assuming that on average this is reduced to 42% dus to the absorption in the\noS atmosphere, calculate the total solar energy arriving at the land of Hong Kong in an hour at the noon, if the total land area of\na Hong Kong is about 1100 kn.",
+      "options": [
+        "A. 23x 10°7",
+        "B. 3.6% 10°",
+        "C. 46x 10s",
+        "D. 62x 10\"J"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 165,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is NOT the advantage of promoting solar cookers in development countries ?",
+      "options": [
+        "A. Solar cooking produces no smoke and no pollution,",
+        "B. Plenty trees can be saved by using solar cookers. :",
+        "C. Solar cookers can cook food faster than induction cookers. . . He D. By using solar cooking, children can be relieved from the infections of respiratory sickness, .",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 166,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is NOT the application of solar heating ?",
+      "options": [
+        "A. To heat water.",
+        "B. To warm buildings.",
+        "C. To cook food.",
+        "D. To generate electricity."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 167,
+      "type": "mc",
+      "year": "",
+      "question": "A wind turbine gives out an electrical power of 200 W for a certain wind speed, What would be the power output if the\nEY . speed of wind is doubled ?",
+      "options": [
+        "A. 400W",
+        "B. 600 W : . Ba Cc. 300W",
+        "C.",
+        "D. 1600 W"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "type": "mc",
+      "year": "",
+      "question": "The blades of a wind turbine have lengths of 20 m each, The overal! efficiency of the wind turbine is 35%. Density of air is\na 1.3kgm™, What is the electrical power output when wind blows normally at an average speed of 12 ms? ?",
+      "options": [
+        "A. 268kW .",
+        "B. 494kW",
+        "C. 682 kW oH D. 857kW ;",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "type": "mc",
+      "year": "",
+      "question": "What is the approximate efficiency of commercial photovoltaic cells currently ?",
+      "options": [
+        "A. around 1%",
+        "B. around 20% He C, around 50% : se",
+        "C.",
+        "D. nearly 100%"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the adverse effect of mining to extract fossil fuels from underground ?\nwy (1) Mining may involve deforestation. ,\nan (2) Mining may emit greenhouse gases.-\n(3) Mining may affect the habitat for wildlife,",
+      "options": [
+        "A. (1) &Q) only ;",
+        "B. (J) & (3) only",
+        "C. (2) &(3) only",
+        "D. (1), 2) & G) if"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following consequence may result due to global warming ? :\n8 (1) The icebergs at North Pole would melt.\n5 iz (2) The sea level would rise.\ni iH (3) The magnetic field of the Earth may change.\naan H",
+      "options": [
+        "A. (1) & (2) only ; . H",
+        "B. (1) & (3) only",
+        "C. @)&@) only",
+        "D. (1), @& GB) a"
+      ],
+      "answer": "A",
+      "explanation": "A\nna v qd) When the temperature of the Earth increase, more ice at the North pole would melt.\neS v @) Duc to the melting of ice into water, the sea level would rise.\ne t * @) Global warming does not affect the magnetic field of the Earth."
+    },
+    {
+      "id": 172,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following way can reduce the global greenhouse offect ?\nAr (1) Save electricity,\nrer (2) Use mass transportation instead of driving,\na! (3) Plant more trees. :",
+      "options": [
+        "A. (1) &(Q) only",
+        "B. (1) & @)only Se Cc. @) & (3) only",
+        "C.",
+        "D. (1), (2) & G) Pat ;"
+      ],
+      "answer": "D",
+      "explanation": "D\nal ¥ q) By saving electricity, less fossil fuels are used, thus less greenhouse gases are produced.\nQ) Use mass transportation can save energy, thus save fossil fuels. .\ney v (3) Plant more trees can help to absorb and reduce carbon dioxide which is a greenhouse pas.\nre\ni More sunlight can be focused to the receiver, thus the temperature can be higher. ;\na | ‘\n7 ; = D\nInfrared radiation, visible light and ultraviolet radiation can all be converted into electrical energy by solar cells."
+    },
+    {
+      "id": 173,
+      "type": "mc",
+      "year": "",
+      "question": "Solar water heater with parabolic reflector can heat water to a higher temperature than solar water heater with fiat plate\ni collector because\nBet A. energy coming from the sun can be focused by the parabolic reflector.\nBae : B. the parabolic reflector eliminates heat lost from the heated water.\nca : 4 C. the parabolic reflector reflects all the infrared radiation emitted from the heated water back to the water.\nae j D. the parabolic reflector focuses the infrared radiation from the sun while letting the visible light to pass through.\nah\ni .",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following about current photovoltaic cells is/are true ? .\nve (1) Photovoltaic cells can convert infrared radiation into electrical energy.\nas | (2) Photovoltaic celis can convert visible light into electrical energy.\ncom (3) Photovoltaic cells can convert ultraviolet radiation into electrical energy.",
+      "options": [
+        "A. (1) & (2) only ,",
+        "B. (1) &G) only",
+        "C. (2) & (3) only",
+        "D. 0),@&@)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "type": "mc",
+      "year": "",
+      "question": "ae j D. the parabolic reflector focuses the infrared radiation from the sun while letting the visible light to pass through.\nah\ni .\nAY M30. Which of the following about current photovoltaic cells is/are true ? .\nve (1) Photovoltaic cells can convert infrared radiation into electrical energy.\nas | (2) Photovoltaic celis can convert visible light into electrical energy.\ncom (3) Photovoltaic cells can convert ultraviolet radiation into electrical energy.",
+      "options": [
+        "A. (1) & (2) only ,",
+        "B. (1) &(3) only Bey C. (2) &G) only vA D. @),@)&@) MBI. Which ofthe following about application of solar electricity in Hong Kong is/are tru ? Le l (1) Hong Kong does not have any solar panels, . (2) The’Hong Kong Observatory uses solar panels to provide electricity for weather stations, i (3) Solar panels are installed in government and as well as private buildings in Hong Kong.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "C\n1 8 03] ‘Many solar panels have been used in Hong Kong buildings.\n1 v (2) The weather stations in remote areas where no electricity can reach use solar cells to provide electricity.\nq ! 4 v (3) More and more buildings are designed to make use of solar panels to save electricity.\nGEA\nei A\ned m 270\near P= Meh= (24 _y9.8102) = 0.368 W\na4 t (aax3e00™ 002)"
+    },
+    {
+      "id": 176,
+      "type": "mc",
+      "year": "",
+      "question": "A windmill is used to raise water from a well. .The depth of the well is 12 m. The windmill raises 270 kg of water every day.\noe ‘What is the useful power extracted from the wind ?",
+      "options": [
+        "A. 0.368 W",
+        "B. 0.938 W",
+        "C. 9375 W",
+        "D. 135"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "type": "long",
+      "year": "2012",
+      "question": "(a) It is known that even on a clear day, the atmosphere absorbs an average of 26.8% of solar power. Find the maximum\nsolar power per unit area reaching the Barth’s surface. Given : solar constant = 1366 Wm. (i mark)\nI\na (b) State the energy conversion of a solar cell and suggest a way to improve’its absorption of energy. (2. marks}\n7 oo > +> |\nHi\neh eee\na : “(c) Solar Impulse is a Swiss project to make a solar-powered aircraft that can fly Jong distances. Its first prototype HB-SLA\nhas four engines driven by batteries which are charged by the solar cells installed on the aircraft, HB-SIA made a\nmy successful international flight in May 2011. The specifications of HB-SIA are as follows :\nPower of each engine is 7.35 kW\ni * The surface area of each solar cell panel = 0.0172 m? .\nfc © Conversion efficiency of solar cells = 12% during midday at normal incidence of solar radiation\nAssume that all the electrical power output of the soler cells is shared equally by the four engines, Estimate the\nas number of solar cells required if each engine is driven to its full power. Assume that all the solar cells of HB-SIA\nBa receive the same solar power per unit area found in (a). (3 marks)\nae\nB (i) For the 2011 flight, a total of 11628 solar cells are installed on HB-SIA for a certain reason, which would not have\naon been enough to drive the four engines to their full power. Suggest a practical reason for such a design, (1 mark)\nTTT\nke : ; ee a\n(@). Explain why solar power is said to be a renewable energy source. Besides solar power, suggest a renewable energy\ni source that is most feasible to be used in Hong Kong. Justify your choice. (3 marks)\nag ee\n7 Part B:\nQs The following question marked with [ |] is the past HKAL question. The number inside the bracket represents the year of\nthe examination. :",
+      "marking_scheme": "(@) Maximum power per unit area = 1366 x (1 - 26.8%) = 1000 W ea\n(b) Solar cell converts solar energy to electrical energy. (1)\na An anti-reflective coating on the solar cell can improve the absorption of energy. eh\nal\nPe (6) 1000 W mr? x 0.0172 m? xn x 12% = 7.35 x 10 Wx 4 PI\n3\nie n= 14200 ; . 0]\n4 : (ii) The total weight of the solar eells should not exceed the loading capacity of the aircraft. fy]\nOR\n7 The aircraft may not have enough surface area to carry too many the solar cells. (y\nae\na (@ Solar power can be regenerated in a relatively short time, thus it has unlimited supply. tt]\nir Wind power should be most feasible to be used in Hong Kong, [1]\nay There are many coastal areas in Hong Kong, where wind is available to drive the wind turbines. (4)\nae"
+    },
+    {
+      "id": 178,
+      "type": "long",
+      "year": "2009",
+      "question": "Wind carries a lot of kinetic energy and wind turbines can harness wind power as an altemative energy source, Suppose air\nof density p flows as wind with speed v and turns the blades of a wind turbine as shown. The blades sweep out a cross-\na sectional area 4 facing normally to the wind.\nom on lade\n8 - vf‘ .\na i ‘\nee EKG i\n7 .s fj —+—area swept A\nBa wind ><\nse\ncs Fa (a) By considering the amount of air passing through the wind turbine in one second and assuming that about 35% of\neee its kinetic energy is converted to the mechanical energy of the turbine, show that the wind turbine delivers a power of\ngS kpAv\" and find the values of the constants k and n. (5 marks)\nSal . -\nspeit . SNS nNTIDUnUD IONS e\nied\n2 XS eer\neen\nBal ITO\neal ;\naS (b) Suggest TWO advantages and TWO disadvanteges of using wind power as an alternative energy source. (4 marks)\nSel\nPa ee Te\nke PartC: ;\ny ‘The following questions are‘designed to give supplemental exercise for this chapter.\nwits . .",
+      "images": [
+        "images/q178.png"
+      ],
+      "marking_scheme": "(a) Volume of air passes through the wind turbine per second = Veay\nba t\nss Mass of air passes through the wind turbine per second = ™ = p¥ = pAv WW\nint -t\na\noH Kinetic energy of air passes through the wind turbine per second = ae = twavv = zpa¥ fan}\nmA t\nme Power output of the wind turbine = 0.35x Lp4v = O175 pAv a)\nET k= 0175 iY\na . “ n=3 WW\n() Advantages (any TWO of the following) +1]\nue , % ~— Itis arenewable source of energy. -. . :\n2% — Its cost is comparable to using fossil fuels. : ;\nIt is arelatively clean source of energy (i.e. without pollution).\nBe | (Accept any other reasonable answers) .\nc Disadvantages (any TWO of the following) {141}\niu %  Itis not aréliable source of energy ; it could happen that there is no wind for the whole day. ,\na | 2% Low power output, thus very large area is required to jnstall enough wind turbines to give a large amount of energy.\no ei s& ‘Wind turbines often have to be installed fer from urban areas, since they are unpleasant and noisy.\nai\nbee (Accept any other reasonable answers)\nI\n(250) i"
+    },
+    {
+      "id": 179,
+      "type": "long",
+      "year": "",
+      "question": "A solar heater is used to heat 250 kg of water initially at 15°C to a temperature of 60°C in a time of 8 hours. The solar\nconstant is 1370 W m™?, In average, the atmosphere absorbs 35% solar radiation. Given that the specific heat capacity of\naa water is 4200 J kg? °C, :\nhe |\naid (a) Calculate the power that should be supplied to the water to fulfil the above heating process. (2 marks)\nWh |\nwo aa\nal .\n4 _—____— a\nBa Oo\n4 $$\nQ3. (b) Ifthe conversion efficiency of solar heater is 45%, what should be the area of the collecting panel that is required for the |\nabove heating process 7 . @ marks)\neee\ni\nof\n7s ee\nas i\nwh (c) State TWO disadvantages of utilizing solar power. (2 marks) |\nnee",
+      "marking_scheme": "@ P= —car= 259 _ x (4200) (60-15) L\nt (8x3600) al\n1640 W 1]\n(b) Intensity of solar energy reaching the Earth’s surface = 1370 x (1 - 35%) = 890.5 Wm? 1] |\n(890.5) x A x 45% = 1640 et) i\nQ9. m? nD |\n(c) Any TWO of the followings : 2]\n2% — Solar power is only available during the day, .\na ** Solar power is not steady, as clouds may block the sunlight,\na 3% Solar power kas low power output. |\n2 — Solar power requires large area to collect sunlight,"
+    },
+    {
+      "id": 180,
+      "type": "long",
+      "year": "",
+      "question": "A wind turbine is built to generate electrical energy. The blades sweep through an area of A during their rotation. Wind of |\na speed y is incident onto the blades, and the average density of air is p. :\n2S (a) Derive an expression for the maximum power that can be extracted from the wind. (3 marks}\n4\nBeh re |\nad a i\noh (>) State TWO assumptions in deriving the above expression. (2 marks) |\ni ST\na (©) Suppose the average density of air is 1.2 kg m™. Wind of speed 10.5 m s™ blows normally towards a wind turbine, with\nMe the length of each blade 1.6 m. Immediately after passing through the blades, the wind speed is reduced to'4.5 m s7.\na Calculate the maximum output power of the wind turbine. (3 marks)\nIf :\ne i\n6 :",
+      "marking_scheme": "(2) Volume of air passes through the wind turbine per second = Vo say OI :\nt\nMass of air passes through the wind turbine per second = = pV = pAy iba) :\n4 . t\ni Kinetic energy of air passes through the wind turbine per second = ae = 1lydvy = dpav (]\nd t .\nMaximum power that can be extracted from the wind = 4 paw’ ; i\n(b) Assumptions : (aay TWO of the followings) (2) |\nThe wind blows normally towards the wind turbine. !\na sk All the wind is stopped by the wind turbine.\nThe density of air is constant.\nE ) P=tpav ai\nme = £12) «mx (LO? x [(10.5)' - (4.5)\"] ; “om\n5150 W ou"
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "topic": "HG5 : Kinetic Theory",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 19",
+      "question": "When observed through a microscope, smoke particles in a smoke cell are seen to be in continuous random motion. This is mainly due to",
+      "options": [
+        "A. the motion of air molecules.",
+        "B. air currents.",
+        "C. the motion of atoms in the smoke particles.",
+        "D. heat radiation from the illuminating lamp of the smoke cell."
+      ],
+      "answer": "A",
+      "explanation": "The motion of air molecules causes the hitting of air molecules onto the large smoke particles, thus the smoke particles perform zig-zag motion. This is called Brownian motion."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 18",
+      "question": "When a constant mass of gas is compressed inside a vessel at constant temperature, the pressure of the gas increases. This is because\n(1) the average distance between gas molecules decreases.\n(2) the frequency of the gas molecules hitting the wall of the container increases.\n(3) the average speed of the gas molecules increases.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Although the average distance between gas molecules is decreased due to the decrease of volume, it cannot explain why the pressure is increased.\n(2) When volume of container is decreased, distance between two walls is decreased, thus the gas molecules bombard the walls more frequently, therefore pressure is increased.\n(3) Since there is no change in temperature, thus the speed of molecules remains unchanged."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 9",
+      "question": "The pressure exerted by a gas in a container would increase if\n(1) the average speed of the gas molecules were increased.\n(2) the number of gas molecules were increased.\n(3) the volume of the container were increased.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) If the average speed of gas molecules is increased, the bombardment with the walls of container would become more violently and more frequently, thus pressure is increased.\n(2) If the number of gas molecules is increased, the bombardment with the walls of container would become more frequently, thus pressure is increased.\n(3) If the volume is increased, the bombardment with the walls of container would become less frequently, thus pressure is decreased."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 20",
+      "question": "When a constant mass of gas is heated at constant volume inside a vessel, the pressure of the gas increases. The main reasons include that\n(1) the average speed of the gas molecules increases.\n(2) the frequency of the gas molecules hitting the wall of the vessel increases.\n(3) the average spacing between the gas molecules increases.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) When temperature is increased, the kinetic energy and the average speed of gas molecules must increase.\n(2) When the average speed of gas molecules increases, the molecules hit the wall more frequently.\n(3) Since the volume is constant, average spacing of gas molecules remains unchanged."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 18",
+      "question": "Some gas is sealed inside a container of fixed volume. If the gas is heated, which of the following statements is/are true ?\n(1) The pressure of the gas increases.\n(2) The kinetic energy of the gas molecules increases.\n(3) The density of the gas increases.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) When the gas is heated, average speed of gas molecules must increase. Gas molecules hit the walls of container more violently and more frequently. Thus pressure increases.\n(2) When a gas is heated, its temperature must increase, thus its kinetic energy is increased.\n(3) Since the volume is fixed, its density must also be unchanged."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 19",
+      "question": "Which of the following statements concerning the Brownian motion of smoke particles in air is/are correct ?\n(1) The Brownian motion is caused by collision between smoke particles.\n(2) The air molecules are moving randomly in all directions.\n(3) The mass of air molecules is almost the same as that of smoke particles.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Smoke particles undergo Brownian motion as air molecules bombard the smoke particles but not the collision between smoke particles themselves.\n(2) Air molecules move randomly to give collision with smoke particles and causes Brownian motion.\n(3) The mass of smoke particles is much larger than the mass of each air molecule."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 16",
+      "question": "Which of the following can increase the average kinetic energy of the molecules of a fixed mass of gas ?\n(1) Heating the gas at constant volume\n(2) Increasing the volume of the gas at constant pressure\n(3) Reducing the volume of the gas at constant temperature",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) When a gas is heated, its temperature must increase, thus the kinetic energy must increase.\n(2) At constant pressure, the volume of gas can be increased by increasing the temperature only.\n(3) If temperature is constant, the kinetic energy of molecules must be constant."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 18",
+      "question": "If the volume of a fixed mass of gas is reduced at constant temperature, the pressure of the gas increases. Which of the following correctly account(s) for the increase in pressure ?\n(1) The gas molecules hit the container wall more frequently.\n(2) The average spacing between the gas molecules increases.\n(3) The average speed of the gas molecules increases.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) When the volume is decreased, distance between two walls of container is decreased, thus the gas molecules hit the walls more frequently, therefore pressure is increased.\n(2) The average spacing should be decreased when volume is decreased.\n(3) The average speed should be unchanged when temperature is constant."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 20",
+      "question": "The diagram shows a mechanical model of a gas. Which of the following processes can be used to demonstrate the variation of the pressure with the volume of a fixed mass of gas under constant temperature ?",
+      "image": "images/q9.png",
+      "options": [
+        "A. Varying the weight of the disc.",
+        "B. Varying the power of the motor.",
+        "C. Varying the size of the ball bearings in the cylinder.",
+        "D. Varying the number of ball bearings in the cylinder."
+      ],
+      "answer": "A",
+      "explanation": "A. Varying the weight of disc means varying the pressure of gas.\nB. Varying the power of the motor means varying the temperature.\nC. Varying the size of ball bearings means varying the mass of the gas molecules.\nD. Varying the number of ball bearings means varying the number of gas molecules."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 17",
+      "question": "Energy is supplied to a fixed mass of gas which is kept at a constant volume. Which of the following statements is INCORRECT ?",
+      "options": [
+        "A. The average speed of the gas molecules increases.",
+        "B. The average spacing between the gas molecules increases.",
+        "C. The gas molecules hit the container wall more frequently.",
+        "D. The temperature of the gas increases."
+      ],
+      "answer": "B",
+      "explanation": "A. When energy is supplied to a gas, its temperature must increase, thus the kinetic energy of gas molecules must increase, thus the average speed is increased.\nB. Since the gas is kept at constant volume, the average spacing does not change.\nC. Since the average speed is increased, the gas molecules hit the wall more frequently and more violently.\nD. When energy is supplied, its temperature must increase."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 23",
+      "question": "A fixed mass of gas is heated at a constant pressure. Which of the following statements is/are correct ?\n(1) The average speed of the gas molecules increases.\n(2) The average spacing between the gas molecules increases.\n(3) The number of gas molecules remains unchanged.",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Under heating, the temperature of the gas must increase, and thus the average speed is increased.\n(2) When heating under constant pressure, the volume of container must increase, thus the average spacing of molecules must also increase.\n(3) For a fixed mass of gas, the number of gas molecules must also be unchanged."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 23",
+      "question": "Which of the following descriptions concerning the gas molecules is correct when a fixed mass of gas is compressed and also heated at the same time ?",
+      "options": [
+        "A. Average spacing between the gas molecules: remains unchanged | Average speed of the gas molecule: increases",
+        "B. Average spacing between the gas molecules: decreases | Average speed of the gas molecule: increases",
+        "C. Average spacing between the gas molecules: decreases | Average speed of the gas molecule: decreases",
+        "D. Average spacing between the gas molecules: decreases | Average speed of the gas molecule: remains unchanged"
+      ],
+      "answer": "B",
+      "explanation": "When a gas is compressed, its volume is decreased, thus the average spacing is decreased. When a gas is heated, its kinetic energy increases, thus the average speed of the gas molecules increases."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 21",
+      "question": "The diagram shows a mechanical model of a gas. The weight of the disc and the power of the motor can give a measure of two different properties of the gas. What are these two properties ?",
+      "image": "images/q13.png",
+      "options": [
+        "A. Weight of the disc: Pressure | Power of the motor: Volume",
+        "B. Weight of the disc: Pressure | Power of the motor: Temperature",
+        "C. Weight of the disc: Volume | Power of the motor: Temperature",
+        "D. Weight of the disc: Temperature | Power of the motor: Pressure"
+      ],
+      "answer": "B",
+      "explanation": "Weight of the disc simulates the pressure of the gas. Power of the motor simulates the temperature of the gas."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 24",
+      "question": "The diagram shows a mechanical model of a gas. The ball bearings are set into motion by a motor-driven vibrating platform. Which of the following statements is/are correct if the operating voltage of the motor is increased ?\n(1) The disc rises to a higher level.\n(2) The average speed of the ball bearings increases.\n(3) The average spacing between the ball bearings increases.",
+      "image": "images/q14.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) When the operating voltage is increased, the average speed of ball bearings is increased. The ball bearings thus hit the disc more violently to increase the volume.\n(2) When the operating voltage is increased, the average speed of ball bearings is increased.\n(3) When the volume is increased, the average spacing between ball bearings is increased."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 23",
+      "question": "Which of the following can increase the average kinetic energy of the molecules of a fixed mass of gas ?\n(1) increasing the volume of the gas at constant pressure\n(2) increasing the pressure of the gas at constant volume\n(3) increasing the pressure of the gas at constant temperature",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) At constant pressure, the volume of a gas can be increased by increasing the temperature only.\n(2) At constant volume, the pressure of a gas can be increased by increasing the temperature only.\n(3) At constant temperature, the kinetic energy of gas molecules must remain unchanged."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 19",
+      "question": "Figure (a) shows a mechanical model of a gas and Figure (b) shows the P-V relation of a fixed mass of ideal gas at a certain temperature. If the operating voltage of the motor in the model is increased, which of the following denotes a corresponding transition in the P-V graph (point X represents the initial state of the gas) ?",
+      "image": "images/q16.png",
+      "options": [
+        "A. X -> A",
+        "B. X -> B",
+        "C. X -> C",
+        "D. X -> D"
+      ],
+      "answer": "A",
+      "explanation": "When the operating voltage of the motor is increased, it simulates the increase of temperature. Since the disc remains unchanged, it represents no change of pressure. As temperature is increased but pressure is unchanged, the volume must increase. Thus the change should be from X to A."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 23",
+      "question": "A column of gas is trapped inside a cylinder. The piston is now pushed slowly causing the gas to be compressed at a constant temperature. Which of the following statements about the gas molecules in the cylinder is/are correct ?\n(1) The average speed of the gas molecules increases.\n(2) Each gas molecule exerts a greater impact force on the walls of the cylinder in each collision.\n(3) The gas molecules collide more frequently with the walls of the cylinder.",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) The average speed of the gas molecules does not change as the temperature is constant.\n(2) Since the average speed is unchanged, the impact force of each molecule is unchanged.\n(3) As the volume decreases, the distance between the piston and the walls of container decreases, the gas molecules will collide more frequently with the walls of the container."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 5",
+      "question": "Two gases X and Y are maintained at the same temperature. The molecular mass of X is 9 times that of Y. What is the ratio of the r.m.s. speed of molecules of gas Y to that of molecules of gas X ?",
+      "options": [
+        "A. 3",
+        "B. 3√2",
+        "C. 9",
+        "D. 18"
+      ],
+      "answer": "A",
+      "explanation": "For same temperature, molecules have the same kinetic energy Ek. Ek = 1/2 m c^2 => c proportional to 1/√m => cY / cX = √(mX / mY) = √(9/1) = 3."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 12",
+      "question": "An ideal gas inside a container of volume V has a pressure P. If the mass of the gas is M, what is the r.m.s. speed of its molecules ?",
+      "options": [
+        "A. √(PV / (3M))",
+        "B. √(PV / M)",
+        "C. √(3PV / M)",
+        "D. √(PVM)"
+      ],
+      "answer": "C",
+      "explanation": "As PV = (1/3) N m c^2, so PV = (1/3) M c^2 => c = √(3PV / M)."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 32",
+      "question": "A cylinder containing an ideal gas is fitted with a piston maintained at a constant temperature. The piston is moved very slowly until the volume of the cylinder becomes halved. Which of the following quantities would be doubled ?\n(1) The average speed of the gas molecules in the cylinder.\n(2) The average momentum of the gas molecules in the cylinder.\n(3) The average force exerted by the gas molecules on the piston.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) As T is kept constant, r.m.s. speed c is unchanged, so average speed is unchanged.\n(2) Average speed is unchanged => average momentum is unchanged.\n(3) V -> (1/2)V => P -> 2P (by PV = constant) => F -> 2F (by F = PA)."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 11",
+      "question": "A fixed mass of gas at room temperature occupies a volume of V. The gas is heated and allowed to expand to a final volume of 2V with its pressure doubled. The average kinetic energy of the gas molecules is",
+      "options": [
+        "A. halved.",
+        "B. unchanged.",
+        "C. doubled.",
+        "D. increased four times."
+      ],
+      "answer": "D",
+      "explanation": "PV = nRT. As P -> 2P and V -> 2V, so T -> 4T. Since average kinetic energy Ek proportional to T, Ek increases 4 times."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 11",
+      "question": "A gas vessel of volume 1000 cm^3 contains 0.72 g of an ideal gas at a pressure of 100 kPa. What is the r.m.s. velocity of the gas molecules ?",
+      "options": [
+        "A. 20 m s^-1",
+        "B. 110 m s^-1",
+        "C. 340 m s^-1",
+        "D. 650 m s^-1"
+      ],
+      "answer": "D",
+      "explanation": "PV = (1/3) N m c^2 = (1/3) M c^2. (100 × 10^3)(1000 × 10^-6) = (1/3)(0.72 × 10^-3) c^2 => c = 650 m s^-1."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKAL 1986 Paper I - 16",
+      "question": "The density of a gas is 0.179 kg m^-3 at the temperature of 0°C and pressure of 100 kPa. What would be the r.m.s. velocity of the gas molecules at a temperature of 91°C ?",
+      "options": [
+        "A. 231 m s^-1",
+        "B. 470 m s^-1",
+        "C. 1290 m s^-1",
+        "D. 1490 m s^-1"
+      ],
+      "answer": "D",
+      "explanation": "At 0°C, P = (1/3) ρ c^2 => 1 × 10^5 = (1/3)(0.179) c1^2 => c1 = 1290 m s^-1. At 91°C, c proportional to √T => 1290 / c2 = √((0+273)/(91+273)) => c2 = 1490 m s^-1."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 18",
+      "question": "Which of the following is NOT an assumption of the kinetic model of ideal gases ?",
+      "options": [
+        "A. Attractive forces between the gas molecules are negligible.",
+        "B. The duration of collision between gas molecule and the walls is negligible compared with the time between collisions.",
+        "C. The collisions of gas molecules with the walls of the container cause no change in the average kinetic energy of molecules.",
+        "D. The gas molecules suffer negligible change of momentum on collision with the walls of the container."
+      ],
+      "answer": "D",
+      "explanation": "Perfectly elastic collision => change of momentum = mc - (-mc) = 2mc. Momentum of molecules must change during collision, so D is incorrect."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 17",
+      "question": "An ideal gas is at an absolute temperature T. If m is the mass of a gas molecule, then the r.m.s. speed of the molecules is",
+      "options": [
+        "A. √(3RT / m)",
+        "B. √(RT / (m NA))",
+        "C. √(3RT / (m NA))",
+        "D. √(RT NA / m)"
+      ],
+      "answer": "C",
+      "explanation": "PV = (1/3) N m c^2 and PV = nRT => nRT = (1/3) N m c^2 => (N/NA) RT = (1/3) N m c^2 => c = √(3RT / (m NA))."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 12",
+      "question": "Smoke particles in air are observed to have Brownian motion observed by microscope. The Brownian motion of the smoke particles is mainly caused by",
+      "options": [
+        "A. the interaction between oxygen and the nitrogen molecules.",
+        "B. collisions between air molecules.",
+        "C. collisions between smoke particles.",
+        "D. collisions between air molecules and smoke particles."
+      ],
+      "answer": "D",
+      "explanation": "Smoke particles perform Brownian motion due to the collision between air molecules and smoke particles."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 15",
+      "question": "An ideal gas is contained in a cylinder. The piston is slowly pushed into the cylinder so that the temperature remains unchanged. Which of the following statements is NOT correct ?",
+      "options": [
+        "A. The mass of the gas remains the same.",
+        "B. The pressure of the gas increases.",
+        "C. The number of the molecules per unit volume increases.",
+        "D. The average speed of gas molecules increases."
+      ],
+      "answer": "D",
+      "explanation": "A. The mass of the gas inside the cylinder must be unchanged since the gas is enclosed by the cylinder.\nB. By Boyle's Law, the decrease of volume gives the increase of pressure.\nC. As the volume decreases, more gas molecules are contained in a unit volume, thus the number of molecules per unit volume increases.\nD. As the temperature is unchanged, the average speed should also be unchanged."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 17",
+      "question": "Two identical vessels contain two different gases A and B, which are treated as ideal gases. If the ratio of their molar masses and absolute temperatures are 8 : 1 and 2 : 1 respectively, what is the ratio of their r.m.s. molecular speeds ?",
+      "options": [
+        "A. 1 : 4",
+        "B. 1 : 2",
+        "C. 1 : 1",
+        "D. 2 : 1"
+      ],
+      "answer": "B",
+      "explanation": "c = √(3RT / Mm) proportional to √(T / Mm). cA / cB = √((TA/TB)(MB/MA)) = √(2/1 × 1/8) = 1/2."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 13",
+      "question": "Container X contains hydrogen gas while container Y contains oxygen gas. If both of the hydrogen molecules in X and the oxygen molecules in Y have the same r.m.s. speed, which of the following deduction must be correct ?",
+      "options": [
+        "A. The gas in X has a higher temperature than Y.",
+        "B. The gas in X has a higher pressure than Y.",
+        "C. The gas in X has a lower temperature than Y.",
+        "D. The gas in X has a lower pressure than Y."
+      ],
+      "answer": "C",
+      "explanation": "By c = √(3RT / Mm), for same c => Mm proportional to T. Since MH2 < MO2 => MX < MY => TX < TY."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKAL 1991 Paper I - 10",
+      "question": "A container holds an ideal gas on the Earth. If the container is brought to the surface of the Moon with the same temperature and the same volume, which of the following properties of the gas molecules is/are the same ?\n(1) The average momentum change when a molecule of the gas rebounds from a wall of the container\n(2) The average kinetic energy of a molecule of the gas\n(3) The weight of a molecule of the gas",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) At the moon, the mass of molecule and temperature remain unchanged, thus the momentum change should be the same.\n(2) At the moon, the temperature remains unchanged, thus the average kinetic energy should be the same.\n(3) At the moon, the gravity g is smaller, thus the weight mg would be smaller and not the same."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKAL 1991 Paper I - 17",
+      "question": "A fixed mass of ideal gas at room temperature and atmospheric pressure occupies a volume of 0.2 m^3. The gas is heated and allowed to expand to a final volume of 0.4 m^3 with its pressure doubled. The root mean square speed of the gas molecules is",
+      "options": [
+        "A. reduced to one quarter of its original value.",
+        "B. halved.",
+        "C. unchanged.",
+        "D. doubled."
+      ],
+      "answer": "D",
+      "explanation": "PV = (1/3) M c^2 => c = √(3PV / M) proportional to √(PV). c'/c = √((P'/P)(V'/V)) = √(2 × 0.4/0.2) = 2 => c' = 2c."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKAL 1991 Paper I - 19",
+      "question": "Smoke particles in air inside a smoke cell are seen to undergo Brownian motion by viewing through microscope. Which of the following statements concerning Brownian motion is/are correct ?\n(1) The motion is caused by collisions between air molecules and smoke particles.\n(2) The experiment makes it possible to see the motion of the air molecules.\n(3) The motion is irregular because air is a mixture of gases, and the molecules have different masses.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) When thousands of air molecules collide with a smoke particle, the random resultant force makes the smoke particles move in zig-zag path, and this is the Brownian motion.\n(2) Air molecules are invisible even under microscope.\n(3) The irregular motion of smoke particles is due to the random collisions of air molecules on the smoke particles; it would still occur even for a single type of gas."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 14",
+      "question": "The molar mass of oxygen gas and hydrogen gas are 32 g and 2 g respectively. What is the ratio of the r.m.s. speed of oxygen molecules to that of hydrogen molecules at room temperature ?",
+      "options": [
+        "A. 1/16",
+        "B. 1/4",
+        "C. 1",
+        "D. 4"
+      ],
+      "answer": "B",
+      "explanation": "c = √(3RT / Mm) proportional to 1/√Mm. cO2 / cH2 = √(MH2 / MO2) = √(2 / 32) = 1/4."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 18",
+      "question": "Two identical gas vessels X and Y contain oxygen and hydrogen respectively. Both gases are at room temperature and atmospheric pressure. Which of the following statements is/are true concerning the two gases in both containers ?\n(1) The number of gas molecules is the same.\n(2) The r.m.s. speed of gas molecules is the same.\n(3) The frequency of collision of gas molecules with the walls of container is the same.",
+      "image": "images/q34.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Same V, T, P => same n and same N (by PV = nRT).\n(2) Different molar mass Mm => different c (by c = √(3RT / Mm)).\n(3) Different c => different collision frequency f (for same volume V and same number N)."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 21",
+      "question": "The r.m.s. speed of the molecules of a certain gas is 341 m s^-1 at 25°C. Find the molar mass of this gas.",
+      "options": [
+        "A. 21.8 g",
+        "B. 33.8 g",
+        "C. 42.6 g",
+        "D. 63.9 g"
+      ],
+      "answer": "D",
+      "explanation": "c = √(3RT / Mm) => 341 = √(3(8.31)(25 + 273) / Mm) => Mm = 0.0639 kg = 63.9 g."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 35",
+      "question": "Two identical vessels contain two different ideal gases A and B. If the ratio of their absolute temperatures and the ratio of their root-mean-square speed of the molecules are respectively 2 : 1 and 3 : 1, what is the ratio of their molar mass ?",
+      "options": [
+        "A. 2 : 3",
+        "B. 2 : 9",
+        "C. 1 : 6",
+        "D. 9 : 2"
+      ],
+      "answer": "B",
+      "explanation": "As c = √(3RT / Mm) => Mm = 3RT / c^2 proportional to T / c^2. MA / MB = (TA / TB)(cB / cA)^2 = (2/1)(1/3)^2 = 2/9."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 39",
+      "question": "Which of the following statements concerning a real gas are correct ?\n(1) The collisions between gas molecules and the walls of a container are not perfectly elastic.\n(2) The size of the gas molecules cannot be neglected.\n(3) Intermolecular attraction forces between gas molecules cannot be neglected.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) Incorrect; otherwise, the molecules would lose energy and stop moving after a certain time period.\n(2) Gas molecules of real gas have size that is not negligible.\n(3) Intermolecular attraction forces of real gas are significant."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 32",
+      "question": "Which of the following is NOT a basic assumption of the kinetic theory of an ideal gas ?",
+      "options": [
+        "A. All gas molecules are in random motion.",
+        "B. All gas molecules move with the same speed at a certain temperature.",
+        "C. All gas molecules are point particles that have no physical size.",
+        "D. All collisions between gas molecules and the walls of the container are perfectly elastic."
+      ],
+      "answer": "B",
+      "explanation": "Speed of molecules should have a distribution, with an average value of speed, rather than all moving at the same speed."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 40",
+      "question": "The r.m.s. speed of the molecules in a fixed mass of an ideal gas is c at 80°C. If the temperature is increased to 160°C, what would be the r.m.s. speed of the gas molecules ?",
+      "options": [
+        "A. 2 c",
+        "B. 1.4 c",
+        "C. 1.2 c",
+        "D. 1.1 c"
+      ],
+      "answer": "D",
+      "explanation": "As c proportional to √T, c2 / c1 = √(T2 / T1) => c2 / c = √((160 + 273) / (80 + 273)) = 1.1 => c2 = 1.1 c."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 20",
+      "question": "Two gas vessels contain hydrogen and oxygen gas respectively. They have the same temperature and pressure. If both gases are assumed to be ideal, which of the following physical quantities must be the same for the two gases ?",
+      "options": [
+        "A. The r.m.s. speed of the gas molecules",
+        "B. The volume of the gas",
+        "C. The mass per unit volume of the gas",
+        "D. The number of gas molecules per unit volume"
+      ],
+      "answer": "D",
+      "explanation": "By PV = nRT, since P and T are the same, the ratio n/V is the same for the two gases. As the number of gas molecules N is proportional to the number of mole n, they have the same number per volume N/V."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 22",
+      "question": "The following is the kinetic equation for ideal gas :\nP = (1/3) (N m / V) c^2\nIn the above equation, the product N m represent",
+      "options": [
+        "A. the total mass of the gas.",
+        "B. the mass of one mole of the gas.",
+        "C. the number of molecules in unit volume of the gas.",
+        "D. the number of molecules in one mole of the gas."
+      ],
+      "answer": "A",
+      "explanation": "N represents the total number of molecules; m represents the mass of each molecule. N m thus represents the total mass of all the gas molecules."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 23",
+      "question": "An ideal gas is contained in a gas vessel at a certain temperature. The gas is heated until its pressure reaches 1.2 times its initial value. Calculate the percentage increase in the average kinetic energy of the gas molecules.",
+      "options": [
+        "A. 10%",
+        "B. 20%",
+        "C. 44%",
+        "D. It cannot be determined since the number of moles of gas molecules is not known."
+      ],
+      "answer": "B",
+      "explanation": "As the volume is unchanged in a closed vessel, P proportional to T. When pressure reaches 1.2 times, the absolute temperature also reaches 1.2 times. As the average kinetic energy is proportional to the absolute temperature (KE proportional to T), the average kinetic energy also reaches 1.2 times. Thus the percentage increase is 20%."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 41",
+      "question": "Which of the following is NOT an essential assumption of the kinetic model of ideal gas ?",
+      "options": [
+        "A. The number of molecules in the container is large.",
+        "B. The volume occupied by the molecules is negligible compared with the container's volume.",
+        "C. There is no collision between the molecules.",
+        "D. There are no intermolecular forces of attraction between two molecules at any separation."
+      ],
+      "answer": "C",
+      "explanation": "Molecules may collide with each other when they move (elastic collisions)."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 42",
+      "question": "Two different ideal gases are contained in two identical vessels. Both vessels are at the same temperature. Which of the following physical quantities about the two gases in their vessels must be the same ?\n(1) the pressure of the gas\n(2) the number of molecules per unit volume\n(3) the average kinetic energy of molecules",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Since the two vessels are identical, their volumes are the same and temperatures are the same. However, their pressure and number of mole may not be the same.\n(2) Since the number of mole may not be the same, the number of molecules per unit volume may also not be the same.\n(3) Since their temperatures are the same, their average molecular kinetic energy must be the same."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 36",
+      "question": "Two vessels X and Y contain equal mass of an ideal gas. The pressure of the gas in X is equal to that in Y, while the temperature of the gas in X is higher than that in Y. Which of the following statements is/are correct ?\n(1) The average separation of the gas molecules in X is greater than that in Y.\n(2) Every gas molecule in X has greater kinetic energy than that in Y.\n(3) The collision frequency of the molecules on each wall of the vessel in X is greater than that in Y.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) As they have equal mass, their number of mole n must be the same. By PV = nRT, as their pressures P are the same, since X has higher temperature, the volume of vessel X is greater, thus the molecules in X have greater average separation.\n(2) Although the average kinetic energy of gas molecules in X is greater, there are some gas molecules in X that may have kinetic energy less than that of Y, as the molecules have a range of speed.\n(3) Since the temperature of X is higher, the average speed of gas molecules in X is greater. Thus the gas molecules in X hit the wall more vigorously with greater momentum. To have the same pressure, the collision of gas molecules in X must be less frequent."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 4",
+      "question": "Two vessels contain hydrogen and oxygen gas respectively. Both gases have the same pressure and temperature and are assumed to be ideal. Which of the following physical quantities must be the same for the two gases ?",
+      "options": [
+        "A. The volume of the gas",
+        "B. The mass per unit volume of the gas",
+        "C. The r.m.s. speed of the gas molecules",
+        "D. The number of gas molecules per unit volume"
+      ],
+      "answer": "D",
+      "explanation": "By PV = nRT, n/V = P/(RT). Since P and T are the same, the ratio n/V is the same for the two gases. As the number of gas molecules N is proportional to the number of mole n, they have the same number of gas molecules per unit volume N/V."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 5",
+      "question": "A fixed mass of an ideal gas is contained in a cylinder fitted with a frictionless piston as shown in the figure. If the gas is cooled under constant pressure,\n(1) the average separation of the gas molecules will decrease.\n(2) the r.m.s. speed of the gas molecules will decrease.\n(3) the number of collisions per second of the gas molecules on the piston will decrease.",
+      "image": "images/q47.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Under constant pressure, as temperature decreases, volume decreases. Thus the average separation will decrease as it depends on the volume of the gas.\n(2) As the gas is cooled, the temperature decreases, thus KE decreases and r.m.s. speed decreases.\n(3) As the r.m.s. speed decreases, the gas molecules hit the walls less violently. Thus the gas molecules must hit the walls more frequently so that the pressure is the same."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 3",
+      "question": "In which of the following situations would the r.m.s. speed of the molecules of a fixed mass of an ideal gas increase ?\n(1) The gas is heated under constant volume.\n(2) The gas expands under constant pressure.\n(3) The gas is compressed under constant temperature.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) As the gas is heated, its temperature must increase, thus r.m.s. speed would increase.\n(2) At constant pressure, the gas expands only when temperature increases, thus r.m.s. speed must increase.\n(3) Under constant temperature, average kinetic energy and r.m.s. speed remain unchanged."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 4",
+      "question": "Vessel X of volume V and vessel Y of volume 2V are connected by a short narrow tube as shown. Initially, tap S is closed and the same kind of ideal gas at the same temperature is contained in X and Y at pressure 2p and p respectively. The tap S is then opened and equilibrium state is finally reached with the temperature unchanged. Which statement is INCORRECT ?",
+      "image": "images/q49.png",
+      "options": [
+        "A. Before S is opened, both vessels contain the same number of gas molecules.",
+        "B. Before S is opened, the average kinetic energy of the gas molecules in both vessels is the same.",
+        "C. When S is opened, a net flow of gas from X to Y occurs.",
+        "D. When equilibrium is reached, the gas pressure becomes (3/2) p."
+      ],
+      "answer": "D",
+      "explanation": "A. By PV = nRT, for X: (2p)(V) = n1 RT and for Y: (p)(2V) = n2 RT, so n1 = n2, thus they contain the same number of molecules.\nB. Since average kinetic energy depends on temperature only, same temperature has same average KE.\nC. Since pressure of X is greater, there is a net flow of gas from X to Y.\nD. At equilibrium, (2p)(V) + (p)(2V) = p'(V + 2V) => p' = (4/3) p."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 3",
+      "question": "When an ideal gas is heated from 25°C to 50°C, the average kinetic energy of the gas molecules will",
+      "options": [
+        "A. double.",
+        "B. increase by 41%.",
+        "C. increase by 8.4%.",
+        "D. increase by 4.1%."
+      ],
+      "answer": "C",
+      "explanation": "By Ek = (3/2)(R/NA) T, Ek proportional to T. E2 / E1 = T2 / T1 = (50 + 273) / (25 + 273) = 1.084 = 108.4%. Kinetic energy increases by 8.4%."
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKCE 1979 Paper I - 4",
+      "question": "(a) The below figure shows a mechanical model for the kinetic theory of a gas. As the ball bearings are in motion, the mean separation between the piston and the base is h.\n(i) State how the value of h may be affected by increasing the frequency of vibration of the base. (1 mark)\n(ii) State how the value of h may be affected by adding weights to the piston. (1 mark)\n(iii) State how the value of h may be affected by reducing the number of ball bearings. (1 mark)\n(b) Explain in terms of the kinetic theory of matter, why at constant volume, the increase in the temperature of a gas causes an increase of its pressure. (3 marks)",
+      "images": [
+        "images/q51.png"
+      ],
+      "marking_scheme": "(a) (i) h increases [1]\n(ii) h decreases [1]\n(iii) h decreases [1]\n(b) When temperature increases, the gas molecules have greater K.E. and move faster. [1]\nThey bombard the container wall more violently [1] and more frequently. This causes an increase in pressure. [1]"
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 4",
+      "question": "The below figure shows a mechanical model of a gas. A large number of ball bearings are set in motion by a vibrating platform. The ball bearings represent gas molecules.\n(a) Which property of the gas would be represented in this model by (2 marks)\n(i) the weight of the disc; and\n(ii) the voltage of the d.c. supply ?\n(b) For a fixed amount of gas, when temperature is kept constant, its pressure increases as the volume decreases.\n(i) Describe how this behaviour of gas can be demonstrated using the model. (2 marks)\n(ii) Describe the change in the average speed of the ball bearings and the frequency of bombardment on the walls in this demonstration. (4 marks)\n(c) In a real situation, gas molecules could keep on moving by themselves without an external energy supply but in this model energy has to be supplied to the ball bearings continuously by the vibrating platform. Briefly explain this difference. (3 marks)\n(d) A large polystyrene ball is now placed into the cylinder. Briefly describe and explain the motion of the polystyrene ball. (3 marks)",
+      "images": [
+        "images/q52.png"
+      ],
+      "marking_scheme": "(a) (i) Pressure [1]\n(ii) Temperature [1]\n(b) (i) Add weight on the disc to decrease the volume [2]\n(ii) No change in the average speed of ball bearings. [2]\nFrequency of bombardment on the walls increases [2]\n(c) In real situation, elastic collision between gas molecules and the wall occurs [1] and thus no energy is lost due to collision. [1]\nIn this model, the collision is not elastic and kinetic energy is lost during collisions. [1]\n(d) The polystyrene ball moves with a zig-zag path (or Brownian motion) [1] since the polystyrene ball is being hit by the ball bearings [1] with a random resultant force. [1]"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 4",
+      "question": "Based on the kinetic theory of gases, explain briefly why the pressure increases as the temperature does. (3 marks)",
+      "marking_scheme": "When the temperature of a fixed volume of gas is increased, the molecules move faster. [1]\nThus they hit the container wall more frequently [1] and more vigorously. [1]\nThis increases the pressure."
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 4",
+      "question": "Describe the arrangement and motion of the molecules of the substance in the (4 marks)\n(i) solid state, and\n(ii) liquid state.",
+      "marking_scheme": "(i) Molecules are arranged in regular structure OR Molecules are closely packed [1]\nMolecules can only vibrate about their mean position. [1]\n(ii) Molecules are not arranged in regular structure OR Molecules are loosely packed [1]\nMolecules can move freely. [1]"
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 4",
+      "question": "Explain, in terms of the kinetic theory of gases, the increase in the pressure of the gas when the volume decreases at a constant temperature. (3 marks)",
+      "marking_scheme": "If the volume of the gas is decreased at constant temperature, distance travelled by the gas molecules between two walls decreases. [1]\nThus the molecules hit the container wall more frequently. [2]\nSo the pressure of the gas increases."
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 9",
+      "question": "Based on the kinetic theory, explain why the pressure of a gas increases with temperature at a constant volume. (3 marks)",
+      "marking_scheme": "As temperature increases, the speed of the gas molecules increases. [1]\nThe gas molecules hit the wall of the container more violently and more frequently. [2]\nSo pressure increases."
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 2",
+      "question": "Based on the kinetic theory, explain why the gas pressure inside a metal can increases with temperature at a constant volume. (3 marks)",
+      "marking_scheme": "As temperature increases, the speed of the gas molecules increases. [1]\nThe gas molecules hit the wall of the container more violently [1] and more frequently. So pressure increases. [1]"
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKAL 2001 Paper I - 10",
+      "question": "Two containers X and Y with volumes 100 cm^3 and 500 cm^3 respectively are connected by a tube of negligible volume as shown in the figure below. Container X contains an ideal gas at a pressure of 12 x 10^4 Pa while there is a vacuum in container Y. The temperature of the two containers is maintained at 0°C by two separate water baths with melting ice. The tap T for controlling gas flow is closed initially.\nGiven that the mass of one molecule of the ideal gas is 4.52 x 10^-26 kg.\n(a) Calculate the number of moles of gas in the container X. (2 marks)\n(b) Calculate the root-mean-square speed of the gas molecules in X. (2 marks)\n(c) Now the tap is open and the gas in X flows to Y. Finally, equilibrium state is achieved.\n(i) What is the root-mean-square speed of the gas molecules in Y ? (1 mark)\n(ii) What is the common pressure in the two vessels ? (2 marks)\n(iii) What is the number of mole of gas in the vessel Y ? (2 marks)",
+      "images": [
+        "images/q58.png"
+      ],
+      "marking_scheme": "(a) PV = nRT\n(12 × 10^4)(100 × 10^-6) = n (8.31)(0 + 273) [1]\nn = 0.0529 mol <accept answer without unit> [1]\n(b) PV = (1/3) N m c^2 = (1/3)(n NA) m c^2\n(12 × 10^4)(100 × 10^-6) = (1/3)(0.0529 × 6.02 × 10^23)(4.52 × 10^-26) c^2 [1]\nc = 500 m s^-1 [1]\nOR By c = √(3RT / Mm) = √(3(8.31)(0+273) / ((4.52×10^-26)(6.02×10^23))) [1] => c = 500 m s^-1 [1]\n(c) (i) As r.m.s. speed depends on temperature, and the temperature of gas in vessel Y is also at 0°C, c = 500 m s^-1 [1]\n(ii) Boyle's Law: P1 V1 = P2 V2\n(12 × 10^4)(100) = P (100 + 500) [1]\nP = 2 × 10^4 Pa [1]\n(iii) PV = nRT\n(2 × 10^4)(500 × 10^-6) = n (8.31)(0 + 273) [1]\nn = 0.0441 mol [1]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKAL 2006 Paper I - 5",
+      "question": "In the above Figure, an ideal gas is contained in a cylinder fitted with a piston which can move smoothly. The gas has a volume of 300 cm^3 at an atmospheric pressure of 100 kPa and a temperature of 300 K. The piston is at a height of 20 cm from the bottom of the cylinder. Given that the molar mass of the ideal gas is 4 g mol^-1.\n(a) (i) Find the number of moles of the ideal gas in the cylinder. (2 marks)\n(ii) Calculate the r.m.s. speed of the gas molecules. (2 marks)\n(b) The ideal gas in the cylinder is now heated to a temperature of 90°C while keeping the pressure at 100 kPa.\n(i) Find the equilibrium position of the piston, i.e. its height from the bottom of the cylinder. (2 marks)\n(ii) If the piston is pushed slowly back to the original position by keeping constant temperature, calculate the new pressure of the gas. (2 marks)",
+      "images": [
+        "images/q59.png"
+      ],
+      "marking_scheme": "(a) (i) PV = nRT\n(100 × 10^3)(300 × 10^-6) = n (8.31)(300) [1]\nn = 0.012 mol [1]\n(ii) PV = (1/3) N m c^2 = (1/3) M c^2 = (1/3) n Mm c^2\n(100 × 10^3)(300 × 10^-6) = (1/3)(0.012 × 4 × 10^-3) c^2 [1]\nc = 1370 m s^-1 [1]\n(b) (i) V1 / T1 = V2 / T2 [1]\n(20)/(300) = h / (90 + 273) => h = 24.2 cm [1]\n(ii) Since the process is slow, the temperature is constant.\nP1 V1 = P2 V2 [1]\n(100)(24.2) = P2 (20) => P2 = 121 kPa [1]"
+    },
+    {
+      "id": 60,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 1",
+      "question": "A balloon containing 0.01 m^3 of gas at a pressure of 100 kPa is placed inside a chamber. Air is slowly pumped out from the chamber while the temperature remains unchanged.\n(a) Explain, in terms of molecular motion, how the gas inside the balloon exerts a pressure on its inner surface. (2 marks)\n(b) Find the final pressure inside the balloon when its volume is doubled. (2 marks)\n(c) Sketch a graph to show the relationship between the pressure p inside the balloon and the volume V of the balloon. (2 marks)",
+      "images": [
+        "images/q60_1.png",
+        "images/q60_2.png"
+      ],
+      "marking_scheme": "(a) The gas molecules collide with the surface of the balloon and rebound, [1] it results in momentum change and thus gives pressure to the surface of the balloon. [1]\n(b) p1 V1 = p2 V2 [1]\n(100)(0.01) = p2 (0.02) => p2 = 50 kPa [1]\n(c) <a curve> [1]\n<the curve passing the 0.01 and 0.02 points> [1]",
+      "marking_scheme_images": [
+        "images/q60_ms.png"
+      ]
+    },
+    {
+      "id": 61,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 1",
+      "question": "The Figure above shows a solar water heating system. The heater is made from a glass-covered wooden box and the copper pipe inside is painted black. The heater is put on an inclined plane. Oil circulates between the heater and the water storage tank via the copper pipe.\n(a) (i) Explain why the copper pipe inside the box is painted black. (1 mark)\n(ii) Explain why the wooden box is covered by a sheet of glass. (1 mark)\n(iii) Explain why the oil circulates in the system in the direction as indicated in the above Figure. (2 marks)\n(b) When the oil flows through the pipe in the heater at a rate of 0.3 kg per minute, the temperature of the oil rises from 25°C to 37°C. Determine the power absorbed by the oil. Given : specific heat capacity of oil = 2500 J kg^-1 °C^-1 (3 marks)\n(c) If the wooden box is sealed and made air-tight, how would the air pressure inside change when temperature increases ? Explain briefly in terms of kinetic theory. No mathematical derivation is required. (3 marks)",
+      "images": [
+        "images/q61.png"
+      ],
+      "marking_scheme": "(a) (i) A black surface is a good absorber of radiation. [1]\n(ii) A cover can reduce heat loss due to convection of air. [1] OR A cover can trap heat by greenhouse effect. [1]\n(iii) The oil in the copper pipe inside the box is heated, becomes less dense and rises. [1]\nThe cooler and denser oil from the pipe in the storage tank will move downwards to replace the heated oil. [1]\n(b) Pt = mcΔT [1]\nP (60) = (0.3)(2500)(37 - 25) [1]\nP = 150 W [1]\n(c) The pressure increases when temperature increases. [1]\nAs temperature increases, the average speed of the gas molecules increases. [1]\nThe air molecules will then hit the wall of the box more violently and more frequently. [1]"
+    },
+    {
+      "id": 62,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 2",
+      "question": "A gas bubble rises from the bottom of a lake to the water surface. Its radius increases from 0.8 cm to 1.0 cm.\n(a) If the gas pressure in the bubble at the water surface is 1.01 x 10^5 Pa, find the gas pressure in the bubble when it is at the bottom of the lake. Assume that the temperature of the gas in the bubble remains constant. (2 marks)\n(b) Use kinetic theory to explain the change in gas pressure in the bubble as its volume increases. (2 marks)",
+      "marking_scheme": "(a) P1 V1 = P2 V2 [1]\nP1 [4/3 π × (0.8)^3] = (1.01 × 10^5)[4/3 π × (1.0)^3]\nP1 = 1.97 × 10^5 Pa [1]\n(b) Volume increases as the bubble rises but the average speed of the gas molecules remains unchanged, [1]\ntherefore the frequency of collision on the bubble's inner surface decreases, thus the gas pressure decreases. [1]"
+    },
+    {
+      "id": 63,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 2",
+      "question": "The Figure below shows a basketball connected to an air pump via a short rubber tubing. By pushing the piston inward, the pump can compress 120 cm^3 of air inside its barrel at atmospheric pressure and room temperature into the basketball for each stroke.\nInitially the volume of air inside the basketball is 6000 cm^3 and is at equilibrium with the atmospheric pressure 100 kPa. The basketball has to be pumped to a pressure of 156 kPa for an official match. Throughout the pumping process, the temperature of the basketball and the surrounding is assumed to be maintained at room temperature which is constant.\n(a) (i) Show that 3360 cm^3 of air, originally at atmospheric pressure, is required to be pumped into the basketball until its pressure is suitable for an official match. Assume that the volume of the basketball remains unchanged at 6000 cm^3. (3 marks)\n(ii) Hence estimate the minimum number of strokes needed to pump the basketball to the required pressure. (1 mark)\n(b) Use kinetic theory of an ideal gas to explain the increase of pressure inside the basketball when air is pumped into it. (2 marks)",
+      "images": [
+        "images/q63.png"
+      ],
+      "marking_scheme": "(a) (i) By Boyle's Law, P1 V1 = P2 V2 [1]\n(100)(6000 + V0) = (156)(6000) [1]\nV0 = 3360 cm^3 [1]\n(ii) N = 3360 / 120 = 28 [1]\n(b) As volume and temperature of the gas remain unchanged, [1]\nthe increase of pressure is due to the increase of number of air molecules hitting the wall per unit time. [1]\nOR As the number of air molecules increases, [1] the frequency of collision of molecules with the walls increases, thus pressure increases. [1]"
+    },
+    {
+      "id": 64,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 3",
+      "question": "The average kinetic energy of one monatomic gas molecule at temperature T is given by Ek = (3/2)(R/NA) T, where R is the universal gas constant and NA is the Avogadro constant.\nA monatomic gas is heated from 300 K to 350 K under fixed volume.\n(a) Estimate the ratio of the root-mean-square speed (c_r.m.s.) of the gas molecules at the two temperatures (c_r.m.s. at 350 K / c_r.m.s. at 300 K). (2 marks)\n(b) Thus, using kinetic theory, explain why the gas pressure would increase. (2 marks)",
+      "marking_scheme": "(a) Ek = (3/2)(R/NA) T = (1/2) m c^2 => c proportional to √T [1]\n(c_r.m.s. at 350 K) / (c_r.m.s. at 300 K) = √(350/300) = 1.08 [1]\n(b) As the temperature increases, the speed of the gas molecules increases. [1]\nGas molecules hit the walls of the container more violently and more frequently. Thus, the pressure increases. [1]"
+    },
+    {
+      "id": 65,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 2",
+      "question": "Figure 2.1 shows a large gas tank connected with a cylindrical pipe open to the atmosphere. The pipe is fitted with a smooth piston AB. This well-insulated gas tank is filled with high-pressure steam at a temperature of 237 °C under a pressure of 3.10 x 10^6 Pa while the movable piston is held stationary by a force Fp.\nGiven: atmospheric pressure = 1.0 x 10^5 Pa\n(a) (i) On Figure 2.1 indicate the force Fp. (1 mark)\n*(ii) By considering the force acting on the piston due to the difference in pressure, find the value of Fp. The piston has a cross-sectional area of 0.67 m^2. (2 marks)\n*(iii) Estimate the volume of the gas tank which contains 570 kg steam. You may treat the steam as an ideal gas. Given: mass of one mole of steam = 0.018 kg. (3 marks)\n(b) This set-up can be used as a 'steam catapult' to launch jet fighters from an aircraft carrier. A jet fighter in position to be launched is connected to the piston via an inextensible cable as shown in Figure 2.2. When the holdback behind the jet fighter is released, the high-pressure steam in the gas tank expands and pushes the piston which in turn helps to accelerate the jet fighter.\nIn a trial run of the catapult, a jet fighter (with its engine shut down) acquires a final speed of 54 m s^-1 in 1.5 s after running a distance horizontally on the deck. The mass of the jet fighter is 2.6 x 10^4 kg.\n(i) Find the work done by the net force on the jet fighter during launch. (2 marks)\n(ii) Calculate the average acceleration of the jet fighter during launch. (2 marks)\n*(iii) State whether the acceleration of the jet fighter is increasing, decreasing or uniform during launch. Explain your answer. (3 marks)",
+      "images": [
+        "images/q65_1.png",
+        "images/q65_2.png"
+      ],
+      "marking_scheme": "Not provided in the PDF."
+    }
+  ]
+}

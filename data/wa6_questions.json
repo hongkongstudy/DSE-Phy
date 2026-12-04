@@ -1,0 +1,1380 @@
+{
+  "topic": "WA6 : Sound",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 20",
+      "question": "Which of the following statements is/are correct?\n(1) Sound waves cannot be diffracted.\n(2) A louder sound travels faster in air.\n(3) Sound travels faster in water than in air.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: all waves can be diffracted. (2) False: speed of sound depends on medium, not loudness. (3) True: sound travels faster in water than in air."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 22",
+      "question": "An ultrasonic wave is sent from a ship to find the depth of the sea-bed. A signal is received 0.2 s later. Given that the speed of sound in sea water is 1500 m s^-1, what is the depth of the sea-bed?",
+      "options": [
+        "A. 75 m",
+        "B. 150 m",
+        "C. 300 m",
+        "D. 450 m"
+      ],
+      "answer": "B",
+      "explanation": "d = v Δt / 2 = (1500)(0.2) / 2 = 150 m."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 23",
+      "question": "Two sound waves of the same frequency are emitted from 2 sources A and B as shown in the diagram. What kind of interference will occur at the mid-point P when the 2 waves generated are (1) in phase; (2) anti-phase?",
+      "image": "images/q3.png",
+      "options": [
+        "A. In phase: constructive | Anti-phase: constructive",
+        "B. In phase: constructive | Anti-phase: destructive",
+        "C. In phase: destructive | Anti-phase: constructive",
+        "D. In phase: cannot be determined | Anti-phase: cannot be determined"
+      ],
+      "answer": "B",
+      "explanation": "At midpoint P, path difference is 0. In phase => constructive; anti-phase => destructive."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 21",
+      "question": "Which of the following are longitudinal waves?\n(1) sound waves transmitted through a solid\n(2) sound waves transmitted through water\n(3) waves in a vibrating string",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Sound waves in solid and water are longitudinal; waves in a vibrating string are transverse."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 23",
+      "question": "Which of the following can be reflected and diffracted?\n(1) sound waves\n(2) infra-red radiation\n(3) X-rays",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three are waves, so all can be reflected and diffracted."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 27",
+      "question": "The depth of a lake can be found by the method of echo-sounding. The depth of a short pulse sent vertically down to the bottom of the lake was received after 0.6 s. Given that the speed of sound in water is 1440 m s^-1, the depth of the lake will be",
+      "options": [
+        "A. 7.2 m.",
+        "B. 14.4 m.",
+        "C. 432 m.",
+        "D. 864 m."
+      ],
+      "answer": "C",
+      "explanation": "d = 1/2 v Δt = 1/2 (1440)(0.6) = 432 m."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 14",
+      "question": "The wavelength and velocity of a sound in air are 25 cm and 340 m s^-1 respectively. When this sound enters a medium, its wavelength becomes 75 cm. Find the velocity of the sound in the medium.",
+      "options": [
+        "A. 113 m s^-1",
+        "B. 340 m s^-1",
+        "C. 1020 m s^-1",
+        "D. 1130 m s^-1"
+      ],
+      "answer": "C",
+      "explanation": "Frequency is unchanged => v2 / v1 = λ2 / λ1 => v2 = 340 × (75/25) = 1020 m s^-1."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 22",
+      "question": "A signal of sound is sent vertically downwards from a ship. Its echo reflected from the sea bed is detected by a microphone on the ship 0.4 s later. What is the depth of the sea if the speed of sound in the sea is known to be 1500 m s^-1?",
+      "options": [
+        "A. 150 m",
+        "B. 300 m",
+        "C. 600 m",
+        "D. 3000 m"
+      ],
+      "answer": "B",
+      "explanation": "d = 1/2 v Δt = 1/2 (1500)(0.4) = 300 m."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 25",
+      "question": "The range of sound that a boy can hear is from 30 Hz to 16500 Hz. If it is given that the speed of sound in air is 330 m s^-1, what is the shortest wavelength of sound in air that the boy can hear?",
+      "options": [
+        "A. 0.02 m",
+        "B. 0.09 m",
+        "C. 11.0 m",
+        "D. 50.0 m"
+      ],
+      "answer": "A",
+      "explanation": "λ_min = v / f_max = 330 / 16500 = 0.02 m."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 24",
+      "question": "The wavelength and velocity of a sound in air are 25 cm and 330 m s^-1 respectively. When this sound enters a medium, its wavelength becomes 75 cm. Find the velocity of the sound in the medium.",
+      "options": [
+        "A. 165 m s^-1",
+        "B. 330 m s^-1",
+        "C. 660 m s^-1",
+        "D. 990 m s^-1"
+      ],
+      "answer": "D",
+      "explanation": "v2 = 330 × (75/25) = 990 m s^-1."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 27",
+      "question": "Which of the following statements about sound is/are correct?\n(1) Sound cannot travel through water.\n(2) Loudness increases with the amplitude of the sound wave.\n(3) Pitch increases with the wavelength of the sound wave.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: sound travels through water. (2) True. (3) False: pitch decreases with wavelength."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 25",
+      "question": "In the figure shown, the two loudspeakers L1 and L2 emit sound waves of wavelength 2 m. The waves emitted are exactly opposite in phase. Which of the following graphs best represents the variation of sound intensity I along the line XY?",
+      "images": [
+        "images/q12.png",
+        "images/q12_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "C",
+      "explanation": "Opposite phase: at midpoint P, Δ = 0 => destructive (min); at Q, Δ = sqrt(3^2+4^2) - 4 = 1 m = 0.5λ => constructive (max) => C."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 28",
+      "question": "A bat emits sound waves of frequency 30 kHz and receives a reflected signal from an obstacle after 0.15 s. The speed of the sound in air is 340 m s^-1. How far is the obstacle away from the bat?",
+      "options": [
+        "A. 11.3 m",
+        "B. 25.5 m",
+        "C. 51.0 m",
+        "D. 88.2 m"
+      ],
+      "answer": "B",
+      "explanation": "d = 1/2 (340)(0.15) = 25.5 m."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 27",
+      "question": "The diagrams above show the traces of two musical notes X and Y on an oscilloscope. Which of the following statements is/are true?\n(1) X has a higher pitch than Y.\n(2) The loudness of X is greater than that of Y.\n(3) X and Y are longitudinal waves.",
+      "image": "images/q14.png",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) X has shorter period => higher frequency => higher pitch. (2) X has larger amplitude => louder. (3) Sound waves are longitudinal."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 26",
+      "question": "Which of the following is an application of ultrasonic in everyday life?",
+      "options": [
+        "A. Cooking",
+        "B. TV broadcasting",
+        "C. Camera autofocusing",
+        "D. Satellite telecommunication"
+      ],
+      "answer": "C",
+      "explanation": "Ultrasonic waves are used in camera autofocusing."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 23",
+      "question": "Which of the following is/are longitudinal waves?\n(1) Ultrasonic transmitted through air.\n(2) Infrared transmitted through water.\n(3) Gamma rays transmitted through outer space.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Ultrasonic waves are sound waves (longitudinal); infrared and gamma rays are EM waves (transverse)."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 27",
+      "question": "The frequencies of two musical notes X and Y are 256 Hz and 512 Hz respectively. If X and Y both have the same amplitude, which of the following statements is/are true?\n(1) Y has a higher pitch than X.\n(2) The loudness of X is larger than that of Y.\n(3) The wavelength of Y is longer than that of X.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Higher frequency => higher pitch. (2) Same amplitude => same loudness. (3) Higher frequency => shorter wavelength."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 28",
+      "question": "Which of the following statements about ultrasonics is INCORRECT?",
+      "options": [
+        "A. Ultrasonics are longitudinal waves.",
+        "B. The frequency of ultrasonics is above 20 kHz.",
+        "C. Ultrasonics are deflected by a magnetic field.",
+        "D. Ultrasonics cannot travel through a vacuum."
+      ],
+      "answer": "C",
+      "explanation": "Ultrasonics cannot be deflected by a magnetic field."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 23",
+      "question": "Which of the following is NOT an application of ultrasonics?",
+      "options": [
+        "A. Camera autofocusing",
+        "B. Satellite communication",
+        "C. Measurement of the depth of the sea-bed",
+        "D. Detection of cracks in railway tracks"
+      ],
+      "answer": "B",
+      "explanation": "Satellite communication uses microwaves, not ultrasonics."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 25",
+      "question": "When a sound wave travels from air into water, its wavelength is increased by five times. If the speed of sound in air is 330 m s^-1, find the speed of the sound wave in water.",
+      "options": [
+        "A. 66 m s^-1",
+        "B. 330 m s^-1",
+        "C. 1650 m s^-1",
+        "D. insufficient information"
+      ],
+      "answer": "C",
+      "explanation": "Frequency is unchanged => v_water = 330 × 5 = 1650 m s^-1."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 22",
+      "question": "Which of the following statements concerning microwaves and ultrasonic waves is/are correct?\n(1) Microwaves are electromagnetic waves while ultrasonic waves are not.\n(2) Microwaves and ultrasonic waves travel with the same speed in air.\n(3) Microwaves can be diffracted while ultrasonic waves cannot.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True. (2) False: microwaves travel at c, ultrasound at speed of sound. (3) False: both can be diffracted."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 28",
+      "question": "Which of the following statements about ultrasonic waves is correct?",
+      "options": [
+        "A. They are transverse waves.",
+        "B. They are electromagnetic waves.",
+        "C. They travel with a speed of 3 × 10^8 m s^-1 in air.",
+        "D. They cannot travel through a vacuum."
+      ],
+      "answer": "D",
+      "explanation": "Ultrasonic waves are mechanical sound waves and cannot travel through a vacuum."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 25",
+      "question": "Which of the following statements about light and sound is/are correct?\n(1) Both light and sound are transverse waves.\n(2) Both light and sound travel faster in air than in water.\n(3) Both light and sound can undergo refraction when travelling from one medium to another.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Sound is longitudinal. (2) Sound travels faster in water than air. (3) True: both undergo refraction."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 28",
+      "question": "A microphone and a CRO are used to detect the sound emitted by two tuning forks X and Y in turn. The figures show the traces obtained, with the same setting of the CRO. Find the ratio of the frequency of the sounds emitted by X to that of Y.",
+      "image": "images/q24.png",
+      "options": [
+        "A. 1 : 2",
+        "B. 2 : 1",
+        "C. 4 : 5",
+        "D. 5 : 4"
+      ],
+      "answer": "C",
+      "explanation": "In the same horizontal span, X completes 2 cycles while Y completes 2.5 cycles => f_X : f_Y = 2 : 2.5 = 4 : 5."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 24",
+      "question": "A sonar on a ship is used to find the depth of the sea. An ultrasonic wave pulse is sent downwards from the ship towards the sea bed. The pulse travels with a speed of 1500 m s^-1 in sea water. If the reflected pulse is received after 0.16 s, find the depth of the sea.",
+      "options": [
+        "A. 120 m",
+        "B. 240 m",
+        "C. 480 m",
+        "D. 4688 m"
+      ],
+      "answer": "A",
+      "explanation": "d = 1/2 (1500)(0.16) = 120 m."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 22",
+      "question": "Which of the following is not a transverse wave?",
+      "options": [
+        "A. radio waves",
+        "B. visible light",
+        "C. X-rays",
+        "D. ultrasonic waves"
+      ],
+      "answer": "D",
+      "explanation": "Ultrasonic waves are longitudinal waves."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 29",
+      "question": "The above figures show the CRO displays of two musical notes X and Y. The settings of the CRO for the two notes are identical. Which of the following statements are correct?\n(1) Notes X and Y are of different qualities.\n(2) Note X is of a higher pitch than note Y.\n(3) Note X is louder than note Y.",
+      "image": "images/q27.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: different waveforms. (2) False: same period => same pitch. (3) True: X has larger amplitude."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 28",
+      "question": "The figure shows the image of a foetus (a baby not yet born) taken by a scanner. Which of the following waves should be used in the scanning process?",
+      "image": "images/q28.png",
+      "options": [
+        "A. infra-red",
+        "B. microwaves",
+        "C. ultrasonics",
+        "D. X-rays"
+      ],
+      "answer": "C",
+      "explanation": "Ultrasonics can examine a foetus without harmful radiation."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 29",
+      "question": "A ringing electric bell is placed inside a glass jar as shown. As air is pumped out of the jar, the sound will die away. Which of the following can explain this phenomenon?",
+      "image": "images/q29.png",
+      "options": [
+        "A. The hammer of the bell cannot vibrate in a vacuum.",
+        "B. Sound waves are internally reflected by the glass surface.",
+        "C. Sound waves cannot travel in a vacuum.",
+        "D. The frequency of sound waves in a vacuum exceeds the audible frequency range."
+      ],
+      "answer": "C",
+      "explanation": "Sound waves cannot travel in a vacuum."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 26",
+      "question": "Which of the following descriptions about microwaves and ultrasonic waves is correct?",
+      "options": [
+        "A. They can both travel in a vacuum.",
+        "B. They are both transverse waves.",
+        "C. They can both be deflected by magnetic fields.",
+        "D. They travel with different speeds in air."
+      ],
+      "answer": "D",
+      "explanation": "Microwaves travel at 3×10^8 m/s while ultrasonic waves travel at ~340 m/s in air."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 38",
+      "question": "Two musical notes are produced by two different kinds of musical instruments. The two notes have the same pitch but different loudness. Which of the following combinations of notes satisfies the above description? Note: The settings of the CRO for displaying the notes are identical.",
+      "image": "images/q31_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Same pitch => same period; different loudness => different amplitude; different instruments => different waveform (D)."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 37",
+      "question": "Which of the following is a unit of sound intensity level?",
+      "options": [
+        "A. decibel",
+        "B. hertz",
+        "C. sievert",
+        "D. watt"
+      ],
+      "answer": "A",
+      "explanation": "Decibel (dB) is a unit of sound intensity level."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 13",
+      "question": "Which of the following statements about sound waves are correct?\n(1) Sound waves are longitudinal waves.\n(2) Sound waves are electromagnetic waves.\n(3) Sound waves cannot travel in a vacuum.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "Sound waves are mechanical longitudinal waves and cannot travel in a vacuum."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 17",
+      "question": "A loudspeaker is connected to a signal generator to produce sound waves. The frequency f is varied and the corresponding wavelength λ is measured. The wavelength is plotted against the reciprocal of the frequency as shown above. Which of the following are correct deductions obtained from the graph?\n(1) The wavelength of the sound is inversely proportional to its frequency.\n(2) The slope of the graph is equal to the speed of the sound.\n(3) The speed of the sound depends on its frequency.",
+      "image": "images/q34.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: straight line through origin. (2) True: slope = λ / (1/f) = fλ = v. (3) False: constant slope => v is independent of f."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 34",
+      "question": "The following data show the frequencies and sound intensity levels of some musical notes produced by a piano. Which of the following statements is/are correct?\n(1) The note F has the lowest pitch.\n(2) The note D has the greatest loudness.\n(3) The note C played on a guitar will sound differently from the same note produced by the piano.",
+      "image": "images/q35.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: C has the lowest frequency (256 Hz) => lowest pitch. (2) True: D has highest intensity level (68 dB). (3) True: different quality."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 18",
+      "question": "John and Tom communicate with each other by using two paper cups connected with a string. Which of the following statements are correct?\n(1) The sound waves transmitted along the string are transverse waves.\n(2) The speed of the sound waves along the string is faster than that in the air.\n(3) When John whistles a note of 1000 Hz towards the paper cup, Tom will also hear a note of 1000 Hz.",
+      "image": "images/q36.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: sound waves along the string are longitudinal. (2) True: faster in solid. (3) True: frequency unchanged."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 20",
+      "question": "Which of the following phenomena are due to the refraction of waves?\n(1) When water waves enter shallow water from deep water, the spacing between wavefronts decreases.\n(2) A swimming pool appears shallower than it actually is.\n(3) Mary can hear loud and soft sounds alternately when she walks across in front of two loudspeakers connected to a signal generator.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) and (2) are due to refraction; (3) is due to interference."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 33",
+      "question": "Flash lamps used by professional photographers can find object distances by using infrared waves so as to adjust the flash output. Which of the following is/are the reason(s) of using infrared waves instead of ultrasonic waves in such flash lamps?\n(1) Speed of infrared waves is much faster than that of ultrasonic waves making the time for finding object distances shorter.\n(2) Objects to be photographed will usually emit infrared waves.\n(3) The sound produced by ultrasonic waves makes photographers feel annoyed.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True. (2) False: flash lamp detects reflected IR. (3) False: ultrasound is inaudible."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 36",
+      "question": "Which of the following descriptions about ultrasonic waves must be correct?",
+      "options": [
+        "A. In the same medium, the speed of the ultrasonic waves is higher than that of the audible sound waves.",
+        "B. In the same medium, the wavelength of the ultrasonic waves is longer than that of the audible sound waves.",
+        "C. In the same medium, the intensity of the ultrasonic waves is higher than that of the audible sound waves.",
+        "D. In the same medium, the frequency of the ultrasonic waves is higher than that of the audible sound waves."
+      ],
+      "answer": "D",
+      "explanation": "Ultrasonic waves have frequency > 20 000 Hz, higher than audible sound."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 37",
+      "question": "Two identical loudspeakers X and Y are connected in parallel to a signal generator. A microphone connected to a CRO detects a maximum when it is 0.2 m from X and 0.4 m from Y. It detects a minimum when it is 0.9 m from X and 0.4 m from Y. What is the possible wavelength of the sound wave?",
+      "options": [
+        "A. 0.1 m",
+        "B. 0.2 m",
+        "C. 0.4 m",
+        "D. 0.5 m"
+      ],
+      "answer": "B",
+      "explanation": "Max: Δ = 0.2 m = nλ. Min: Δ = 0.5 m = (m + 0.5)λ. Only λ = 0.2 m satisfies both (n=1, m=2)."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 39",
+      "question": "Noise barriers built along highways are used to block the noise generated by road traffic. Which of the following statements correctly explain how the noise barriers can block the noise?\n(1) The noise from vehicles is reflected.\n(2) The noise is absorbed by the noise barriers.\n(3) The noise is diffracted at the top edge of the noise barriers.",
+      "image": "images/q41.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) and (2) block noise; (3) diffraction allows noise to spread over the barrier rather than blocking it."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 14",
+      "question": "A ship uses a sonar system to detect the depth of the sea. A sound wave signal of frequency 30000 Hz is sent vertically downward from the sea surface and the reflected signal is received 5 s later. Which of the following is correct? (The speed of sound wave in sea water is 1400 m s^-1.)",
+      "options": [
+        "A. Wavelength: 4.67 × 10^-2 m | Depth: 3500 m",
+        "B. Wavelength: 4.67 × 10^-2 m | Depth: 7000 m",
+        "C. Wavelength: 9.33 × 10^-2 m | Depth: 3500 m",
+        "D. Wavelength: 9.33 × 10^-2 m | Depth: 7000 m"
+      ],
+      "answer": "A",
+      "explanation": "λ = 1400 / 30000 = 4.67 × 10^-2 m. d = 1/2 (1400)(5) = 3500 m."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 36",
+      "question": "In the figure, S1 and S2 are two identical loudspeakers connected in parallel to a signal generator. The circles represent the wavefronts of the sound wave produced. What are the changes to the loudness of the sound at X and Y if loudspeaker S1 is turned off?",
+      "image": "images/q43.png",
+      "options": [
+        "A. X: increases | Y: increases",
+        "B. X: decreases | Y: decreases",
+        "C. X: increases | Y: decreases",
+        "D. X: decreases | Y: increases"
+      ],
+      "answer": "C",
+      "explanation": "At X (crest meets trough): destructive interference initially => turning off S1 increases loudness. At Y (crest meets crest): constructive interference initially => turning off S1 decreases loudness."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 35",
+      "question": "Sound waves of 660 Hz are produced from two identical loudspeakers S1 and S2 which are connected in parallel to a signal generator. The distances S1X and S2X are 2 m and 4 m respectively. O is the midpoint of S1S2. What kinds of interference occur at X and Y respectively? Given that the speed of sound in air is 330 m s^-1.",
+      "image": "images/q44.png",
+      "options": [
+        "A. X: constructive | Y: constructive",
+        "B. X: constructive | Y: destructive",
+        "C. X: destructive | Y: constructive",
+        "D. X: destructive | Y: destructive"
+      ],
+      "answer": "A",
+      "explanation": "λ = 330/660 = 0.5 m. At X: Δ = 4 - 2 = 2 m = 4λ (constructive). At Y: Δ = 0 (constructive)."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 15",
+      "question": "Which of the following statements about sound waves is not correct?",
+      "options": [
+        "A. Sound waves are longitudinal waves.",
+        "B. Sound waves diffract when travelling through a doorway.",
+        "C. Sound waves cannot pass through a vacuum.",
+        "D. All sound waves of frequencies above 20 Hz are audible."
+      ],
+      "answer": "D",
+      "explanation": "Audible range is 20 Hz to 20 000 Hz; above 20 000 Hz is ultrasound (inaudible)."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 12",
+      "question": "In the figure, a firecracker at a position 80 m away from a building explodes and produces a bang. A girl standing 90 m away from the firecracker hears two bangs. What is the time interval between the two bangs? Given: speed of sound in air = 340 m s^-1",
+      "image": "images/q46.png",
+      "options": [
+        "A. 0.24 s",
+        "B. 0.26 s",
+        "C. 0.47 s",
+        "D. 0.50 s"
+      ],
+      "answer": "C",
+      "explanation": "t1 = 90/340 = 0.265 s. t2 = (80+80+90)/340 = 0.735 s. Δt = 0.47 s."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 39",
+      "question": "The figure shows a sound wave travelling in water. It is known that the sound waves travel faster in water than in air. After refraction, which of the following statements is/are correct?\n(1) The wavelength of the sound wave increases.\n(2) The frequency of the sound wave remains unchanged.\n(3) The sound wave bends away from the normal.",
+      "image": "images/q47.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: slower in air => shorter wavelength. (2) True: frequency unchanged. (3) False: bends towards normal."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 40",
+      "question": "Two identical loudspeakers are connected in parallel to a signal generator. O is the midpoint between the loudspeakers. When a sound intensity level meter is moved from P to Q, the graph below shows the variation of the sound intensity level received with position. Which of the following statements is/are correct?\n(1) The sound intensity level at Q is smaller because the amplitude of the sound wave decreases as it is further away from the loudspeakers.\n(2) Constructive interference occurs at point P while destructive interference occurs at point Q.\n(3) The result of the experiment shows that sound is a wave.",
+      "images": [
+        "images/q48_1.png",
+        "images/q48_2.png"
+      ],
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True. (2) False: path difference at Q is 0 => constructive. (3) False: interference (maxima and minima), not just decreasing intensity, is needed to prove wave nature."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 41",
+      "question": "Two tuning forks F1 and F2 are hit respectively to give sound notes. Their waveforms are displayed on a CRO connected to a microphone. The traces S1 and S2 observed on the screen of the CRO are given by F1 and F2 respectively. The time base of the CRO remains the same in each case. Which of the following statements is/are correct?\n(1) The period of F1 is greater than the period of F2.\n(2) The pitch of F1 is greater than the pitch of F2.\n(3) The speed of sound from F1 is greater than the speed of sound from F2.",
+      "image": "images/q49.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: S1 takes longer to complete 1 cycle. (2) False: lower frequency => lower pitch. (3) False: same speed in air."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 17",
+      "question": "A beam of ultrasound is directed from water to air as shown in the above figure. Which of the following statements is true?",
+      "image": "images/q50.png",
+      "options": [
+        "A. The refracted beam leaving the surface will bend away from the normal.",
+        "B. The refracted beam will bend towards the normal.",
+        "C. The refracted beam will travel in the same direction as the incident beam.",
+        "D. Total internal reflection will occur."
+      ],
+      "answer": "B",
+      "explanation": "Ultrasound travels slower in air than in water, so it bends towards the normal."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 18",
+      "question": "Which of the following represent the approximate noise levels\n(1) in a quiet school library?\n(2) near the road with heavy traffic?",
+      "options": [
+        "A. 30 dB | 60 dB",
+        "B. 60 dB | 90 dB",
+        "C. 30 dB | 90 dB",
+        "D. 90 dB | 60 dB"
+      ],
+      "answer": "C",
+      "explanation": "Quiet library ~ 30-40 dB; heavy traffic ~ 90-100 dB."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 22",
+      "question": "Two loudspeakers are connected to the same signal generator. A microphone placed at X detects a maximum sound intensity. When the microphone is moved upwards, maximum sound intensity is also detected at Y. Which of the following may give possible values of the wavelength of the sound emitted from the loudspeakers?\n(1) 0.04 m\n(2) 0.08 m\n(3) 0.16 m",
+      "image": "images/q52.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Path difference = 3.30 - 3.22 = 0.08 m = nλ. Possible λ: 0.08 m (n=1), 0.04 m (n=2)."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 11",
+      "question": "Two loudspeakers S1 and S2 are connected to a signal generator to give out sound waves that are in phase. The separation between S1 and S2 is 0.8 m. A student moves a microphone along a line PP' 8.0 m away from the loudspeakers and parallel to S1S2. Loud sound is detected consecutively at P, O and P'. If PP' equals 2.0 m, estimate the wavelength of the sound produced by the loudspeakers.",
+      "image": "images/q53.png",
+      "options": [
+        "A. 5 cm",
+        "B. 10 cm",
+        "C. 15 cm",
+        "D. 20 cm"
+      ],
+      "answer": "B",
+      "explanation": "S1P = sqrt(8^2 + 0.6^2) = 8.022 m; S2P = sqrt(8^2 + 1.4^2) = 8.122 m. Δ = 0.1 m = 1λ => λ = 10 cm."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 15",
+      "question": "Sound waves of frequency 1000 Hz travel from air to water as shown. If the incident wavefront makes an angle of 13° with the interface, find the angle of refraction and the wavelength of sound in water. (Given: speed of sound in air and that in water are 340 m s^-1 and 1500 m s^-1 respectively.)",
+      "image": "images/q54.png",
+      "options": [
+        "A. 2.9° | 7.7 cm",
+        "B. 2.9° | 1.5 m",
+        "C. 83° | 7.7 cm",
+        "D. 83° | 1.5 m"
+      ],
+      "answer": "D",
+      "explanation": "sin 13° / sin θ_water = 340 / 1500 => θ_water = 83°. λ_water = 1500 / 1000 = 1.5 m."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 12",
+      "question": "The above figure shows a speed detector used for measuring the speed of a toy car. The detector emits an ultrasound pulse P1 towards the car, which is reflected back to the detector as pulse R1 after 15 ms. Another pulse P2 is emitted 0.5 s after P1 is emitted and the reflected pulse R2 is received 20 ms later. Assume that the car is travelling directly away from the detector with uniform speed. Estimate its speed. Given: speed of ultrasound in air = 340 m s^-1",
+      "images": [
+        "images/q55_1.png",
+        "images/q55_2.png"
+      ],
+      "options": [
+        "A. 1.7 m s^-1",
+        "B. 2.1 m s^-1",
+        "C. 2.6 m s^-1",
+        "D. 3.4 m s^-1"
+      ],
+      "answer": "A",
+      "explanation": "d1 = 0.5×340×0.015 = 2.55 m; d2 = 0.5×340×0.020 = 3.4 m. v = (3.4 - 2.55) / 0.5 = 1.7 m s^-1."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 11",
+      "question": "Two loudspeakers are connected to a signal generator and they give out sound waves in anti-phase. A small microphone is placed midway between the two loudspeakers. The intensity of the sound detected by the microphone is close to zero. Which of the following changes can lead to a significant increase in the sound intensity detected?\n(1) Move the microphone along the x direction.\n(2) Move the microphone along the y direction.\n(3) Increase the frequency of the signal generator.",
+      "image": "images/q56.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Moving along x changes the path difference from 0, so interference is no longer destructive. Moving along y or changing frequency keeps Δ = 0."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 16",
+      "question": "A boy claps his hands in front of a cliff at the position X as shown in the above figure. He hears the echo 0.8 s later. He then walks a distance d towards the cliff and claps again at the position Y. This time he hears the echo 0.6 s later. Find d if the speed of sound in air is 330 m s^-1.",
+      "image": "images/q57.png",
+      "options": [
+        "A. 17 m",
+        "B. 33 m",
+        "C. 66 m",
+        "D. 132 m"
+      ],
+      "answer": "B",
+      "explanation": "d = 0.5 × 330 × (0.8 - 0.6) = 33 m."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "What is the approximate range of audible frequencies for a young adult?",
+      "options": [
+        "A. from 2 Hz to 2 000 Hz",
+        "B. from 20 Hz to 2 000 Hz",
+        "C. from 20 Hz to 20 000 Hz",
+        "D. from 200 Hz to 200 000 Hz"
+      ],
+      "answer": "C",
+      "explanation": "Audible range is approximately 20 Hz to 20 000 Hz."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which factors affect the quality of sound waves produced by a musical instrument?",
+      "options": [
+        "A. the amplitude of the sound waves",
+        "B. the frequency of the sound waves",
+        "C. the velocity of the sound waves",
+        "D. the waveform of the sound waves"
+      ],
+      "answer": "D",
+      "explanation": "Quality (timbre) is determined by the waveform."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Two boys both sing the same musical note 'doh'. However, the two notes can be distinguished to be sung by which boy since they have different",
+      "options": [
+        "A. speed.",
+        "B. loudness.",
+        "C. pitch.",
+        "D. quality."
+      ],
+      "answer": "D",
+      "explanation": "Different voices have different sound quality."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Mary stands between two cliffs A and B as shown in the above figure. She claps her hands and hears the first echo after 1.2 s and the second echo after 1.8 s. If the speed of sound in air is 320 m s^-1, what is the distance d between the two cliffs?",
+      "image": "images/q61.png",
+      "options": [
+        "A. 192 m",
+        "B. 288 m",
+        "C. 480 m",
+        "D. 960 m"
+      ],
+      "answer": "C",
+      "explanation": "d = 0.5×320×(1.2 + 1.8) = 480 m."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Peter sees a flash of lightning in the sky. After 6 s, he hears the bang of thunder. How far away is he from the thunderstorm? (Given: speed of light in air = 3 × 10^8 m s^-1; speed of sound in air = 320 m s^-1)",
+      "options": [
+        "A. 960 m",
+        "B. 1920 m",
+        "C. 9 × 10^8 m",
+        "D. 1.8 × 10^9 m"
+      ],
+      "answer": "B",
+      "explanation": "d = v t = 320 × 6 = 1920 m."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Arrange the following in ascending order of frequency:\n(1) the domestic mains voltage\n(2) microwaves from a mobile phone\n(3) a note of sound from a violin",
+      "options": [
+        "A. (1) (2) (3)",
+        "B. (1) (3) (2)",
+        "C. (2) (1) (3)",
+        "D. (3) (2) (1)"
+      ],
+      "answer": "B",
+      "explanation": "(1) 50 Hz < (3) ~1000 Hz < (2) ~10^10 Hz."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 22",
+      "question": "Which of the following statements about sound waves is/are correct?\n(1) Sound waves are longitudinal waves.\n(2) Sound waves are electromagnetic waves.\n(3) Sound waves cannot travel in a vacuum.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Sound waves are mechanical longitudinal waves and cannot travel in a vacuum."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 22",
+      "question": "The figure shows the waveforms of sound notes generated by a violin, a piano and a tuning fork. The scale is the same in time and intensity axes for all three waveforms. Which of the following about the sound notes are correct?\n(1) They all have the same pitch.\n(2) The qualities of sound of (Y) and (Z) are different.\n(3) (X) is generated by the tuning fork.",
+      "image": "images/q65.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Same number of cycles in same time => same frequency/pitch. (2) Different waveforms => different qualities. (3) Tuning fork gives pure sinusoidal waveform (X)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 23",
+      "question": "Which of the following about ultrasound is INCORRECT?",
+      "options": [
+        "A. Ultrasound is a longitudinal wave.",
+        "B. The frequency of ultrasound is greater than 20000 Hz.",
+        "C. In air, the speed of ultrasound is faster than the speed of audible sound.",
+        "D. In air, the diffraction effect of ultrasound is less prominent than that of audible sound."
+      ],
+      "answer": "C",
+      "explanation": "In air, the speed of ultrasound is the same as the speed of audible sound."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 19",
+      "question": "Astronauts P and Q stand at 400 m and 600 m respectively from a vertical cliff on the surface of a planet. The figure shows the top view. P claps his hands once and Q hears two clapping sounds separated by 4 s. What is the speed of sound in the atmosphere of this planet?",
+      "image": "images/q67.png",
+      "options": [
+        "A. 100 m s^-1",
+        "B. 150 m s^-1",
+        "C. 200 m s^-1",
+        "D. 250 m s^-1"
+      ],
+      "answer": "C",
+      "explanation": "Extra distance = 2 × 400 = 800 m. v = 800 / 4 = 200 m s^-1."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 18",
+      "question": "S1 and S2 are two loudspeakers connected to a signal generator but the sound waves produced by them are in anti-phase. Point O is equidistant from the loudspeakers while point P is at the distances shown in the figure from the loudspeakers. What type of interference occurs at O and P if the wavelength of the sound waves is 10 cm?",
+      "image": "images/q68.png",
+      "options": [
+        "A. O: destructive | P: constructive",
+        "B. O: constructive | P: constructive",
+        "C. O: destructive | P: destructive",
+        "D. O: constructive | P: destructive"
+      ],
+      "answer": "C",
+      "explanation": "Anti-phase: at O, Δ = 0 => destructive; at P, Δ = 3 - 2.8 = 0.2 m = 2λ => destructive."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 17",
+      "question": "Figure (a) shows a car travelling with a uniform speed along a straight road away from a stationary ultrasound generator and detector at Y. When the car is 64 m from Y, the generator emits an ultrasound pulse towards the car. The pulse is then reflected back to the detector at Y and displayed on a CRO as shown in Figure (b). Estimate the speed of the car. Given: speed of ultrasound in air is 340 m s^-1.",
+      "image": "images/q69.png",
+      "options": [
+        "A. 16 m s^-1",
+        "B. 20 m s^-1",
+        "C. 24 m s^-1",
+        "D. 32 m s^-1"
+      ],
+      "answer": "B",
+      "explanation": "Pulse emitted at 0.1 s, received at 0.5 s => reaches car at 0.3 s (0.2 s after emission). Car distance at 0.3 s = 340 × 0.2 = 68 m. Car speed = (68 - 64) / 0.2 = 20 m s^-1."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 19",
+      "question": "Which of the following statements about sound waves is/are correct?\n(1) Sound waves are electromagnetic waves.\n(2) Sound waves cannot travel in a vacuum.\n(3) Sound waves cannot form stationary waves.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) False: mechanical wave. (2) True. (3) False: all waves can form stationary waves."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 19",
+      "question": "A balloon is rising at a uniform speed of 20 m s^-1. When the balloon is at an altitude H as shown, it sends a sound signal towards the ground. After 5 s, the balloon receives the echo of the signal. Estimate H. Given: speed of sound in air = 340 m s^-1.",
+      "image": "images/q71.png",
+      "options": [
+        "A. 1600 m",
+        "B. 850 m",
+        "C. 800 m",
+        "D. 750 m"
+      ],
+      "answer": "C",
+      "explanation": "H + (H + 20 × 5) = 340 × 5 => 2H + 100 = 1700 => H = 800 m."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 21",
+      "question": "Loudspeakers S1 and S2 connected to a signal generator emit sound waves which are in phase. Point O is equidistant from the loudspeakers while at point P maximum loudness is detected. The wavelength of the sound waves is λ. Which statement is INCORRECT?",
+      "image": "images/q72.png",
+      "options": [
+        "A. Both PS1 and PS2 must be integral multiples of wavelength λ.",
+        "B. The definite value of the path difference PS2 - PS1 cannot be determined from the information given.",
+        "C. At least one point of minimum loudness can be detected between O and P.",
+        "D. Minimum loudness will be detected at P if the sound waves from S1 and S2 are in antiphase."
+      ],
+      "answer": "A",
+      "explanation": "Only the path difference PS2 - PS1 must be an integral multiple of λ; PS1 and PS2 individually need not be integral multiples of λ."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 23",
+      "question": "Which of the following are applications of ultrasound?\n(1) sterilizing drinking water\n(2) detecting cracks in railway tracks\n(3) breaking up kidney stones",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: UV sterilizes water. (2) True. (3) True."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 15",
+      "question": "An experiment is set up to measure the speed of sound in air as shown. P and Q are two microphones connected to a timer. A sound is produced at X. The timer starts when P receives the sound, and stops when Q receives the sound. The timer shows the time taken for the sound to travel from P to Q. The distance PQ and the time shown can be used to calculate the speed of sound. Which of the following statements is INCORRECT?",
+      "image": "images/q74.png",
+      "options": [
+        "A. X, P and Q must be along the same straight line.",
+        "B. The percentage error in the time measured will increase if the distance PQ is reduced.",
+        "C. The speed of sound determined should be independent of the distance between X and P.",
+        "D. The distance PQ must be equal to an integral multiple of wavelengths of the sound produced at X."
+      ],
+      "answer": "D",
+      "explanation": "Distance PQ can be any measurable distance, not necessarily an integral multiple of wavelength."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 18",
+      "question": "Two musical notes of the same pitch and loudness are produced by two different musical instruments. They sound different to the human ears because they have different",
+      "options": [
+        "A. amplitudes.",
+        "B. phases.",
+        "C. wave speeds.",
+        "D. waveforms."
+      ],
+      "answer": "D",
+      "explanation": "Different waveforms give different sound quality."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 21",
+      "question": "If the speed of sound in water is x and the speed of light in water is y, which of the following is correct?",
+      "options": [
+        "A. speed of sound in air: > x | speed of light in air: > y",
+        "B. speed of sound in air: > x | speed of light in air: < y",
+        "C. speed of sound in air: < x | speed of light in air: > y",
+        "D. speed of sound in air: < x | speed of light in air: < y"
+      ],
+      "answer": "C",
+      "explanation": "Speed of sound in air < x (water); speed of light in air > y (water)."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 21",
+      "question": "Which of the following is NOT typical sound intensity level that occurs in daily life?",
+      "options": [
+        "A. 130 dB: when an airplane take-off",
+        "B. 110 dB: at a rock concert",
+        "C. 80 dB: having a normal conversation",
+        "D. 30 dB: inside a library"
+      ],
+      "answer": "C",
+      "explanation": "Normal conversation is around 60 dB, not 80 dB."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 14",
+      "question": "Which of the following statements about waves is/are correct?\n(1) Longitudinal waves can transmit energy from one place to another but transverse waves cannot.\n(2) Sound waves propagate faster in water than in air.\n(3) Infra-red radiation is a kind of electromagnetic wave.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: both transmit energy. (2) True. (3) True."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 19",
+      "question": "Which of the following phenomena provides conclusive evidence that sound is a wave?\n(1) reflection of sound from a wall\n(2) refraction of sound at the boundary between two media\n(3) interference of sound",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (1) and (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Interference of sound provides conclusive evidence of its wave nature."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 21",
+      "question": "Which of the following statements about ultrasound is/are correct?\n(1) Ultrasound has a shorter wavelength than audible sound.\n(2) Ultrasound cannot be produced by vibrating objects.\n(3) Ultrasound cannot be heard as it cannot travel through air.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: higher frequency => shorter wavelength. (2) False: produced by vibrating objects. (3) False: travels through air but frequency > 20 kHz."
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 5",
+      "question": "Two small loudspeakers P and Q emit sound wave of the same frequency and intensity. A microphone connected to a CRO is moved along the line YX as shown in the figure below. A trace on the screen is also shown in the figure.\n(a) It is given that the time base setting is 0.1 ms cm^-1.\n(i) What is the frequency of the sound? (3 marks)\n(ii) Is this frequency below, within or above audible range? (1 mark)\n(b) The amplitude of the trace shows a maximum when the microphone is at C (on the perpendicular bisector of PQ) and gradually decreases to a minimum at B.\n(i) Explain briefly why this happens. (2 marks)\n(ii) Write down an equation to show the relationship between the distance PB, QB and the wavelength λ. (2 marks)\n(iii) If PB = 3.04 m and QB = 3.12 m, calculate the speed of sound in air. (3 marks)\n(iv) How would the distance CB be affected, when sound of a lower frequency is used? (1 mark)\n(c) If loudspeaker P is disconnected from the signal generator when the microphone is still at B, how would the period and amplitude of the trace be affected? (2 marks)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(a)(i) T = 0.1 × 5 = 0.5 ms [2]; f = 1 / 0.5×10^-3 = 2000 Hz [1]. (ii) Within the audible range [1].\n(b)(i) Constructive interference at C [1], destructive interference at B [1]. (ii) QB - PB = 1/2 λ [2]. (iii) λ = 2(3.12 - 3.04) = 0.16 m [1]; v = 2000 × 0.16 = 320 m s^-1 [2]. (iv) larger [1].\n(c) Period unchanged [1]; Amplitude increases [1]."
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 4",
+      "question": "The below figure shows the set-up to study the interference of sound. P, Q are two identical loudspeakers. PC = 2.05 m and QC = 2.31 m.\n(a) Initially only P is connected to the signal generator and sound is emitted. A microphone connected to an oscilloscope is placed at point C. The below figure shows the trace on the oscilloscope. The speed of sound in air is 325 m s^-1. Find the frequency and wavelength of the sound. (5 marks)\n(b) Now both P and Q are connected to the signal generator and they emit sound of the same frequency and intensity as in part (a). Interference is observed when the microphone is moved along AB.\n(i) Is the interference of sound at C constructive or destructive? Explain your answer. (3 marks)\n(ii) Compared with (a), how do the pitch and loudness of the sound at C change? (2 marks)\n(iii) The amplitude of the trace on the oscilloscope is not zero at the positions of destructive interference. Suggest two possible reasons. (2 marks)\n(iv) A student says that alternate constructive and destructive interference will also be observed along XY. (X is the mid-point of PQ.) State whether his statement is true or false. Explain briefly. (3 marks)",
+      "images": [
+        "images/q82_1.png",
+        "images/q82_2.png"
+      ],
+      "marking_scheme": "(a) T = 4 × 0.1 = 0.4 ms [1]; f = 2500 Hz [2]; λ = 325/2500 = 0.13 m [2].\n(b)(i) Path difference = 2.31 - 2.05 = 0.26 m = 2λ [2] => constructive interference [1]. (ii) Pitch remains unchanged [1], loudness increases [1]. (iii) Any TWO: background noise / reflection at walls / unequal intensities at microphone / finite size of microphone [2]. (iv) False [1]: path difference along XY is always 0, so interference is always constructive [2]."
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 4",
+      "question": "The figures below show the traces on a CRO of three notes produced by different musical instrument. (Note: The settings of the CRO remain unchanged.)\n(a) Which of the notes is produced by a tuning fork? (1 mark)\n(b) Compare the pitch and loudness of the three notes. Explain briefly. (4 marks)",
+      "images": [
+        "images/q83.png"
+      ],
+      "marking_scheme": "(a) Note Z [1].\n(b) X, Y and Z have the same pitch since they have the same frequency [2]. Note X has the greatest loudness (greatest amplitude) [1] and note Z has the smallest loudness (smallest amplitude) [1]."
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 9",
+      "question": "Figure 1 shows a vibrator producing straight water waves in a ripple tank. Figure 2 shows a loudspeaker which is emitting low-frequency sounds.\n(a) You are given the following equipment: a cork, a slinky spring, a candle and matches, a ruler. Select suitable equipment and describe (i) a method to demonstrate that the water waves in Figure 1 are transverse, and (2 marks) (ii) a method to demonstrate that the sound waves in Figure 2 are longitudinal. (2 marks)\n(b) A barrier with an opening is placed in the ripple tank as shown in Figure 1.\n(i) In the figure below, draw the wave pattern formed on the other side of the barrier. Name this wave phenomenon. (3 marks)\n(ii) The wavelength of the water waves is increased as shown in Figure 3. (1) Suggest two methods which can be used to increase the wavelength of the water waves. (2 marks) (2) On Figure 3, draw the wave pattern formed on the other side of the barrier. (2 marks)\n(c) Figure 4 above shows a loudspeaker unit with two speaker cones, a big one and a small one. One speaker cone emits low-frequency sounds and the other emits high-frequency sounds. The sound waves generated by the speaker cones will bend around the rim of the cones in a way similar to water waves bending around corners of obstacles. Which cone is more suitable for emitting high-frequency sounds? Explain your answer. (3 marks)",
+      "images": [
+        "images/q84_1.png",
+        "images/q84_2.png",
+        "images/q84_3.png",
+        "images/q84_4.png"
+      ],
+      "marking_scheme": "(a)(i) Place cork in ripple tank [1]; cork moves up and down [1]. (ii) Place lighted candle in front of loudspeaker [1]; flame moves to and fro [1].\n(b)(i) Pattern with same wavelength [2]; diffraction [1]. (ii)(1) Increase depth of water [1]; decrease frequency of vibrator [1]. (2) Pattern with larger diffraction [2].\n(c) Smaller speaker cone [1]. High-frequency sound has shorter wavelength so diffraction is less [1]; smaller cone increases degree of diffraction [1].",
+      "marking_scheme_images": [
+        "images/q84_ms1.png",
+        "images/q84_ms2.png"
+      ]
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 6",
+      "question": "Explain the following phenomena:\n(a) In a thunderstorm, lightning is seen before thunder is heard. (1 mark)\n(b) Sound waves can bend round a corner but light cannot. (2 marks)",
+      "marking_scheme": "(a) The speed of light in air is much higher than that of sound [1].\n(b) The wavelength of light is much smaller than that of sound [1], thus the degree of diffraction of light is much smaller [1]."
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 5",
+      "question": "Two identical loudspeakers S1 and S2 are connected to a computer. The set-up generates a sound of frequency 200 Hz. Mary and Susan stand at positions P and Q in front of the loudspeakers, where PS1 = 6.10 m, PS2 = 8.65 m and QS1 = QS2. The speed of sound in air is 340 m s^-1.\n(a) Find the wavelength of the sound emitted by the loudspeakers. (2 marks)\n(b) (i) Find the path difference at P from S1 and S2. (1 mark)\n(ii) Explain whether Mary will hear a loud or a soft sound. (2 marks)\n(c) The set-up now generates sound of frequencies 200 Hz and 400 Hz alternately. Susan then predicts that constructive and destructive interference will occur alternately at Q. Explain whether Susan is correct or not. (2 marks)",
+      "images": [
+        "images/q86.png"
+      ],
+      "marking_scheme": "(a) λ = 340 / 200 = 1.7 m [2].\n(b)(i) Path difference = 8.65 - 6.10 = 2.55 m [1]. (ii) 2.55 / 1.7 = 1.5λ [1]; destructive interference => soft sound [1].\n(c) Susan is incorrect [1]: path difference at Q is zero, so constructive interference will always occur at Q [1]."
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 7",
+      "question": "In a factory, an engineer uses a device to monitor the thickness of the wall of a metal pipe used for conveying chemical solutions. The device consists of a transmitter and a receiver. During the test, the device is placed on the surface of the pipe. The transmitter emits an ultrasonic pulse of frequency 2 × 10^5 Hz. The pulse travels with a speed of 6 × 10^3 m s^-1 inside the wall. The pulse is reflected from the other surface of the wall and is recorded by the receiver (see Figure 1). The device is connected to a CRO, which displays the transmitted and reflected pulses (see Figure 2).\n(a) Find the wavelength of the pulse inside the wall. (2 marks)\n(b) Which of the two pulses in Figure 2 is the reflected pulse? Explain your answer. (2 marks)\n(c) The engineer conducts the test every five weeks and measures the total time of travel of the pulse inside the wall. The results are shown in the below table.\n(i) Show that the thickness of the wall at time t = 0 is 43.5 mm. (2 marks)\n(ii) Plot a graph of the thickness of the wall d against time t on the graph below, with d ranging from 0 to 50 mm and t ranging from 0 to 40 weeks. (5 marks)\n(iii) The pipe has to be replaced when the thickness of the wall drops to 30 mm. Using the graph in (c)(ii), estimate the time at which the pipe has to be replaced. (2 marks)\n(d) Figure 3 shows the CRO display of the test result on a certain day. The engineer points out that there may be a small crack in the wall of the pipe. Explain how the engineer arrives at such a conclusion. (2 marks)",
+      "images": [
+        "images/q87_1.png",
+        "images/q87_2.png",
+        "images/q87_3.png",
+        "images/q87_4.png",
+        "images/q87_5.png"
+      ],
+      "marking_scheme": "(a) λ = 6×10^3 / (2×10^5) = 3 × 10^-2 m [2].\n(b) X is the reflected pulse [1] since its amplitude is smaller [1].\n(c)(i) d = 0.5 × 6×10^3 × 14.5×10^-6 = 0.0435 m = 43.5 mm [2]. (ii) Axes, scale, points, straight line [5]. (iii) t = 37.5 weeks [2].\n(d) Between transmitted and wall-reflected pulse there is another pulse of smaller amplitude [1] reflected from the crack [1].",
+      "marking_scheme_images": [
+        "images/q87_ms.png"
+      ]
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 5",
+      "question": "The Figure above shows two loudspeakers P and Q emitting sound waves which are of the same frequency and in phase. As a microphone is moved along the line AB, the amplitude of the trace displayed on the CRO is found to increase and decrease alternately.\n(a) Name the wave phenomenon observed. (1 mark)\n(b) The amplitude of the trace reaches a maximum when the microphone is placed at a point X, where PX = 1.74 m and QX = 1.96 m. A student says that one possible wavelength of the sound waves is 0.44 m. Explain whether the student is correct or not. (3 marks)",
+      "images": [
+        "images/q88.png"
+      ],
+      "marking_scheme": "(a) interference [1].\n(b) Path difference = 1.96 - 1.74 = 0.22 m [1]. If λ = 0.44 m, Δ = 0.5λ [1], so amplitude at X should be minimum, not maximum => student is not correct [1]."
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 6",
+      "question": "You are provided with the apparatus shown in the Figure below. Describe how you should use the apparatus to conduct an experiment to demonstrate the interference of sound waves. You may use additional apparatus if necessary. (4 marks)",
+      "images": [
+        "images/q89.png"
+      ],
+      "marking_scheme": "Connect two loudspeakers to signal generator [1]; adjust frequency to give audible note [1]; walk in front of loudspeakers [1] and alternate loud and soft sound is heard (or move microphone connected to CRO to observe alternate maxima and minima) [1]."
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 6",
+      "question": "John wants to find out the time he takes to run 100 metres. A starter at the starting point uses a horn to emit a sound signal of frequency 425 Hz to notify John to start running. A time keeper presses a stop watch to record the time when he hears the sound signal as shown in the figure below. Given that the speed of sound in air is 340 m s^-1.\n(a) Find the wavelength of the sound signal emitted by the horn. (2 marks)\n(b) (i) Find the time t taken by the sound signal to travel 100 metres. (1 mark)\n(ii) As it takes time t for the sound signal to travel from the starter to the time keeper, David suggests the following ways to reduce the time delay t: 1. using a horn emitting sound of higher frequency; 2. lowering a flag instead of using a horn to notify the time keeper. Explain whether each of the above suggestions will work. (4 marks)",
+      "images": [
+        "images/q90.png"
+      ],
+      "marking_scheme": "(a) λ = 340 / 425 = 0.8 m [2].\n(b)(i) t = 100 / 340 = 0.294 s [1]. (ii) 1. Does not work [1], speed of sound is not affected by frequency [1]. 2. Works [1], speed of light is very high so time delay is negligible [1]."
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 10",
+      "question": "In the above Figure, two identical loudspeakers P and Q are connected to a signal generator. Position A is the midpoint of PQ. A microphone connected to a CRO is moved along BC to measure the loudness of the sound. The amplitude of the CRO trace increases as the loudness of the sound detected increases. The Figure below shows the result.\n(a) (i) Explain why the loudness of the sound varies at different positions along BC. (2 marks)\n(ii) State ONE reason why the amplitude of the CRO trace is NOT zero at position X. (1 mark)\n(b) If PY = 5.10 m and QY = 5.78 m, find (i) the path difference at position Y from P and Q; (1 mark) (ii) the wavelength of the sound. (2 marks)",
+      "images": [
+        "images/q91_1.png",
+        "images/q91_2.png"
+      ],
+      "marking_scheme": "(a)(i) Along BC, interference occurs [1]: constructive gives loud sound and destructive gives soft sound [1]. (ii) Any ONE: background noise / reflection from walls / unequal amplitudes / microphone not a point receiver [1].\n(b)(i) 5.78 - 5.10 = 0.68 m [1]. (ii) Δ = 0.68 = 2λ => λ = 0.34 m [2]."
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 11",
+      "question": "A tsunami is a kind of large-scale water wave that is commonly generated by earthquakes. The Figure below shows a simplified tsunami detection system. Sensor X on the seafloor can detect earthquakes and tsunamis. When a tsunami is detected, an ultrasound signal will be sent from Sensor X to Device Y on the sea surface. Device Y will immediately transmit a microwave signal to a satellite and the satellite will send the microwave signal to the Tsunami Warning Centre on land.\n(a) What is ultrasound? (1 mark)\n(b) Given: Distance X to shore = 1800 km, X to Y = 6 km, Y to satellite = 36 000 km, satellite to Centre = 40 000 km; speed of ultrasound in water = 1500 m s^-1, speed of microwave = 3 × 10^8 m s^-1, average speed of tsunami = 250 m s^-1. Can the Tsunami Warning Centre receive the signal one hour before the arrival of tsunami to the shore? Show your calculations. (3 marks)\n(c) Explain why ultrasound is not used to transmit signals from the satellite to the Tsunami Warning Centre. (1 mark)\n(d) After receiving the signal from the satellite, the Tsunami Warning Centre will send a warning signal to the alarm stations in neighbouring cities. John suggests using ultrasound to transmit the warning signal, while Peter suggests using radio wave to transmit the warning signal. Explain which suggestion is more appropriate. (2 marks)",
+      "images": [
+        "images/q92.png"
+      ],
+      "marking_scheme": "(a) Sound wave of frequency > 20 000 Hz [1].\n(b) Time for tsunami = 1800×10^3 / 250 = 7200 s [1]. Time for signals = 6000/1500 + 76000×10^3 / 3×10^8 = 4.25 s [1]. Warning time = 7200 - 4.25 = 7195.75 s > 1 h => Yes [1].\n(c) Ultrasound cannot travel in outer space [1].\n(d) Speed of radio wave is higher [1], so Peter's suggestion is more appropriate [1]."
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 6",
+      "question": "The Figure below shows a metal string stretched over two wedges. Kathy plucks the string and a sound is heard.\n(a) Describe how the sound is produced by the string. (3 marks)\n(b) State one difference and one similarity in the nature of the wave on the string and the sound wave produced. (2 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a) String vibrates up and down [1], forcing nearby air to move [1], and sound wave travels outwards [1].\n(b) Difference: string wave is transverse (or stationary) while sound wave is longitudinal (or travelling) [1]. Similarity: both are mechanical waves / need material medium [1]."
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 8",
+      "question": "Two identical loudspeakers J and K are connected in parallel to a signal generator as shown in Figure (a). They are emitting sound waves of frequency 850 Hz. Point P is 1 m and 1.4 m away from J and K respectively. Given: speed of sound = 340 m s^-1.\n(a) Determine the wavelength of the sound produced. (2 marks)\n(b) Determine the type of interference occurring at P. (3 marks)\n(c) Another point Q is 1.4 m and 1 m away from J and K respectively as shown in Figure (b). Mary walks along the straight line PQ. Sketch a graph in Figure (c) to show the variation of the loudness of the sound that Mary hears between P and Q. (2 marks)\n(d) Now loudspeaker K is disconnected and a microphone connected to a CRO is placed at P as shown in Figure (d). Loudspeaker J is emitting sound waves of frequency 850 Hz. The waveform is displayed on the CRO as shown in Figure (e). The settings of the CRO remain unchanged. (i) If the microphone is moved closer to loudspeaker J, describe the change of the waveform displayed on the CRO. (1 mark) (ii) Now the microphone is returned to P and the sound emitted by loudspeaker J is changed to 425 Hz, sketch the waveform displayed on the CRO in the Figure below. (1 mark)",
+      "images": [
+        "images/q94_1.png",
+        "images/q94_2.png",
+        "images/q94_3.png",
+        "images/q94_4.png",
+        "images/q94_5.png",
+        "images/q94_6.png"
+      ],
+      "marking_scheme": "(a) λ = 340 / 850 = 0.4 m [2].\n(b) Path difference = 1.4 - 1.0 = 0.4 m = 1λ [2] => constructive interference [1].\n(c) Max at P, midpoint, Q; min in between [2].\n(d)(i) Amplitude increases [1]. (ii) Same amplitude with double period [1].",
+      "marking_scheme_images": [
+        "images/q94_ms1.png",
+        "images/q94_ms2.png"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKAL 1984 Paper IIB - 3",
+      "question": "In the figure below, a signal generator G is connected to two loudspeakers L1 and L2 placed 3 m apart. The signal generator gives out a frequency of 680 Hz to the two loudspeakers that give out the sound waves in phase. The speed of the sound waves is 340 m s^-1.\n(a) A microphone is used to detect the sound intensity given out by the two loudspeakers. (i) Describe the variation in the signal detected by the microphone when it moves along the line AB, which is the perpendicular bisector of L1L2. (1 mark) (ii) Describe the variation in the signal detected by the microphone when it moves slowly along line XY, which is parallel to L1L2. (1 mark)\n(b) Point Z in the above figure represents a point at which a minimum intensity sound is heard. When the loudspeaker L2 is disconnected, explain the change of the intensity of the sound heard at Z. (2 marks)",
+      "images": [
+        "images/q95.png"
+      ],
+      "marking_scheme": "(a)(i) Sound of maximum intensity is heard, and intensity decreases along AB [1]. (ii) Alternate maximum and minimum intensity is detected along XY [1].\n(b) At Z, destructive interference occurs and the two waves cancel [1]. When L2 is disconnected, no cancellation occurs so intensity increases [1]."
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKAL 2004 Paper I - 3",
+      "question": "A ship equipped with a sonar system is used to detect objects in the sea. Ultrasound of frequency 25 kHz are sent towards the seabed. The ultrasound, which then propagate at an angle of 50° to the sea surface, are reflected from a submarine back to the ship after 0.15 s. (Given: speed of sound in air = 340 m s^-1; speed of sound in sea water = 1500 m s^-1)\n(a) Find the wavelength of the ultrasound in sea water. (2 marks)\n(b) Calculate the vertical distance of the submarine beneath the sea surface. (2 marks)\n(c) Some of the ultrasound reflected by the submarine propagate along the dotted line and emerge into the air at X. Calculate the angle of refraction in air. (3 marks)\n(d) Is it possible for the ultrasound, at certain angles of incidence, to undergo total internal reflection when it travels from sea water to the air? Explain. (2 marks)\n(e) Explain why radar using microwaves are not suitable for detecting objects in sea water. (1 mark)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a) λ = 1500 / (25×10^3) = 0.06 m [2].\n(b) Distance = 0.5×1500×0.15 = 112.5 m; vertical distance = 112.5 sin 50° = 86.2 m [2].\n(c) sin 50° / sin r = 1500 / 340 => r = 10° [3].\n(d) No, ultrasound refracts towards the normal since it travels faster in water than in air [2].\n(e) Microwaves would be absorbed by water effectively [1]."
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 10",
+      "question": "The figure above shows a ship equipped with sonar. The sonar emits ultrasonic waves of frequency 25 kHz into the sea. The waves propagate at an angle of 50° to the surface of the sea and are reflected from a submarine back to the ship after 0.15 s. Given: speed of sound in air = 340 m s^-1; speed of sound in sea water = 1500 m s^-1.\n(a) Calculate the vertical distance of the submarine beneath the sea surface. (2 marks)\n(b) Some of the reflected waves propagate along the dotted line and emerge into the air at X. Calculate the angle of refraction in air. (2 marks)\n(c) Is it possible for ultrasonic waves, at certain angles of incidence, to undergo total internal reflection when they go from sea water to the air? Explain. (2 marks)",
+      "images": [
+        "images/q97.png"
+      ],
+      "marking_scheme": "(a) Vertical distance = 0.5×1500×0.15×sin 50° = 86.2 m [2].\n(b) sin 50° / sin r = 1500 / 340 => r = 10° [2].\n(c) No, ultrasonic waves travel faster in sea water than in air, so they refract towards the normal and no total internal reflection is possible [2]."
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 6",
+      "question": "The above Figure shows two identical loudspeakers P and Q connected to a signal generator. Position A is the mid-point of PQ. A microphone connected to a CRO is moved along BC. The amplitude of the CRO trace increases as the loudness of the sound detected increases. The Figure below shows how the amplitude of the CRO trace varies with the position of the microphone.\n(a) (i) Explain why the loudness of the sound varies along BC. (2 marks)\n(ii) State ONE reason why the amplitude of the CRO trace is NOT zero at position X. (1 mark)\n(b) If PY = 5.10 m and QY = 5.78 m, find the wavelength of the sound. (2 marks)",
+      "images": [
+        "images/q98_1.png",
+        "images/q98_2.png"
+      ],
+      "marking_scheme": "(a)(i) Along BC, interference occurs: constructive gives loud sound and destructive gives soft sound [2]. (ii) Any ONE: background noise / wall reflection / unequal amplitudes / finite microphone size [1].\n(b) Path difference = 5.78 - 5.10 = 0.68 m = 2λ => λ = 0.34 m [2]."
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 6",
+      "question": "The set-up in Figure 6.1 is to find the speed of sound in air. Two identical microphones A and B are connected to a timer and placed on a bench top as shown. The timer can be triggered to 'start' and 'stop' timing using the respective microphones to feed signals to the START and STOP terminals of the timer.\n(a) You are given a hammer and a metal plate. Use 'X' to indicate a suitable location on Figure 6.1 where the hammer should hit the plate so as to generate a sharp loud sound to be received by the microphones in this experiment. State an additional piece of apparatus needed and the measurements to be made in this experiment. (3 marks)\n(b) The separation between A and B is set at 0.280 m. The experiment is repeated to obtain a few readings of the timer as follows: 801 μs, 838 μs, 539 μs, 821 μs\n(i) Find the speed of sound in air. Show how you would treat the data obtained in the calculation.\n(ii) Suggest one adjustment to the experimental setting so as to obtain a more accurate result. (3 marks)",
+      "images": [
+        "images/q99.png"
+      ],
+      "marking_scheme": "(Marking scheme not included in PDF)"
+    }
+  ]
+}

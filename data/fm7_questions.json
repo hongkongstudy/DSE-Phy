@@ -1,0 +1,615 @@
+{
+  "topic": "FM7 : Circular Motion",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 37",
+      "question": "In corners of some racing tracks for motor cars, the tracks are banked at an angle to the horizontal. Which of the following is/are the advantage(s) for this feature?\n(1) To reduce the friction between the car and the track.\n(2) To reduce the radius of curvature of the track that a car can travel safely at a given speed.\n(3) To increase the component of the weight of the car towards the centre of its path.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) & (2) True: The horizontal component of normal reaction R sin θ helps provide centripetal force, reducing the friction needed and allowing a smaller radius of curvature. (3) False: Weight is vertical and has no horizontal component."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 5",
+      "question": "A particle of weight W tied to an inextensible string is swung in a vertical circle. At the topmost point of its path, the tension in the string is T and the centripetal force is F. Which of the following statements is true?",
+      "options": [
+        "A. F = W + T.",
+        "B. F = W − T.",
+        "C. The net force acting downwards on the stone is F + T + W.",
+        "D. The net force acting downwards on the stone is F − T + W."
+      ],
+      "answer": "A",
+      "explanation": "At the topmost point, both W and T act downwards towards the centre, so centripetal force F = W + T."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 4",
+      "question": "The above diagram represents the front view of a vehicle moving on a level road at a constant speed around a bend of which the centre of curvature is at P. Which of the arrows below best represents the direction of the resultant force exerted by the road on the car?",
+      "images": [
+        "images/q3a.png",
+        "images/q3b.png"
+      ],
+      "options": [
+        "A. Arrow A",
+        "B. Arrow B",
+        "C. Arrow C",
+        "D. Arrow D"
+      ],
+      "answer": "D",
+      "explanation": "The road exerts an upward normal reaction (balancing weight) and a leftward friction (towards P), so their resultant points upwards and to the left (D)."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 6",
+      "question": "A toy car of mass m is travelling along a track which is an arc of a vertical circle with radius r. At the bottom of this arc, the speed of the car is v. What is the vertical force exerted on the car by the track at this position?",
+      "image": "images/q4.png",
+      "options": [
+        "A. mv²/r",
+        "B. mg",
+        "C. mv²/r − mg",
+        "D. mv²/r + mg"
+      ],
+      "answer": "D",
+      "explanation": "At the bottom, R − mg = mv²/r ⇒ R = mv²/r + mg."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 8",
+      "question": "A small marble is rotating on a horizontal circle in a smooth conical container with vertical axis AB as shown. The vertical axis makes an angle of 30° with the side of the cone. If the speed of the marble is v and the radius of rotation is r, which of the following relation must be correct?",
+      "image": "images/q5.png",
+      "options": [
+        "A. v² = gr sin 30°",
+        "B. v² = gr tan 30°",
+        "C. v² = gr / tan 30°",
+        "D. v² = gr cos 30°"
+      ],
+      "answer": "C",
+      "explanation": "Vertically: R sin 30° = mg. Horizontally: R cos 30° = mv²/r. Dividing gives tan 30° = gr/v² ⇒ v² = gr / tan 30°."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 6",
+      "question": "A small particle of mass 0.25 kg is attached to an inextensible string, with the other end fixed to the ceiling. When the particle is set to rotate in a horizontal circle, the tension of the string is 3.5 N. The angle between the string and the vertical is",
+      "options": [
+        "A. 25.5°",
+        "B. 32.5°",
+        "C. 45.5°",
+        "D. 58.5°"
+      ],
+      "answer": "C",
+      "explanation": "T cos θ = mg ⇒ 3.5 cos θ = 0.25 × 9.81 ⇒ θ = 45.5°."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 5",
+      "question": "A small particle of mass of 0.05 kg is released from rest at the rim of a smooth semi-spherical bowl of radius 10 cm. Find the force acting on the object by the bowl when it passes the bottom of the bowl.",
+      "image": "images/q7.png",
+      "options": [
+        "A. 0.5 N",
+        "B. 1.0 N",
+        "C. 1.5 N",
+        "D. 2.0 N"
+      ],
+      "answer": "C",
+      "explanation": "mgh = ½mv² ⇒ v² = 2gr. At the bottom, R − mg = mv²/r = 2mg ⇒ R = 3mg = 3(0.05)(9.81) ≈ 1.5 N."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 6",
+      "question": "An aircraft flies along a horizontal circle of radius 15 km with a constant speed of 175 m s⁻¹. Calculate the angle between its wings and the horizontal. Take g to be 10 m s⁻².",
+      "options": [
+        "A. 11.5°",
+        "B. 12.5°",
+        "C. 13.0°",
+        "D. 13.5°"
+      ],
+      "answer": "A",
+      "explanation": "tan θ = v²/(gr) = 175² / (10 × 15000) ⇒ θ = 11.5°."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 4",
+      "question": "The figure shows a car moving round a corner with a radius of 12 m on a banked road of inclination 18°. At what speed would there be no friction acting on the car along OA? Take g to be 10 m s⁻².",
+      "image": "images/q9.png",
+      "options": [
+        "A. 4.8 m s⁻¹",
+        "B. 5.4 m s⁻¹",
+        "C. 6.2 m s⁻¹",
+        "D. 7.6 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "tan 18° = v²/(gr) = v²/(10 × 12) ⇒ v = 6.2 m s⁻¹."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 7",
+      "question": "Two small identical coins P and Q are placed on a horizontal turntable which is rotating at a constant angular speed about its centre O. The radius of Q from the centre is twice that of P. Which of the following statements is/are correct?\n(1) The kinetic energy of Q is four times that of P.\n(2) The friction acting on Q is double that acting on P.\n(3) If the angular speed of the turntable gradually increases, Q will slip before P.",
+      "image": "images/q10.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Same ω and r_Q = 2r_P: v_Q = 2v_P ⇒ KE_Q = 4 KE_P; f = mrω² ⇒ f_Q = 2f_P, so Q reaches maximum friction first and slips first."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 11",
+      "question": "In the experiment of demonstrating centripetal force, a rubber bung is whirled in a horizontal circle. The rubber bung is attached to one end of a string which passes through a glass tube with smooth openings, and attached to a load of weight W hanging at its other end. The rubber bung is set to swirl with angular speed ω while the length of the string beyond the upper opening of the glass tube is L and this portion of the string makes an angle θ with the vertical as shown. Which of the following statements is/are correct?\n(1) If the length L is kept constant, θ will decrease with ω.\n(2) If the angle θ is kept constant, L will increase with ω.\n(3) If the weight of the load W increases, θ will increase.",
+      "image": "images/q11.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "C",
+      "explanation": "T = W and T cos θ = mg ⇒ if W increases, cos θ decreases so θ increases. Also T sin θ = m(L sin θ)ω² ⇒ T = mLω², so if θ (and T) is constant, L decreases with ω."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 8",
+      "question": "A vehicle of mass m is moving with speed v on a banked road along a circular path of horizontal radius r. The angle of inclination of the road is θ. If the centripetal force is provided entirely from a component of the normal reaction R from the road, which of the following relations is correct?",
+      "image": "images/q12.png",
+      "options": [
+        "A. R cos θ = mg",
+        "B. R = mg cos θ",
+        "C. v² = gr / sin θ",
+        "D. v² = gr / tan θ"
+      ],
+      "answer": "A",
+      "explanation": "Vertically: R cos θ = mg. Horizontally: R sin θ = mv²/r ⇒ v² = gr tan θ."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 7",
+      "question": "A small bob is attached to an inextensible string. The string is pulled horizontally and then released from rest with the string taut. Which of the following statements about the tension in the string is NOT correct when the string reaches its vertical position?",
+      "image": "images/q13.png",
+      "options": [
+        "A. The tension equals the weight of the bob in magnitude.",
+        "B. The tension attains its greatest value.",
+        "C. The tension does not depend on the length of the string.",
+        "D. The tension depends on the mass of the bob."
+      ],
+      "answer": "A",
+      "explanation": "At the vertical position, T = mg + mv²/r = 3mg > mg, so A is not correct."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 4",
+      "question": "An aircraft flies with a constant speed in a horizontal circle of radius 12 km. If its wings slant at an angle of 23.5° to the horizontal, find the speed of the aircraft.",
+      "image": "images/q14.png",
+      "options": [
+        "A. 280 m s⁻¹",
+        "B. 226 m s⁻¹",
+        "C. 140 m s⁻¹",
+        "D. 100 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "tan 23.5° = v² / (9.81 × 12 × 10³) ⇒ v = 226 m s⁻¹."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 8",
+      "question": "Two identical small particles A and B are connected by inextensible threads to a fixed point O as shown. The threads OA and AB are of the same length. Both A and B perform uniform horizontal circular motion about O with the same period. Suppose T₁ and T₂ denote the tensions in the threads OA and AB respectively. Find the ratio T₁ : T₂.",
+      "image": "images/q15.png",
+      "options": [
+        "A. 3 : 2",
+        "B. 2 : 1",
+        "C. 3 : 1",
+        "D. 4 : 1"
+      ],
+      "answer": "A",
+      "explanation": "T₂ = m(2r)ω² and T₁ − T₂ = mrω² = ½T₂ ⇒ T₁ = (3/2)T₂ ⇒ T₁ : T₂ = 3 : 2."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 6",
+      "question": "A particle is performing uniform horizontal circular motion about a fixed point on a smooth horizontal plane. Which of the following physical quantities of the particle remain(s) unchanged?\n(1) the linear momentum of the particle\n(2) the centripetal acceleration of the particle\n(3) the kinetic energy of the particle",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Linear momentum and centripetal acceleration are vectors whose directions continuously change; kinetic energy is a scalar and stays constant."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 9",
+      "question": "A heavy bob is suspended from a fixed point O by an inextensible thread of length L. A small peg P is fixed at a distance ½ L vertically below O. The bob is pulled to one side and then released from rest as shown. When the thread just touches the peg, which of the following physical quantities will increase suddenly?\n(1) the linear speed of the bob\n(2) the centripetal acceleration of the bob\n(3) the tension in the thread",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Speed v does not change suddenly, while radius r halves ⇒ centripetal acceleration v²/r doubles and tension T = mg + mv²/r increases suddenly."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "The maximum frictional force between the road surface and the wheels of a certain vehicle at a horizontal road is halved when the road is wet. If the maximum safety speed for turning round the bend is 15 m s⁻¹ when the road is wet, what is the maximum safety speed when the road is dry?",
+      "options": [
+        "A. 21.2 m s⁻¹",
+        "B. 22.5 m s⁻¹",
+        "C. 26.0 m s⁻¹",
+        "D. 30.0 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "f = mv²/r ⇒ v_d = √2 × 15 = 21.2 m s⁻¹."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements is correct for a particle moving in a horizontal circle with constant angular velocity?",
+      "options": [
+        "A. The linear momentum is constant but the kinetic energy varies.",
+        "B. The linear momentum varies but the kinetic energy is constant.",
+        "C. Both the linear momentum and the kinetic energy are constant.",
+        "D. Both the linear momentum and the kinetic energy vary."
+      ],
+      "answer": "B",
+      "explanation": "Direction of linear momentum changes continuously, while speed and kinetic energy remain constant."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A mass of 2 kg rotates at constant speed in a horizontal circle of radius 5 m and the time for one complete revolution is 3 s. The centripetal force acting on the mass is",
+      "options": [
+        "A. 2.19 N",
+        "B. 4.39 N",
+        "C. 43.9 N",
+        "D. 109.7 N"
+      ],
+      "answer": "C",
+      "explanation": "F = mr(2π/T)² = (2)(5)(2π/3)² = 43.9 N."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A particle travels in uniform circular motion with constant radius of curvature. Which of the following statements concerning the motion of the particle is/are correct?\n(1) The linear velocity is constant.\n(2) The angular velocity is constant.\n(3) The centripetal acceleration is constant.",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "Linear velocity and centripetal acceleration change direction continuously; only angular velocity is constant."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "An aircraft is moving in a horizontal plane at a constant speed of 650 m s⁻¹. The radius of its circular path is 80 km. What is the ratio of the centripetal force to the weight of the aircraft?",
+      "options": [
+        "A. 0.019",
+        "B. 0.54",
+        "C. 1.85",
+        "D. 52"
+      ],
+      "answer": "B",
+      "explanation": "F/W = v²/(gr) = 650² / (9.81 × 80 × 10³) = 0.54."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A particle is attached to an inextensible string and is set into circular motion in a horizontal plane. Which of the following diagrams correctly shows the direction of the resultant force F acting on the particle?",
+      "image": "images/q23.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "C",
+      "explanation": "Resultant force is the centripetal force, directed horizontally towards the centre of the circular path."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "The minute hand of a large clock is 1.2 m long. What is its average angular speed?",
+      "options": [
+        "A. 0.87 × 10⁻³ rad s⁻¹",
+        "B. 1.45 × 10⁻³ rad s⁻¹",
+        "C. 1.75 × 10⁻³ rad s⁻¹",
+        "D. 2.09 × 10⁻³ rad s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "ω = 2π / (60 × 60) = 1.75 × 10⁻³ rad s⁻¹."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A record on a turntable is rotating at a constant period. Which graph shows correctly the relation between the acceleration a of particles fixed on the surface of the record and their distance r from the centre of rotation?",
+      "image": "images/q25.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "Since a = rω² with constant ω, a ∝ r (a straight line through the origin)."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "An aircraft is travelling at constant speed in a horizontal circle with centre O. The diagrams below show the tail-view of the aircraft, the dotted line representing the line of the wings and the circle representing the centre of gravity of the aircraft. Which one of the diagrams correctly shows the forces acting on the aircraft?",
+      "image": "images/q26.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "B",
+      "explanation": "Only two forces act: weight vertically downwards and lift force perpendicular to the wings (tilted towards O)."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A small ball bearing of mass 0.2 kg is whirling in a horizontal circle with radius 0.8 m inside a smooth inverted cone. What is the linear speed of the ball bearing?",
+      "image": "images/q27.png",
+      "options": [
+        "A. 2.1 m s⁻¹",
+        "B. 3.0 m s⁻¹",
+        "C. 3.7 m s⁻¹",
+        "D. 4.0 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "R sin 30° = mg and R cos 30° = mv²/r ⇒ tan 30° = gr/v² = (9.81)(0.8)/v² ⇒ v = 3.7 m s⁻¹."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 10",
+      "question": "A simple pendulum is pulled horizontally and then released from rest with the string taut. Which of the following statements about the tension in the string is not correct when the pendulum reaches its vertical position?",
+      "image": "images/q28.png",
+      "options": [
+        "A. The tension equals the weight of the pendulum bob in magnitude.",
+        "B. The tension attains its greatest value.",
+        "C. The tension does not depend on the length of the pendulum.",
+        "D. The tension depends on the mass of the pendulum bob."
+      ],
+      "answer": "A",
+      "explanation": "At the lowest point, T = 3mg > mg, so A is not correct."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 12",
+      "question": "A man is rotating with constant speed inside a cylindrical 'rotor' and he remains pressed against the wall. The floor of the 'rotor' is smooth. Which of the following forces provides the centripetal force for the man?",
+      "image": "images/q29.png",
+      "options": [
+        "A. the weight of the man",
+        "B. the frictional force from the wall",
+        "C. the normal reaction from the wall",
+        "D. the supporting force from the floor."
+      ],
+      "answer": "C",
+      "explanation": "The normal reaction from the wall acts horizontally towards the centre, providing the centripetal force."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 6",
+      "question": "The figure shows the rear view of a car of mass m which travels along a circular road banked with an angle θ to the horizontal. The car moves at a certain speed such that it experiences no frictional force along the inclined surface. Which of the following represents the centripetal force on the car?",
+      "image": "images/q30.png",
+      "options": [
+        "A. mg sin θ",
+        "B. mg sin θ cos θ",
+        "C. mg cos θ / sin θ",
+        "D. mg sin θ / cos θ"
+      ],
+      "answer": "D",
+      "explanation": "R cos θ = mg ⇒ R = mg / cos θ. Centripetal force = R sin θ = mg sin θ / cos θ."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 13",
+      "question": "Particles X and Y are fixed at distances r and r/2 respectively from the centre O of a horizontal circular platform which is rotating uniformly as shown. The ratio of the acceleration of X to that of Y is",
+      "image": "images/q31.png",
+      "options": [
+        "A. 1 : 2",
+        "B. 2 : 1",
+        "C. 1 : 4",
+        "D. 4 : 1"
+      ],
+      "answer": "B",
+      "explanation": "a = rω² with same ω ⇒ a_X : a_Y = r : r/2 = 2 : 1."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 5",
+      "question": "A car travelling at 80 km h⁻¹ due east changes direction and travels at 60 km h⁻¹ due north. Which diagram represents the change in velocity of the car?",
+      "image": "images/q32.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "Δv = v_final − v_initial = (60 km h⁻¹ north) + (80 km h⁻¹ west), which has magnitude √(60² + 80²) = 100 km h⁻¹ pointing 53° north of west (D)."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 9",
+      "question": "Particles P and Q are fixed on the surface of a sphere rotating about a vertical axis passing through the centre O of the sphere as shown. The horizontal shaded region X divides the sphere into two halves. P is at the edge of region X while Q is at an angle of elevation θ above region X. Find the ratio of the centripetal acceleration of P to that of Q.",
+      "image": "images/q33.png",
+      "options": [
+        "A. 1 : cos θ",
+        "B. 1 : sin θ",
+        "C. cos θ : 1",
+        "D. sin θ : 1"
+      ],
+      "answer": "A",
+      "explanation": "Both share the same angular speed ω. Radius of P is R, while radius of Q's circular path is R cos θ. Since a = rω², a_P : a_Q = 1 : cos θ."
+    },
+    {
+      "id": 34,
+      "type": "long",
+      "year": "HKAL 2001 Paper I - 1",
+      "question": "The figure below shows a man of mass 80 kg standing against the wall of a cylindrical compartment called a 'rotor'. The level of the rotor's floor can be adjusted. The diameter of the rotor is 6.4 m. The rotor is spun at a certain angular speed about its central vertical axis. At this angular speed, the man inside remains 'pinned' against the wall even if the floor of the rotor is pulled downwards.\n(a) Name the forces F_A and F_B acting on the man. (2 marks)\n(b) It is known that the maximum value of F_A equals 0.4 F_B. Find the minimum angular speed, in rad s⁻¹, of the rotor that needed to keep the man 'pinned' against the wall. (3 marks)\n(c) If the mass of the man is greater than 80 kg, would the result in (b) increase, decrease or remain unchanged? Explain briefly. (2 marks)",
+      "images": [
+        "images/q34.png"
+      ],
+      "marking_scheme": "(a) F_A: friction [1]; F_B: normal reaction [1]\n(b) F_A = mg [1]; max F_A = 0.4 F_B ⇒ mg = 0.4 m r ω² ⇒ 9.81 = 0.4(3.2)ω² [1] ⇒ ω = 2.77 rad s⁻¹ [1]\n(c) Unchanged [1], because both weight and centripetal force are proportional to m, so minimum ω is independent of mass [1]."
+    },
+    {
+      "id": 35,
+      "type": "long",
+      "year": "HKAL 2003 Paper I - 1",
+      "question": "A small block of mass 0.5 kg is placed at 10 cm from the centre of a horizontal turntable. The block is connected to one end of a light inextensible string which passes over a small smooth pulley fixed at the centre of the turntable, as shown in the below figure. The string runs through a hole at the centre of the turntable and a weight of 10 N is suspended at its other end. The maximum friction between the block and the turntable is 3 N.\n(a) Suppose the turntable is stationary,\n  (i) Draw a diagram to show all the force(s) acting on the block. (2 marks)\n  (ii) Find the minimum external force applied to the block that needs to keep the block stationary. (2 marks)\n(b) Suppose the turntable is rotating with a certain angular speed about its centre,\n  (i) Calculate the minimum angular speed ω₁ of the turntable such that the block can remain at its original position without slipping. (2 marks)\n  (ii) Calculate the maximum angular speed ω₂ of the turntable such that the block can remain at its original position without slipping. (2 marks)\n(c) When the angular speed of the turntable is increased gradually from ω₁ to ω₂ and the block does not slip. State the change, if any, of the tension in the string. (1 mark)",
+      "images": [
+        "images/q35.png"
+      ],
+      "marking_scheme": "(a)(i) Normal reaction R (up), Weight W (down), Tension T (right), Friction f (left) [2].\n(a)(ii) Applied force = T − f_max = 10 − 3 = 7 N [2].\n(b)(i) T − f_max = mrω₁² ⇒ 10 − 3 = (0.5)(0.1)ω₁² [1] ⇒ ω₁ = 11.8 rad s⁻¹ [1].\n(b)(ii) T + f_max = mrω₂² ⇒ 10 + 3 = (0.5)(0.1)ω₂² [1] ⇒ ω₂ = 16.1 rad s⁻¹ [1].\n(c) The tension is unchanged (still 10 N) [1].",
+      "marking_scheme_images": [
+        "images/q35_ms.png"
+      ]
+    },
+    {
+      "id": 36,
+      "type": "long",
+      "year": "HKAL 2008 Paper I - 5",
+      "question": "In Figure 1, a toy is placed on a smooth horizontal surface. It is equipped with a fan powered by a battery. When the fan is switched on, the toy starts moving to the right and it finally reaches a constant velocity.\n(a) With the aid of a velocity-time graph, explain the motion of the toy after the fan is switched on. (4 marks)\n(b) The toy of mass m is now attached to a fixed point on the ceiling by a light string of length L. It is set into a uniform horizontal circular motion as shown in Figure 2. The string makes an angle θ to the vertical when the velocity of the toy is v. Take g to be 10 m s⁻².\n  (i) Draw and name all the force(s) acting on the toy in Figure 2. (3 marks)\n  (ii) Write down TWO equations for the vertical and horizontal components of forces on the toy. (2 marks)\n  (iii) If m = 0.1 kg, L = 0.8 m and v = 2 m s⁻¹, show that the angle θ satisfy the equation: 2 cos² θ + cos θ − 2 = 0. Hence calculate the values of θ and tension T. (3 marks)\n  (iv) If the output voltage of the battery inside the toy drops slightly, describe and explain its subsequent motion in terms of v, θ and T. (3 marks)",
+      "images": [
+        "images/q36a.png",
+        "images/q36b.png"
+      ],
+      "marking_scheme": "(a) Concave-down v–t curve levelling off to terminal velocity [1]. As velocity increases, air resistance increases [1], net force and acceleration decrease [1], until air resistance equals propelling force [1].\n(b)(i) Tension T, weight mg, propelling force F, air resistance R [3].\n(b)(ii) T sin θ = mv²/(L sin θ) [1]; T cos θ = mg [1].\n(b)(iii) sin²θ / cos θ = v²/(gL) = 4 / (10 × 0.8) = 0.5 ⇒ 2 − 2 cos²θ = cos θ ⇒ 2 cos²θ + cos θ − 2 = 0 [1]. θ = 38.7° [1]; T = mg / cos 38.7° = 1.28 N [1].\n(b)(iv) v decreases [1], θ decreases [1], T = mg / cos θ decreases [1].",
+      "marking_scheme_images": [
+        "images/q36a_ms.png",
+        "images/q36b_ms.png"
+      ]
+    },
+    {
+      "id": 37,
+      "type": "long",
+      "year": "Supplemental Exercise",
+      "question": "A bob is attached to a string and made to revolve in a horizontal circle as shown.\n(a) Draw and label the forces acting on the bob at the instant shown. (2 marks)\n(b) If the length of the string is L and the angle that the string made with the vertical is θ, derive an expression for the period of the circular motion. (Neglect air resistance.) (4 marks)\n(c) Calculate the period of the circular motion if the length of the string is 0.8 m and the string makes an angle of 25° during the circular motion. (2 marks)\n(d) Explain and describe the effects on (i) the period of revolution; and (ii) the tension of the string, if the angle made with the vertical is increased during the revolution. (4 marks)",
+      "images": [
+        "images/q37.png"
+      ],
+      "marking_scheme": "(a) Weight W (or mg) downwards [1], Tension T along string [1].\n(b) T sin θ = mL sin θ ω² [1]; T cos θ = mg [1] ⇒ ω² = g / (L cos θ) [1] ⇒ Period = 2π √(L cos θ / g) [1].\n(c) Period = 2π √(0.8 cos 25° / 9.81) = 1.71 s [2].\n(d)(i) θ increases ⇒ cos θ decreases ⇒ period decreases [2].\n(d)(ii) θ increases ⇒ T = mg / cos θ increases [2].",
+      "marking_scheme_images": [
+        "images/q37_ms.png"
+      ]
+    },
+    {
+      "id": 38,
+      "type": "long",
+      "year": "Supplemental Exercise",
+      "question": "The figure shows the rear view of a car with mass 1800 kg which turns round a horizontal circular road with a uniform speed of 15 m s⁻¹. G is the centre of gravity of the car and O is the centre of its circular motion. The radius of the circular road is 75 m. Neglect air resistance.\n(a) Let R be the normal reaction on the car, and let f be the friction on the wheels, draw all the forces acting on the car in the above figure. (3 marks)\n(b) Calculate the magnitude of friction acting on the car. (2 marks)\n(c) Now the road is banked with an angle θ to the horizontal as shown. The ideal banking angle is designed so that there is no friction acting on the car.\n  (i) Draw the forces acting on the car in the figure. (2 marks)\n  (ii) State which force provides the centripetal force for the car to travel in circular motion. (1 mark)\n  (iii) Derive an expression for the ideal banking angle in terms of v and r. (3 marks)\n  (iv) Give TWO advantages of banking at a bend in highways. (2 marks)",
+      "images": [
+        "images/q38a.png",
+        "images/q38b.png"
+      ],
+      "marking_scheme": "(a) Weight W downwards at G, normal reaction R upwards, friction f leftwards towards O [3].\n(b) f = mv²/r = (1800)(15)² / 75 = 5400 N [2].\n(c)(i) Normal reaction R perpendicular to road, weight W vertically downwards at G [2].\n(c)(ii) Horizontal component of normal reaction [1].\n(c)(iii) R sin θ = mv²/r and R cos θ = mg ⇒ tan θ = v²/(gr) [3].\n(c)(iv) Greater speed without skidding; smaller radius of curvature can be designed without skidding [2].",
+      "marking_scheme_images": [
+        "images/q38a_ms.png",
+        "images/q38b_ms.png"
+      ]
+    },
+    {
+      "id": 39,
+      "type": "long",
+      "year": "Supplemental Exercise",
+      "question": "An aircraft flies with its wings tilted 36° in order to fly in a horizontal circle of radius r as shown below. The aircraft has a mass of 4.5 × 10⁵ kg and it moves with a constant speed of 240 m s⁻¹. The figure shows that there is a lift force P acting on the aircraft.\n(a) Calculate the lift force P shown in the figure. (2 marks)\n(b) Determine the centripetal force acting on the aircraft. (2 marks)\n(c) Find the acceleration of the aircraft. What is the direction of the acceleration? (3 marks)\n(d) Calculate the radius r of the circular path of the aircraft's flight. (2 marks)\n(e) Suppose the aircraft moves with the same speed but tilts with a greater angle. What are the effects on: (i) the lift force P; (ii) the centripetal acceleration; (iii) the radius of the circular path r? (3 marks)",
+      "images": [
+        "images/q39.png"
+      ],
+      "marking_scheme": "(a) P cos 36° = (4.5 × 10⁵)(9.81) ⇒ P = 5.46 × 10⁶ N [2].\n(b) Centripetal force = P sin 36° = 3.21 × 10⁶ N [2].\n(c) a = F/m = (3.21 × 10⁶)/(4.5 × 10⁵) = 7.13 m s⁻² [2], directed towards centre O [1].\n(d) a = v²/r ⇒ 7.13 = 240² / r ⇒ r = 8080 m [2].\n(e)(i) increase [1]; (ii) increase [1]; (iii) decrease [1]."
+    },
+    {
+      "id": 40,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 3",
+      "question": "The Figure above shows the top view of a horizontal road with two circular lanes. A car of mass 1200 kg moves with constant speed in lane 1 of radius 45 m.\n(a) (i) Name the force that provides the centripetal force for the car. If the maximum value of this force is 8000 N, calculate the highest speed of the car such that it can keep in lane 1. (3 marks)\n  (ii) Suppose the car takes lane 2 instead of lane 1 and the maximum value of the force providing the centripetal force is still 8000 N. Would the car's highest speed in lane 2 be smaller than, larger than or the same as that found in (a)(i)? Explain. (2 marks)\n(b) Explain why the chance of skidding would increase if there are oil patches on the road surface in the above Figure. (2 marks)",
+      "images": [
+        "images/q40.png"
+      ],
+      "marking_scheme": "(a)(i) Friction provides the centripetal force [1]. f = mv²/r ⇒ 8000 = (1200)v² / 45 [1] ⇒ v = 17.3 m s⁻¹ [1].\n(a)(ii) Smaller [1], because v² ∝ r and radius of lane 2 is smaller [1].\n(b) Oil patches reduce maximum friction [1], so highest speed without skidding decreases [1]."
+    },
+    {
+      "id": 41,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 3",
+      "question": "The above Figure shows two horizontal platforms with end points A and C. An acrobat tries to swing from A to C by using a light rope of 8 m long and with one end fixed at point O, which is at the same level as A. He leaves A by holding the end of the rope and then releases it when reaching point B at which the angle between the rope and the vertical is 30°. The acrobat can be treated as a point mass and the rope remains taut and not extended throughout the motion. Neglect air resistance. (g = 9.81 m s⁻²)\n(a) Mark on the above Figure the velocity v_B of the acrobat at B. If the speed of the acrobat when leaving A is zero, find the magnitude of v_B. (3 marks)\n(b) (i) It takes 1.25 s for the acrobat to reach C after releasing the rope at B. By considering his horizontal motion, find the horizontal separation x between B and C. (2 marks)\n  (ii) Calculate the vertical distance of C below B. (3 marks)\n(c) Before reaching the lower platform, is there any change to the acrobat's mechanical energy among the points A, B and C? (1 mark)",
+      "images": [
+        "images/q41.png"
+      ],
+      "marking_scheme": "(a) v_B perpendicular to OB [1]. mgh = ½mv_B² ⇒ 9.81(8 cos 30°) = ½v_B² [1] ⇒ v_B = 11.7 m s⁻¹ [1].\n(b)(i) x = (11.7 cos 30°)(1.25) = 12.7 m (12.6–12.8 m) [2].\n(b)(ii) y = (11.7 sin 30°)(1.25) + ½(−9.81)(1.25)² = −0.352 m ⇒ 0.352 m below B (0.352–0.414 m) [3].\n(c) No, mechanical energy is unchanged [1].",
+      "marking_scheme_images": [
+        "images/q41_ms.png"
+      ]
+    },
+    {
+      "id": 42,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 5",
+      "question": "A teapot of mass 1 kg is put 30 cm from the centre of a horizontal turntable, and the Figure below shows the side view. When the turntable is rotating, the teapot remains at the same position on the turntable.\n(a) On the above Figure, draw and label all the forces acting on the teapot when the turntable is rotating. (2 marks)\n(b) Taking the teapot as a point mass, estimate the net force acting on the teapot when the turntable is rotating at a rate of 0.5 revolutions per second. (3 marks)\n(c) The turntable is suddenly stopped and the teapot slips. The turntable is rotating at a rate of 0.5 revolutions per second just before it stops, and the frictional force acting on the teapot is 10 N when it is slipping. Determine the distance travelled by the teapot after the turntable stops. (3 marks)",
+      "images": [
+        "images/q42a.png",
+        "images/q42b.png"
+      ],
+      "marking_scheme": "(a) Weight W (mg) downwards, normal reaction R upwards, friction f towards centre [2].\n(b) F = mrω² = (1)(0.3)(0.5 × 2π)² [2] = 2.96 N [1].\n(c) v = rω = 0.3(0.5 × 2π) = 0.942 m s⁻¹ [1]. ½mv² = fs ⇒ ½(1)(0.942)² = 10s [1] ⇒ s = 0.0444 m (accept 0.044 m) [1].",
+      "marking_scheme_images": [
+        "images/q42_ms.png"
+      ]
+    },
+    {
+      "id": 43,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 4",
+      "question": "（註：原 PDF 此題第 (a)(i) 題幹及 Figure 4.1 缺頁，以下為 PDF 現存部分及評分準則圖示）\n(a)(ii) Indicate on Figure 4.1 the centripetal force F_C required for the motion of the bob. Find F_C. (3 marks)\n(iii) Explain whether the magnitude of the tension in the string is greater than, equal to or smaller than the centripetal force F_C found in (a)(ii). (2 marks)\n(b) The moon is orbiting around the Earth uniformly in a circular path under the influence of the Earth's gravitational attraction.\n  (i) Explain why the speed of the moon remains unchanged although it is acted upon by gravitational force. (2 marks)\n  (ii) A student claimed that as the moon is much less massive than the Earth, it exerts negligible force on the Earth. Comment on the student's claim. (2 marks)",
+      "marking_scheme": "(a)(i) Rotation rate = ω/(2π) = 5.0/(2π) = 0.80 rev s⁻¹.\n(a)(ii) F_C directed horizontally towards the centre of the circular path. F_C = mrω² = (0.03)(1 × cos 23.1°)(5.0)² = 0.690 N [3].\n(a)(iii) Tension is greater than F_C because F_C is only the horizontal component of tension (T cos 23.1° = F_C) [2].\n(b)(i) The gravitational force is always perpendicular to the moon's velocity, so it does no work and speed remains unchanged [2].\n(b)(ii) Incorrect: by Newton's third law, the gravitational forces between Earth and moon are an action-reaction pair and have equal magnitude [2].",
+      "marking_scheme_images": [
+        "images/q43_ms.png"
+      ]
+    }
+  ]
+}

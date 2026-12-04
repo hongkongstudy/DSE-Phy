@@ -1,0 +1,809 @@
+{
+  "topic": "WA1 : Wave Propagation",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 26",
+      "question": "A transverse wave is travelling steadily from left to right through a series of particles. At a certain instant the wave form is as shown in the figure. Which of the following statements about the particles is/are correct ?\n(1) Particle P is moving down.\n(2) Particle Q is moving up.\n(3) Particle R is momentarily at rest.",
+      "image": "images/q1.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) P is at the crest, so it is momentarily at rest. (2) As the wave moves right, Q is moving upwards. (3) R is at the trough, so it is momentarily at rest."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 11",
+      "question": "The above figures show a wave in the same section of string at two different instants. What is the greatest possible period of the wave ?",
+      "image": "images/q2.png",
+      "options": [
+        "A. 0.025 s",
+        "B. 0.050 s",
+        "C. 0.100 s",
+        "D. 0.200 s"
+      ],
+      "answer": "C",
+      "explanation": "In 0.025 s, the waveform propagates by 1/4 of its wavelength (or 3/4, etc.). For the greatest possible period, 0.025 s = T/4, so T = 0.100 s."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 12",
+      "question": "The above diagram shows a progressive transverse wave at a certain instant when travelling from left to right. Which of the following correctly shows the direction of motion of the particles at P, Q and R ?",
+      "image": "images/q3.png",
+      "options": [
+        "A. P: →, Q: →, R: →",
+        "B. P: ↓, Q: ↓, R: ↓",
+        "C. P: ↓, Q: ↑, R: ↓",
+        "D. P: ↑, Q: ↓, R: ↑"
+      ],
+      "answer": "C",
+      "explanation": "Drawing the wave slightly shifted to the right shows P moves downwards (↓), Q moves upwards (↑), and R moves downwards (↓)."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 23",
+      "question": "A vibrator of frequency 5 Hz generates waves on a string. The above diagram shows the shape of the string at the instant when the vibrator has made one complete vibration. Which of the following best shows the waveform 0.1 s later ?",
+      "images": [
+        "images/q4.png",
+        "images/q4_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "A",
+      "explanation": "T = 1/f = 1/5 = 0.2 s. After 0.1 s = T/2, the wave propagates by λ/2 to the right."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 21",
+      "question": "The above diagram shows a water wave travelling to the right. Which of the following statements is/are true ?\n(1) PQ is equal to the wavelength.\n(2) PR represents the amplitude.\n(3) The particle at P will move to S after a quarter of a period.",
+      "image": "images/q5.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) P and Q are successive crests in phase, so PQ = λ. (2) P is at maximum displacement, so PR = amplitude. (3) Particles vibrate vertically, so P moves to R (not S) after T/4."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 22",
+      "question": "A water wave travels towards the right. The above diagram shows the waveform at a certain instant. Which of the following statements is/are true ?\n(1) Particle P is moving downwards.\n(2) Particle Q is moving upwards.\n(3) Particle R is momentarily at rest.",
+      "image": "images/q6.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) P is at a crest, so it is momentarily at rest. (2) Q is moving upwards as the wave moves right. (3) R is at a trough, so it is momentarily at rest."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 22",
+      "question": "A vibrator generates a travelling wave on a string. The above diagram shows the shape of the string at a certain instant. Which of the following shows the shape of the string between PQ after a quarter of a period ?",
+      "images": [
+        "images/q7.png",
+        "images/q7_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "After a quarter of a period, the wave travels to the right by λ/4."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 24",
+      "question": "A train of water waves is generated in a ripple tank. The graph above shows the variation of the displacement of a cork placed in the water with time. Find the frequency of the waves.",
+      "image": "images/q8.png",
+      "options": [
+        "A. 0.2 Hz",
+        "B. 0.25 Hz",
+        "C. 4 Hz",
+        "D. 5 Hz"
+      ],
+      "answer": "D",
+      "explanation": "From the displacement-time graph, T = 0.2 s, so f = 1/T = 1/0.2 = 5 Hz."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 24",
+      "question": "A vibrator generates a travelling wave on a string. Figure (a) shows the shape of the string at a certain instant. Figure (b) shows the variation of the displacement of a certain particle on the string with time. Which of the following expressions represents the speed of the travelling wave ?",
+      "image": "images/q9.png",
+      "options": [
+        "A. x",
+        "B. y",
+        "C. x/y",
+        "D. y/x"
+      ],
+      "answer": "C",
+      "explanation": "From Figure (a), λ = x. From Figure (b), T = y. Speed v = λ/T = x/y."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 20",
+      "question": "A cork in the water vibrates up and down 4 times in 2 s when a wave passes through it. The distance between two successive crests of the wave is 10 cm. Find the speed of the water wave.",
+      "options": [
+        "A. 0.05 m s⁻¹",
+        "B. 0.1 m s⁻¹",
+        "C. 0.2 m s⁻¹",
+        "D. 0.4 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "f = 4/2 = 2 Hz, λ = 10 cm = 0.1 m. v = fλ = 2 × 0.1 = 0.2 m s⁻¹."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 21",
+      "question": "The diagram shows a transverse wave travelling along a string. At the instant shown, particle P is moving upwards. Which of the following statements is incorrect ?",
+      "image": "images/q11.png",
+      "options": [
+        "A. The wave is travelling towards the left.",
+        "B. Particles P and Q vibrate with the same frequency.",
+        "C. Particle Q is moving downwards at this instant.",
+        "D. Particle R is at rest at this instant."
+      ],
+      "answer": "D",
+      "explanation": "Since P moves upwards, the wave travels to the left. Thus Q moves downwards, and R (at equilibrium) is moving downwards with maximum speed, not at rest."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 24",
+      "question": "Which of the following statements correctly describe(s) the meaning of the frequency of a wave ?\n(1) the time taken for the wave to make one complete vibration\n(2) the distance travelled by the wave in one second\n(3) the number of waves produced in one second",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) is the period; (2) is the wave speed; (3) is the frequency."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 23",
+      "question": "Four corks are moving up and down on the surface of a pond as a water wave passes through them. At time t = 0, the positions of the corks are shown above. The figure below shows the displacement-time graph of one of the four corks.\n(Note : Displacement is positive when the cork is above the still water surface.)\nWhich cork has the motion represented by the graph ?",
+      "images": [
+        "images/q13a.png",
+        "images/q13b.png"
+      ],
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "At t = 0, P and R are momentarily at rest, Q is at equilibrium moving upwards, and S is at equilibrium moving downwards. The graph shows zero displacement moving upwards at t = 0, so Q is the answer."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 25",
+      "question": "A wave source generates waves of frequency 50 Hz. How long does it take for the waves to travel 100 m ?",
+      "options": [
+        "A. 0.5 s",
+        "B. 2 s",
+        "C. 5000 s",
+        "D. It cannot be determined as insufficient information is given."
+      ],
+      "answer": "D",
+      "explanation": "t = d/v where v = fλ. Since wavelength λ is unknown, v and t cannot be determined."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 25",
+      "question": "Questions 15 and 16: A transverse wave travels along a string with a speed of 1.2 m s⁻¹. The diagram below shows the shape of the string at a certain instant.\nWhich of the following statements about the transverse wave are correct ?\n(1) Its wavelength is 20 cm.\n(2) Its frequency is 6 Hz.\n(3) Its amplitude is 6 cm.",
+      "image": "images/q15.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "From the graph, λ = 20 cm = 0.20 m and amplitude = 3 cm. f = v/λ = 1.2/0.20 = 6 Hz."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 26",
+      "question": "Which of the following diagrams shows the shape of the string at a quarter of a period later ?",
+      "images": [
+        "images/q15.png",
+        "images/q16_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "After T/4, the waveform propagates λ/4 (5 cm) to the right, so the crest at 5 cm moves to 10 cm."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 22",
+      "question": "The solid curve in the diagram shows a transverse wave at a certain instant. After 0.05 s, the wave has travelled a distance of 2 cm and is indicated by the dashed curve. Find the wavelength and frequency of the wave.",
+      "image": "images/q17.png",
+      "options": [
+        "A. Wavelength: 8 cm, Frequency: 2.5 Hz",
+        "B. Wavelength: 8 cm, Frequency: 5 Hz",
+        "C. Wavelength: 16 cm, Frequency: 2.5 Hz",
+        "D. Wavelength: 16 cm, Frequency: 5 Hz"
+      ],
+      "answer": "C",
+      "explanation": "λ = 8 × 2 cm = 16 cm. The wave travels 2 cm (= λ/8) in 0.05 s, so T = 8 × 0.05 = 0.40 s and f = 1/0.40 = 2.5 Hz."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 34",
+      "question": "Questions 18 and 19: The displacement-distance graphs of the particles along a travelling wave at time t = 0 and t = 0.2 s are shown below.\nWhich of the following statements about the wave are correct ?\n(1) Its amplitude is 6 cm.\n(2) Its wavelength is 8 cm.\n(3) Its frequency is 5 Hz.",
+      "image": "images/q18.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "Amplitude = 3 × 2 = 6 cm; wavelength = 4 × 2 = 8 cm. In 0.2 s, the wave propagates (3/4)λ, so T = 0.2 / 0.75 = 0.267 s and f = 3.75 Hz (not 5 Hz)."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 35",
+      "question": "What is the speed of the wave ?",
+      "image": "images/q18.png",
+      "options": [
+        "A. 0.2 m s⁻¹",
+        "B. 0.3 m s⁻¹",
+        "C. 0.4 m s⁻¹",
+        "D. 0.8 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "v = d/t = (3 × 2 cm) / 0.2 s = 30 cm s⁻¹ = 0.3 m s⁻¹."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 16",
+      "question": "In December 2004, an earthquake in the Indian Ocean caused a tsunami which produced water waves having wavelength about 100 m and frequency about 2 Hz. What was the approximate time taken for these water waves to travel from the earthquake centre to Sri Lanka across a distance of about 1500 km ?",
+      "options": [
+        "A. 1 hour",
+        "B. 2 hours",
+        "C. 3 hours",
+        "D. 4 hours"
+      ],
+      "answer": "B",
+      "explanation": "v = fλ = 2 × 100 = 200 m s⁻¹. t = d/v = (1500 × 10³) / 200 = 7500 s ≈ 2 hours."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 38",
+      "question": "A longitudinal wave is travelling from left to right in a medium. Figure (a) shows the equilibrium positions of particles A to J in the medium. At time t = 0, the positions of the particles are shown in Figure (b). Which of the following correctly shows the displacement-time graph of particle I ? (Note: displacement to the right is taken to be positive)",
+      "images": [
+        "images/q21.png",
+        "images/q21_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "C",
+      "explanation": "At t = 0, particle I is at its equilibrium position (centre of rarefaction). As the wave travels right, particle I moves to the left next, giving a negative displacement first."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 37",
+      "question": "Figure (a) shows a series of particles which is uniformly distributed along a slinky spring. Figure (b) shows their positions at a certain instant when a travelling wave passes through the slinky spring from left to right. Which of the following diagrams shows the correct positions of the particles after half a period from the instant shown in Figure (b) ?",
+      "images": [
+        "images/q22.png",
+        "images/q22_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "C",
+      "explanation": "In Figure (b), particle a is at a centre of compression (equilibrium). After T/2, it remains at equilibrium but becomes a centre of rarefaction, matching C."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 36",
+      "question": "Figure (a) shows a series of particles (a – k) at their equilibrium positions. Figure (b) shows the positions of the particles at a certain instant when a longitudinal wave travels to the right passes through the particles. Which are the directions of the motion of the particles c and f at the instant shown in Figure (b) ?",
+      "image": "images/q23.png",
+      "options": [
+        "A. particle c: to left, particle f: to left",
+        "B. particle c: to left, particle f: to right",
+        "C. particle c: to right, particle f: to left",
+        "D. particle c: to right, particle f: to right"
+      ],
+      "answer": "C",
+      "explanation": "Particles b and j are at centres of compression (moving right), while f is at a centre of rarefaction (moving left). Particle c near b is also moving to the right."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 34",
+      "question": "A wave travels along a string to the left. The figure above shows its waveform at time t = 1 s. Which of the following displacement-time graphs best represents the motion of particle P ? (Take displacement upwards to be positive.)",
+      "images": [
+        "images/q24.png",
+        "images/q24_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "C",
+      "explanation": "At t = 1 s, as the wave travels to the left, particle P is at the equilibrium position and moving downwards."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 35",
+      "question": "Figure (a) shows the equilibrium positions of particles E to N in a medium. A longitudinal wave is travelling from left to right. At time t₁, the positions of the particles are shown in Figure (b).\nWhich of the following particles is momentarily at rest at t₁ ?",
+      "image": "images/q25.png",
+      "options": [
+        "A. K",
+        "B. L",
+        "C. M",
+        "D. N"
+      ],
+      "answer": "A",
+      "explanation": "Centres of compression (I) and rarefaction (E, M) are at equilibrium with maximum speed. Particle K is at maximum displacement (between compression and rarefaction) and is momentarily at rest."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 34",
+      "question": "Questions 26 and 27 : The figure below shows the displacement-distance graph of a wave travelling to the right with speed 2 cm s⁻¹ at a certain instant. P and Q are two particles at distances x = 8 cm and 18 cm respectively.\nWhat is the period of the wave ?",
+      "image": "images/q26.png",
+      "options": [
+        "A. 0.25 s",
+        "B. 4 s",
+        "C. 8 s",
+        "D. 18 s"
+      ],
+      "answer": "B",
+      "explanation": "From the graph, λ = 8 cm. f = v/λ = 2/8 = 0.25 Hz, so T = 1/f = 4 s."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 35",
+      "question": "What is the shortest time for P to have the same displacement as Q at the instant shown ?",
+      "image": "images/q26.png",
+      "options": [
+        "A. 1 s",
+        "B. 3 s",
+        "C. 4 s",
+        "D. 5 s"
+      ],
+      "answer": "B",
+      "explanation": "At this instant, P is at equilibrium moving downwards. To reach Q's crest displacement, P goes through 3/4 of a cycle: t = (3/4)T = (3/4) × 4 = 3 s."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 36",
+      "question": "Figure (a) shows a series of particles (E – O) at their equilibrium positions. Figure (b) shows the positions of the particles at a certain instant when a longitudinal wave travelling to the right passes through the particles.\nWhich of the following statements is incorrect ?",
+      "image": "images/q28.png",
+      "options": [
+        "A. The separation between F and N equals to the wavelength of the wave.",
+        "B. The amplitude of the wave is 4 cm.",
+        "C. J is momentarily at rest at the instant shown in Figure (b).",
+        "D. N is at the centre of compression at the instant shown in Figure (b)."
+      ],
+      "answer": "C",
+      "explanation": "Particle J is at the centre of rarefaction (equilibrium position), so it moves with maximum speed rather than being at rest."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 20",
+      "question": "Figure (a) shows the equilibrium positions of equally spaced particles in a medium. A longitudinal wave travels from left to right through the medium. At a certain instant, the positions of the particles are shown in Figure (b). What will be the directions of motion of particle 1 and particle 7 at this instant ?",
+      "image": "images/q29.png",
+      "options": [
+        "A. Particle 1: to the right, Particle 7: to the right",
+        "B. Particle 1: to the right, Particle 7: to the left",
+        "C. Particle 1: to the left, Particle 7: to the right",
+        "D. Particle 1: to the left, Particle 7: to the left"
+      ],
+      "answer": "C",
+      "explanation": "Taking rightward as positive, particle 1 is at a centre of rarefaction moving to the left, while particle 7 is at a centre of compression moving to the right."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 24",
+      "question": "A displacement-time graph of a particle in a travelling wave is shown. What is the frequency of this wave ?",
+      "image": "images/q30.png",
+      "options": [
+        "A. 1.43 Hz",
+        "B. 2.00 Hz",
+        "C. 2.22 Hz",
+        "D. 4.00 Hz"
+      ],
+      "answer": "B",
+      "explanation": "Period T = 0.70 - 0.20 = 0.50 s, so frequency f = 1/0.50 = 2.00 Hz."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 14",
+      "question": "Figure (a) represents the displacement-position graph of a travelling wave at a certain instant and Figure (b) represents the displacement-time graph of a particle in the wave. Calculate the speed of the wave.",
+      "image": "images/q31.png",
+      "options": [
+        "A. 300 m s⁻¹",
+        "B. 150 m s⁻¹",
+        "C. 1.2 m s⁻¹",
+        "D. 0.6 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "From Figure (a), λ = 0.6 m. From Figure (b), T = 2 ms = 2 × 10⁻³ s, so f = 500 Hz. v = fλ = 500 × 0.6 = 300 m s⁻¹."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 12",
+      "question": "The above figure shows a longitudinal wave travelling to the right. The particles A and B are at the centre of a compression and a rarefaction respectively. Which of the following gives correctly the directions of motion of A and B at the moment shown ?",
+      "image": "images/q32.png",
+      "options": [
+        "A. Particle A: to the right, Particle B: to the left",
+        "B. Particle A: to the right, Particle B: at rest",
+        "C. Particle A: to the right, Particle B: to the right",
+        "D. Particle A: at rest, Particle B: to the right"
+      ],
+      "answer": "A",
+      "explanation": "For a longitudinal wave travelling to the right, a particle at a centre of compression (A) moves in the direction of wave travel (to the right), while a particle at a centre of rarefaction (B) moves opposite to it (to the left)."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 13",
+      "question": "The above figure shows a transverse wave propagating along a string. At the instant shown, the particle D on the string is moving downward. Which of the following deductions is/are correct ?\n(1) The wave is propagating to the left.\n(2) Particle B takes longer time to reach its equilibrium position than that of particle A.\n(3) Particles C and D are moving in opposite directions at the instant shown.",
+      "image": "images/q33.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Since D moves downward, the wave propagates to the left. (2) A moves upward before going downward, whereas B moves downward directly, so A takes longer. (3) C and D both move downward."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 17",
+      "question": "The above figure shows the displacement – position graph of a longitudinal wave at a certain instant. Take the displacement towards the right as positive, which of the following statements about particle P at this instant are correct ?\n(1) P is a centre of compression.\n(2) P has the greatest kinetic energy.\n(3) P is moving towards the right.",
+      "image": "images/q34.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Particles left of P have + displacement (moved right) and right of P have - displacement (moved left), so P is a centre of compression. (2) P is at equilibrium so it has maximum KE. (3) P will have + displacement next, so it is moving right."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 14",
+      "question": "The figure shows three particles P, Q and R on a transverse wave travelling towards the right. The three particles will reach their own equilibrium positions at different times in the sequence of",
+      "image": "images/q35.png",
+      "options": [
+        "A. R, P, Q",
+        "B. R, Q, P",
+        "C. P, R, Q",
+        "D. P, Q, R"
+      ],
+      "answer": "A",
+      "explanation": "P is momentarily at rest (takes T/4). Q and R are moving downwards: R is closer to equilibrium moving towards it (< T/4), while Q is moving away from equilibrium (> T/4). Sequence: R, P, Q."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 16",
+      "question": "The above figure shows the displacement y against the position x of a transverse wave travelling to the right at time t = 0. P and Q are two particles at x = 1 cm and x = 9 cm respectively. Next time when P reaches its crest position is at t = 0.3 s. Which of the following statements are correct ?\n(1) The speed of the transverse wave is 10 cm s⁻¹.\n(2) Particle Q first reaches its crest position at t = 0.5 s.\n(3) When Q reaches its crest position, P also reaches its crest position.",
+      "image": "images/q36.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) P moves downwards at t = 0 and takes 0.3 s (3/4 cycle) to reach crest, so T = 0.4 s. λ = 4 cm, v = λ/T = 4/0.4 = 10 cm s⁻¹. (2) At t = 0.5 s, Q is at a trough. (3) Separation PQ = 8 cm = 2λ, so P and Q are in phase."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 17",
+      "question": "The solid curve in the above diagram shows a transverse wave at a certain instant. After 0.05 s, the wave has travelled a distance of 2 cm and is indicated by the dashed curve. Find the wavelength and frequency of the wave.",
+      "image": "images/q37.png",
+      "options": [
+        "A. Wavelength: 8 cm, Frequency: 2.5 Hz",
+        "B. Wavelength: 16 cm, Frequency: 2.5 Hz",
+        "C. Wavelength: 8 cm, Frequency: 5 Hz",
+        "D. Wavelength: 16 cm, Frequency: 5 Hz"
+      ],
+      "answer": "B",
+      "explanation": "λ = 8 × 2 = 16 cm. v = 2 / 0.05 = 40 cm s⁻¹. f = v/λ = 40/16 = 2.5 Hz."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 18",
+      "question": "The figure shows the shape of a transverse wave travelling along a string at a certain instant. Which statements about the motion of the particles P, Q and R on the string at this instant is correct ?",
+      "image": "images/q38.png",
+      "options": [
+        "A. Particle P is moving downwards.",
+        "B. Particle Q is stationary.",
+        "C. Particle R attains its maximum acceleration.",
+        "D. P and Q are in phase."
+      ],
+      "answer": "C",
+      "explanation": "P is at a crest (momentarily at rest). Q is at equilibrium (maximum speed). R is at a trough (extreme position), so it attains maximum acceleration."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 17",
+      "question": "A longitudinal wave travels to the right through a medium containing a series of particles. The figure above shows the positions of the particles at a certain instant. The dotted lines indicate the equilibrium positions of the particles. Which of the following statements about the wave at the instant shown is/are correct ?\n(1) The wavelength of the longitudinal wave is 16 cm.\n(2) Particles 8 and 10 are moving in the same direction.\n(3) Particle 3 is momentarily at rest.",
+      "image": "images/q39.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Particles 3 and 11 are adjacent compressions, so λ = 8 × 2 = 16 cm. (2) Particle 8 is moving left while 10 is moving right. (3) Particle 3 is at equilibrium (centre of compression) with maximum speed."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 15",
+      "question": "A series of particles is uniformly distributed along a slinky spring initially. Figure (a) shows their positions at a certain instant when a travelling wave propagates along the slinky spring from left to right. Figure (b) shows their positions 0.1 s later. Which statement is correct ?",
+      "image": "images/q40.png",
+      "options": [
+        "A. Particle e is always stationary.",
+        "B. Particles a and i are in phase.",
+        "C. The wavelength of the wave is 16 cm.",
+        "D. The frequency of the wave is 10 Hz."
+      ],
+      "answer": "B",
+      "explanation": "Particles a and i are both at centres of compression in Figure (a), separated by 1 wavelength (32 cm), so they are in phase. In 0.1 s, particle a goes from compression to rarefaction (T/2 = 0.1 s, T = 0.2 s, f = 5 Hz)."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 16",
+      "question": "The figure shows a snapshot of a section of a continuous transverse wave travelling along the x-direction at time t = 0. At t = 1.5 s, the particle P just passes the equilibrium position for a second time at that moment. Find the wave speed.",
+      "image": "images/q41.png",
+      "options": [
+        "A. 20 cm s⁻¹",
+        "B. 12 cm s⁻¹",
+        "C. 6 cm s⁻¹",
+        "D. 4 cm s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "λ = 30 - 6 = 24 cm. In 1.5 s, P performs 3/4 cycle (passes equilibrium for a second time), so (3/4)T = 1.5 s → T = 2 s, f = 0.5 Hz. v = fλ = 0.5 × 24 = 12 cm s⁻¹."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 17",
+      "question": "Figure (1) shows the equilibrium positions of particles a to k separated by 5 cm from each other in a medium. A longitudinal wave is travelling from left to right with a speed of 80 cm s⁻¹. At a certain instant, the positions of the particles are shown in Figure (2). Determine the amplitude and frequency of the wave.",
+      "image": "images/q42.png",
+      "options": [
+        "A. amplitude: 6 cm, frequency: 2 Hz",
+        "B. amplitude: 6 cm, frequency: 4 Hz",
+        "C. amplitude: 9 cm, frequency: 2 Hz",
+        "D. amplitude: 9 cm, frequency: 4 Hz"
+      ],
+      "answer": "A",
+      "explanation": "Particles b and j are at centres of compression, so λ = 8 × 5 = 40 cm. f = v/λ = 80/40 = 2 Hz. Particle d is at extreme displacement of 6 cm (amplitude = 6 cm)."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 14",
+      "question": "A transverse wave travels towards the left on a long string. P, Q, R and S are particles on the string. Which of the following statements correctly describe(s) their motions at the instant shown ?\n(1) P is moving upwards.\n(2) Q and S are moving in opposite directions.\n(3) R is momentarily at rest.",
+      "image": "images/q43.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Shifting the waveform slightly to the left shows P is moving upwards, Q and S are both moving downwards, and R is moving downwards (not at rest)."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 12",
+      "question": "A series of particles is uniformly distributed along a slinky spring initially. When a travelling wave propagates along the slinky spring from left to right, Figure (a) shows the positions of the particles at a certain instant. Figures (b) and (c) respectively show their positions 0.05 s and 0.1 s later. Which of the following is/are a possible frequency of the wave ?\n(1) 10 Hz\n(2) 20 Hz\n(3) 40 Hz",
+      "image": "images/q44.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "Particle e goes from compression in (a) to rarefaction in (b) after 0.05 s, so 0.05 s = (n + 1/2)T. Only f = 10 Hz (T = 0.1 s, 0.05 s = T/2) satisfies this; for 20 Hz and 40 Hz, 0.05 s would be 1T and 2T (compression again)."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 15",
+      "question": "The above figure shows a snapshot of a transverse wave which travels along a string. Which statement is correct ?",
+      "image": "images/q45.png",
+      "options": [
+        "A. The wave is travelling to the left if particle P is moving upwards at this instant.",
+        "B. Particles P and R are moving in the same direction at this instant.",
+        "C. Particle Q is at rest at this instant.",
+        "D. Particle R vibrates with an amplitude larger than that of particle Q."
+      ],
+      "answer": "B",
+      "explanation": "Whether the wave travels left (both P and R move downwards) or right (both P and R move upwards), P and R always move in the same direction at this instant."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 14",
+      "question": "Figure (a) shows the equilibrium positions of particles E to N in a medium. At time t = 0, a longitudinal wave starts travelling from left to right. At time t = 1 s, the positions of the particles are shown in Figure (b).\nWhich of the following statements MUST BE correct ?",
+      "image": "images/q46.png",
+      "options": [
+        "A. The distance between particles F and N is equal to the wavelength of the wave.",
+        "B. The period of the wave is 1 s.",
+        "C. Particle E is always at rest.",
+        "D. Particle I is momentarily at rest at t = 1 s."
+      ],
+      "answer": "A",
+      "explanation": "Both E and M are at centres of rarefaction, so the distance EM = 1 wavelength; hence FN = 1 wavelength."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 15",
+      "question": "The figure below shows the displacement-time graph of particles P and Q on the same transverse travelling wave of wavelength λ.\nWhich of the following statements MUST BE correct ? Upward displacement is taken to be positive.\n(1) At time t = 2 s, P is momentarily at rest.\n(2) At time t = 4 s, Q is moving downwards.\n(3) The separation between the equilibrium positions of P and Q is 0.25 λ.",
+      "image": "images/q47.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) At t = 2 s, P is at a trough, so it is momentarily at rest. (2) At t = 4 s, Q is at equilibrium and moves to negative displacement next, so it is moving downwards. (3) The separation could be (n + 0.25)λ or (n + 0.75)λ depending on wave direction."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 11",
+      "question": "Figure (1) shows the equilibrium positions of particles a to k in a medium. The particles are separated by 2 cm from each other. A longitudinal wave of frequency 5 Hz is travelling from left to right. At a certain instant, the positions of the particles are shown in Figure (2). Determine the amplitude and speed of the wave.",
+      "image": "images/q48.png",
+      "options": [
+        "A. amplitude: 3.6 cm, speed: 40 cm s⁻¹",
+        "B. amplitude: 3.6 cm, speed: 80 cm s⁻¹",
+        "C. amplitude: 2.4 cm, speed: 40 cm s⁻¹",
+        "D. amplitude: 2.4 cm, speed: 80 cm s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Particles b and j are at centres of rarefaction and f is at compression, so λ = 8 × 2 = 16 cm. Speed v = fλ = 5 × 16 = 80 cm s⁻¹. Particle d is at extreme displacement of 2.4 cm (amplitude = 2.4 cm)."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 12",
+      "question": "The figure shows part of the displacement-distance graph of a travelling wave of period T at time t = 0. P is a particle on the wave.\nWhich graph below correctly shows the variation of the particle's kinetic energy E within a period starting from t = 0 ?",
+      "images": [
+        "images/q49.png",
+        "images/q49_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "C",
+      "explanation": "At t = 0, P is at a crest (zero speed, E = 0? Wait: P is at equilibrium? Let's check!). At t = 0, P is at equilibrium position (maximum speed, maximum E). In one period T, P passes equilibrium twice (at t = 0, T/2, T), so E reaches maximum at t = 0, T/2, T and zero at T/4, 3T/4, varying smoothly (sin²/cos²), which is C."
+    },
+    {
+      "id": 50,
+      "type": "long",
+      "year": "HKCE 1981 Paper I - 6",
+      "question": "A transverse wave is travelling steadily from left to right through a series of particles. At a certain instant the wave form is as shown in the above figure. Each of the vibrating particles is observed to perform four complete oscillations in 16 s.\n(a) Find the following quantities : (4 marks)\n(i) the amplitude of the wave,\n(ii) the wavelength,\n(iii) the period,\n(iv) the frequency.\n(b) At the instant shown, which of the particles P, Q, R, S, T is/are (5 marks)\n(i) moving upwards,\n(ii) moving downwards,\n(iii) momentarily at rest ?\n(c) What will be the position of particle Q a quarter of a period later ? (2 marks)",
+      "images": [
+        "images/q50.png"
+      ],
+      "marking_scheme": "(a) (i) A = 2 cm [1]\n(ii) λ = 8 cm [1]\n(iii) T = 4 s [1]\n(iv) f = 0.25 Hz [1]\n(b) (i) R, S [2]\n(ii) P, T [2]\n(iii) Q [1]\n(c) Q is at 2 cm below its present position [2]"
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 5",
+      "question": "A vertical vibrator generates waves on a string. It takes 0.25 s to produce a complete wave of wavelength 0.8 m on the string.\n(a) Find the frequency and speed of the waves on the string. (3 marks)\n(b) How long does it take for the wave to propagate a distance of 2 m ? (2 marks)\n(c) The figure below shows the shape of the string at the instant when the vibrator has made one complete vibration.\n(i) At the instant shown, which of the particles A, B, C, D is/are\n(1) moving downwards,\n(2) at rest ? (2 marks)\n(ii) Sketch the shape of the string after 0.125 s. In your figure show the positions of the particles A, B, C and D. (4 marks)",
+      "images": [
+        "images/q51.png"
+      ],
+      "marking_scheme": "(a) Frequency = 4 Hz [1]\nSpeed = d/t = 0.8 / 0.25 = 3.2 m s⁻¹ OR v = fλ = 4 × 0.8 = 3.2 m s⁻¹ [2]\n(b) By d = vt\n∴ (2) = (3.2)t  ∴ t = 0.625 s [1+1]\n(c) (i) (1) A [1]\n(2) B and D [1]\n(ii) <For wave form> [2]\n<0.5 mark for each particle> [2]\n(See marking scheme diagram)",
+      "marking_scheme_images": [
+        "images/q51_ms.png"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1998 Paper I - 7",
+      "question": "A longitudinal wave is travelling from left to right in a medium. Figure 1 shows the equilibrium positions of some particles A to K in the medium. Figure 2 shows the positions of the particles at a certain time t when the wave is passing through them.\n(a) What is meant by a longitudinal wave ? Give an example of a longitudinal wave. (2 marks)\n(b) Point out a particle in Figure 2 which is\n(i) at the centre of a compression,\n(ii) at the centre of a rarefaction. (2 marks)\n(c) The table below shows the displacements of particles A and B at time t. (Note : Displacement to the right is taken to be positive.)\n(i) Using Figures 1 and 2, find the displacements of the other particles and complete the Table below. (2 marks)\n(ii) In the figure below, draw a graph showing the displacements of the particles along the wave at time t. (2 marks)\n(iii) Find the amplitude and wavelength of the wave. (2 marks)\n(iv) If each particle takes 0.25 s to complete one oscillation, find the speed of the wave. (2 marks)",
+      "images": [
+        "images/q52a.png",
+        "images/q52b.png",
+        "images/q52c.png"
+      ],
+      "marking_scheme": "(a) A longitudinal wave is a wave in which the vibrations are parallel to the direction of travel of the wave. [1]\nExample : (Any ONE of the following) [1]\n• Sound waves\n• Ultrasonic waves\n• Waves generated in a slinky spring\n(b) (i) Particle A (OR I) is at a centre of compression. [1]\n(ii) Particle E is at a centre of rarefaction. [1]\n(c) (i) C: -8, D: -6, E: 0, F: 6, G: 8, H: 6, I: 0, J: -6, K: -8 (cm) [2]\n(ii) <Correct points> [1], <Correct curve> [1]\n(iii) Amplitude = 8 cm [1], Wavelength = 80 cm [1]\n(iv) speed = fλ = (1/0.25) × 0.8 = 3.2 m s⁻¹ [2]\n(See marking scheme diagrams)",
+      "marking_scheme_images": [
+        "images/q52_ms1.png",
+        "images/q52_ms2.png"
+      ]
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 4",
+      "question": "A wave is generated on a string. The figure above shows the shape of the string at a certain instant. At this instant, both particles P and Q are moving downwards.\n(a) State the type of wave generated on the above string. (1 mark)\n(b) What is the direction of travel of the above wave ? (1 mark)\n(c) At the instant shown, which particle (P or Q) has a greater speed ? Explain briefly. (2 marks)\n(d) Find the wavelength of the wave. (1 mark)\n(e) Describe the motions of particles P and Q at a quarter of a period later. (2 marks)",
+      "images": [
+        "images/q53.png"
+      ],
+      "marking_scheme": "(a) It is a transverse wave [1]\n(b) The direction is towards the left. [1]\n(c) Particle P has a greater speed, [1]\nsince it is at the equilibrium position. [1]\n(d) Wavelength = 0.3 / 1.5 = 0.2 m [1]\n(e) Particle P is momentarily at rest. [1]\nParticle Q is moving downwards. [1]"
+    }
+  ]
+}

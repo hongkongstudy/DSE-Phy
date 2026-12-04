@@ -1,0 +1,2225 @@
+{
+  "topic": "Elective 1 Astronomy and Space Science",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "SP",
+      "question": "Which of the following is NOT contained in the astronomical object shown in the figure ?\na eS a. ia\n3 eRe: : cae\n7 - ’\nee Rees i ates :",
+      "image": "images/q1.png",
+      "options": [
+        "A. Cluster of galaxies |",
+        "B. Nebula",
+        "C. Star",
+        "D. Star cluster"
+      ],
+      "answer": "A",
+      "explanation": "A  {\nThe object shown is a spiral galaxy.\nIt may contain stars, star cluster or nebula, but not cluster of galaxies.\nGalaxy should be contained inside a cluster of galaxies.\neH B\n(1) The distance of the Sun from the Earth is 1 AU = 1.50 x 10!1m\n(2) The distance of Sirius from the Earth is 8.6 ly = 8.6 x 9.46 x 10’ m = 8.14x 10!°m\n(3) The distance of Uranus from the Earth is 19 AU = 19x 1.50 x 10!!'m = 2.85 x 10 m\nThus, the distances in ascending order are (1), (3), (2)\n3 D\nra sy \\ / oe ay ‘\n( Sun ‘ \\ i i Sun ‘ i\ni {| Fe Mo Of {| MQ Fe } OF\nra ' ‘ ‘ f !\nN iv ‘ Sx Pa g\nMI aitetet s * Tie :\nThe distance of the Earth from the Sun is 1 AU by definition of AU.\nWhen Mercury (M) and Earth (E) are at the same side of the Sun, the separation is the smallest.\nSmallest separation = 1 AU — 0.39 AU = 0.61 AU\nWhen Mercury (M) and Earth (E) are at the opposite sides of the Sun, the separation is the greatest.\nGreatest separation = 1 AU + 0.39 AU = 1.39 AU\nThe possible distances between Mercury and Earth are between 0.61 AU to 1.39 AU.\nThus, the distance of 0.50 AU is impossible.\n4 A\nTotal volume of the galaxy = 1? xt = mx (10° x 4)? x (105) = 7.854 x 10! ly?\nLet the average separation between two neighbouring stars be s.\nAverage volume occupied by each star = s° eS\nAs the number of stars in the galaxy is 10\", f\n10! xs? = 7.854 x 10\n8 = 43 ly\nDs Cc\nThe distance of the Earth from the Sun is 1 AU, by definition.\nIf the asteroid and the Earth are at the two extreme ends of the orbit, then their maximum separation is 3.84 + 1 = 4.84 AU\nMaximum possible distance = 4.84 AU\n4.84 x 1.50 x 10!!m = 7.26 x 10!'m\n7.26 x10\" light second\n3x 108\n2420 light second\n40.3 light minute ~ 40 light minute"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "2013",
+      "question": "Arrange the following celestial bodies in ascending order of distance from the Earth :\n(1) Sun\n(2) Sirius, which is 8.6 ly from Earth\n(3) Uranus, which is 19 AU from Earth",
+      "options": [
+        "A. (1)(2)()",
+        "B. (1) (3) (2)",
+        "C. (3) (1) (2)",
+        "D. (3)(2)()"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "2014",
+      "question": "Mercury is 0.39 AU from the Sun. Which of the following is NOT a possible distance between Mercury and the Earth ?\nAssume that the orbits of Mercury and the Earth are circular and co-planar.",
+      "options": [
+        "A. 1.20 AU",
+        "B. 1.00 AU |",
+        "C. 0.78 AU |",
+        "D. 0.50 AU |"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "2014",
+      "question": "Given that a typical galaxy in the form of a circular disc is of diameter 10° ly and thickness 103 ly containing about 10'' stars,\nestimate the average separation between two neighbouring stars within the galaxy assuming that the stars are uniformly\ndistributed.",
+      "options": [
+        "A. 43 ly",
+        "B. 6.8 ly",
+        "C. 89 ly |",
+        "D. 43 ly"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "",
+      "question": "An asteroid is at 3.84 AU from the Sun. What is the maximum possible distance between the asteroid and the Earth, |\nexpressed in light minutes ?",
+      "options": [
+        "A. 24 light minute",
+        "B. 32 light minute",
+        "C. 40 light minute",
+        "D. 48 light minute"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "",
+      "question": "The Milky Way Galaxy extends over 75000 ly. Calculate the distance in km that spans over.",
+      "options": [
+        "A. 11x 10%m",
+        "B. 1.1.x 10!$m",
+        "C. 7.1.x 10'7 km",
+        "D. 7.1 x 10?°km"
+      ],
+      "answer": "C",
+      "explanation": "C\nDistance = 75000 ly\n75000 x 9.46 x 10° m = 7.1 x 10?°m = 7.1 x 10!7 km"
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following celestial bodies is NOT revolving around the Sun ?",
+      "options": [
+        "A. Dwarf planet",
+        "B. Moon",
+        "C. Comet",
+        "D. Meteoroid"
+      ],
+      "answer": "B",
+      "explanation": "B\nA. Dwarf planet, similar to the eight large planets, are revolving around the Sun.\nB. Moon is satellite, must be revolving around a planet.\nC. Comet revolves around the Sun in elliptical orbits.\nD. Meteoroid, comes from comets or asteroids, are orbiting around the Sun."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements concerning the Milky Way is/are correct ? ‘\n(1) The Milky Way is a spiral galaxy.\n(2) The Solar system is at the centre of the Milky Way.\n(3) The Milky Way contains supercluster of galaxies. |",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) The Milky Way is the galaxy that contains our Solar system.\nx (2) The Solar system is at the spiral arm, not the centre of the Milky Way galaxy.\nx (3) The Milky Way galaxy belongs to the Local Group, which in turns belongs to a supercluster of galaxies."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "",
+      "question": "If light takes 8 minutes 20 seconds to reach the Earth, what is the time taken for light to reach Neptune from the Sun, given\nthat Neptune is at 30 AU away from the Sun ?",
+      "options": [
+        "A. 150 minutes",
+        "B. 200 minutes",
+        "C. 250 minutes",
+        "D. 300 minutes"
+      ],
+      "answer": "C",
+      "explanation": "C\nDistance of the Earth from the Sun is | AU, by definition.\nSince the time taken is proportional to the distance, thus, time taken = 8 min 20 sec x 30 = 250 minutes"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following shapes of galaxies is not found in the universe ?",
+      "options": [
+        "A. spiral galaxy",
+        "B. elliptical galaxy",
+        "C. irregular galaxy",
+        "D. cubic galaxy"
+      ],
+      "answer": "D",
+      "explanation": "D\nCubic galaxy has not been observed.\ni. c\nx (1) Venus does not have its own moon (satellite).\nv (2) At mid-night, Venus is at the other side of the observer on the Earth, thus it cannot be seen.\nv (3) Other than the Sun and the Moon, Venus is the brightest object seen in the night sky.\na ¢€\nSupercluster contains galaxy, |\ngalaxy contains star cluster.\n133 A\nAs the Earth rotates from west to east with a period of a day, |\nall the stars in the sky seem to rotate from east to west with also a period of a day,\nthus every star rises at the east and sets at the west."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the Venus are correct ?\n(1) Venus has its own moon.\n(2) Venus cannot be seen at the mid-night.\n(3) Venus is the brightest planet that can be seen from the Earth.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "",
+      "question": "Arrange the following celestial objects according to their sizes in descending order.\n(1) galaxy\n(2) star cluster\n(3) supercluster",
+      "options": [
+        "A. (1), (2), GB)",
+        "B. (2), (1), (3)",
+        "C. (3), (1), (2)",
+        "D. (3), (2), ()"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements can be used to explain why stars in the sky rise in the east and set in the west ?",
+      "options": [
+        "A. The Earth rotates from west to east with a period of a day.",
+        "B. The Earth rotates from east to west with a period of a day.",
+        "C. The Earth rotates from west to east with a period of a year.",
+        "D. The Earth rotates from east to west with a period of a year. 1 |"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "SP",
+      "question": "According to the Ptolemy’s geocentric model,",
+      "options": [
+        "A. the orbit of Mercury is elliptical.",
+        "B. The Earth-Venus distance is always smaller than the Earth-Sun distance.",
+        "C. The Earth-Mars distance is always smaller than the Earth-Sun distance.",
+        "D. It is not possible to observe Jupiter at mid-night."
+      ],
+      "answer": "B",
+      "explanation": "1: B\nA. The orbit of Mercury should be circular.\nB. Since the Earth is at the centre of the model, and Venus is closer to the Earth than the Sun,\nthus, Earth-Venus distance must always be smaller than the Earth-Sun distance.\nC. According to the model, Mars is farther away from the Earth at centre than the Sun,\nthus, Earth-Mars distance should always be greater than the Earth-Sun distance.\nD. According to the model, Jupiter and the Sun may be at the two opposite sides of the Earth,\nthus, it is possible to observe Jupiter at mid-night."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "SP",
+      "question": "Which statement is INCORRECT ?",
+      "options": [
+        "A. Planets move around stars in elliptical orbits.",
+        "B. Comets move around the Sun in elliptical orbits.",
+        "C. The cube of the orbital period of a planet is proportional to the square of the length of its semi-major axis around the Sun.",
+        "D. Fora given planet orbiting around the Sun, the speed of the planet increases as its distance from the Sun decreases."
+      ],
+      "answer": "C",
+      "explanation": "C\nA. Planets move in elliptical orbits around the Sun which is a star.\nB. Comets move in elliptical orbits around Sun.\nC. It should be the square of the orbital period of a planet is proportional to the cube of the length of\nits semi-major axis around the Sun.\nv Dz. When a planet is closer to the Sun, its speed increases, according to Kepler’s second law."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "SP",
+      "question": "The average of the closest and farthest distances of a comet from the Sun is 18 AU. What is its orbital period ?",
+      "options": [
+        "A. 6.9 yr",
+        "B. 18 yr",
+        "C. 76yr",
+        "D. 200 yr |"
+      ],
+      "answer": "C",
+      "explanation": "C\nThe average of the closest and farthest distances is equal to the semi-major axis a.\nBy Kepler’s third law of planetary motion: T? x a’\nCompared with the Earth that has period of | year and semi-major axis of 1 AU.\nfe (2) = () a (2) = () . Ti = 76yr\nGG a, 1 1\n4, G\nA. Retrograde motion of planets can be observed at any suitable latitude, not only at equator.\nB. Retrograde motion of occurs for planets both closer to and further away than the Earth.\nDuring retrograde motion, the planet moves from east to west on the celestial sphere\nover a period of weeks or months.\nD. Both the geocentric model and the heliocentric model can explainjthe retrograde motion of planets.\nA. By Kepler’s second law, the speed of the Earth is greater when it is nearer to the Sun |\nand is smaller when it is further away from the Sun.\nB. By Kepler’s first law, the Sun is at one of the focus of the elliptical orbit of the Earth, not at the centre.\nv c Since the Earth orbits around the Sun in elliptical orbit, the distance from the Sun to the Earth varies.\nv Dz Since the Earth orbits around the Sun in elliptical orbit but not circular orbit,\nthe direction of the velocity is not perpendicular to the force."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "PP",
+      "question": "Which of the following statements about retrograde motion of planets is correct ?",
+      "options": [
+        "A. Retrograde motion can only be observed at locations near the equator.",
+        "B. Only planets closer to the Sun than the Earth exhibit retrograde motion.",
+        "C. During retrograde motion, an observer on Earth sees the planet move from east to west over the course of several weeks or months.",
+        "D. The geocentric model cannot explain the retrograde motion of planets."
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "2012",
+      "question": "Which statement about the motion of the Earth around the Sun is INCORRECT ?",
+      "options": [
+        "A. The speed of the Earth in its orbit is not constant.",
+        "B. The Sun is at the centre of the Earth’s orbit.",
+        "C. The distance from the Sun to the Earth changes periodically.",
+        "D. In general, the instantaneous velocity of the Earth is not perpendicular to Sun’s gravitational force."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "2013",
+      "question": "Which of the following statements about Ptolemy’s geocentric model and Copernican’s heliocentric model of the universe\nis/are correct ?\n(1) Orbits are circular in both models.\n(2) The Earth is at the centre of the Moon’s orbit in both models.\n(3) Retrograde motion can be explained in both models.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "D\nv (1) Both models assume that the orbits are circular. Kepler discovered that the orbits are actually elliptical.\nv (2) In Ptolemy’s model, the Earth is at the centre of all the celestial bodies, including the Moon.\nIn Copernican’s model, the Earth revolves around the Sun, but the Moon revolves around the Earth.\nvi (3) In Ptolemy’s model, retrograde motion is explained by epicycle.\nIn Copernican’s model, retrograde motion is explained by the different speed in different cycles."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "2014",
+      "question": "The following diagram is Galileo’s drawing in 1610 showing the phases of Venus.\n») |\nWhich of the following parts of the orbits of Venus represent the above change of phases from right to left ?\npositions of\nb Venus relative\nOC) to the Earth\nSun\nOF",
+      "images": [
+        "images/q20_1.png",
+        "images/q20_2.png"
+      ],
+      "options": [
+        "A. a>boc Earth",
+        "B. bocod",
+        "C. coda",
+        "D. d>a7b"
+      ],
+      "answer": "B",
+      "explanation": "B\nd\n6 5 4 3 2 1 ¢\nyp |\n5© 2\nRefer to the figure, Fan\nAt position between © and ®, that is, position b, the Venus shows full phase.\nAt position ©, that is, position c, Venus shows a half phase.\nAt position ©, that is, position near d, Venus shows a eclipse phase.\nThus, the sequence is b > c > d"
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "2015",
+      "question": "When the Earth lines up with the Sun and Mars as shown, how does Mars appear to move across the night sky as viewed from\nEarth ?\nS Sun\naeeee(De\n2 Earth q Mars",
+      "image": "images/q21.png",
+      "options": [
+        "A. Mars moves from west to east against the background stars.",
+        "B. Mars moves from east to west against the background stars.",
+        "C. Mars does not move against the background stars.",
+        "D. The movement of Mars cannot be determined because the east and west directions are not known,"
+      ],
+      "answer": "B",
+      "explanation": "B\nWhen the Earth lines up with the Sun and Mars, Mars is undergoing retrograde motion.\nThus, Mars would appear to move from east to west across the sky against the background stars in a few nights."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "2015",
+      "question": "Which of the following observations by Galileo contradict with the geocentric model of the universe ?\n(1) the discovery of satellites of Jupiter\n(2) the retrograde motion of Mars\n(3) the changing phase of Venus",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), 2) &(3)"
+      ],
+      "answer": "B",
+      "explanation": "B\nv (1) The discovery of satellites of Jupiter shows that Earth is not the orbital centre of every celestial body.\nx (2) The retrograde motion of Mars is not observed by Galileo.\nMoreover, retrograde motion can be explained by geocentric model of the universe.\nv (3) The changing phase of Venus cannot be explained by the geocentric mode] of the universe."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is/are the main features of the Copernican model of the solar system ?\n(1) Planets move around the Sun, which is at the centre of the orbits.\n(2) The orbits of the planets are elliptical.\n(3) Planets move with uniform speed in their orbits.",
+      "options": [
+        "A. (2) only",
+        "B. (1) &(3) only |",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "B\nv (1) Copernican model is a heliocentric model, with the Sun at the centre.\nx (2) Copernicus wrongly assumed that every planet moved in circular orbit.\nv (3) Copernicus wrongly assumed that every planet moved with uniform speed along their orbits.\n11. 1G:\nSemi-major axis : a = (32.5+52.9)/2 = 42.7 AU\nBy Kepler’s third law of planetary motion: 7? x a?\nCompared with the Earth that has period of | year and semi-major axis of | AU.\nPa (2) = (+) Pe (2) = (22) “. TT, = 279 year\nTG a, 1 1\nib B\nx (1) The line joining the planet and the Sun should sweep equal areas, not equal angles, in equal times.\nv (2) In order to sweep equal areas in equal times, the planet must move with varying speed.\nx (3) When the planet is farther away from the Sun, since the distance from the Sun is longer,\nthe distance travelled should be shorter,\nthus the planet should move with smaller speed when it is farther away from the Sun."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "",
+      "question": "The closest distance of a comet from the Sun is 32.5 AU and the farthest distance is 52.9 AU. What is its orbital period ?",
+      "options": [
+        "A. 12.2 years",
+        "B. 185 years",
+        "C. 279 years",
+        "D. 385 years"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the Kepler’s second law of planetary motion for a certain planet is/are correct ?\n(1) The line joining the planet and the Sun sweeps equal angles in equal times.\n(2) The planet must move with varying speed along the orbit.\n(3) The planet moves faster when it is farther away from the Sun.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) &(3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "",
+      "question": "Galileo observed the complete phases of Venus. Which of the following is/are the correct deductions ?\n(1) Venus emits different amount of light at different times.\n(2) Venus must orbit around the Sun.\n(3) Venus must have self rotation.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "B\nx (1) Venus reflects light from the Sun, it would not emit light itself.\nv (2) Venus must orbit around the Sun, so that the Sun may fully lit Venus to give full phase at some positions.\nx (3) The phases of Venus have no relation with the self rotation of Venus."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "",
+      "question": "Galileo has made some important astronomical discoveries through the observation by telescope. Which of the following\nare the impacts of his discoveries ?\n(1) Celestial bodies are not perfect sphere.\n(2) The Earth is not the centre of every celestial body’s orbit.\n(3) The orbits of the planets are not circular.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only |",
+        "D. (1), (2) & (3) |"
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) The observation that the surface of the Moon is rough and uneven, and the observation that there are\nsunspots on the Sun’s surface, lead to the conclusion that celestial bodies are not perfect spheres.\nv (2) Since there are satellites moving around Jupiter, not every celestial body moves around the Earth,\nthus, the Earth may not be at the centre of every orbit.\nx (3) Galileo has not found evidence for non-circular orbits, the discovery of elliptical orbits was by Kepler. |\n15: Cc\nSemi-major axis: a = (25.2 + 12.6)/2 = 18.9 AU\nBy Kepler’s third law of planetary motion: T? « a?\nCompared with the Earth that has period of | year and semi-major axis of | AU.\nele [Z) = [+] RA (2) = (#2) “. TT, = 82 year |\nIt takes half of the period to move from the farthest point to the nearest point, thus ¢ = 2012 + (82/2) = 2053\nThe year that the comet reaches the shortest point is 2053."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "",
+      "question": "In 2012, a comet reaches the farthest distance from the Sun, which is 25.2 AU. If the shortest distance of the comet from the\nSun is 12.6 AU, at which year will the comet reach this point ?",
+      "options": [
+        "A. 2032",
+        "B. 2043",
+        "C. 2053",
+        "D. 2094"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "",
+      "question": "When Galileo first observed the four celestial bodies near Jupiter through a telescope, how can he be sure that they are\nsatellites but not stars ?\n(1) They appeared to be smaller than Jupiter.\n(2) Their positions change at different nights.\n(3) They appeared to be carried by Jupiter and their positions were never far away from Jupiter.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), 2) & G3)"
+      ],
+      "answer": "C",
+      "explanation": "C\nx (1) Many stars appear to be smaller than Jupiter, as their distances are so far away.\nv (2) Stars would not change their positions after a night, but satellites moving around a planet would.\nv (3) If they are satellites moving around Jupiter, they must always be around Jupiter.\nLis B\nx (1) In Ptolemaic model, the Earth is at the centre,\nthus Earth-Mercury distance must always be shorter than the Earth-Sun distance.\nHowever, this cannot explain why Mercury is always beside the Sun.\nx (2) Ptolemaic model is a geocentric model, and in this model, Mercury moved around the Earth.\nv (3) By assuming that the centre of the epicycle of Mercury is fixed to the line joining the Earth and the Sun,\nMercury always appeared around the Sun."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "",
+      "question": "Mercury is called the ‘morning star’ and the ‘evening star’ as it always appears besides the Sun. How can Ptolemaic model\nexplain this phenomenon ?\n(1) The distance between the Earth and Mercury was always shorter than the distance between the Earth and the Sun.\n(2) Mercury moved around the Sun.\n(3) The centre of the epicycle of Mercury was tied to the line joining the Earth and the Sun.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "",
+      "question": "How can retrograde motion of Mars be explained by using Ptolemaic model ?\n(1) An epicycle was added to the deferent to explain the retrograde motion.\n(2) Retrograde motion occurs when Mars is close to the Sun.\n(3) Mars travels with varying speed along the epicycle.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) Ptolemaic model made use of epicycle attaching to deferent to explain the retrograde motion of Mars.\nx (2) Retrograde motion occurs when Mars is close to the Earth, not the Sun.\n(3) Mars travel with constant speed along the epicycle, according to Ptolemaic model."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "",
+      "question": "How can retrograde motion of Mars be explained by using Copernican model ?\n(1) The Earth travels with greater speed than Mars.\n(2) Retrograde motion occurs when the Earth overtakes Mars.\n(3) Epicycle was still needed to explain the retrograde motion..",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) &(3) only",
+        "D. (1), (2) &@)"
+      ],
+      "answer": "B",
+      "explanation": "B\nv (1) As the Earth has smaller radius than Mars, Earth moves with greater speed than Mars.\nv (2) When the Earth overtakes Mars, Mars seems to move backwards, and it is the retrograde motion.\nx (3) In Copernican model, there is no need to use epicycle to explain the retrograde motion."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "",
+      "question": "The farthest distance of a comet from the Sun is 55 AU. If the comet reaches this farthest point every 300 year, what is the\nshortest distance of the comet from the Sun ?",
+      "options": [
+        "A. 24.6 AU",
+        "B. 34.6 AU",
+        "C. 44.6AU",
+        "D. 54.6 AU"
+      ],
+      "answer": "B",
+      "explanation": "B\nBy Kepler’s third law of planetary motion: T* « a\nCompared with the Earth that has period of 1 year and semi-major axis of 1 AU.\nci (2) = () & (202) = (2) “a = 44.8 AU .. semi-major axis is 44.8 AU\nBy ay 1 1\nBy length of major axis = shortest distance + farthest distance\n44.8x2 = 55+d “ d = 34.6 AU"
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is NOT the basic concept of the ancient Greek astronomers ?",
+      "options": [
+        "A. The Earth was static and situated at the centre of the Universe.",
+        "B. All celestial bodies move in elliptical orbit around the Earth.",
+        "C. Allcelestial bodies move with constant speed.",
+        "D. The Venus is sometimes a morning star and sometimes an evening star."
+      ],
+      "answer": "B",
+      "explanation": "B\nA. The Greek believed that the Earth was chosen by God and must be most important in the Universe,\nand of course the Earth must be at the centre. :\nOn the other way, they did not feel the movement of the Earth and believed that the Earth is static.\nB. The Greek believed that all celestial bodies move in circle, which is the perfect shape.\nv Cc. The Greek believed that all celestial bodies move in uniform speed, which is the perfect motion.\nD. The Greek found that Venus would sometimes become a morning star and sometimes an evening star. al\nProvided by dse.lii\nD2. D\nv (1) Since the epicycle of Mercury is always between the Earth and the Sun,\nthus the Earth-Mercury distance is always less than the Earth-Sun distance.\nv (2) Mars travels at a constant speed along the smaller epicycle.\nThe centre of epicycle then moves at a constant speed around the larger circle called deferent.\nWhen Mars is close to the Earth, Mars is then observed to have retrograde motion.\nv (3) The centre of the epicycles of Venus, as well as Mercury,\nare assumed to be tied to the line joining the Earth and the Sun, thus they always appear around the Sun.\n23: D\nUranus was not discovered by Galileo,\nthough Uranus was discovered after the invention of telescope."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following concerning the Ptolemy’s geocentric model are correct ?\n(1) The Earth-Mercury distance is always less than the Earth-Sun distance.\n(2) The retrograde motion of Mars is explained by the epicycle and deferent.\n(3) Venus always appears near the Sun is explained by assuming that the centre of the epicycle of Venus is tied to th\nline joining the Earth and the Sun.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "",
+      "question": "Galileo made many astronomical discoveries through the observation by telescope. Which of the followings is NOT one of\nhis discoveries ?",
+      "options": [
+        "A. Venus undergoes a complete cycle of phases.",
+        "B. The planet Jupiter has four satellites.",
+        "C. The Milky Way consists of numerous faint stars.",
+        "D. The seventh major planet Uranus was discovered."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "",
+      "question": "The closest distance of a comet from the Sun is 26 AU and the farthest distance is 42 AU. Find its orbital period.",
+      "options": [
+        "A. 133 years",
+        "B. 136 years",
+        "C. 198 years",
+        "D. 272 years Hit | )"
+      ],
+      "answer": "C",
+      "explanation": "C\nSemi-major axis: a = 4 (26 +42) = 34 AU\nBy Kepler’s third law of planetary motion: T? x a?\nCompared with the Earth that has period of | year and semi-major axis of | AU.\n2 3\n(4) ={4\nr, a\n(-B)\n1 1\nT, = 198 year"
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following deductions from Kepler’s laws of planetary motion is/are correct ?\n(1) The Sun is at the centre of the orbits of the planets.\n(2) The planets move with non-uniform speed around the Sun.\n(3) The orbital periods of the planets are proportional to the semi-major axes of their orbits.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "B\nx (1) According to the first law, the Sun should be at one of the focus of the elliptical orbit, not at the centre.\nv (2) According to the second law, the planets must move with varying speed along the elliptical orbit.\nx (3) According to the third law, the square of the orbital periods are proportional to the cube of the\nsemi-major axis of their orbits."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following astronomical discoveries is/are made by Galileo ?\n(1) The Milky Way consists of numerous stars.\n(2) The surface of Mars is rough and uneven.\n(3) Saturn has many satellites revolving around it.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) Milky Way, the band of light that extends over the sky actually consists of numerous faint stars.\nx (2) Galileo observed the surface of the Moon, not Mars.\n(3) Galileo discovered the satellites of Jupiter, not Saturn."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "",
+      "question": "Galileo observed that Jupiter had four satellites moving around it, but sometimes one satellite was missed. Which of the\nfollowing may be the reason ?\n(1) The missed satellite was too close to Jupiter and cannot be resolved as a separate body.\n(2) The missed satellite was behind Jupiter and cannot be seen.\n(3) Two satellites collided together at the moment.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only jl",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "C\nvi (1) As it is too close to Jupiter, they are seen as a single body and cannot be resolved.\nA (2) As the satellite moves around Jupiter, it may be behind Jupiter at some time.\n(3) Two satellites have their own orbits, they would not collide together."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "",
+      "question": "Titania is a satellite orbiting around the planet Uranus. Its orbital period is 8.71 days with semi-major axis of 436 000 km.\nJuliet is another satellite orbiting around Uranus, and its orbital period is 0.49 days. What is its semi-major axis ?",
+      "options": [
+        "A. 62000 km",
+        "B. 64000 km",
+        "C. 70000 km",
+        "D. 86000 km"
+      ],
+      "answer": "B",
+      "explanation": "B\nKepler’s third law: T? « a@\n(LZ) _ fay\nT; ay\n(871) _ (436000 ) “. a2 = 64000 km\n0.49 a>\n29: 6\nCeres @ = 213 T? = 21.2\nHaumea a@ = 80100 T? = 80100 |\nMakemake @ = 162000 T? = 93600\nEris a = 313000 T? = 314000\nAccording to Kepler’s third law of planetary motion, a> « 77, and the proportional constant is approximately 1.\nThe set of the data of Makemake shows that the proportional constant is not 1, thus it should be a set of wrong data."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "",
+      "question": "The following shows the orbital semi-major axis and the orbital period of four dwarf planets. Which set of data may not be\ncorrect ?\nDwarf planet Semi-major axis Orbital period",
+      "image": "images/q42.png",
+      "options": [
+        "A. Ceres 2.77 AU 4.60 years |",
+        "B. Haumea 43.1 AU 283 years | Cx Makemake 54.5 AU 306 years",
+        "C.",
+        "D. Eris 67.9 AU 560 years"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "",
+      "question": "The semi-major axis of two planets are in the ratio of | : 2. What should be the ratio of their orbital periods ?",
+      "options": [
+        "A. 1:1.6",
+        "B. 192.8",
+        "C. 16:1",
+        "D. 28:1 vi i |"
+      ],
+      "answer": "B",
+      "explanation": "B\nKepler’s third law :\nT7« a\n(Ni hy =(a:wy = (1:27 = 1:8\nAr T;: To = 1:2.8 |"
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "PP",
+      "question": "Ifthe acceleration due to gravity on the Moon’s surface is 1/6 of that on the Earth’s surface, what is the gravitational potential\nenergy with respect to the surface of the Moon for an object of mass m which is 1 m above the Moon’s surface ? .\nGiven: R = radius of the Moon (>> 1 m)\nM = mass of the Moon\nG = the universal gravitational constant\ng = acceleration due to gravity (close to the Earth)",
+      "options": [
+        "A. 28 6",
+        "B. gs 6 : c, .Gém R",
+        "C.",
+        "D. GMm 8"
+      ],
+      "answer": "B",
+      "explanation": "B\nau = (By — (BN) = came)” ery ge PD\nLet gu be the acceleration due to gravity on the Moon.\ngM = = and = gm= 48 |\nOR |\nAU = mguh = m(se)(1) = “B\n2 A |\nTotal mechanical energy of the satellite in circular motion : i\np=-GMn |\n2r\nTo escape from the gravitational attraction, the total mechanical energy of the body must be equal to zero. /\nExtra energy required : |\n3> D\nA. Weightlessness occurs whenever the normal reaction is zero, that is, an object undergoes free fall,\nbut not only for orbiting motion.\nB. If the gravitational force is zero, then there is no force to provide the centripetal force,\nand the spacecraft cannot perform orbiting motion.\nx Cc. If the gravitational attraction is cancelled, then there is no force to provide the centripetal force.\nD. When the weight of the objects inside the spacecraft is used completely to provide the centripetal force,\nmg = ma, where a is the centripetal acceleration,\nthe objects are undergoing free fall since the acceleration is then equal to g."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "PP",
+      "question": "A satellite of mass m is in a circular orbit of radius r around a planet of mass M and radius R. What is the extra kinetic\nenergy required by the satellite to escape the gravitational attraction of the planet ? (G = the universal gravitational constant) \\",
+      "options": [
+        "A. GMm 2r Bp. GMm 2R p, GéMm R",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "2012",
+      "question": "Weightlessness occurs inside a spacecraft orbiting around the Earth. Which statement is correct ?",
+      "options": [
+        "A. Weightlessness only occurs for objects inside a spacecraft orbiting around the Earth.",
+        "B. The gravitational attraction of the Earth in the spacecraft’s orbit is so weak that the gravitational force is practically zero,",
+        "C. The gravitational attraction of the Earth is cancelled out by that of the Moon.",
+        "D. Both the spacecraft and the objects inside it undergo free fall towards the Earth."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "2012",
+      "question": "An interplanetary spacecraft is launched from the Earth. The initial speed is [3GM. , where G is the universal gravitational\nR\nconstant, M is the mass of the Earth and R is the radius of the Earth. What is the speed of the spacecraft when it is very far\naway from the Earth ?",
+      "options": [
+        "A. {OM R",
+        "B. [GM . 2R",
+        "C. pom R .",
+        "D. zero"
+      ],
+      "answer": "A",
+      "explanation": "A\nBy conservation of energy, KE + PE = constant (gravitational PE is zero at infinity) ;\n1 3GM ., GMm 1,\nm(,J—)° + (-——) = =mv* +0\n5 G Rr? *6 R73 (0)\nVS joM\nR ‘"
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "2014",
+      "question": "Ata point P close to the Earth, two objects X, Y travel with the same speed v\nwhere v = [GM with M and R being the mass and radius of the Earth object ¥\nR | ;\nrespectively and G is the universal gravitational constant. X travels tangentially at P\nP while Y travels radially outward from P. Which of the following statements wor T= 2 object X\nabout their subsequent motions is correct ? Neglect air resistance. “ Ss,\nsy\nObject X Object Y : \\\n1 1\nF A. — will eventually return to the Earth. will continue to fly in its orbit. \\ ;\nB. _ will eventually return to the Earth. will eventually return to the Earth. NM a\nC. will continue to fly in its orbit. will continue to fly in its orbit. See\nD. _ will continue to fly in its orbit. will eventually return to the Earth.",
+      "image": "images/q48.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nSince P is close to the surface, the height of P above the Earth’s surface is zero.\nFor object X: i\nGMm_mv ye [em\nR? R R\nX will continue to fly in its orbit.\nFor object Y:\nTotal energy: F = K+U = lw +(-GMny = 1, Gam _ _1 Géin <0\n2 R 2 R R 2 = =&R\nY will eventually return to the Earth.\n(To escape from the Earth, the minimum total mechanical energy is zero.)"
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "2015",
+      "question": "A satellite is orbiting the Earth at a distance h from the Earth's surface. What is the gain in gravitational potential energy of\nthe satellite in the orbit with respect to the Earth's surface ?\nm = mass of the satellite\ni! R = radius of the Earth\n2 g = acceleration due to gravity on the Earth's surface\nR",
+      "options": [
+        "A. mgh| —— 8 ai] a RY .",
+        "B. mgh| —_ 8 (3 + i] I R+h VR R+hy",
+        "C.",
+        "D. meh| —— 8 ( R"
+      ],
+      "answer": "A",
+      "explanation": "6A\nau = (GMm _ GMM = Gym (L__1_) = Gamp_h_y = GM mh |\nRth R R Rth R(R+h) R Rth\nq\n4\nR GM\nmghx——_ (put —=g) :\ni! R+h R"
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "1981",
+      "question": "The moon orbits the earth once every 27.3 days, with a mean orbital radius of R. What is the period of an earth satellite with\nan orbital radius of R / 30?",
+      "options": [
+        "A. 4hours",
+        "B. 22 hours",
+        "C. 68 hours",
+        "D. 260 days"
+      ],
+      "answer": "A",
+      "explanation": "A  |\nBy Kepler’s Third Law, rT = constant\nR\n(27.3x 24)? _ T? . T = Ahours\nR (4)"
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "1982",
+      "question": "A communication satellite in a circular orbit of radius R has a period of 24 hours. The period of a satellite in a circular orbit\nof radius : is",
+      "options": [
+        "A. 3 hours",
+        "B. 6 hours",
+        "C. 12 hours L D. 24 hours",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A\nBy Kepler’s Third Law, _ = constant |\naa (24y\" _r “. T = 3 hours |\nRe |\n9 OD |\n1 2 -GMm 2GM |\nLye (To!) 9 sy, = [22M |\n2 R R\nGMm mv, . GM |\nOV = jo\"\nR R R\noe Ma = 42 |\nV2"
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "1985",
+      "question": "If; is the minimum speed for a projectile to escape from the earth and v2 is the orbital speed of a satellite circling close to\nthe earth, then “ =\nV2\n1",
+      "options": [
+        "A. — V2 BL 2",
+        "B.",
+        "C. 1",
+        "D. V2"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "1987",
+      "question": "A space capsule is launched with speed w from the surface of the Earth to a maximum height above the ground equal to the\nradius of the Earth. A rocket is then fired horizontally which keeps the space capsule revolving in a circular orbit round the\nearth at that altitude with speed v. The ratio w : v is equal to ‘",
+      "options": [
+        "A. 1:2",
+        "B. 1: 2",
+        "C. 1:1",
+        "D. V2:1 f ;"
+      ],
+      "answer": "D",
+      "explanation": "D\nne + (com, = (— Min) “ou =\n2 R 2R R\nGMm _ mv . y= {Ge\n(RY 2 . 2R '\nBay? /\nv |"
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "1988",
+      "question": "A satellite moving round the Earth in a circular orbit of radius R has a period 7. What would the period be if the orbit were :\nofradiusR/4?\ni\na 2\n8\nB. 2\n4\ncg =\n2\nD. 27",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A\nT’\nBy Kepler’s Third Law, oe constant ;\nOEE pk\nRe (4) 8 |"
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "1989",
+      "question": "MIR Earth\nx y\nie ° °\nSED a\n2a\ntS;\nTwo points X and ¥ are at distances a and 2a from the centre of the Earth as shown in the diagram. The gravitational\npotential energy ofa 1 kg mass at_X is — 8 kJ. When the | kg mass is taken from to Y, the work done on the mass is",
+      "image": "images/q55.png",
+      "options": [
+        "A. -4KkdJ.",
+        "B. -2kjJ.",
+        "C. +2Kkdi.",
+        "D. +4kdJ."
+      ],
+      "answer": "D",
+      "explanation": "D  |\npy 2 GMm ed |\nr : |\ni\nUy _ (a) (3) |\nSy eSY yy =/=|-8)=-4KF\nU, (2a) veg kh)\nW = AU = Uy-Ux = (-4)-(-8) = +4 kJ"
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "1989",
+      "question": "Assuming the Earth to be a perfect sphere, what would its angular velocity of rotation have to be for an object at the equator\nto be weightless (i.e. to give a spring balance reading of zero) ? (Radius of the Earth = 6.4 x 10° m.)",
+      "options": [
+        "A. 2.4x 107” rads“!",
+        "B. 1.6.x 10 rad s\"!",
+        "C. 13x 10% rads\"!",
+        "D. 8.0 x 10? rad s!"
+      ],
+      "answer": "C",
+      "explanation": "C\nmg=mRo\n(10) = (6.4 x 10%) @\n2 @= 13x 10% rads!"
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "1991",
+      "question": "In which of the following situations is the magnitude of the normal reaction of the supporting surface, R, equal to the weight\nofthe body, mg ? ‘\n(1) At rest on a rough inclined plane\n(2) On the floor of a spacecraft in circular orbit around the earth\n(3) On the floor ofa lift moving upwards with uniform velocity",
+      "options": [
+        "A. (1) only {",
+        "B. (3) only",
+        "C. (1) & Q) only",
+        "D. (2) & G) only"
+      ],
+      "answer": "B",
+      "explanation": "B\nx (1) At inclined plane: R = mgcos®\nx (2) On spacecraft: mg = mro@ but R=0\nv (3) For lift moving with constant velocity: R=W"
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "1992",
+      "question": "An object of mass m is released from a spacecraft at a distance 3R from the centre of the Earth which has radius R and\nmass MM. On reaching the Earth’s surface, the increase in kinetic energy of the object is",
+      "options": [
+        "A. Gm. 3R",
+        "B. 2GmM ‘ 3R A c, GnM : | 2R H p, Gm . R i",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "B\nGain in KE = Loss of PE = (“ae — (~GMm \\ _ 2 GMm\n3R R 3. OR"
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "1993",
+      "question": "The velocity of escape from the earth is ¥. For a planet with radius twice that of the earth and with density three times that |\nof the earth, the velocity of escape from the planet would be q\na. By,\nil 2\nB. 2% |\nCc. V6%\nD. 2¥3V%",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\n[26M [p-V p:R?\nVv, =,J/—— « ,J — «x ,|——_- a ‘R\nR R y R vp\nYe _ 5.02) 1 Vy = 23M\nV, ."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "1993",
+      "question": "For planets or satellites in circular orbits around a celestial body such as the sun or the earth, the period T is related to the |\nradius of orbit r by Kepler’s 3rd Law: T?=k r° where & is a constant. :\nWhich of the following statements concerning the constant & is correct ?",
+      "options": [
+        "A. Itis a universal constant whose value is not affected by the choice of units. :",
+        "B. It is a universal constant whose value depends on the choice of units. ‘",
+        "C. It would have a certain value for the earth moving around the sun, but a different value for another planet moving around 1 the sun.",
+        "D. It would have a certain value for all planets moving around the sun, but a different value for all satellites moving around the earth."
+      ],
+      "answer": "D",
+      "explanation": "D\n2 2 2\nGM m _omr =| a Tr = 4a o tL where M : mass of the central body\nr T r GM M"
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "1994",
+      "question": "Two satellites 4 and B of the same mass are moving in circular orbits round the earth. The radius of A’s orbit is r and that of\nB’s orbit is 27. Their total mechanical energies are E4 and Ep respectively. Which of the following descriptions about Es |!\nand Ex is correct ? (Gravitational potential energy is taken to be zero at infinity.) |\ni",
+      "options": [
+        "A. Ea, > 0 and Ep = +E :",
+        "B. E, > 0 and Ex = -2Ea iJ",
+        "C. Ea <0 and Ep = 2B",
+        "D. Ba <0 and Bp = 42s"
+      ],
+      "answer": "D",
+      "explanation": "D\nFor circular orbital motion : E, = _GMm <0\n2r\nE\nBy p--GMm,) 2 r= 2m > E,ys*\n7 2r r 2\n( Note that Zp is greater than Za as their values are negative )\n19. =D\nssutt+taP ~ O=wtt+ teger 2 galt\nt\nVy = 7\" = Jj2gR “. yy = 42x ZExR o Rowe j\nR t 4y,"
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "1995",
+      "question": "On a certain planet, an object is thrown vertically upwards with an initial velocity of v; and it returns to the ground after |\ntimes. Ifthe velocity of escape from the planet is v2 , find the radius of the planet.\n2 h",
+      "options": [
+        "A. 2vrt V2 2 p, Suit V> i c. 2¥at | vy, i [ 2 p, Yat 4v,",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "1996",
+      "question": "Two satellites of the same mass travel around the earth in circular orbits of different radii. The satellite in the orbit with\nsmaller radius has",
+      "options": [
+        "A. a greater speed.",
+        "B. a longer period.",
+        "C. asmaller acceleration towards the earth’s centre.",
+        "D. a greater sum of gravitational potential energy and kinetic energy. t"
+      ],
+      "answer": "A",
+      "explanation": "A\ni 2\nA. For circular orbit, my Glin evel. ri>vt\nr r vr\n7?\nI ® B. By Kepler’s Third Law, —-=constant -. rboTd |\nr\nGM\nC. By gt a rbogt\nr r\nD. By p=--Sm wrba>El\nr"
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "1999",
+      "question": "Which of the following statements about a communication satellite in parking orbit above the earth’s surface is incorrect ?",
+      "options": [
+        "A. It is accelerating towards the centre of the earth at all times.",
+        "B. It must be ina circular orbit above the earth’s equator.",
+        "C. It must be rotating in the same sense and with the same angular speed as the earth.",
+        "D. Itis ata height where its gravitational potential energy is numerically equal to its kinetic energy."
+      ],
+      "answer": "D",
+      "explanation": "D  i\nA. Moving in circular orbit round the Earth = centripetal acceleration towards the centre of the Earth !\nB. Communication satellite must orbit above the equator\nso that it is always above a certain position on the Earth’s surface. !\nv Cc. Since communication satellite has the same period as the Earth, : j\nBy w= 2K , the satellite must have the same angular speed was the Earth.\nT\nD. U= _GMm but KE = = for circular orbit. Thus, /’# KE numerically at any position.\nr r\n2. «OB\n(1) R-w= rm Rew mR EW\nt t .\n(2) On spacécraft, W = mr but R=0. |\ni ;\nv (3) For lift'moving with constant velocity, R = W. :\na\nI"
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "2000",
+      "question": "In which of the following situations is the magnitude of the normal reaction of the supporting surface always equal to the\nweight of the body ?\n(1) A ball bouncing vertically on a horizontal ground is in contact with the ground.\n(2) An astronaut in a spacecraft which performs circular motion around the earth.\n(3) A boy standing in a lift which is moving vertically upward with a uniform velocity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "2003",
+      "question": "A satellite of mass m is launched from the earth’s surface into an orbit at a height of 3R above the earth’s surface, where R\nis the radius of the earth. What is the gravitational potential energy gained by the satellite during this process ?\n(g is the gravitational field at the earth’s surface.)",
+      "options": [
+        "A. + mgR",
+        "B. a mgR G; =mgR",
+        "C.",
+        "D. A mgR"
+      ],
+      "answer": "D",
+      "explanation": "D  .\nGMm GMm 3GMm i\nAU = (-2 4) - 4) - |\n3R+R R 4R\nAt the surface of the Earth, g = <  GM=gR? 7\n2\nAU = 3(gR°)m _ 3mgR\n4R 4"
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "2007",
+      "question": "Fr\nLOE\nES ane\nSuppose a spacecraft is launched with an initial speed v at the earth’s surface and it eventually enters the close orbit of the\nearth. If the launching speed was increased to 2v, the spacecraft would (Neglect air resistance.)",
+      "image": "images/q67.png",
+      "options": [
+        "A. revolve uniformly in a circular orbit around the earth with a longer period.",
+        "B. revolve uniformly in a circular orbit around the earth with a shorter period.",
+        "C. revolve in an elliptical orbit around the earth with a longer period.",
+        "D. leave the earth and travel to outer space."
+      ],
+      "answer": "D",
+      "explanation": "D\nThe speed v is the orbital speed of a close-orbit satellite. |\nGMn _ my? Lye [em |\nR R R i\nan\nIf the launching speed is 2v, then the total mechanical energy £ : (|\n5\nE= Lincavy? +(-GMny = amo) + (GM) = GMm >0 t\n2 R R R R\nSince the total mechanical energy is greater than zero, the spacecraft can leave the earth and travel to outer space. i\nif"
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "2007",
+      "question": "It is known that a geostationary communication satellite is at a height of 5.6 R above the earth’s surface where R is the radius\nofthe earth. Which of the following is the best estimate for the separation between the moon and the earth ?",
+      "options": [
+        "A. 50R",
+        "B. 60R",
+        "C. 150R",
+        "D. 180R"
+      ],
+      "answer": "B",
+      "explanation": "B  |\ni\nThe period of a geostationary communication satellite is 24 hours, i.e. one day. I\nThe period of the moon is about 27 days. |\nBy Kepler’s third law, T? « °\nGp eG «ap = Oy os 2 = 594R = OR\nTr, % 27 %"
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "2007",
+      "question": "In which of the following situations does the person concerned experience ‘weightlessness’ ?\n(1) an astronaut in a spacecraft which is coasting in outer space with its rocket engines shut off\n(2) an astronaut in a spacecraft which is decelerating to make a soft landing on the moon\n(3) a parachutist descending with a constant velocity in the air",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only ;",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "A\nv qd) When the rocket engines are shut off,\n7 the weight of the astronaut is used completely to provide his acceleration.\nAs no normal reaction acts on him, he experiences weightlessness.\nx (2) When the spacecraft decelerates downwards, normal reaction acts on the astronaut\nso that R- mg = ma, the astronaut feels heavier. .\nx (3) The air resistance that is equal to the weight acts on the parachutist to give him the feeling of weight."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "2008",
+      "question": "The Earth moves around the Sun with a mean orbital radius of 1.50 x 10!! m. Which of the following is a possible planetary\norbit around the Sun ?\nOrbital radius (m) Period (year)",
+      "image": "images/q70_opts.png",
+      "options": [
+        "A. 13.4 x 108 11.9",
+        "B. 14.3 x 10\"! 29.5",
+        "C. 2.85 x 10\"! 1.9",
+        "D. 2.11 x 10! 0.6"
+      ],
+      "answer": "B",
+      "explanation": "27. &B\nqT?\nBy Kepler’s 3rd law, a = constant\nod j ‘us j u Tr? (1)? 34\nFor the Earth, period is 1 year and radius is 1.50 x 10'' m, thus —- = ——** ____ — 2. 96x10\nPr (1.50x10\")°\n2 2\nA. f = sy = 5.89x 107%\nr (13.4x10\"°)\n2, 2\nB. rr = _ 095) = 2.98x10™\nr (14.3x10\")\n2 2\ncc FLO) 1 s6x10%\nr (2.85x10\")\n2 2 |\nx po 60 ef (0.6) = 3.83x10°°\nr (2.11x10\"\")"
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "2009",
+      "question": "An object is projected vertically upward with speed w from the surface of a planet. It rises to a maximum height / above the\nplanet’s surface, with # much smaller than the radius R of the planet. What is the escape velocity of the planet ? (Neglect air\nresistance.)",
+      "options": [
+        "A. wf 2h",
+        "B. uf h . R . Cc ul Gi)",
+        "C.",
+        "D. (3) h"
+      ],
+      "answer": "B",
+      "explanation": "B\n2\nBy v =v? + 2as 2 (0) =u+2Cg)h wo geek\n2h\nGM GM\nAs = —_ . —=agR\nR R g\nEscape velocity of a planet :\n26M [ae fe\nv, = f—— = f2g¢R = J2-—)R =u |—\nR 8 Ope = \"V7"
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "2009",
+      "question": ";\nplanet\nGC) A\nXx Sun Y\nA planet is moving in an elliptical orbit around the Sun as shown. Which statement is INCORRECT ?",
+      "image": "images/q72.png",
+      "options": [
+        "A. The gravitational force acting on the planet at X is greater than that at Y. 4",
+        "B. The kinetic energy of the planet at X is greater than that at Y. i",
+        "C. The gravitational potential energy of the planet at Y is higher than that at Y.",
+        "D. The total mechanical energy of the planet is the same at all positions in the orbit."
+      ],
+      "answer": "C",
+      "explanation": "C\nBy F = oMm , as the distance r at X is smaller, the gravitational force at X is greater. Thus option A is correct.\nr\nGMm . : , . .\nBy U = ~———., as the distance r at Yis smaller, PE at X is smaller. Thus option C is INCORRECT.\nr\nAs energy is conserved, the total mechanical energy (K + U/) is the same at all positions. Thus option D is correct.\nBy K + U = constant, as U at X is smaller, K at X is greater. Thus option B is correct.\nNote that the equation: K = ove cannot be used, as it is not a circular motion.\nr |\n30.0~«C«A |\n7 By Kepler’s third law, 7? « 9° |\n2\npy GMm mv pet nw Pat\nr r v v\nen) 1 . I . 3a\n6 Te oe . Tee -. Tw = constant\ny® yp\nFor the Moon: Tv? = (27.3 days) (1 kms! = 27.3\nFor combination (1) and (3): Tv? = (0.5 day) (3.8 kms\"!)3 = 27.4 » 27.3"
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "2009",
+      "question": "The Moon revolves around the Earth with a period of 27.3 days and its speed is 1.0 km s. Which combination of period\nand speed is possible for an artificial satellite revolving around the Earth ? Assume all orbits are circular.\n(1) period = 12 hours (3) speed = 3.8kms™\n(2) period = 24 hours (4) speed = 7.6kms!",
+      "options": [
+        "A. (1) and (3)",
+        "B. (1) and (4)",
+        "C. (2) and (3)",
+        "D. (2) and (4)"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "2010",
+      "question": "|\na b\nxX\nA comet X moves around the Sun S'in an elliptical orbit. Its speed at the closet point 5 is double that at the farthest point a,\nThe distance of point a from the Sun is 2r while that of point 5 is r. If the kinetic energy and potential energy of the comet at\npoint a are K and U respectively, denote the relationship between K and U.\n(Take gravitational potential energy to be zero at infinity.)",
+      "image": "images/q74.png",
+      "options": [
+        "A. U=-K .",
+        "B. U=-2K",
+        "C. U=-3K",
+        "D. U=-4K"
+      ],
+      "answer": "C",
+      "explanation": "C\nK=tmvar MW = 2va => Kyo = 4K, =4K\ny= GMm el Rein > U=2U,=2U |\nr r .\nBy conservation ofenergy, K+ U=4K+2U .. U=-3K"
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "2011",
+      "question": "Two identical satellites X and Y are moving in two circular orbits around the Lo wae.\nEarth as shown. Which statement is correct ? aa Saaarn\na Y ‘s ‘",
+      "image": "images/q75.png",
+      "options": [
+        "A. The period of X is smaller than that of Y. x bd if aa",
+        "B. The speed of X is greater than that of Y. 1 1 rt Ly as if",
+        "C. The gravitational force on X is greater than that on Y, ‘, ‘\\ Earth v vi",
+        "D. The gravitational potential energy of X is greater than that of Y. mS .. _ : aoa"
+      ],
+      "answer": "D",
+      "explanation": "D\nA. GM _nra “ GM _ yt = Ce ~ Pa Pp ore ty > Tx> Ty .\nr r T\n2\nB. GMm mv 2 pe Gl KD TY => VK Sy\nr r r\nx [on pu GMa lt “o> KN > Fx<Fy 1\n2 ,P |\n1\nD. ya -oMm wor > ry = Ux> Uy\nr"
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "",
+      "question": "bE]\nxX y\nwen eee eee eeeee\ni R R\nThe change in gravitational potential energy of an object is AU when it is brought from the Earth’s surface to a point X at a\ndistance R above the Earth’s surface, where R is the Earth’s radius. What is the minimum energy required to move the object\ni a further distance R away from the Earth to a point Y as shown ?",
+      "image": "images/q76.png",
+      "options": [
+        "A. AU",
+        "B. +AU",
+        "C. ZAU i | a",
+        "D. zAU"
+      ],
+      "answer": "C",
+      "explanation": "C\nFrom the Earth’s surface to the point X :\nAU = UatX — Uatsurface = (Gun) - (oun) = 1GMm\n2R R 2 R |\ni\nFrom the point X to the point Y: |\ni\nAU’ = UatY - Uatx = —-GMm ~ _GMm _ 1 GMm_ lay\n3R aR 866 CURT\n34.—~CO\nv ad paMa M - Bx = 00) = 125\nyo R Pe (2)\nv Q) g= GM, M - && = W225» gy = 25x10 = 25ms?\ni R R Se 2)\"\nx (3) v= 26M x M k= (10) 2 1 vx # VE\nVR VR Ve (2)"
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "2013",
+      "question": "The acceleration due to gravity at the Earth’s surface is 10 ms~. A planet X has a radius 2 times that of the Earth and a mass\n10 times that of the Earth. It can be deduced that\na\ni: (1) the average density of X is 1.25 times that of the Earth.\nTy\n(2) the acceleration due to gravity at the surface of X is 25 ms7.\n(3) the velocity of escape of both planets are the same.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only :",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "2013",
+      "question": "An object is projected with the velocity of escape from the Earth’s surface. When the object is at a distance r from the |\nEarth’s centre, its kinetic energy and gravitational potential energy are K and U respectively. Which of the following\nstatements about K and U is correct ?\n(Take U= 0 at infinity.)",
+      "options": [
+        "A. K=-4U",
+        "B. K=-U",
+        "C. K=-2U",
+        "D. Their relation depends on r."
+      ],
+      "answer": "B",
+      "explanation": "B\nTo escape, the total mechanical energy must be equal to zero.\nK+U=0\nK=-U"
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "",
+      "question": "An astronaut in a spacecraft orbiting round the Earth experiences weightlessness. Which of the following statements is NOT\ncorrect ?",
+      "options": [
+        "A. The resultant force acting on the astronaut is zero.",
+        "B. The gravitational attraction between the astronaut and the earth is just sufficient to provide his centripetal force.",
+        "C. There is no reaction force acting on the astronaut.",
+        "D. The centripetal acceleration of the astronaut is just equal to the acceleration due to gravity."
+      ],
+      "answer": "A",
+      "explanation": "A\nFor an astronaut moving in circular orbit, there must be resultant force acting on him,\nand this resultant force is called the centripetal force, thus the resultant force cannot be zero."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "",
+      "question": "Portia is a satellite revolving around Uranus and was discovered in 1986. Its orbital period is 0.51 days and its length of :\nsemi-major axis is 66 000 km. What is the mass of Uranus ? |",
+      "options": [
+        "A. 45x 10% kg",
+        "B. 88x 10% kg",
+        "C. 6.9 x 10% kg |",
+        "D. 2.8 10°? kg |"
+      ],
+      "answer": "B",
+      "explanation": "B\nBy 4\nGM\n2 353\n(0.51x24%x3600)? = 4% (66000%10\n(6.67 x107') M\nM = 88x 10% kg"
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "",
+      "question": "The planet Mars has two satellites. One is called Phobos, which has an orbital period of 0.32 days, with semi-major axis of !\n9000 km. The other is called Deimos, which has an orbital period of 1.26 days. What is the semi-major axis of the orbit of\nDeimos ?",
+      "options": [
+        "A. 14700 km",
+        "B. 22400 km",
+        "C. 35400 km |",
+        "D. 67800 km"
+      ],
+      "answer": "B",
+      "explanation": "B\nBy T?«a?\na by = (4) a (232y2 = (200055 “. a2 = 22400 km\nT, a, 1.26 a, \\"
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "",
+      "question": "Assume that the Earth moves in circular orbit around the Sun. Estimate the mass of the Sun. |",
+      "options": [
+        "A. 15x 10% kg |",
+        "B. 2.0x 10° kg",
+        "C. 2.5x 10% kg",
+        "D. Insufficient information"
+      ],
+      "answer": "B",
+      "explanation": "B  |\nThe distance r between the Earth and the Sun is 1 AU, which is given as 1.50 x 10!' m.\nThe orbital period 7 of the Earth around the Sun is 1 year, which is equal to 365 x 24 x 3600s.\n7 By GMm =mr@\nr\nGM, (2)\nae = =o =|—\nr T\ni\nHl 2 43 2 LLy3\nMAE W859 10 kg\nGT (6.67107 )(365 x 24 x 3600)"
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "",
+      "question": "A spacecraft is launched from the surface of the Earth with an initial speed w. It finally reaches a steady speed of 2500 m s\"!\nwhen it is far away from the Earth. Given that the radius of the Earth is 6400 km, find the value of wu.",
+      "options": [
+        "A. 11200ms7?",
+        "B. 11500ms\"",
+        "C. 13500 ms\"!",
+        "D. 13700ms\""
+      ],
+      "answer": "B",
+      "explanation": "B\nGM. = gR? = 32 = 14\nBy g = — - GM = gR° = (9.81) (6400 x 10°? = 4.02 x 10\nR\nBy conservation of energy, K+ U = constant (gravitational PE is zero at infinity)\n1\nzime + oy) = =m +(0)\nR\n42. 2GM |. 2(4.02x10'*) Lae - |\nSP ae Dy ya SEE (250092 “ u = 11500ms! HH\nR (6400 10°) (2500)"
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "",
+      "question": "An artificial satellite revolves around the Earth in elliptical motion. Which of the following statements is correct ? |",
+      "options": [
+        "A. The gravitational force is always perpendicular to the motion of the satellite.",
+        "B. The satellite moves with constant speed in its orbit. .",
+        "C. The gravitational potential energy of the satellite is constant.",
+        "D. The kinetic energy of the satellite is the maximum when it is closest to the Earth."
+      ],
+      "answer": "D",
+      "explanation": "D\nA. Gravitational force must always direct towards the centre of the Earth.\nFor elliptical motion, the motion may not be perpendicular to the line joining the Earth and the satellite.\nB. For elliptical motion, the speed changes as the satellite is at different distances from the Earth.\nC. The gravitational potential energy depends on the separation between the Earth and the satellite,\nthat is not a constant.\nD. When the satellite is closest to the Earth, the potential energy is the minimum, |\nthus the kinetic energy is the maximum, as the total energy of the satellite is conserved."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "",
+      "question": "A satellite moves around the Earth in elliptical motion. Ata point X, the satellite is closest to the Earth, and at a point Y, the\nsatellite is farthest away from the Earth. The distance of X and Y from the centre of the Earth is 8600 km and 58000 km\nrespectively. Calculate the time taken for the satellite to move from X to Y. Given that the mass of the Earth is 6.0 x 10% kg.",
+      "options": [
+        "A. 293005",
+        "B. 30200s",
+        "C. 38200s |",
+        "D. 41600 s :"
+      ],
+      "answer": "B",
+      "explanation": "B\nSemi-major axis: @ = 8600 +58000 — 33300 km\n2\n2 3 :\nBy 7? = 4n° a\nGM\npe 4x” (33300x10°)° |\n(6.67x107') (6.0x10\") :\nT= 60400s\nTime to move from X to Y = 4 T= 4x 60400 = 30200 s |"
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "",
+      "question": "An astronaut inside a spacecraft moving in a circular orbit around the Earth is apparently weightless because .",
+      "options": [
+        "A. _ the astronaut is too far from the Earth to feel the Earth’s gravitational force. ;",
+        "B. the astronaut and the spacecraft are both moving with the same acceleration towards the Earth. . :",
+        "C. the Earth’s gravitational force on the astronaut is balanced by the reaction force of the spacecraft’s floor.",
+        "D. the Earth’s gravitational force on the astronaut is balanced by the centripetal force. i i | i |"
+      ],
+      "answer": "B",
+      "explanation": "B\nI\nA. In circular orbit, the Earth’s gravitational force must provide the centripetal force for the circular motion. |\nThus, the spacecraft and astronaut cannot be so far that the gravitational force is negligible. ,\nB. Since the astronaut and the spacecraft are both moving with the same acceleration, |\ntheir own weight provides their own acceleration.\nTherefore, there is no normal reaction acting on the astronaut, and thus weightlessness is experienced.\nCc. At the state of weightlessness, there is no reaction force acting on the astronaut.\nDz. The gravitational force is the only force acting on the astronaut. ;\nCentripetal force is the net force towards the centre.\nThus, the gravitational force provides the centripetal force, but not balanced.\n1 Dp: |"
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "2013",
+      "question": "Given: GM = 4.0 x 10'4 N m? kg™!, where G is the universal gravitational constant and M is the mass of the Earth.\nMean radius of the Earth = 6400 km.\nRadius of the geostationary orbit is about 42400 km, i.e. 36000 km above Earth’s surface.\nThe following describes a way to launch a satellite into the geostationary orbit :\ne The satellite is first launched by a rocket to a circular near-Earth orbit (1) at 300 km above the Earth’s surface.\ne  AtA, the satellite’s engine is fired for a short period of time to give it a boost needed to enter the elliptical transfer orbit\n(2), with AB as the ellipse’s major axis. |\ne AtB, the satellite’s engine is fired again briefly to boost it into the geostationary orbit (3).\n1B\nas\nI\nf |\n1 | ]\nbt Pay |\nVO)\n4 |\nDiagram NOT drawn to scale\nAssume that the three orbits are coplanar such that the elliptical orbit touches the two circular orbits at 4 and B respectively. |\nDuring the period when the satellite travels from A to B along the transfer orbit, its engine is shut. \\\n(a) Communications satellites are usually launched into the geostationary orbit. State and explain the advantage of such an J\narrangement. (2 marks) |\na\nTT _!_WJ,—+#£]|_ 7 +______— ff\nen fl\nee ee ee\nf\nQ1. (b) Find the speed of the satellite in the near-Earth orbit (1). (2 marks) |\n(c) (i) Show that for a satellite of mass m moving in a circular orbit of radius r around the Earth, its total mechanical\nenergy is _GMim | where © is the mass of the Earth. Take the gravitational potential energy of the satellite at\n2r\ninfinity to be zero. (2 marks)\n(ii) Use the result in (c) (i) to calculate the energy required to transfer a satellite of mass m = 2000 kg from the\nnear-Earth orbit (1) through 4 to the geostationary orbit (3) through B. (2 marks)\n(iii) How long does it take for the satellite to travel from A to B along the transfer orbit (2) ? (2 marks)\nof the examination.",
+      "images": [
+        "images/q87.png"
+      ],
+      "marking_scheme": "(a) The satellite will be directly above a certain location on the equator of the Earth with period of 24 hours. {1]\nThus the ground station can transmit the radio signals to the satellite in a fixed direction without tracking. [1]\no Saem [1]\nre r\n14\naye [em = |_ 0x10\") = 7730ms7 — <accept 7727 ms> 1]\nr (6400 +300) 10°\nif a ma Sie 1]\nr\nGMm _ mv- aon =o cle = GMm 1]\np r 2 2r\na ff = ek = (Gin) 4. (Mm ) _ _ GMm\nr 2r 27\n(ii) AE = jy . y Sm = GMml 1 |\n2h DF. 2 hy. 1\n(4.0x10'*)(2000) 1 7 1 [1]\n2 (6400+300)x10°  42400x10° |"
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "1991",
+      "question": "(Given: GM = 4.0 x 10'*N m? kg! where G = gravitational constant and Me = mass of the earth.)\nB A\nA spacecraft (mass 7) has just finished its mission on the moon and is planning to return to the earth. At points A and B, the\nspacecraft is coasting through space with its motors off. If it had a velocity of 5200 ms\"! at point A, 28000 km from the |\ncentre of the earth, what would be its velocity at point B, 20000 km from the centre of the earth ? (3 marks)\nse |\nSS |",
+      "images": [
+        "images/q88.png"
+      ],
+      "marking_scheme": "Q. imy,? + (-2=E™) = dmv, + (-7E*) (1)\n7 Ys ° a)\nvp? a Sv? = G Me(L = 1)\nsp\nve? — (5200 = 2x4.0x104x(__!_- _!__) [1]\n20x10° 28x 10°\nvp = 6200 ms\" U1]"
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "",
+      "question": "(a) A rocket is fired to launch a spacecraft with an astronaut into an orbit round the earth. If the initial acceleration of the\n93 rocket is 100 ms™ and the mass of the astronaut is 60 kg, find the supporting force acting on the astronaut\n8 p g\n(i) before the rocket is fired from the earth’s surface ; ;\n(ii) during the first few seconds after firing.\nExplain briefly why the astronaut should lie down in a bed-shaped seat during launching. (3 marks)\nFE\nee\nee\n(b) Now the spacecraft with the astronaut is moving round the earth in a circular orbit of radius r with its engine turned off.\ne spacecraft\norbit -~~ ~SNY\n7 \\\n7 N\nr \\\nearth ‘\n(i) Derive an expression for the total mechanical energy £ of the spacecraft in terms of G, Mz, m and r,\nwhere G = gravitational constant\nMe = mass of the earth\nm = mass of the spacecraft. (3 marks) |\nSE\nes\n(ii) Sketch a graph showing how £ varies with r for values of r greater than the earth’s radius Rg. (2 marks)\n(iii) What is the extra energy required for the spacecraft to escape from the earth’s gravitational field ? Express your |\nanswer in terms of G, Mg, mand r. (2 marks) |\nS_ i?\nSUE\n(c) The astronaut inside the orbiting spacecraft is said to be ‘weightless’. q\nA student explains that since the orbit is at a great distance from the earth, the acceleration due to gravity and the : |\nweight of the astronaut are both zero. ;\nq\nDo you agree with the student ? Explain your answer. (3 marks) ff\ni\nns |",
+      "images": [
+        "images/q89.png"
+      ],
+      "marking_scheme": "x 10!°J [1]\n(iii) Semi-major axis: a = 42400 + 6700 = 24550 km [1] ;\n2\n2S 2: 3\\3\nqT? _ 4m a _ 4n (24550x10 ) -. T = 38200s\nGM (4.0x10\"*)\nt= $7 = +x 38200 = 19100s — <accept 318 min. OR 5.31 hours > [1]\nGM, GM, |\nQ. imy,? + (-2=E™) = dmv, + (-7E*) (1)\n7 Ys ° a)\nvp? a Sv? = G Me(L = 1)\nsp\nve? — (5200 = 2x4.0x104x(__!_- _!__) [1]\n20x10° 28x 10°\nvp = 6200 ms\" U1]\nQ3. (a) (i) S = mg = 60x10 = 600N [1]\n(ii) S-mg=ma\nS = mgt+ma = 600+60x 100 = 6600N [1]\nAs the supporting force is very large, the astronaut should lie down in a bed-shaped seat\nto reduce the pressure by increasing the contact area. (OR to avoid the lack of blood flowing to the brain.) {1] :\nv=- Gan [1]\nr\nEquation of circular motion :\nGM,m _ mv?\nar r\na K= 1mv = GM,m [1]\n2 2r\nTotal Energy = U+ K\ni, B-& GMym4 4 (GMem) _ _ GM,m fy]\nr 2r 2r\n(ii) E\nv iRE .\nq\nshape of curve correct > [1]\ncurve takes a finite negative value at r= Rg > [1]\n(iii) At infinity, £. = 0 [1]\nEnergy required = £, -—-E, = 0 - (- GM,m) = GM,m [1]\n2r 2r\nQ3. (c) No!\nAta point in an orbit of radius r, weight of astronaut = pia # 0 [1]\nThe astronaut is ‘weightless’\nbecause his weight (gravitational force) is completely used for centripetal acceleration, [1]\nthus there is no normal reaction force acting on him by the floor. [1]",
+      "marking_scheme_images": [
+        "images/q89_ms.png"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "1994",
+      "question": "The values of gravitational potential energy of a satellite of mass 2000 kg from a planet are given in the following table : |\n|\nDistance from the surface of the planet /m Gravitational potential energy / J\n0 1.25 x 10\" |\nQ00. — 1.11 x 10! |\ninfinity 0\n(a) Ifthe gravitational potential energy is taken to be zero at an infinite distance from the planet, the gravitational potential |\nenergy at any point closer to the planet than infinity will be negative. What property of gravitational force ensures this ?\n(i mark)\n(b) The satellite is raised from the planet’s surface to a height of 800 000 m above its surface.\n(i) Find the change in gravitational potential energy of the satellite. (1 mark)\n(ii) Calculate the kinetic energy of the satellite when it moves round the planet in a circular orbit at such a height.\n(3 marks)\n(c) Calculate the minimum speed with which a spacecraft must be fired from the planet’s surface so as to escape from it.\n(Neglect air resistance and assume the spacecraft itself is unpowered.) (2 marks)",
+      "images": [
+        "images/q90.png"
+      ],
+      "marking_scheme": "(a) Gravitational force is always attractive. [1]\n(b) @) AU = C111 10!) — © 1.25 x 10!) = 1.4x 10!9J [1]\ndiy y= — EMM = yx jon ty\nr\n11\nK = GMm__1.11x10 (1]\n29 2\n5:55:%10!° 3 [1]\nQ4. (c) KEatsurface + PE at surface = 0\n12000) 2 +(— 1.25 x 10\") = 0 [1]\n2\nvy = 11200ms\" [1]"
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "",
+      "question": "Given that the radius of the Earth is 6400 km.\n199]\n(a) Calculate the gravitational potential energy of a 1 kg-mass at the Earth’s surface. (2 marks)\na\n(b) Find the minimum energy supplied to each kilogram of the mass of the spacecraft so as to enable it to escape from the\nEarth’s gravitational pull. Show your working. (2 marks)\na\n2",
+      "marking_scheme": "(a) U, ae es [1]\nR R\n(1) x (9.81) x (6400 x 103)\n6.28x 107J [1]\nQ5. [1]\nMinimum energy per kg = 0 —(-6.28 x 10’)\n6.28 x 107 J [1]"
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "2001",
+      "question": "The figure shows a donut-shaped space station that is far from any planetary objects. It is designed such that the astronauts\nlive at the periphery 1.0 km from the centre. Describe how an ‘artificial gravity’ of 10 N kg”! can be created at the periphery,\n(3 marks)\nOr\nastronaut => astronaut\nes\ni\nNeen ee nee en\nBa ns\nSe,",
+      "images": [
+        "images/q92.png"
+      ],
+      "marking_scheme": "The space station should rotate about the axis through its centre with a constant angular speed [1]\nsuch that the centripetal acceleration at the periphery is equal to 10 m s* {1]\n6 a=roe\n(10) = (1.0 x 103) @& i\n0.1L rads? [1]\nwi |"
+    },
+    {
+      "id": 93,
+      "type": "mc",
+      "year": "SP",
+      "question": "1.4 Stars and the Universe\nf :\ntUse the following data wherever necessary :\nSpeed of light in vacuum c= 3x108ms\"!\nAstronomical unit AU = 1.50 10!!'m\nl\nLight year ly = 9.46 x 10 m\nParsec pe = 3.09 x 10'6m = 3.26 ly = 206265 AU\nAcceleration due to gravity g = 9.81 ms” (close to the Earth)\nStefan constant o = 5.67x 10% Wm? K+\n1 |\nUniversal gravitational constant G = 6.67 x 107! N m’ kg?\nThe following list of formulae may be found useful :\nM | Stefan’s law P=cAT!\nDoppler effect 4 wee 4\nSi| ¢€ |Ay\nvith):\nPartA:\nfre questions marked with  are the Sample Paper questions. ;\niM. A star has a luminosity 1000 times that of the Sun and its surface temperature is 3900 K. The star is a\ni{SP} A. supernova.\nB. white dwarf.\nC. blue giant star. .\nD. red giant star.",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nSince the star is much brighter than the Sun, it is at a higher position in the H-R diagram.\nSince the temperature of the star is only 3900 K, it is near the right side in the H-R diagram.\nThe star should be a red giant star."
+    },
+    {
+      "id": 94,
+      "type": "mc",
+      "year": "SP",
+      "question": "A star has a luminosity 1000 times that of the Sun and its surface temperature is 3900 K. What is the radius of the star ?\n(Assume that the surface temperature of the Sun is 5800 K and that all stars are blackbody emitters.)",
+      "options": [
+        "A. 14 times the radius of the Sun",
+        "B. 21 times the radius of the Sun",
+        "C. 70 times the radius of the Sun",
+        "D. 4900 times the radius of the Sun f th"
+      ],
+      "answer": "C",
+      "explanation": "C\nBy L =4nR*0T*\nv. (Es! Le) = (Rs/ Re) (Ts / To)* |\n(1000) = (Rs/ Ro)? (3900 / 5800)* “ Rs/Ro = 70\nRs = 70Re"
+    },
+    {
+      "id": 95,
+      "type": "mc",
+      "year": "PP",
+      "question": "In 1838, German astronomer Bessel announced that the parallax of 61 Cygni is 0.314 arcseconds. What is the distance of :\n61 Cygni from Earth according to Bessel’s measurement ?",
+      "options": [
+        "A. 0.98 ly i",
+        "B. 1.02 ly",
+        "C. 3.18 ly",
+        "D. 10.38 ly |"
+      ],
+      "answer": "D",
+      "explanation": "D\nd= 1 = 1 = 3.185 pe = 3.185 x 3.26 ly = 10.38 ly\nPp 0.314"
+    },
+    {
+      "id": 96,
+      "type": "mc",
+      "year": "PP",
+      "question": "American astronomer Hubble discovered that the recession velocities v of galaxies are proportional to their distance d from\nthe Earth, v = Hd, where H is the Hubble constant. Which of the following is not a unit of the Hubble constant ?",
+      "options": [
+        "A. kms! Mpc?",
+        "B. ms'ly?",
+        "C. s! t i (For questions 5 and 6) The figure below shows the radiation curves of four stars. ' 7 ultraviolet visible : — infrared | 1 i 4 i | t a ' star A S ! 2 ‘A star B | star C eS star D TS | 2 0 ee nn eee 0 0.5 l 1.5 Wavelength / x 10-6 m",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "C\nH=vid\nunitofH = ms'/m=s' #5"
+    },
+    {
+      "id": 97,
+      "type": "mc",
+      "year": "PP",
+      "question": "Which star has the highest surface temperature ?",
+      "image": "images/q97.png",
+      "options": [
+        "A. star A :",
+        "B. star B",
+        "C. starC",
+        "D. star D"
+      ],
+      "answer": "A",
+      "explanation": "A\nThe peak wavelength decreases with the temperature, that is, higher surface temperature gives shorter peak wavelength.\nA As star A has the shortest peak wavelength, it has the highest surface temperature."
+    },
+    {
+      "id": 98,
+      "type": "mc",
+      "year": "PP",
+      "question": "Which of the following statements about the stars are correct ?\n(i) The area under the curve is proportional to the surface temperature of that star.\n(2) The colours of the four stars are different.\n(3) Ifstars C and D have the same luminosity, star D has a larger radius.",
+      "image": "images/q97.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) &@) only |",
+        "C. (2) & (3) only",
+        "D. (1),(@) &@)"
+      ],
+      "answer": "C",
+      "explanation": "C  |\nx (1) The area under the curve represents the total intensity of the star, which is related to the luminosity 7. |\nLuminosity ZL increases with the surface temperature, but not proportional. F\nBy L=o A T%, the area under the curve should be proportional to (temperature)*.\nv (2) Different peak wavelengths represent different colours.\nv (3) By L = GAT* = 40 R* 7%, as the temperature 7 of star D is lower, the radius R of D is larger.\n1 C 2\nv (1) For star X, the absolute magnitude is smaller than the apparent magnitude,\nthus the true distance of X is greater than 10 pc.\nFor star Y, the absolute magnitude is greater than the apparent magnitude, y\nthus the true distance of X is smaller than 10 pe.\nTherefore, the star X is further away from the Earth than star Y. il\nx (2) It is the opposite of statement (1), thus it is NOT correct. ‘\nv (3) The value of absolute magnitude M is the brightness of the star if it is placed at 10 pe. i\nThe value of apparent magnitude m compared with M can give the estimation of the distance of the star. |\nfi\ni 2\n8 OA |\n3 16 }\np= 28r = 2m (8x10 x3.09x10\") = 7.06 x 10's = 2.24 x 10* years\ny (220x10°) '"
+    },
+    {
+      "id": 99,
+      "type": "mc",
+      "year": "2012",
+      "question": "Referring to the information given, which statements about stars X and Y is/are correct ?\n[| Absolute magnitude Apparent magnitude\n(1) StarX is further away from the Earth than star Y. .\n(2) Star Yis further away from the Earth than star X.\n(3) The distance of stars X and Y from the Earth can be determined from the information provided. |",
+      "image": "images/q99.png",
+      "options": [
+        "A. (1) only |",
+        "B. (2) only |",
+        "C. (1) & (3) only |",
+        "D. (2) & (3) only Hh"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 100,
+      "type": "mc",
+      "year": "2012",
+      "question": "The Sun is about 8 kpc from the centre of the Milky Way galaxy and its rotation speed about the centre is 220 km s!, How\nlong does it take to complete one rotation about the centre of the Milky Way ?",
+      "options": [
+        "A. 2.24 x 108 years",
+        "B. 3.35 x 108 years",
+        "C. 2.24 x 10!! years |",
+        "D. 3.55 x 10!! years { i (For questions 9 and 10) The figure below shows some information of stars W, X, Yand Z. j a 2B 1000 g E 100 * star W star X ¥*& a 10 a ia) 1 Ni mb 0.1 a 8 0.01 +r star Y star Z ¥& F 0.001 4 40000 20000 10000 5000 2500 Surface temperature / K"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 101,
+      "type": "mc",
+      "year": "2012",
+      "question": "Which of the following statements is/are correct ?\n(1) For star_X, the intensity of red light is higher than any other colour light.\n(2) For star W, the intensity of blue light is higher than any other colour light. :\nt (3) Intensity ratio of red light to other colours of light is larger in star Z than that in star Y.",
+      "image": "images/q101.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) &(3) only",
+        "D. (1),2)&@) |"
+      ],
+      "answer": "D",
+      "explanation": "D  i\nv (1) Star X has low surface temperature, thus it emits mainly red light. It belongs to a red giant.\nv (2) Star W has high surface temperature, thus it emits mainly blue light. :\nv (3) As star Z has surface temperature corresponding to red colour, the intensity of red light is larger. ."
+    },
+    {
+      "id": 102,
+      "type": "mc",
+      "year": "2012",
+      "question": "The absorption spectrum of star X contains hydrogen absorption lines. What can be concluded from this ? ,\n(1) Star.X is mainly composed of hydrogen.\n(2) There is hydrogen gas in the outer atmosphere of star X.\n(3) The abundance of hydrogen in star X is less than that in similar star of the same temperature.",
+      "image": "images/q101.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) &@) only",
+        "D. (2) &(3) only"
+      ],
+      "answer": "B",
+      "explanation": "B  |\nx (1) Hydrogen is one of the components of the star, but may not be the main component.\nv (2) The hydrogen gas in the outer atmosphere of star X absorbs photons of the hydrogen spectrum\nto give the absorption lines.\nx (3) The abundance of hydrogen cannot be known due to the absorption lines.\nee |\nBy b= LT be i |\n7 4nd’ a\n2 H\n(4) |\nby d, ;\nd 2\n(25) = (2)\ndp\ndg = Sap"
+    },
+    {
+      "id": 103,
+      "type": "mc",
+      "year": "2013",
+      "question": "Stars P and Q have the same luminosity. Star P is 25 times brighter than Star Q. We can deduce that",
+      "options": [
+        "A. Ps distance is 5 times that of Q.",
+        "B. Qs distance is 5 times that of P.",
+        "C. Ps distance is 25 times that of Q.",
+        "D. Q's distance is 25 times that of P."
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 104,
+      "type": "mc",
+      "year": "2013",
+      "question": "Star X orbits around Star Y approximately in a circular orbit. An observer on the Earth viewing a spectral line from found\nthat its wavelength varies between the limits L; and L2. Lo is the wavelength of that line observed in the laboratory.\nP4 red Li In violet\nTop view :\nee\ni\nLo\n1 L,Y\n4 Pl ~-------Q-------- P3 spectral line from Star X”\nStar Y\nobserver :\nf &\nStar X\nP2\nWhich wavelengths correspond to positions P1, P2, P3 and P4 of Star XY?\nPl P2 P3 P4",
+      "image": "images/q104.png",
+      "options": [
+        "A. Lo Li Lo L2",
+        "B. Li Lo Li Lo",
+        "C. Lo Ly Lo Li",
+        "D. L2 ° Li Lo"
+      ],
+      "answer": "A",
+      "explanation": "A\nAt P), star X moves perpendicular to the observer, thus there is no Doppler effect, spectral line Ly is observed.\nAt P2, star X moves away from the observer, thus there is red shift, spectral line L; is observed.\nAt Ps, star X moves perpendicular to the observer, thus there is no Doppler effect, spectral line £, is observed.\nAt Pa, star X moves towards the observer, thus there is blue shift, spectral line Lz is observed."
+    },
+    {
+      "id": 105,
+      "type": "mc",
+      "year": "2013",
+      "question": "The following are two pictures of the same region of the sky taken six months apart. Gridlines are overlaid on the pictures,\nEach grid square corresponds to an angular scale of 0.1 arc second. What is the distance of Star X from the Earth in unit o\nparsec ? 01\" 0.1”\na @ a ee Rn Oa\nerunis Ore” See oe See es SG Spel ceatathe\nEk UES Geieaeetses es = ROR IR MET Gansta sel eee au\nPes Ga rs eens Ui Va Sd nebo es Ey Land amid ares tceacantiania Persist peer\nPi saaetia canelesrce rian (Or es eerie ease pene aye ees: Bi eee a ae\nee be\npies Pathe nes Asst sunnah eed Meret esa ae Se Nps a asa Soe alae seat! Pee fed ac ee\nSUB es ae eee al ee ee a\nSo ee lege er Pe:\nPact Rares pease aed Feats sper rat eee Vetta Meera pe erka ines ieciaute hear aaa tbel",
+      "image": "images/q105.png",
+      "options": [
+        "A. 0.1 pe January view July view",
+        "B. 0.2 pe",
+        "C. . Spe",
+        "D. 10pe"
+      ],
+      "answer": "D",
+      "explanation": "D\nFrom the figure, the angular position of star X in the interval of 6 months is 0.2”\nParallax: p = 0.2” x Leow\n2\nDistance: d = i= 1 = 10 pe\nPp 0.1"
+    },
+    {
+      "id": 106,
+      "type": "mc",
+      "year": "",
+      "question": "5 gl gi el\nge a R\nThe diagram shows the top view of a galaxy and the observed variation of the rotation speed V with radius R from the galacti\ncentre. This curve suggests the existence of dark matters. Which of the following should be the expected rotation curM\nwithout the existence of dark matters ?\nA. B. CG. D.\nq a WW WN . =\nHl\nR R R R\na)",
+      "images": [
+        "images/q106.png",
+        "images/q106_opts.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "C\nIf there is no dark matter, the rotation speed V should decrease with r after reaching the peak,\nthat is, the graph in C."
+    },
+    {
+      "id": 107,
+      "type": "mc",
+      "year": "2013",
+      "question": "The figure below shows some information of stars W,X, Y and Z.\n2 1000\na\nE 100 * star W Star ¥ ®\n10\n3\n1\nPool\nSo\n0.01 * star ¥ Starz *\n0.001\n40000 20000 10000 5000 2500\nSurface temperature / K\nWhich statement(s) about the radii of stars is/are correct ?\n(1) radius of X> radius of W\n(2) radius of W> radius of Y\n(3) radius of Y> radius of Z",
+      "image": "images/q107.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only yf"
+      ],
+      "answer": "C",
+      "explanation": "C\nBy using the equation for luminosity: L = 4 Ro T*\nv (1) Star Y¥ and W have the same L, but W has higher temperature 7, thus W has smaller radius R.\nv (2) Star Y and W has the same temperature 7, but W has greater L, thus W has greater radius R.\nx (3) Star Y and Z has the same L, but Y has higher temperature T, thus Y should have smaller radius R."
+    },
+    {
+      "id": 108,
+      "type": "mc",
+      "year": "2014",
+      "question": "The violet line (410 nm) of hydrogen spectrum from a distant celestial body is blue shifted and its wavelength appears 50 nm\nshorter when observed. What is the observed wavelength of the red line (656 nm) from the same source ?",
+      "options": [
+        "A. 576nm",
+        "B. 606nm",
+        "C. 706 nm",
+        "D. 736nm (For questions 17 and 18) The diagram shows the spectra of radiation from stars X and Y with their peaks lying at the same wavelength. intensity i 1 Xx 7 i) 1 1 ae wavelength"
+      ],
+      "answer": "A",
+      "explanation": "A\nAA _v\nBy —=-—\nA c\nWith the same source, the speed v is the same.\nBY) Ly _ AA\n(410) ec (656)\nAd = 80nm\nTo have blue shifted, the wavelength is shorter.\nArd = 656-80 = 576 nm"
+    },
+    {
+      "id": 109,
+      "type": "mc",
+      "year": "2014",
+      "question": "Which statement is correct ?",
+      "image": "images/q109.png",
+      "options": [
+        "A. Surface temperature of Y > Surface temperature of Y",
+        "B. Surface temperature of Y < Surface temperature of Y",
+        "C. Surface temperature of ¥ = Surface temperature of Y",
+        "D. The information is not sufficient to make a comparison of the surface temperature of X and Y."
+      ],
+      "answer": "C",
+      "explanation": "17 C\ni | The peak wavelength is related to the surface temperature of a black body radiator.\nSince both star X and star Y have the same peak wavelength,\nie thus, their surface temperatures must be the same.\ni |"
+    },
+    {
+      "id": 110,
+      "type": "mc",
+      "year": "2014",
+      "question": "Which statement is correct ?",
+      "image": "images/q109.png",
+      "options": [
+        "A. Star_X is smaller than star Y.",
+        "B. Star X is bigger than star Y.",
+        "C. Star X and star Y are of the same size.",
+        "D. The information is not sufficient to make a comparison of the size of stars X and Y. : ‘ Provided by dselitey"
+      ],
+      "answer": "D",
+      "explanation": "D\nThe area under the curve represents the total intensity / emitted by the star.\nBy Stefan’s Law, / « T*.\nThus, for a perfect black body radiator, stars with the same temperature should have the same total intensity.\nThe difference is due to the fact that the two stars are not perfect black body radiators\nbut they have different degree of emission radiation.\nStar X is more approaching a black body radiator.\nTo know the size of the star, we have to know the luminosity Z but Z is not given."
+    },
+    {
+      "id": 111,
+      "type": "mc",
+      "year": "2015",
+      "question": "The Earth receives solar radiation of power Po per unit area. Estimate the power of solar radiation received per unit area on\nPluto which is 40 AU from the Sun.\na. Lp\n39 °\nB. 1 P.\n40\nCc. & j P\n39) °\nDz. a) P.\n40) °",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "D\nThe solar radiation of power Po per unit area is the brightness 5 or intensity /.\nBy b= —£_ oboe 1\n4nd’ af\nThe distance of the Earth from the Sun is | AU and the brightness on the Earth is Po.\n2 2\nBy bf a wan (Zp\nb, d, 40"
+    },
+    {
+      "id": 112,
+      "type": "mc",
+      "year": "2015",
+      "question": "absolute magnitude apparent magnitude\nAccording to the information given above, which of the following about stars X and Y is/are correct ?\n(1) Luminosity of star X is greater than that of star Y.\n(2) A telescope collects more energy per unit area per unit time from star X than from star Y.",
+      "image": "images/q112.png",
+      "options": [
+        "A. Only (1) is correct.",
+        "B. Only (2) is correct.",
+        "C. Both (1) and (2) are correct.",
+        "D. Both (1) and (2) are incorrect."
+      ],
+      "answer": "A",
+      "explanation": "A\nv (1) The absolute magnitude © represents the luminosity L.\nSince the absolute magnitude of X is smaller than Y, the luminosity of X is greater than that of Y. :\nx (2) The apparent magnitude m represents the brightness b received on the Earth.\nSince the apparent magnitude of X is greater than Y, the brightness of X is smaller than that of Y.\nThus, a telescope should collect less energy per unit area per unit time from X than that from Y."
+    },
+    {
+      "id": 113,
+      "type": "mc",
+      "year": "2015",
+      "question": "The respective absorption spectra of hydrogen from Galaxy X, in the laboratory, and Galaxy Y are shown below :\nviolet red\nWhich of the following descriptions about the motions of Galaxy XY and Galaxy Y and their velocities vx and vy relative to t\nEarth is correct ?\nGalaxy X velocities Galaxy Y",
+      "image": "images/q113.png",
+      "options": [
+        "A. moving away from Earth | vx] < | vy| moving towards Earth",
+        "B. of the examination.",
+        "C.",
+        "D. moving towards Earth |vx| > | vy | moving away from Earth"
+      ],
+      "answer": "D",
+      "explanation": "D\nRelative to the spectra in the laboratory, spectra from Galaxy X shows blue shift, thus Y moves towards Earth.\nRelative to the spectra in the laboratory, spectra from Galaxy Y shows red shift, thus X moves away from Earth.\nBy Ay ovo AA\na ce\nAs the shift of wavelength AA for X is greater than that of Y, thus | vx | > | vy |"
+    },
+    {
+      "id": 114,
+      "type": "mc",
+      "year": "1993",
+      "question": "A hydrogen source in a laboratory emits a line spectrum with one of the lines having wavelength 656.3 nm. For a star\nreceding from the earth at a speed of 200 km s“!, what would be the wavelength of the corresponding line from the star\nobserved on the earth ?",
+      "options": [
+        "A. 655.5 nm",
+        "B. 655.9 nm",
+        "C. 656.7 nm",
+        "D. 657.1 nm"
+      ],
+      "answer": "C",
+      "explanation": "C\n3\nAA vy AA 200x10\" Ag = 0.44 0m\nAe (656.3)  3x10°\nAs the star is receding from the earth, the wavelength must be longer.\n1 A’ = 656.3 + 0.44 = 656.7 nm\n3. oD |\nThe spectra is neither under red shift nor under blue shift, each of the line spectrum is broadened\nthus the star is spinning so that the light from one end is approaching and the light from the other end is receding"
+    },
+    {
+      "id": 115,
+      "type": "mc",
+      "year": "2002",
+      "question": "The spectra produced by element X, one on earth and the other on a distant star, are compared.\nSpectrum from element_Y on earth :\nRed Green Violet\nSpectrum from element X on the distant star :\nWhat is the most probable reason for the difference in the spectra readings ?",
+      "image": "images/q115.png",
+      "options": [
+        "A. The universe is expanding.",
+        "B. The star is approaching the earth.",
+        "C. The star is receding from the earth.",
+        "D. The star is spinning about its axis."
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 116,
+      "type": "mc",
+      "year": "",
+      "question": "A star rotates about the centre of the Milky Way galaxy with a period of 5.8 x 10°® years. If its rotation speed is 840 km sv,\ny Way g Pp y'\nwhat is the distance of this star from the centre of the Milky Way ?",
+      "options": [
+        "A. 2.8 x 10* pe",
+        "B. 4.6 x 104 pe",
+        "C. 6.4.x 104 pe",
+        "D. 7.9 x 104 pe"
+      ],
+      "answer": "D",
+      "explanation": "D\nBy v = 2nr\nT\n(840 109) = —___2@r\n(5.8x10® x365x 24x 3600)\n21\np= 245 x 10m = 2:45%x10\" = 7.9 x 104 pe\n3.09x10'° ."
+    },
+    {
+      "id": 117,
+      "type": "mc",
+      "year": "",
+      "question": "A star is at a distance of 15.8 ly from the Earth. What is its parallax ?",
+      "options": [
+        "A. 0.063 arcseconds",
+        "B. 0.126 arcseconds",
+        "C. 0.206 arcseconds",
+        "D. 0.412 arcseconds"
+      ],
+      "answer": "C",
+      "explanation": "C\nd= 158 ty = 15:3 pe = 4.85 pe\n3.26\n1 J 99\np= —= —— = 0.206\nd 485"
+    },
+    {
+      "id": 118,
+      "type": "mc",
+      "year": "",
+      "question": "What causes the energy release from a star in its main sequence ?",
+      "options": [
+        "A. nuclear fusion",
+        "B. nuclear fission",
+        "C. radioactive decay",
+        "D. burning of fossil fuels , i"
+      ],
+      "answer": "A",
+      "explanation": "A\nStars make use of nuclear fusion to produce !arge amount of energy for emission."
+    },
+    {
+      "id": 119,
+      "type": "mc",
+      "year": "",
+      "question": "The rotation curve of stars around galaxies shows that there is dark matter existing in the Universe. Which of the\nfollowing is NOT the property of dark matter ?",
+      "options": [
+        "A. Dark matter does not emit any type of radiation.",
+        "B. Dark matter can exert gravitational force on visible matter.",
+        "C. Dark matter has no interaction with visible matter except the gravitational force.",
+        "D. The mass of dark matter is smaller than the mass of all visible matter in the Universe."
+      ],
+      "answer": "D",
+      "explanation": "D\nA. Dark matter does not emit any type of radiation, thus it is not visible.\nB. Dark matter has mass, thus it exerts gravitational force on visible matter.\nv Cc. The only interaction of dark matter with visible matter is the gravitational force. :\nD. The total mass of dark matter is the universe is estimated to be much greater than the visible matter. H"
+    },
+    {
+      "id": 120,
+      "type": "mc",
+      "year": "",
+      "question": "The following three units are used to express length in spatial scale,\n(i) light year\n(2) parsec\n(3) astronomical unit\nArrange their magnitudes in ascending order.",
+      "options": [
+        "A. (1), 3), 2)",
+        "B. (2),G),(1) c. @),(),@)",
+        "C.",
+        "D. (3), (2),()"
+      ],
+      "answer": "C",
+      "explanation": "C\n(1) lly = 9.46 x 10> m :\n(2) 1 pc = 3.08 x 10'm\n(3) 1 AU = 1.50x 10!! m\nAU < ly < pe"
+    },
+    {
+      "id": 121,
+      "type": "mc",
+      "year": "",
+      "question": "The second closest star to the Earth subtends an angle of 1.52 arc seconds when measured from the two opposite extremes of\nthe Earth’s orbit. What is its distance from the Earth in pe ?",
+      "options": [
+        "A. 1.22 pe",
+        "B. 1.32 pe",
+        "C. 1.42 pe",
+        "D. 1.52 pe"
+      ],
+      "answer": "B",
+      "explanation": "B\nStellar parallax : p = 152 = 9.76”\n2\nDistance: = | = 1 = 132 pe\np 0.76\ni"
+    },
+    {
+      "id": 122,
+      "type": "mc",
+      "year": "",
+      "question": "A star is at 7.85 ly from the Earth. Find the angle subtended by this star when measured from the two opposite extremes of\nthe Earth’s orbit.",
+      "options": [
+        "A. 0.83 arc seconds ;",
+        "B. 0.86 are seconds",
+        "C. 0.89 arc seconds",
+        "D. 0.92 are seconds"
+      ],
+      "answer": "A",
+      "explanation": "A\nDistance: d = 7.85 ly = 785 pe = 24pe\n3.26\nParallax:p = L = 1 = %\ni ip — — 0.417\ni d 2.4 |\nAngle subtended at the two extremes of the Earth’s orbit = 2p = 2 x 0.417” = 0.83” |\na\n31. «OA |\nv (1) Since the apparent magnitude of X is smaller, X is observed to be brighter. H\nx (2) Since the absolute magnitudes of the two stars are not known, their luminosity cannot be determined. ;\nx G3) The distance of star cannot be determined by using the apparent magnitude only. |"
+    },
+    {
+      "id": 123,
+      "type": "mc",
+      "year": "",
+      "question": "The apparent magnitude of star X is 3.5 and that of star Y is 4.5. Which of the following statements is/are correct ?\n(1) Star X appears to be brighter than star Y.\n(2) The light given out by starX is stronger than that of star Y.\n(3) Star_¥ must be closer to the Earth than star Y.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & @) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 124,
+      "type": "mc",
+      "year": "",
+      "question": "The light from star X takes 200 years to reach the Earth. What is the stellar parallax of star X ?",
+      "options": [
+        "A. 0.012”",
+        "B. 0.016”",
+        "C. 0.018”",
+        "D. 0.024”"
+      ],
+      "answer": "B",
+      "explanation": "B\nd= 200ly = 2% ne = 61.35 pe\n3.26\n1 1 ”\np= —=——= 0.016 |\nd 61.35 :"
+    },
+    {
+      "id": 125,
+      "type": "mc",
+      "year": "",
+      "question": "The radius of a nebula with roughly spherical shape is 10 light year. If the distance of the nebula from the Earth is 5000\nwhat is its average angular size ?",
+      "options": [
+        "A. 3.6 are minute",
+        "B. 4.2 arc minute |",
+        "C. 4.8 arc minute |",
+        "D. 5.4 arc minute a |"
+      ],
+      "answer": "B",
+      "explanation": "B  |\nDiameter of the nebula: D = 2r = 20ly i\nDistance of the nebula: d = 5000 pe = 5000 x 3.26 ly = 16300 ly\n6= P= _20_ = 1.93% 10% rad = 1.23 x 10 x 180\" = 0.07047° = 4.2 are minute 1\nd 16300 ™\ni) re!\nDifference of magnitude: n = (- 0.62) — (— 1.43) = 0.81 |\nTimes of brightness = 2.5128! = 2.1 |"
+    },
+    {
+      "id": 126,
+      "type": "mc",
+      "year": "",
+      "question": "Sirius is the brightest star at the night sky. It has an apparent magnitude of — 1.43. How many times is it brighter than the |\nsecond brightest star, Canopus, which has an apparent magnitude of — 0.62?",
+      "options": [
+        "A. 0.8",
+        "B. 1.8 ir",
+        "C. 2.1 :",
+        "D. 6.5"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 127,
+      "type": "mc",
+      "year": "",
+      "question": "Star X has a stellar parallax of 0.12 arc second. Its apparent magnitude is 2.8. Which of the following statements concerning |\nthis star is/are correct ? i\n(1) Star.X is brighter than another star Y with apparent magnitude of 2.6. :\n(2) Its absolute magnitude is greater than 2.8.\n(3) Its luminosity is greater than another star Z with absolute magnitude of 2.8.",
+      "options": [
+        "A. (1) only .",
+        "B. (2) only c. (1) &@) only 5,",
+        "C.",
+        "D. (2) & (3) only F"
+      ],
+      "answer": "B",
+      "explanation": "B  f\n(1) The smaller the apparent magnitude, the brighter is the star. Thus, star Y is brighter.\nv (2) Distance of star X¥ = 1/p = 1/0,12 = 8.3 pe.\nIf it is placed at a distance of 10 pc, it would be dimmer. Thus, its absolute magnitude is greater. :\nx (3) As the absolute magnitude of star X is greater than 2.8, its actual brightness is less than that of Z,\nthus, the luminosity of X should be less than that of Z. i"
+    },
+    {
+      "id": 128,
+      "type": "mc",
+      "year": "",
+      "question": "A star is at a distance of 30 light years from the Earth. Its absolute magnitude is 3.5. Which of the following statements !\nconcerning the star are correct ?\n(1) The star is at 9.2 pe from the Earth.\n(2) The parallax of the star is 0.11 arc second.\n(3) The apparent magnitude of the star is less than 3.5. ‘",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only {",
+        "C. (2) & (3) only",
+        "D. (1), 2) &@) { i"
+      ],
+      "answer": "D",
+      "explanation": "D\nYs (1)_sCOiistance:d = 30ly = 22 pe = 9.2 pe\n3.26\npe t . loi. m\nv (2) Parallax: p = — = — = 0.11\nd 9.2\nv (3) Ata distance of 10 pe, its brightness is 3.5.\nAt its actual distance of 9.2 pe, it should be brighter, thus its apparent magnitude is less than 3.5."
+    },
+    {
+      "id": 129,
+      "type": "mc",
+      "year": "",
+      "question": "Calculate the parallax of a star, if its apparent magnitude is exactly equal to its absolute magnitude. |",
+      "options": [
+        "A. 0.1 rad",
+        "B. 2.91 x 10% rad 1",
+        "C. 2.42 x 107 rad :",
+        "D. 4.85 x 10-7 rad |"
+      ],
+      "answer": "D",
+      "explanation": "D\nIf m= M, then d= 10 pe.\nParallax : p = Flt fopsorxtx bx = 485 x 107 rad |\n(10) 60 60 180 |"
+    },
+    {
+      "id": 130,
+      "type": "mc",
+      "year": "",
+      "question": "The apparent magnitude of star X is 4.5. If star Y is 30 times brighter than star X, what is the apparent magnitude of star Y?",
+      "options": [
+        "A. 0.8",
+        "B. 3.7",
+        "C. 6.0",
+        "D. 8.2"
+      ],
+      "answer": "A",
+      "explanation": "A\nLet the difference of their apparent magnitude be 7.\n2.512\" = 30 . :\nvlog (2.512\") = log 30\nnx log2.512 = log 30 o n= 37 ,\nApparent magnitude of star Y = 4.5 — 3.7 = 0.8 (Note that brighter star has smaller apparent magnitude.)"
+    },
+    {
+      "id": 131,
+      "type": "mc",
+      "year": "",
+      "question": "The apparent magnitude m and the absolute magnitude M of stars X, Y, Z are listed below :\nm M\nstar. X 1.5 —2\nstar Y 3.5 4.5\nstar Z 45 2.5\nCJ\nPY Arrange the distance of the three stars from the Earth in ascending order. ;",
+      "image": "images/q131.png",
+      "options": [
+        "A. X,¥,Z",
+        "B. Y,X,Z",
+        "C. Y,Z,X",
+        "D. Z,Y,X"
+      ],
+      "answer": "C",
+      "explanation": "C  :\nThe greater the value of m — M, the farther away is the star.\nFor starX: m—-M = 3.5\nFor star Y: m-M=-—-1\nFor star X¥: m-M = 2\nThus, star Y is the nearest and star X is the farthest."
+    },
+    {
+      "id": 132,
+      "type": "mc",
+      "year": "",
+      "question": "Assume that stars emit light as a blackbody emitter, which of the following statements is/are correct if the surface temperature\nof a star is increased ?\n(1) The luminosity of the star increases.\n(2) The peak wavelength increases.\n(3) The colour shifts towards the end of ultra-violet radiation.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1),2) &(@)"
+      ],
+      "answer": "B",
+      "explanation": "B\nv (1) If surface temperature increases, total intensity of radiation emitted by the star increases,\nthus luminosity increases.\n(2) If surface temperature increases, the peak wavelength should decrease.\nv (3) As the colour of the star is mainly determined by the peak wavelength, .\ndecrease of wavelength means a shift of colour towards the ultra-violet end."
+    },
+    {
+      "id": 133,
+      "type": "mc",
+      "year": "",
+      "question": "MAI. The intensity of light emitted by a star is 2 x 10® W m™®. What is the surface temperature of the star ?",
+      "options": [
+        "A. 5500K",
+        "B. 6600K",
+        "C. 7700K",
+        "D. 8800K"
+      ],
+      "answer": "C",
+      "explanation": "C\nBy /= oT!\n(2 * 108) = (5.67 x 10%) T4\nT = T100K"
+    },
+    {
+      "id": 134,
+      "type": "mc",
+      "year": "",
+      "question": "Ifa star is assumed to be a blackbody emitter, then the luminosity of the star depends on :\n(1) surface temperature of the star\n(2) size of the star\n(3) chemical composition of the star",
+      "options": [
+        "A. (i) only",
+        "B. (1) &(2) only",
+        "C. (2) &(3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "B\nv qd) The higher the surface temperature, the greater is the luminosity of the star.\nv (2) The larger the size ofa star, the greater is the luminosity of the star.\nx (3) Blackbody emission does not depend on the chemical composition of the emitter."
+    },
+    {
+      "id": 135,
+      "type": "mc",
+      "year": "",
+      "question": "If the surface temperature of a star is 6500 K and its radius is 5 x 108 m, calculate its luminosity.",
+      "options": [
+        "A. 16x 10?°W",
+        "B. 3.2 107°W",
+        "C. 4.8 x 10° W",
+        "D. 6.4.x 1075 W"
+      ],
+      "answer": "B",
+      "explanation": "B\nL =4nR20T! = 4n(5 x 108Y (5.67 x 107) (6500)* = 3.2 x 1076 W\ni 44 OD\nBy L=4nR*oT* |\n(6.5 « 103) = 4 2 R? (5.67 x 10°) (8200)  R=45x10\"m\nDiameter = 2R = 9.0x 10!!m |\nA |"
+    },
+    {
+      "id": 136,
+      "type": "mc",
+      "year": "",
+      "question": "The luminosity of a star is 6.5 x 10°? W. If the surface temperature of the star is 8200 K, what is its diameter ?",
+      "options": [
+        "A. 45x 10!!m",
+        "B. 65x 10\"m",
+        "C. 7.0x 10!'m",
+        "D. 9.0x 10\" m"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 137,
+      "type": "mc",
+      "year": "",
+      "question": "A star gives out a total of 8.4 x 1078 J energy in one minute. If the-radius of the star is 6.5 x 10° m, what is its surfa\ntemperature ?",
+      "options": [
+        "A. 5870K",
+        "B. 6710K",
+        "C. 7940K",
+        "D. 8260K"
+      ],
+      "answer": "D",
+      "explanation": "D  |\nLuminosity L = 8.4 x 1072/60 = 1.4 1077 W\nBy L=4nR?o0T*\nv (14x 1077) = 47 (6.5 x 108)? (6.67 x 10°) 74\nT = 8260K"
+    },
+    {
+      "id": 138,
+      "type": "mc",
+      "year": "",
+      "question": "The surface temperature of the Sun is 5800 K. A star has a radius 80% that of the Sun and its surface temperature is 4500\nWhat is we ratio of the luminosity of this star to that of the Sun ?\nB. 0.35\ni. C. 0.48\nD. 0.68\nhi |",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "A\nBy L=4nR?oT* |\nco. (Ls/ Le) = (Rs/ Re)* (Ts / To)* |\n(80%) (se)\n0.23 ;\na\n41. A |\nBy L=4nR?oT4 :\nwo. (Ls! Lo) = (Rs/ Ro)? (Ts / To)*\n(8/3) = (5)? (7;/5800)* :\n1 Ts = 3300K |\n4. C i\nBy L=4nR?o0T*\n(Eat La) = (Raf Ri? (T2/ T1)* = (1 — 40%)? (1 + 20%)* = 0.75\nThe luminosity would decrease by 25%.\n6B |\nv (1) The surface temperature of a star can be determined by observing the peak wavelength of the spectrum.\nv (2) The chemical composition of a star can be determined by observing the absorption line spectra.\nx (3) The size of a star cannot be known by observing the spectrum only.\ni\nnb |\nThe surface temperatures of stars in descending order is O B A F G KM, with sub-classes from 0 to 9.\nThus, B2 is hotter than FO, FO is hotter than F3, F3 is hotter than K7. ,\nIn ascending order of surface temperature : K7, F3, FO, B2, which is the order of X, W, Z, Y\nSl. OB\nx (1) As spectral class B is higher than class A, star Y has a higher surface temperature than star X- :\nx (2) By L = 4nR?o0T*%, if both stars have the same R, then L « 74,\nthus the luminosity of star Y is greater than star X.\nv (3) Since the luminosity of star Y is greater, it is brighter, thus its absolute magnitude issmaller.\n4"
+    },
+    {
+      "id": 139,
+      "type": "mc",
+      "year": "",
+      "question": "The surface temperature of the Sun is 5800 K. A star has a radius 5 times that of the Sun. If the ratio of luminosity of the star\nto that of the Sun is 8 : 3, what is the surface temperature of the star ?",
+      "options": [
+        "A. 3300K",
+        "B. 3800K",
+        "C. 4500K",
+        "D. 5200K"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 140,
+      "type": "mc",
+      "year": "",
+      "question": "If the surface absolute temperature of a star is increased by 20%, and its radius is decreased by 40%, what would be the\npercentage change of its luminosity ?",
+      "options": [
+        "A. remain unchanged",
+        "B. increase by 25% |",
+        "C. decrease by 25%",
+        "D. decrease by 75%"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 141,
+      "type": "mc",
+      "year": "",
+      "question": "What information can be obtained by observing the spectrum emitted by a star ?\n(1) The surface temperature of the star !\n(2) The chemical composition of the star\n(3) The radius of the star |",
+      "options": [
+        "A. (1) only i",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2)&@)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 142,
+      "type": "mc",
+      "year": "",
+      "question": "The spectral classes of the following 4 stars are :\nStarW: F3\nStarX¥ : K7 :\nStarY : B2 |\nStarZ : FO |\nArrange them in ascending order of their surface temperatures, i.c., from the coldest to the hottest. |",
+      "options": [
+        "A. Y,Z,W,X 7",
+        "B. Y,WZ,X |",
+        "C. Z,W,Y,X |",
+        "D. X,W,Z,¥ | Te;"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 143,
+      "type": "mc",
+      "year": "",
+      "question": "Stars X and Y are of the same size. Star X belongs to spectral class A while star Y belongs to spectral class B. Which of\nthe following statements is/are correct ?\ni (1) The surface temperature of star X is higher than that of star Y.\n(2) The luminosity of star X is greater than that of star Y.\nK (3) The absolute magnitude of star_X is larger than that of star Y.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only |",
+        "D. (2) & (3) only (For questions 52 and 53) The figure below shows a simplified H-R diagram. Fours stars W, X, Y, Z are marked. Luminosity / Lo ew . xe sy Surface temperature 40000 K 3000 K"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 144,
+      "type": "mc",
+      "year": "",
+      "question": "Arrange the sizes of the marked four stars in descending order.",
+      "image": "images/q144.png",
+      "options": [
+        "A. W,X,Y,Z",
+        "B. W,Y,X,Z",
+        "C. ZX,Y,W",
+        "D. ZX,YW"
+      ],
+      "answer": "B",
+      "explanation": "B\nBy L=4nR?oT*\nAs Wand Y have the same 7, and W has greater luminosity L, thus W has larger size than Y. . W>YyY\nAs Yand Y have the same £, and X has higher surface temperature T, thus X has smaller radius . “ X<Y\nAsXand Z have the same T, and X has greater luminosity Z, thus * has larger size than Z. “ X>Z\nW>Y>xX>Z"
+    },
+    {
+      "id": 145,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements concerning the four stars is NOT correct ?",
+      "image": "images/q144.png",
+      "options": [
+        "A. Star X belongs to the spectral class O.",
+        "B. Star Y belongs to the spectral class F.",
+        "C. Star W appears red in colour.",
+        "D. Star Z appears blue in colour."
+      ],
+      "answer": "B",
+      "explanation": "B\nA, Star X is the spectral class with the highest surface temperature, it belongs to class O.\nB. Star Y should be spectral class with the lowest surface temperature, thus it should belong to class M.\nv Cc. Star W has lowest surface temperature, thus appears to be red in colour.\nD. Star Z has the highest surface temperature, thus appear to be blue in colour,"
+    },
+    {
+      "id": 146,
+      "type": "mc",
+      "year": "",
+      "question": "The wavelength of a certain spectral line observed from the spectrum due to a celestial body is 633.72 nm. This spectr\nline measured in the laboratory from a stationary light source is 634.28 nm. Which of the following statements concerninl\nthe celestial body are correct ?\n(1) The spectral line shows blue shift.\n(2) The celestial body is approaching the Earth.\n(3) The radial velocity of the celestial body is 2.65 x 10° ms\".",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only 7",
+        "C. (2) & (3) only",
+        "D. (4), (2) & G)"
+      ],
+      "answer": "D",
+      "explanation": "D\nv (1) As the apparent wavelength from the moving celestial body is shorter, it shifts towards the blue end. :\nv (2) As the apparent wavelength is shorter, the celestial body must be moving towards the Earth. :\nv 3) By -4 w= 634,28- 633.72 , (3 x 108) = 2.65 x 105 ms i\nec (OA, 634.28 |"
+    },
+    {
+      "id": 147,
+      "type": "mc",
+      "year": "",
+      "question": "A star is moving at a receding velocity of 500 km s“! making an angle of 30° to the line of sight from the Earth. If the s\nemits a spectral line of wavelength 528.64 nm, what would be the apparent wavelength observed at the Earth ?",
+      "options": [
+        "A. 527.76 nm",
+        "B. 527.88 nm",
+        "C. 529.40 nm",
+        "D. 529.52 nm"
+      ],
+      "answer": "C",
+      "explanation": "C\nBy “= AA\ncA,\n500x10?cos30° Ad\n3x 108 528.64\nAA = 0.76 nm\nSince the star is receding, the spectral line has red shift, thus the apparent wavelength would be longer. j\nA’ = 528.644+0.76 = 529.40 nm ;"
+    },
+    {
+      "id": 148,
+      "type": "mc",
+      "year": "",
+      "question": "Given that the Hubble constant is 72 km s“! Mpe7!. Assume that the expansion of the universe has been constant up to no\nestimate the age of the Universe. ;",
+      "options": [
+        "A. 1.36 x 10° years",
+        "B. 1.36 x 10!° years",
+        "C. 1.36 x 10!! years",
+        "D. 1.36 x 10!” years ] Al [ |"
+      ],
+      "answer": "B",
+      "explanation": "B\nSI unit of the Hubble constant: H = 72 x 10? x (108 x 3.09 x L0'y! = 2.33 x 1078 s\"!\nAge of the Universe = Tlf = 429% 10!'7s = 1.36 x 10!° years\nH  2.33x10°"
+    },
+    {
+      "id": 149,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following statements concerning dark matter is/are correct ?\n(1) The rotation curve of stars around our galaxy confirms the existence of dark matter.\n(2) The total mass of dark matter in the universe is approximately the same as the total mass of visible matter.\n(3) Dark matter has no interaction with visible matter, including gravity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "A\nv () From the rotation curve of star around our galaxy,\nthe rotational speed of the stars does not decrease with the distance from the centre,\nthus the existence of dark matter is confirmed. |\n(2) The total mass of dark matter is the universe is estimated to be much greater than the visible matter.\nx (3) Dark matter exerts gravitational force on visible matter.\nan"
+    },
+    {
+      "id": 150,
+      "type": "mc",
+      "year": "",
+      "question": "star — ‘\nA star is moving at a velocity of 560 km s\"' making an angle of 30° to the line of sight from the Earth as shown. If the star\nemits a spectral line of wavelength 624.35 nm, what would be the apparent wavelength of this spectral line observed at the i\nEarth ?",
+      "image": "images/q150.png",
+      "options": [
+        "A. 623.18 nm",
+        "B. 623.34nm",
+        "C. 625.36 nm",
+        "D. 625.51 nm"
+      ],
+      "answer": "C",
+      "explanation": "C\nRadial velocity : vy. = vcos @ = 560 x cos 30° = 485 kms\"!\nBy Doppler effect,\ny _ Ad a 485x10° _ AA AA = 1.01 nm\ncA, 3x10° 624.35\nSince the star is receding away from the Earth, the wavelength must be longer.\nApparent wavelength : 2’ = 624.35 + 1.01 = 625.36 nm"
+    },
+    {
+      "id": 151,
+      "type": "mc",
+      "year": "",
+      "question": "The luminosity of a star is 7.50 x 10°6 W. Its brightness observed on the Earth is 9.62 x 10°? W m™*. Calculate the\nparallax of this star.",
+      "options": [
+        "A. 0.28 arcsecond",
+        "B. 0.39 arcsecond",
+        "C. 0.46 arcsecond i",
+        "D. 0.53 arcsecond i sti 10\" Provided by dsejites"
+      ],
+      "answer": "B",
+      "explanation": "B  |\n96\nBrightness: } = fT “ (9.62x107) = (7.50x10\") o d= 788 x 10!©m = 2.55 pe\n4nd? 4nd?\nParallax: p = tote 0.39 aresecond\nd 2.55"
+    },
+    {
+      "id": 152,
+      "type": "long",
+      "year": "SP",
+      "question": "The Crab Nebula is an expanding, roughly spherical shell of gas in the constellation Taurus. According to a recent study, i\naverage apparent angular size is 5.8 arc minute, The whole nebula has negligible velocity relative to the Earth, and t\nnebula is at a distance of 2000 pe from the Earth. The wavelength of an O III spectral line found in the spectrum of the li\nemitted by the gas moving towards the earth from around the middle part of the Crab Nebula is 374.13 nm along the line\nsight of an observer on the Earth. The wavelength of the same spectral line observed in the laboratory is 375.99 nm.\ncore of the nebula\nat the start\ndirection towards\naa a the Earth\nexpanding spherical\nshell of gas\n(a) What is the radius of the Crab Nebula ? Give your answer to two significant figures in parsecs. (2 marks\nQ1. (b) Calculate the speed of that gas which is moving towards the Earth. Give your answer in km s\"! to two significant\nfigures. (3 marks)\n(c) (i) The Crab Nebula was formed by the explosion of a star whose size was negligible compared with the present size\nof the nebula. Estimate the age of the Crab Nebula. Give your answer to two significant figures in years. State the\nassumption made in your calculation. (3 marks)\n(ii) Actually, the Chinese observed the stellar explosion which created the Crab Nebula in 1054 A.D. and so we know\nthat its age is about 950 years. Give a possible reason to explain why the Crab Nebula’s age estimated in (c) (i) is |\nlonger than 950 years. (2 marks)\neevee eee",
+      "images": [
+        "images/q152.png"
+      ],
+      "marking_scheme": "(a) Let R be the radius of Crab Nebula\nBy small angle approximation, = = @ where d is the distance of the Crab Nebula from the Earth [1]\npt ee OE\n2000 60 180\nR= L7pe [1]\n(b) Let v; be the radial velocity of the gas.\nBy the Doppler shift formula,\nAh [1]\nc Ay\nz Vv. _ (374.13 -375.99) [1]\n(310°) 375.99\n2 Vy = — 1500 kms\"! [1]\nThe speed of the gas moving towards the Earth is 1500 km s'.\n(c) (i) Let 7 be the age of the Crab Nebula. |\nSince the nebula has negligible velocity relative to the Earth and assuming |\nthat the expansion speed v of the nebula found in (b) is constant throughout the history of the nebula, [1]\nR=vT\n15\nT= 1.73.26 9.4610 1] |\n1500x 10° |\n3.50 x 10!°s = 1100 yr [1] |\n(ii) The expanding gas of the Crab Nebula is subject to the nebula’s own gravitational force,\nthe energy required to resist such a gravitational pull reduces the kinetic energy (OR speed)\nof the expanding gas. {1]\nThus, the expansion speed of the Crab Nebula was faster in the past (> 1500 km s)\nand the constant expansion speed assumed in (c) (i) is incorrect.\nHence, the actual age of the Crab Nebula is less than 1100 years deduced in (c) (i). {1]\neam ui’\nc Ay\noY = (656.83 656.28), = 2.51 x 105 ms (1\n(3x 10°) 656.28\n(ii) The gas at point B is moving towards the Earth, {1]\nsince the apparent wavelength is shorter than the actual wavelength, it is a blue shift. [1]\n(ii) GMm _ mv al\nr Ff\n2 5N2 3 16\nmMevte (2.51x10°) OIC 02S 10°) _ 2.9210\" ke [1]\nG (6.67x10~)\nq"
+    },
+    {
+      "id": 153,
+      "type": "long",
+      "year": "PP",
+      "question": "(a) We observe a galaxy Y as shown in Figure (a). Y has negligible velocity relative to the Earth. Points A and B are both\n10 kpe from the centre. The wavelengths of the H-alpha lines from the hydrogen gas at points 4 and B are 656.83 nm\nand 655.73 nm respectively. The wavelength of the H-alpha line measured in the laboratory is 656.28 nm.\n10kpc —»=<«— 10kpce —~>\nSos aaa edge-on view of galaxy ¥\nA B\nFigure (a)\n(i) Determine the speed of the hydrogen gas at point A along the line of sight of an observer on the Earth. (1 mark)\nQ2. (a) (ii) Briefly explain at which point, 4 or B, the hydrogen gas is moving towards the Earth. (2 marks)\ni\nhe\n989090\nTT\n809090\n(iii) Assuming that the hydrogen gas at points A and B are moving ina circular path around the centre of X, and that the\nmass of X is concentrated at its centre, estimate the mass_X. (2 marks)\nIE\n090909000\neS\nI\n(b) Observations were made on another galaxy Y, as shown in Figure (b).\na PLT edge-on view of galaxy Y\nCc D E\nFigure (b)\n(i) The angular separation between points C and E is 1.6°. Given that Y is 950 kpe from the Earth, express the\nseparation between C and £ in kpc. (2 marks)\n(ii) Further observations show that the velocities of hydrogen gas at points D and E along the line of sight of 2\nobserver on the Earth are about the same. What could be inferred about the mass distribution of Y? Assume the\nthe hydrogen gas at points D and E are moving in circular paths around the centre of Y. (1 mark)\n(c) Briefly explain how we can estimate the surface temperature of a star by analyzing its radiation. (2 marks}\nq |",
+      "images": [
+        "images/q153_1.png",
+        "images/q153_2.png"
+      ],
+      "marking_scheme": "(b) (i) Bysmall angle approximation, and let s be the separation.\ns\nQ=— [1]\nd\n(1.6°x—) = —_\n180° (950)\n26.5 kpc [1]\n(ii) The mass distribution of Y is not concentrated at the centre. [1]\n(c) The radiation from a star can be approximated by a black body radiation curve. a\nThe radiation spectrum of a black body is related to its temperature. [1]\nOR\nAssume the star is a black body radiator. (1)\nFrom its radiation, the peak wavelength is related to its surface temperature. {1}"
+    },
+    {
+      "id": 154,
+      "type": "long",
+      "year": "2012",
+      "question": "(a) Let Rs, Ts and Ls be the radius, surface temperature and luminosity of the Sun and R, T and L be the radius, surface\ntemperature and luminosity of another star.\n27, V4\nTY (LY 2 mark\n(i) Show that R =|—=|]—] Ry. (2 marks)\nT)\\L,\nI I ES\na\n(ii) Betelgeuse is a star with surface temperature 3650 K and luminosity 126000 times that of the Sun. Find the radius\nof Betelgeuse in terms of Rs. Take the surface temperature of the Sun to be 5780 K. (2 marks)\n(b) (i) An estimate of the distance to Betelgeuse is 197 pe which corresponds to the luminosity given in (a) (ii). A\nmeasurement of this distance made in 2008 was 197 + 45 pc. Without calculating the actual value, explain how the\nradius of Betelgeuse found in (a) (ii) would change if the upper limit of this distance measurement were used.\nBetelgeuse at this distance can be treated as a point source emitting light evenly in all directions. (2 marks) |\na ‘\n(ii) Suggest a reason why it is difficult to measure accurately the distance to Betelgeuse by the method of parallax.\n(1 mark) |\n(c) In 2011, some media reports suggested that when Betelgeuse undergoes a supernova explosion (i.e. the death of a star), |\nit will appear as the “second sun” in the sky for a few weeks. Referring to the information given below, explain whether\nthis is true or not by comparing the brightness of Betelgeuse in supernova explosion with that of the Sun. (3 marks) |\nA star of similar mass as that of Betelgeuse gives off a luminosity of about 10° times that of the Sun for a certain period\nof time when the star undergoes a supernova explosion. About 1% of the power of explosion appears in the form of\nvisible light. Take the distance of Betelgeuse to be 200 pe.\ni\noe\ncn\nsa\neee\na",
+      "marking_scheme": "(a) (i) By Stefan’sLaw: L = oA T* . L=4nR?oT* U1]\nan R? ae an rae agi\nR_ [E(Ry ry¥(L)\nfe (2) “ R= (2) (2) Rs :\nR, L, \\T T/L,\n2 }\n(i) R= (2) LVR.\n7) UU\n2\nR= (=) (126000)? R, (1)\n3650\nR = 890 Rs (1]\n(b) (i) Ifthe upper limit is used, then the distance measured is greater.\nBrightness observed: 5 = — ; for the same brightness 5, luminosity Z increases with distance d. [1]\n4nd\nIf the luminosity is greater, by Stefan’s law, L « R, thus, the radius R of Betelgeuse would be greater. [1\n(ii) By p = 12 _ 1 = 5. 10% aresecond\nd 197 pe\nThis parallax is too small to be measured accurately. [1\n(c) Brightness: = ~~ & VJ\n4nd |\n2 2 |\no_ +(4) = (10° x1%)x 1.50x10\"' = 5.89x10°% <accept 5.88 x 10° > a :\nb Ly \\ad 200 x 3.0910\" |\nThe brightness of Betelgeuse is much smaller than that of the Sun, thus the report is not correct. {]] |"
+    },
+    {
+      "id": 155,
+      "type": "long",
+      "year": "2014",
+      "question": "— ®\neffective area 17\nee absorbing radiation\na star of radius R om\nG-)arese rests SILI ITI\nd Ss planet of radius r\nDiagram NOT drawn to scale\n(a) A star of radius R and surface temperature 7s (in K) emits radiation in all directions. A planet of radius r orbits the\nstar at a distance d, which is much larger than both R and r. Assume that both the star and the planet behave like black\nbodies.\n(i) Taking the effective area that the planet absorbs radiation emitted from the star as m 7, show that the power\nabsorbed by the planet is ant =P Tr 4 where o is the Stefan constant. Assume that the planet is a perfect\nd\nabsorber of radiation. (2 marks)\na\na ee\n(ii) If the planet only absorbed energy, its temperature would rise indefinitely. However, this would not happen\nbecause the planet also radiates energy as it absorbs energy so that an equilibrium state is maintained. Show that\nthe equilibrium surface temperature of the planet is given by 7, = pe Ty: (2 marks)\n2d\nOo\na\n(b) A planet called Kepler-22b was discovered orbiting a Sun-like star with orbital radius 0.84 AU (1 AU = 1.50 x 10! m),\nThe star has a radius of 6.82 x 108 mand its surface temperature is 5518 K.\n(i) Estimate the equilibrium surface temperature of Kepler-22b using the results of (a). (2 marks)\nor\nOo\n(ii) Liquid water is believed to be essential for life to exist on a planet. Based on the information found in (b) (i)\nexplain whether Kepler-22b would be a favourable planet for life to exist or not. (2 marks)\na\na\n(iii) If Kepler-22b orbits a class K star instead of a Sun-like star (which is a class G star) with the same orbital radiu\nwould its equilibrium surface temperature increases, decreases or remain unchanged ? State your reason.\nGiven : the sequence of spectral classes is OB AF GK M. (2 marks)\nq",
+      "images": [
+        "images/q155.png"
+      ],
+      "marking_scheme": "(a) (i) Luminosity (power) given out by the star: L = 42 R?o Ts! [1]\nTotal surface area of the sphere with radius d is 4 x d?.\n2\nP=4nRo Tex 2 = ao (yr 1\n4nd? ¢ d ys (1)\nOR\nLuminosity (power) given out by the star: L = 42R? 0 Ts! [1]\n2 4\nBrightness on the planet: » = 2 _4nR ok [1]\n4nd’ 4nd’ ;\n2 4\nP= bA = SER OR aya gays\n4nd’ d\n(ii) Luminosity (power) given out by the planet : |\nL=4nroTp |\nAt equilibrium, power absorbed by the planet equals power emitted by the planet.\nAnroT? = no (ty Ty {1]\nd\nR? |\n4 4\n4T,\" = pls {]\nR\nTT, =.) Tf.\nP Id s\no) @ = [Rr = | 682x109) __ ,. 6518) [1]\n2d 2x(0.84x1.5x10\") |\n287K [1] |\n(ii) Liquid water exists in the range of 0°C to 100°C, that is, 273 K to 373 K. {i] |\nAs the surface temperature of the planet is 287 K, liquid water can exist, [1]\nthus it is a favourable planet for life to exist.\n(iii) For a class K star, its surface temperature 7s is lower. 1]\nBy 7 = oa T, » Te x Ts for same d,\n2d\nthus, the surface temperature 7p of the planet would decrease. {]"
+    },
+    {
+      "id": 156,
+      "type": "long",
+      "year": "2015",
+      "question": "Figure | shows a distant binary star system viewed by an observer on Earth who is also on the orbital plane of the two stars.\nThe system consists of stars | and 2 with masses m; and mp respectively orbiting in uniform circular motion about their centre\nof mass O under their mutual gravitational force. They move with the same period in two orbits of radii 7 and 72 with orbital |\nspeeds v; and v respectively.\nVI\nobserving along en\nthe line of sight Oe”\nFigure 1 nf nnn nn nent rector ----[-----<----) 1m\nr\\ ra 7Z\nobserver on Earth we |\npositive direction ey V2 |\nBy finding the radial velocity v, of the two stars inferred from the Doppler shift (AZ) of the hydrogen-alpha line (Ha) |\nobserved on Earth, astronomers are able to deduce the masses of the stars. Assume that the centre of mass O of the binary\nsystem is stationary with respect to the observer. Figure 2 shows the radial velocity curves for the two stars. The direction\nmoving away from the observer is taken to be positive velocity.\nradial velocity / km s\"!\npeepee eeee teeter tb eer eters\ncas, beer cece. F coh see\n150 oe ISSUES EEERRRSRREBRT CESS? 4 aEREAS\npc Eeececarennepee na: E cohen] aH eas\na Sa MAE Fd eR IY J Tee\n100; a ee Tig Z Ea — a mR whdicbdcbddd\noe i SAtee/SRecneeer evens [rite o|\nSOPs eee ee ee eee ey Poet’\neeerepe reper rg ere reer Nope Pere perep\nfospodonetefndn nbd Moderne} 4 is bof Dy + sxet l: i 1, time/ hours\nvhvhebe a she ay ae oe: 20 ido 153 i130: ffs AA Qa 44d B55).\nSASCHREESOEREL AL UME N EHR Ee EMMY Alt fe SeaaReRs\nmeee ub Er are FASNG (SH EESRARASRRUR/ CS) EM) t EE |\nSSCSGERSO) GREES Cee EARNERS REY SEAM E RNA KERR REELS, |\n100 sy ie ae Em Sa neee dy au ScEnETaeNs Law| |\nSee Mim|eh bsbetnbetel iN. deeded dedeabenplfete | 4 J. Dome hbk |\npoeeeueeesten fos Not Ghee cece star2-\n150 --—_ +} + ey AEGEEAEESSSEEESRESESS —\npede dN\nPerc: eeeecderes | ae Efabcbed Bélececece Peed nti]\n(a) (i) What does it mean by radial velocity v; of a star observed on Earth ? (1 mark)\na |\nce eS\nst\n(ii) Identify which point, A, B, C or D, marked on the radial velocity curve corresponds to the orbital position of star 1\n(in solid line) at the instant shown in Figure 1. (1 mark)\neee\nsts ma..\nQ5. (b) Find, from Figure 2, the orbital speed v; of star 1 and calculates its orbital radius 7. Using a similar method, or\notherwise, find the orbital radius r2 of star 2. (4 marks)\na IO\nOS IL—T\nION\na ?— MN\na\nOT —NNS\na I IM\na S_ I I —M\nLI\nI IL\n(c) By considering the circular motion of star 1, calculate the mass /m of star 2. (2 marks)\nOo OOOO\nS_MD\na TOO\nAAT\nI\nOO OO\nOO\nEG\n(d) A spectrometer can only measure change of wavelength larger than 0.5 nm. Explain whether this instrument is suitable\nto measure the Doppler shift AA of the hydrogen-alpha line (A, = 656.28 nm) of the two stars. (2 marks)\neS SS SF\"\noo\na S—\na\nOOo\nOO ooo\na",
+      "images": [
+        "images/q156_1.png",
+        "images/q156_2.png"
+      ],
+      "marking_scheme": "(a) (i Radial velocity of a star is the component of its velocity directly towards or away from the Earth. [1]\nOR |\nRadial velocity of a star is the component of its velocity along the line of sight of the observer on Earth. {1]\n(ii) Point D {1] |\n[ At the instant shown, the radial velocity is zero. ] |\n[ After then, star | moves away and its radial velocity is positive. ]\nQ5. (b) vy = 180kms7 [1]\nPeriod: 7 = 40 hours\nBy T= 224.\nvy\n(40 x 3600) = 277% _ (\n(180x10°)\noon = 4.13% 10m (1)\nv2 = 120kms!\nBy T= 20h\nY2\n(40 x 3600) = 22% _\n(120x10°)\nof, = 2.75 x 108m in\n() F= GM™ = mr o 1]\n(+ny\nve Gin, mM, = ry 22»\n(q+ ry T\n(6.67x10\"\"') m, = (4.13 x 10°) x ( 20 y\n(4.13x10° + 2.75x10°)? 40x 3600\nom = 5.58 x10 kg <accept 5.6 x 10° kg> [1]\nq@ M=%\nA, c\nAA = (180x10°) n\n(656.28) (310°)\nwo AA = 0,394 nm\nSince the Doppler shift A/ is less than 0.5 nm, the instrument is not suitable. [1]"
+    },
+    {
+      "id": 157,
+      "type": "long",
+      "year": "",
+      "question": "State and explain one piece of evidence which suggests that the universe is expanding. (3 marks)\ni\naaa revere\na\ni\nEe ee ee\ny\nQ1. \nspectral class\nO B A x G K M\n1000000 -~10\ne e e ee\ne e e e\ne *. e e\n10000 © .°%e —5\ne.e bet)\ne @ee &, © oe\ne ®. » os A Sie fo)\nia) =e e <6 e < . e Pd =\nord 100 ee eee ° * 0\nQn e° eo e oO\n(e) ee e Y\nee 5\ne : e ° e jst)\nose e aoun\n1 &o0° é tree +5 |\nos ee :\ned e bas a ef, ¢ |\neo °C ce Q |\neo @ e oO\nQ1. o* % 6 ‘2.8 +10\nee ® *e° 0° |\noo ¢ 8 e?\ne°e ee\n0.0001 +15\n30000 18000 12000 8500 6000 4200 3000\nsurface temperature (K)\nThe above figure shows the typical Hertzsprung and Russell (H-R) diagram. The luminosity of the Sun with the value of j\n3.9 x 10° W is given the unit of 1.\n(a) There are seven major spectral classes of stars corresponding to different colours, which depends on their surface\ntemperature. One of the classes is labelled as x as shown in the diagram. What does x stand for ? (1 mark)\n(b) The Sun belongs to the main sequence stars as shown in the diagram. The surface temperature of the Sun is 5800 K.\nDetermine the radius of the Sun. (2 marks)\n(c) The spectra obtained from stars are usually present with many faint dark lines, called absorption spectral lines. What\ninformation can be obtained by analyzing these absorption lines of a star ? (1 mark)\n(d) The vertical axis can be labelled as the absolute magnitude. State the definition of the absolute magnitude of a star.\n(1 mark)\nOe",
+      "marking_scheme": "Red shift of the light emitted from distant galaxies. [1]\nThe spectrum emitted from distant galaxies is found to shift towards the red end, i.e. longer wavelength [1]\nBy Doppler effect, the distant galaxies must be moving away from us, thus the universe is expanding. (1"
+    },
+    {
+      "id": 158,
+      "type": "long",
+      "year": "",
+      "question": "(e) The star Y marked in the above diagram belongs to the group of stars that have low surface temperature but high\nluminosities.\n(i) Name the group of stars that Y belongs to. (i mark) ©\nSs ns089090 9 ;\naS\n(ii) The luminosity of star Y is 100 and its surface temperature is 3000 K. Determine the radius of the star Y relative to p\nthe Sun. (2 marks) —\nee — ST\nq\nar “SF :\nq\n(iii) The absolute magnitude of star Y is 0 as shown in the diagram. Its parallax is 1.25 x 10-6 rad. By calculating\nthe distance of star Y from the Earth, determine whether the apparent magnitude is greater or smaller than 0.\n(2 marks)\nnS\nee\nanv\nree",
+      "images": [
+        "images/q158.png"
+      ],
+      "marking_scheme": "(a) xstands for F. (1\ni | |\n(b) By L=4nRoT4\n1. G.9 x 10%) = 42 R2 (5.67 x 10°) (5800) [1] |\ni R= 6.95 x 108m {]\nQ7. (c) The chemical composition of the star can be known by analysing the absorption lines. [1]\n(d) Absolute magnitude of a star is defined as the apparent magnitude that the star would have |\nif it is placed at a distance of 10 pc from the Earth. [1]\n(e) (i) Red giants fj\n2 4 J\ndi) £_{4),f2 1]\nL, Rg Ty\nR) (3000) !\n(100) = | — (2)\nR,) (5800\no R= 374Rs [1]\nGii) p = 1.25 x 10° x 180, 60 x 60” = 0.2578”\na\nd= 1= _1 =3.288pc [1]\np 0.2578\nSince the actual distance of star Y is less than 10 pe, its apparent brightness should be greater,\nthus its apparent magnitude is smaller than 0. 1] |"
+    },
+    {
+      "id": 159,
+      "type": "long",
+      "year": "",
+      "question": "The brightness of a star W is observed to be 8.45 x 107° W m%. This brightness corresponds to the apparent magnitude\nof 3.69. The parallax of this star is 0.572 arcsecond.\n(a) Find the distance of star W from the Earth. (1 mark)\n(b) Assume star W is a point source that emits light evenly in all directions, calculate its luminosity. (2 marks)\n(c) (i) Define the absolute magnitude M. (1 mark)\n(ii) Explain whether star W has absolute magnitude greater or smaller than its apparent magnitude. (2 marks)\n(d) Given that the surface temperature of star W is 12500 K, estimate its diameter. (3 marks)",
+      "marking_scheme": "(a) gd =~ 1 2175p (]\nPp 9.572 |\n5-4.\n4nd\n(845x107) = —__4}__ 0\n42 (1.75x3.09x 10\")\nEL = 3.10 x 10% Wm? [1]\n(c) (i) Absolute magnitude ofa star is the apparent magnitude that the star would have\nif it is placed at a distance of 10 pe from the Earth. (]\n(ii) The distance of star Wis 1.75 pc.\nIf it is placed at a further distance of 10 pc, its brightness would decrease. ng\nThus, it would have the absolute magnitude greater than its apparent magnitude. [1]\n(d) By Stefan’s Law:\nL=oAT+=4nRoT*\nG10 x 105) = 4 2 R? x (5.67 x 10-*) (12500)4 [1] |\nR= 4.22x10'm [1]\nDiameter of star W = 2R = 8.44x10’m [1]"
+    },
+    {
+      "id": 160,
+      "type": "long",
+      "year": "",
+      "question": "Current theory predicts that there is a massive black hole at the centre of every galaxy. It is suggested that if galaxies |\napproach, then their central black holes begin to orbit each other until the galaxies merge. |\na eee”\nIn 2009, astronomers found convincing evidence of two such black holes orbiting as a binary system. From data collected,\nthey estimated that the separation of the black holes was 3.2 = 10'> mand their masses were 1.6 x 10°’ kg and 4.0 x 10°” kg.\n(a) (i) State the origin of the force that maintains the black holes in an orbit. (1 mark)\nft\n(ii) Calculate the magnitude of this force. (2 marks)\nES\npe\n(iii) The black holes orbit about a point 7.7 x 10'* m from the larger mass black hole.\noo\n3.2 x 10'%m '\n1.6 x 10°° kg 4.0 x 1057 kg\n3\n7.7.x 103m\nNot to scale |\nCalculate the orbital time of the binary system, express the answer in year. (3 marks) |\na\na\na\n(b) As the black holes swallow up matter, radiation is emitted. To observers on Earth this radiation appears to be red shifted.\n(i) State what red shift means and discuss the conclusions that can be drawn from the observation that radiation from\nall distant galaxies is red shifted. (3 marks)\noe\na\n(ii) Suggest why the light from both black holes is red shifted, even though the black holes are orbiting each other and\nhence moving in opposite directions. (2 marks)\na\na Eee\n(iii) The observed red shift for the two black holes was 0.38. Calculate the distance of the merging galaxies from the\nEarth. Given that the Hubble constant H = 1.6 x 10°!8 s7. (3 marks)\ni\nES",
+      "images": [
+        "images/q160_1.png",
+        "images/q160_2.png"
+      ],
+      "marking_scheme": "(a) (i) _ Itis the gravitational force. [1]\n(ii) F = os\n(6.67x107)(1.6x 10\" )(4.0x 10°”) 1)\n(3.2x10%)\n4.17x 105N [1]\n(ii) F=mreé\n(4.17 x 1035) = (1.6 x 10°) (7.7 x 10%) @? [1]\n2 @= 184% 10° rads 1}\nT= 2m _ 2n\n(1.84x10°°)\n9\n3.42x 109s = —2:42x10 ear\n365 x 24x 3600\n108 years [1]\n(b) (i) Red shift means that the radiation observed has a longer wavelength than those observed in the laboratory. [1]\nThis indicates that all distant galaxies are moving away from us. (1]\nThis gives the evidence that the Universe is expanding. [1]\n(it) The rotational motion of the black hole is small compared with the receding motion. {Yj\nHence both black holes are still moving away to give red shift. [1]\n(iii) Red shift = ¥\nc\nv = (0.38) x (3 x 108) = 1.14 10®ms? (]\nBy v=Hd (]\no (14x 108) = (1.6 x 1078) d\nvd = 7.13 x 10% m i"
+    },
+    {
+      "id": 161,
+      "type": "long",
+      "year": "",
+      "question": "The radial velocity curve of a star X orbiting around another more massive star Y is shown.\nv,/km s7!\n50\nmi ia\n0 t/ day\n60 80 100\n25\n50\n(a) From the curve, write down the orbital speed v and the orbital period T of the star X. (2 marks)\na\na\nee ee ee\nOe\n(b) Find the orbital radius r of the star X. (3 marks)\na ooo\na\nee eae ee\n(c) What is the mass of the massive star Y ? (3 marks)\na\na\na\n(d) Find the maximum fractional Doppler shift of a certain wavelength observed along the line of sight from the Earth.\n(2 marks)\na\na\na\na",
+      "images": [
+        "images/q161.png"
+      ],
+      "marking_scheme": "(a) v = 50kms? (1)\nF T = 80 days (1)\n24\n(b) By v=rqo@=rx 24% ]\nT\nape UT |\n2a |\n(50x10*)-(80x 24x 3600) (J\n2a\n5.5x10%m 0)\n2\nQ10. ¢) By GMm_ mv 1]\nr r\nMa Yr = G0x10Y6.5x10\") 1]\nG (6.6710)\n2.1x 10%kg [1]\n(dy A4=% (]\nA, c .\n50x10°\n3x10°\n1.67x 104 [1]"
+    }
+  ]
+}

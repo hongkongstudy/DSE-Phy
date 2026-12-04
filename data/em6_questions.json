@@ -1,0 +1,926 @@
+{
+  "topic": "EM6 : Alternating Current",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 45",
+      "question": "Three coils A, B and C are wrapped around an iron core as shown. Coil A has N turns while coil B and C both have (1/2)N turns. If an input voltage V is applied across A, what will be the voltage acting across coil C?",
+      "image": "images/q1.png",
+      "options": [
+        "A. (1/4)V",
+        "B. (1/2)V",
+        "C. 2V",
+        "D. 4V"
+      ],
+      "answer": "B",
+      "explanation": "By V_C / V_A = N_C / N_A, V_C / V = (N/2) / N = 1/2, so V_C = (1/2)V."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 34",
+      "question": "What is/are the advantage(s) of using high voltage in power transmission over long distances?\n(1) Current in the transmission cables can be reduced.\n(2) Less energy is wasted as heat.\n(3) Higher voltage can be used in household circuit.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Correct: By P = VI, for a given power, high V means smaller current I. (2) Correct: By P_loss = I^2 R, smaller current reduces heat loss. (3) Incorrect: Household voltage is much lower than transmission voltage and must be stepped down."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 41",
+      "question": "Which of the following statements concerning direct current (d.c.) and alternating current (a.c.) is/are correct?\n(1) The magnitude of voltage in d.c. is constant while that in a.c. varies.\n(2) The direction of current in d.c. does not change while that of a.c. reverses periodically.\n(3) Both d.c. and a.c. can have heating effect on a resistor.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Incorrect: The magnitude of voltage in d.c. may not be constant (e.g. rectified d.c. or d.c. from a d.c. generator). (2) Correct: d.c. flows in one direction, whereas a.c. reverses periodically. (3) Correct: Heating effect (I^2 R) does not depend on current direction."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 34",
+      "question": "In the transformer shown, the ratio of the number of turns on the primary coil to that on the secondary coil is 10 : 1. If the power input is 50 W, find the current in the secondary coil, assuming that the transformer has a 80% efficiency.",
+      "image": "images/q4.png",
+      "options": [
+        "A. 1.0 A",
+        "B. 1.5 A",
+        "C. 2.0 A",
+        "D. 2.5 A"
+      ],
+      "answer": "C",
+      "explanation": "P_out = 80% * 50 W = 40 W. V_s = (N_s / N_p) * V_p = (1/10) * 200 V = 20 V. I_s = P_out / V_s = 40 / 20 = 2.0 A."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 26",
+      "question": "As shown in the diagram, a 200 V mains supply is stepped down to 10 V by a transformer. If the output current is 3 A and the efficiency of the transformer is 75%, what is the current in the primary coil?",
+      "image": "images/q5.png",
+      "options": [
+        "A. 0.1 A",
+        "B. 0.2 A",
+        "C. 0.3 A",
+        "D. 0.4 A"
+      ],
+      "answer": "B",
+      "explanation": "eta = (V_s I_s) / (V_p I_p) => 75% = (10 * 3) / (200 * I_p) => I_p = 0.2 A."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 39",
+      "question": "The 300 V generator in the above diagram is supplying electrical power to operate a piece of machinery which has a rating of 10 kW at 200 V. The total resistance of the transmission cables is 2 Ω. What is the power loss in the transmission system?",
+      "image": "images/q6.png",
+      "options": [
+        "A. 2.5 kW",
+        "B. 5 kW",
+        "C. 10 kW",
+        "D. 20 kW"
+      ],
+      "answer": "B",
+      "explanation": "Current I = P / V = (10 x 10^3) / 200 = 50 A. Power loss in cables P_loss = I^2 R = (50)^2 * 2 = 5000 W = 5 kW.",
+      "marking_scheme_images": [
+        "images/q6_ms.png"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 41",
+      "question": "The diagram shows a transformer with the primary coil connected to an a.c. voltage of 200 V while the secondary coil is connected to a resistor of 100 Ω. If there are 100 turns in the primary coil and 10 turns in the secondary coil, what is the current passing through the resistor? (Assume that the efficiency of the transformer is 100%)",
+      "image": "images/q7.png",
+      "options": [
+        "A. 0.05 A",
+        "B. 0.1 A",
+        "C. 0.2 A",
+        "D. 1 A"
+      ],
+      "answer": "C",
+      "explanation": "V_s = (N_s / N_p) * V_p = (10 / 100) * 200 = 20 V. I_s = V_s / R = 20 / 100 = 0.2 A."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 29",
+      "question": "A transformer can be used to\n(1) step-up the voltage of a given a.c. supply.\n(2) increase the power of a given a.c. supply.\n(3) step-up the voltage of a given battery.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Correct: A transformer can step up a.c. voltage. (2) Incorrect: A transformer cannot increase power (by conservation of energy). (3) Incorrect: A transformer cannot work on d.c. from a battery."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 34",
+      "question": "The efficiency of a transformer is 50% and the input and output voltages are 200 V and 12 V respectively. If the power output is 30 W, the input current is",
+      "options": [
+        "A. 0.15 A",
+        "B. 0.3 A",
+        "C. 1.5 A",
+        "D. 2.5 A"
+      ],
+      "answer": "B",
+      "explanation": "eta = P_out / (V_in I_in) => 50% = 30 / (200 * I_in) => I_in = 0.3 A."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 29",
+      "question": "In the circuit diagram shown, the transformer is 100% efficient. Which of the following statements is/are correct?\n(1) The current in the primary coil is 0.5 A.\n(2) The resistance of the door-bell is 20 Ω.\n(3) The ratio of the number of turns in the primary coil to that in the secondary coil is 20 : 1.",
+      "image": "images/q10.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Incorrect: For 100% efficiency, 200 * I_p = 10 * 0.5 => I_p = 0.025 A. (2) Correct: R = V / I = 10 / 0.5 = 20 Ω. (3) Correct: N_p / N_s = V_p / V_s = 200 / 10 = 20 : 1."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 36",
+      "question": "The figure above shows how electrical power can be transmitted to a distant factory. The transformers P and Q should be",
+      "image": "images/q11.png",
+      "options": [
+        "A. P: step up, Q: step up",
+        "B. P: step up, Q: step down",
+        "C. P: step down, Q: step up",
+        "D. P: step down, Q: step down"
+      ],
+      "answer": "B",
+      "explanation": "High voltage is used in electricity transmission to reduce power loss, so P should be a step-up transformer. Before reaching the factory, the voltage must be stepped down, so Q is a step-down transformer."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 41",
+      "question": "Which of the following correctly shows the major change of energy in the devices?\nDevice | From | To\n(1) an electric motor | electrical | mechanical\n(2) a loudspeaker | sound | mechanical\n(3) a transformer | electrical | electrical",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Correct: Motor converts electrical energy to mechanical energy. (2) Incorrect: Loudspeaker converts electrical energy to sound energy. (3) Correct: Transformer transfers electrical energy to electrical energy."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 37",
+      "question": "In the circuit shown, the efficiency of the transformer is 80%. If the two lamps are to work at their rated values, what is the current in the primary coil and what kind of transformer is being used?",
+      "image": "images/q13.png",
+      "options": [
+        "A. Current in primary coil: 0.2 A | Transformer: 20 : 1 step down",
+        "B. Current in primary coil: 0.4 A | Transformer: 20 : 1 step down",
+        "C. Current in primary coil: 0.5 A | Transformer: 20 : 1 step down",
+        "D. Current in primary coil: 0.4 A | Transformer: 10 : 1 step down"
+      ],
+      "answer": "C",
+      "explanation": "80% = (2 * 40) / (200 * I_p) => I_p = 0.5 A. Turns ratio N_p / N_s = V_p / V_s = 200 / 10 = 20 : 1, which is a step-down transformer."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 38",
+      "question": "In the above circuit diagram, the transformer is 100% efficient. What is the maximum number of identical light bulbs, each of rating '40 W, 10 V' that can be connected in parallel across the secondary coil without blowing the fuse? (Assume that the fuse will blow if the current flowing through it exceeds 15 A.)",
+      "image": "images/q14.png",
+      "options": [
+        "A. 3",
+        "B. 20",
+        "C. 60",
+        "D. 75"
+      ],
+      "answer": "D",
+      "explanation": "V_p I_p = P_out => 200 * 15 = n * 40 => n = 75."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 34",
+      "question": "In the circuit shown, the rating of each light bulb is '20 W, 10 V'. The current in the primary coil is 0.5 A. If all the bulbs work at their rated values, find the turns ratio and the efficiency of the transformer.",
+      "image": "images/q15.png",
+      "options": [
+        "A. Turns ratio: 5 : 1 step down | Efficiency: 80%",
+        "B. Turns ratio: 20 : 1 step down | Efficiency: 20%",
+        "C. Turns ratio: 20 : 1 step down | Efficiency: 40%",
+        "D. Turns ratio: 20 : 1 step down | Efficiency: 80%"
+      ],
+      "answer": "D",
+      "explanation": "V_s = 10 V, so N_p / N_s = 200 / 10 = 20 : 1 (step down). There are 4 bulbs, so efficiency = (20 * 4) / (200 * 0.5) = 80%."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 35",
+      "question": "Which of the following can increase the efficiency of a transformer?\n(1) Increasing the number of turns of the secondary coil.\n(2) Using a laminated iron core.\n(3) Using thicker copper wires to make the coils.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Incorrect: Increasing secondary turns increases secondary voltage, not efficiency. (2) Correct: Laminated iron core reduces eddy current loss. (3) Correct: Thicker copper wire reduces coil resistance and Joule heating loss."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 34",
+      "question": "An electrical power of 100 kW is transmitted at 20 kV through cables of total resistance of 4 Ω. Find the voltage drop and power loss in the cables.",
+      "options": [
+        "A. Voltage drop: 20 V | Power loss: 20 W",
+        "B. Voltage drop: 20 V | Power loss: 100 W",
+        "C. Voltage drop: 100 V | Power loss: 20 W",
+        "D. Voltage drop: 100 V | Power loss: 100 W"
+      ],
+      "answer": "B",
+      "explanation": "Current I = P / V = 100,000 / 20,000 = 5 A. Voltage drop = I R = 5 * 4 = 20 V. Power loss = I^2 R = 5^2 * 4 = 100 W."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 35",
+      "question": "In the circuit shown, the rating of the light bulb is '40 W, 10 V'. The efficiency of the transformer is 80%. If the bulb works at its rated value, find the current in the primary coil.",
+      "image": "images/q18.png",
+      "options": [
+        "A. 0.16 A",
+        "B. 0.2 A",
+        "C. 0.25 A",
+        "D. 1.6 A"
+      ],
+      "answer": "C",
+      "explanation": "P_in = P_out / eta = 40 / 0.8 = 50 W. I_p = P_in / V_p = 50 / 200 = 0.25 A."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 36",
+      "question": "The primary coil of a transformer has 3600 turns and is connected to 200 V a.c. supply. The secondary coil has 180 turns, which can be tapped at different points as shown above. A '40 W, 10 V' light bulb is connected to the transformer so that it works at its rated value. Which of the following statements is/are correct?\n(1) The bulb should be connected to points P and Q.\n(2) The current through the bulb is 4 A.\n(3) If the efficiency of the transformer is 80%, the current in the primary coil is 0.25 A.",
+      "image": "images/q19.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "With 180 turns, V_PR = (180 / 3600) * 200 = 10 V, so the bulb should be connected to P and R (not P and Q, which only gives 5 V). Current I = P / V = 40 / 10 = 4 A ((2) correct). Primary current I_p = (40 / 0.8) / 200 = 0.25 A ((3) correct)."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 32",
+      "question": "Which of the following devices converts mechanical energy into electrical energy when it works?",
+      "options": [
+        "A. a transformer",
+        "B. a dynamo",
+        "C. a motor",
+        "D. a microphone"
+      ],
+      "answer": "B",
+      "explanation": "A dynamo (generator) converts mechanical energy into electrical energy."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 35",
+      "question": "A 4 V a.c. supply is stepped up to 20 V by a transformer. If the current in the primary coil is 1 A and the power loss of the transformer is 0.8 W, find the current in the secondary coil.",
+      "options": [
+        "A. 0.04 A",
+        "B. 0.16 A",
+        "C. 0.2 A",
+        "D. 0.24 A"
+      ],
+      "answer": "B",
+      "explanation": "P_in = 4 * 1 = 4 W. P_out = P_in - P_loss = 4 - 0.8 = 3.2 W. I_s = P_out / V_s = 3.2 / 20 = 0.16 A."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 34",
+      "question": "Which of the following is/are the advantage(s) of using high voltages for long distance transmission of electricity?\n(1) The transmission speed can be increased.\n(2) Some heavy industries operate at high voltages.\n(3) The energy loss in the transmission cable can be reduced.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Incorrect: Electrical signals travel near the speed of light regardless of voltage. (2) Incorrect: Industrial voltage is stepped down from transmission voltage. (3) Correct: High voltage reduces transmission current and hence I^2 R energy loss."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 31",
+      "question": "Two bulbs P and Q are connected to an ideal transformer as shown. Which of the following statements is/are true when switch S is closed?\n(1) The brightness of bulb P decreases.\n(2) The reading of the ammeter increases.\n(3) The reading of the voltmeter remains unchanged.",
+      "image": "images/q23.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "For an ideal transformer, the secondary voltage V_s (voltmeter reading) remains unchanged ((3) correct), so the brightness of P stays the same ((1) incorrect). Closing S adds bulb Q in parallel, increasing total secondary current and hence primary ammeter reading ((2) correct)."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 36",
+      "question": "A '6 V, 6 W' light bulb is to be operated at its rated value. Three circuits are set up as shown below. The power supplies all have negligible internal resistance. In which of the above circuits is the bulb working at its rated value?",
+      "image": "images/q24.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Voltage across bulb is 12 V != 6 V. (2) Bulb resistance R = 6^2 / 6 = 6 Ω; equivalent resistance of parallel pair is 3 Ω, so voltage across bulb is 4 V != 6 V. (3) V_s = (100/200) * 12 = 6 V, so it works at its rated value."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 34",
+      "question": "A 12 V a.c. supply is connected to a transformer with turns ratio 1 : 1. The secondary coil is tapped at equal intervals as shown above. Two '6 V, 0.5 W' light bulbs are connected to the secondary coil of the transformer. In which of the following cases will the two bulbs work at their rated values?",
+      "images": [
+        "images/q25.png",
+        "images/q25_opts.png"
+      ],
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Output is 12 V, shared equally as 6 V each. (2) Two intervals give 6 V across each bulb in parallel. (3) Each bulb is connected across two intervals (6 V each)."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 38",
+      "question": "The figure shows a model power line. An a.c. supply and two ideal transformers are used to operate a lamp of rating '6 V, 24 W'. The total resistance of the cables AB and CD is 10 Ω. If the lamp operates at its rated value, find the power loss in the cables.",
+      "image": "images/q26.png",
+      "options": [
+        "A. 0.4 W",
+        "B. 3.6 W",
+        "C. 160 W",
+        "D. 1440 W"
+      ],
+      "answer": "A",
+      "explanation": "Lamp current = 24 / 6 = 4 A. Current in cables = 4 / 20 = 0.2 A. Power loss = I^2 R = (0.2)^2 * 10 = 0.4 W."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 43",
+      "question": "Which of the following statements about long distance power transmission at high alternating voltages are correct?\n(1) Alternating voltages can be stepped up or down efficiently by transformers.\n(2) For a given transmitted power, the current will be reduced if a high voltage is adopted.\n(3) The power loss in the transmission cables will be reduced if a high voltage is adopted.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Transformers work efficiently on a.c. (2) By P = VI, higher V gives smaller I. (3) By P_loss = I^2 R, smaller I reduces power loss."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 38",
+      "question": "The photograph shows an adaptor for charging up the battery inside a mobile phone. Which of the following statements about the adaptor are correct?\n(1) It is used to step down the voltage from the mains to a value for the mobile phone.\n(2) It can convert the voltage from a.c. to d.c.\n(3) It is black so that it can radiate heat more efficiently than those in other colours.",
+      "image": "images/q28.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Steps down 220 V mains to a few volts. (2) Converts a.c. to d.c. for the battery. (3) Black surface is a good emitter of radiation, helping dissipate heat."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 37",
+      "question": "In the above circuit, the transformer is ideal (efficiency = 100%). At the beginning, the switch S is closed and the light bulbs X and Y are operated at their rated values. What would happen to the brightness of the bulb X and the ammeter reading if S is now opened?",
+      "image": "images/q29.png",
+      "options": [
+        "A. Brightness of X: increases | Ammeter reading: increases",
+        "B. Brightness of X: increases | Ammeter reading: decreases",
+        "C. Brightness of X: remains unchanged | Ammeter reading: decreases",
+        "D. Brightness of X: remains unchanged | Ammeter reading: remains unchanged"
+      ],
+      "answer": "C",
+      "explanation": "Secondary voltage remains unchanged, so power and brightness of X remain unchanged. Opening S decreases secondary current, so primary current (ammeter reading) decreases."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 44",
+      "question": "The above figure shows a portable transformer. It outputs different voltage by varying the turns ratio between the primary and the secondary coils. Assume that there is no power loss in the transformer and the resistance of the load remains unchanged, when the output changes from 6 V to 12 V, which of the following statements describing the transformer is/are correct?\n(1) The number of turns of the primary coil should be doubled and the number of turns of the secondary coil remains unchanged.\n(2) The input current should be doubled.\n(3) The output power should be 4 times as before.",
+      "image": "images/q30.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Incorrect: Doubling primary turns would halve output voltage to 3 V. (2) Incorrect: P_out = V_s^2 / R becomes 4 times, so P_in and I_p become 4 times. (3) Correct: P = V_s^2 / R becomes 4 times when V_s doubles."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 41",
+      "question": "The above figure shows a transformer. Assume the transformer is ideal, what is the current drawn from the mains supply if the transformer delivers currents at the rated value?",
+      "image": "images/q31.png",
+      "options": [
+        "A. 5.5 mA",
+        "B. 100 mA",
+        "C. 1200 mA",
+        "D. 1830 mA"
+      ],
+      "answer": "A",
+      "explanation": "V_p I_p = V_s I_s => (220 V) I_p = (12 V)(100 mA) => I_p = 5.45 mA ≈ 5.5 mA."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 44",
+      "question": "In the circuit above, the primary coil of a transformer is connected to the 220 V mains supply with a 5 A fuse. The efficiency of the transformer is 90%. What is the maximum number of identical 40 W light bulbs, operating at their rated values, that can be connected in parallel to the secondary coil without blowing the fuse?",
+      "image": "images/q32.png",
+      "options": [
+        "A. 24",
+        "B. 25",
+        "C. 27",
+        "D. 28"
+      ],
+      "answer": "A",
+      "explanation": "90% = (40 n) / (220 * 5) => n = 24.75, so maximum 24 bulbs."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 43",
+      "question": "The figure shows a metal core with two coils. When the switch is closed, the a.c. voltmeter shows a reading. Which of the following combinations will give the largest voltmeter reading?",
+      "image": "images/q33.png",
+      "options": [
+        "A. copper | 500 | 1000",
+        "B. copper | 1000 | 500",
+        "C. iron | 500 | 1000",
+        "D. iron | 1000 | 500"
+      ],
+      "answer": "C",
+      "explanation": "Iron core provides good magnetic flux linkage, and N_B > N_A (500 to 1000) steps up the voltage."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 42",
+      "question": "The figure above shows an ideal transformer. The primary coil of the transformer is connected to the 220 V a.c. mains and two lamps L1 and L2 are connected in series to the secondary coil. Initially, S is closed. Which of the following statements is correct when S is opened?",
+      "image": "images/q34.png",
+      "options": [
+        "A. The current in the primary coil of the transformer decreases.",
+        "B. The voltage across the secondary coil of the transformer increases.",
+        "C. The brightness of L1 decreases.",
+        "D. The brightness of L2 increases."
+      ],
+      "answer": "A",
+      "explanation": "Before S is opened, L1 is shorted and total secondary resistance is R. After S is opened, both lamps are in series (2R), so secondary current decreases, and thus primary current decreases."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 43",
+      "question": "Electrical power is transmitted from a power station to local substations by an alternating current and high voltage. It is because\n(1) the voltage of an alternating current can be stepped up or down using transformers easily.\n(2) by using high voltages, electrical power can be transmitted faster along the cables.\n(3) by using high voltages, there is less power loss in the transmission cables.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Correct: Transformers easily change a.c. voltage. (2) Incorrect: Transmission speed is independent of voltage. (3) Correct: High voltage reduces current and power loss."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 26",
+      "question": "A power station supplied electrical power to a user. The power generated by the station is 1200 kW. After stepping up, the voltage transmitted to the cable is 132 kV. If the total resistance of the transmission cable is 550 Ω, find the electrical power available to the user.",
+      "options": [
+        "A. 700 kW",
+        "B. 1155 kW",
+        "C. 1195 kW",
+        "D. 1200 kW"
+      ],
+      "answer": "B",
+      "explanation": "I = P / V = (1200 x 10^3) / 132000 = 9.09 A. P_out = P_in - I^2 R = 1200 x 10^3 - (9.09)^2 * 550 = 1.155 x 10^6 W = 1155 kW."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 30",
+      "question": "A large machine in a factory consumes 10 kW of electrical power at a voltage of 500 V. If the generator from the power station transmits electrical power to the factory through cables of total resistance 0.2 Ω, the voltage produced by the generator should be",
+      "image": "images/q37.png",
+      "options": [
+        "A. 500 V",
+        "B. 501 V",
+        "C. 502 V",
+        "D. 504 V"
+      ],
+      "answer": "D",
+      "explanation": "I = P / V = 10000 / 500 = 20 A. Voltage drop across cables = 20 * 0.2 = 4 V. Generator voltage = 500 + 4 = 504 V."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 19",
+      "question": "When 240 V a.c. is applied across PQ of an ideal transformer, the voltages measured across RS and ST are 4 V and 8 V respectively. If 6 V a.c. is now applied across ST, what will be the voltages measured across PQ and RS?",
+      "image": "images/q38.png",
+      "options": [
+        "A. Voltage across PQ: 0 V | Voltage across RS: 0 V",
+        "B. Voltage across PQ: 180 V | Voltage across RS: 0 V",
+        "C. Voltage across PQ: 0 V | Voltage across RS: 3 V",
+        "D. Voltage across PQ: 180 V | Voltage across RS: 3 V"
+      ],
+      "answer": "D",
+      "explanation": "Turns ratio N_PQ : N_RS : N_ST = 240 : 4 : 8 = 60 : 1 : 2. When V_ST = 6 V, V_PQ = 180 V and V_RS = 3 V."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 34",
+      "question": "The electrical power dissipated by a heater when connected to a 10 V d.c. supply is two times of that when the heater is connected to a sinusoidal a.c. supply. What is the peak voltage of the sinusoidal a.c. supply?",
+      "options": [
+        "A. 5 V",
+        "B. 5√2 V",
+        "C. 10 V",
+        "D. 10√2 V"
+      ],
+      "answer": "C",
+      "explanation": "P_1 / P_2 = 10^2 / V_rms^2 = 2 => V_rms = 7.07 V. Peak voltage V_0 = √2 * V_rms = 10 V."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 33",
+      "question": "Power is transmitted over long distances at high alternating voltages. Which statements are correct?\n(1) Alternating voltages can be stepped up or down efficiently by transformers.\n(2) For a given transmitted power, the current will be reduced if a high voltage is adopted.\n(3) The power loss in the transmission cables will be reduced if a high voltage is adopted.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Transformers work on a.c. efficiently. (2) By P = VI, higher V means smaller I. (3) By P_loss = I^2 R, smaller I reduces P_loss."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 30",
+      "question": "When a heater is connected to a d.c. voltage of 10 V, the power dissipated is P. If the heater is connected to a sinusoidal a.c., the power dissipated becomes (1/2)P. What is the r.m.s. voltage of this a.c. source? Assume that the resistance of the heater is constant.",
+      "options": [
+        "A. √5 V",
+        "B. 5√2 V",
+        "C. 10 V",
+        "D. 10√2 V"
+      ],
+      "answer": "B",
+      "explanation": "P = 10^2 / R and (1/2)P = V_rms^2 / R => V_rms^2 = 50 => V_rms = 5√2 V."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 30",
+      "question": "A sinusoidal a.c. of a certain frequency delivers a r.m.s. voltage V_r.m.s.. If its frequency is doubled and its peak voltage is halved, what would be the r.m.s. voltage?",
+      "options": [
+        "A. (1/2) V_r.m.s.",
+        "B. (1/√2) V_r.m.s.",
+        "C. (1/(2√2)) V_r.m.s.",
+        "D. V_r.m.s."
+      ],
+      "answer": "A",
+      "explanation": "By V_r.m.s. = V_0 / √2, if the peak voltage V_0 is halved, the r.m.s. voltage is also halved (independent of frequency)."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 31",
+      "question": "In the above circuit, each light bulb works at its rated value '22 W, 11 V'. The current in the primary coil is 0.25 A. Find the efficiency of the transformer.",
+      "image": "images/q43.png",
+      "options": [
+        "A. 20%",
+        "B. 40%",
+        "C. 64%",
+        "D. 80%"
+      ],
+      "answer": "D",
+      "explanation": "eta = P_out / P_in = (22 * 2) / (220 * 0.25) = 80%."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 29",
+      "question": "A heater of resistance 100 Ω is connected to the mains supply. The r.m.s. voltage of the mains supply is 110 V. Which of the following statements are correct?\n(1) The peak voltage across the heater is 156 V.\n(2) The power dissipated by the heater is 121 W.\n(3) The power dissipated by the heater will be doubled if the r.m.s. voltage of the mains supply doubles.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Correct: V_0 = √2 * 110 = 156 V. (2) Correct: P = 110^2 / 100 = 121 W. (3) Incorrect: Since P ∝ V^2, if V doubles, power becomes 4 times."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 30",
+      "question": "The input terminal of a transformer is connected to the 220 V mains supply. Ten identical light bulbs are connected in parallel to the output terminal of the transformer. All the light bulbs are working at their rated values of '3 V, 1.5 W'. If the efficiency of the transformer is 70%, what is the current drawn from the mains supply?",
+      "options": [
+        "A. 0.007 A",
+        "B. 0.048 A",
+        "C. 0.068 A",
+        "D. 0.097 A"
+      ],
+      "answer": "D",
+      "explanation": "70% = (1.5 * 10) / (220 * I_p) => I_p = 0.097 A."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 30",
+      "question": "In the circuits below, if a 12 V sinusoidal a.c. is applied across ab and across xy respectively, the voltages across cd and zw are both 6 V. Now if a 6 V sinusoidal a.c. is applied across cd and across zw respectively, what would be the voltages across ab and xy respectively?",
+      "image": "images/q46.png",
+      "options": [
+        "A. voltage across ab: 12 V | voltage across xy: 12 V",
+        "B. voltage across ab: 12 V | voltage across xy: 6 V",
+        "C. voltage across ab: 6 V | voltage across xy: 6 V",
+        "D. voltage across ab: 12 V | voltage across xy: 0 V"
+      ],
+      "answer": "B",
+      "explanation": "For the transformer, turns ratio N_ab : N_cd = 2 : 1, so applying 6 V across cd steps up to 12 V across ab. For the potential divider, applying 6 V across zw causes no current in the upper part xz (0 V across xz), so voltage across xy is 6 V.",
+      "marking_scheme_images": [
+        "images/q46_ms1.png",
+        "images/q46_ms2.png"
+      ]
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 29",
+      "question": "The figure shows an ideal transformer with two secondary coils connected to two light bulbs marked '6 V, 0.5 A' and '3 V, 1.0 A' respectively. When a 12 V a.c. supply is connected to the primary coil, the bulbs work at their respective rated values. Estimate the current in the primary coil.",
+      "image": "images/q47.png",
+      "options": [
+        "A. 0.25 A",
+        "B. 0.50 A",
+        "C. 0.75 A",
+        "D. 1.0 A"
+      ],
+      "answer": "B",
+      "explanation": "Total output power = (6 * 0.5) + (3 * 1.0) = 3 + 3 = 6 W. For an ideal transformer, P_in = P_out => 12 * I_p = 6 => I_p = 0.50 A."
+    },
+    {
+      "id": 48,
+      "type": "long",
+      "year": "HKCE 1980 Paper I - 9",
+      "question": "The figure below is a block diagram showing how electric power is supplied to consumers.\n(a) One source of energy is from wind. State the conversion of energy in the generators and describe how the energy conversion is possible. (3 marks)\n(b) Why is the efficiency of a transformer always less than 100%? Mention one method of improving transformer efficiency. (4 marks)\n(c) Explain why a 40 W fluorescent tube appears to be brighter than a 40 W filament lamp. (2 marks)",
+      "images": [
+        "images/q48.png"
+      ],
+      "marking_scheme": "(a) Energy conversion in a generator is from kinetic energy to electrical energy. [2] It is achieved by the wind driving the coil into rotation inside a magnetic field. [1]\n(b) There is energy loss due to eddy current. [2] Use laminated core. [2] OR There is energy loss due to dissipation of energy by the resistance of the coils. [2] Use thicker wires. [2]\n(c) In a fluorescent tube, less energy is wasted as heat. [2]"
+    },
+    {
+      "id": 49,
+      "type": "long",
+      "year": "HKCE 1981 Paper I - 7",
+      "question": "The primary coil of a transformer is connected to a 200 V, 50 Hz a.c. mains supply. Suppose the primary coil has 2000 turns and the secondary coil has 100 turns.\n(a) Find the output voltage across the secondary coil. (3 marks)\n(b) Find the frequency of the output voltage. (1 mark)",
+      "images": [
+        "images/q49.png"
+      ],
+      "marking_scheme": "(a) V_p / V_s = N_p / N_s [1] => 200 / V_s = 2000 / 100 [1] => V_s = 10 V [1]\n(b) f = 50 Hz [1]"
+    },
+    {
+      "id": 50,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 9",
+      "question": "The following pieces of apparatus (as shown in the below figure) are provided: an a.c. power supply, a C.R.O. and a transformer. In the above diagram, show how you would connect the above pieces of apparatus to display a 10 V a.c. on the CRO. (6 marks)",
+      "images": [
+        "images/q50.png"
+      ],
+      "marking_scheme": "< Use 100 V a.c. > [1]\n< Use 1000 turns as primary > [2]\n< Use 100 turns as secondary > [2]\n< Correct connection of the CRO > [1]",
+      "marking_scheme_images": [
+        "images/q50_ms.png"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 7",
+      "question": "(a) 22000 W of electrical power are transmitted through a cable with a resistance of 0.5 Ω at 11000 V.\n(i) Find the current passing through the cable. (2 marks)\n(ii) Find the power lost in the cable during transmission. (3 marks)\n(iii) Why should a high voltage be used in power transmission? (2 marks)\n(b) Describe briefly how an alternating current of 11000 V can be stepped down to 200 V. (2 marks)",
+      "marking_scheme": "(a)(i) By P = VI [1], 22000 = 11000 I => I = 2 A [1]\n(ii) Power loss = I^2 R [1] = (2)^2 x (0.5) [1] = 2 W [1]\n(iii) To reduce the current in the transmission cables [1] and thus reduce energy loss (I^2 R power loss) during power transmission. [1]\n(b) Use a step-down transformer [1] with turns ratio N_p : N_s = 11000 : 200 = 55 : 1. [1]"
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 8",
+      "question": "The figure shows an arrangement to study the input and output characteristics of a transformer. The readings of the ammeters and voltmeters are as follows: Reading of A1 = 2.5 A, Reading of A2 = 1.8 A, Reading of V1 = 12 V, Reading of V2 = 2 V.\n(a) (i) Calculate the power input of the transformer. (1 mark)\n(ii) Calculate the power output of the transformer. (1 mark)\n(iii) Calculate the efficiency of the transformer. (1 mark)\n(b) Suppose R is now replaced by another resistor of higher resistance.\n(i) How would the reading of the ammeter A1 change? (1 mark)\n(ii) How would the reading of the ammeter A2 change? (1 mark)\n(c) Suggest TWO changes in the transformer which will improve its efficiency. In each case, give ONE reason to support your suggestion. (4 marks)",
+      "images": [
+        "images/q52.png"
+      ],
+      "marking_scheme": "(a)(i) Power input = 12 x 2.5 = 30 W [1]\n(ii) Power output = 2 x 1.8 = 3.6 W [1]\n(iii) Efficiency = (3.6 / 30) x 100% = 12% [1]\n(b)(i) A1 decreases [1]\n(ii) A2 decreases [1]\n(c) (1) Use laminated core [1] to reduce the eddy current induced in the core. [1]\n(2) Use thicker wires for the coils [1] to reduce the resistance and heating loss in the coils. [1]"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 7",
+      "question": "The below figure shows a 3-pin electrical plug and a transformer. The three wires X, Y, Z of the transformer are to be connected to the plug. The plug will be connected to a 200 V a.c. power supply. The output voltage of the transformer will be 110 V. Assume the transformer is 100% efficient.\n(a) (i) To which of the terminals A, B, and C of the plug should each of the wires X, Y and Z be connected? (2 marks)\n(ii) Explain briefly why the fuse should be connected to the terminal B. (2 marks)\n(iii) Suggest one reason why it is necessary to have the X-wire connection. (2 marks)\n(iv) Find the turns ratio (primary coil to secondary coil) of the transformer. (2 marks)\n(b) An iron of rated values '110 V, 1100 W' is connected to the output of the transformer and switched on for half an hour.\n(i) Calculate the current drawn from the transformer by the iron. (2 marks)\n(ii) Calculate the cost of electricity if one kilowatt-hour of electrical energy costs 80 cents. (2 marks)\n(iii) If fuses marked 1 A, 3 A and 7 A are available, which one is most appropriate to be used in the plug in the figure? Explain your choice. (3 marks)",
+      "images": [
+        "images/q53.png"
+      ],
+      "marking_scheme": "(a)(i) X connected to A, Y connected to C, Z connected to B. (<any ONE correct> [1], <the other TWO correct> [1])\n(ii) Any ONE of the following: The fuse will blow and break the circuit if a fault develops / Terminal B will be connected to the live wire. [2]\n(iii) To prevent electric shock if a fault develops. [2]\n(iv) Turns ratio = 200 / 110 [1] = 1.82 [1]\n(b)(i) P = VI [1] => 1100 = 110 I => I = 10 A [1]\n(ii) Energy = 1.1 kW x 0.5 h = 0.55 kWh [1]; cost = $0.8 x 0.55 = $0.44 [1]\n(iii) V1 I1 = V2 I2 [1] => 200 I1 = 1100 => I1 = 5.5 A [1]. The fuse marked 7 A should be used. [1]"
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 5",
+      "question": "Two long wires AB and CD of total resistance 4 Ω are used to connect a d.c. power supply to a lamp. The lamp is working at its rated value '12 V, 24 W'.\n(a) Find\n(i) the resistance of the lamp, (2 marks)\n(ii) the current flowing through the lamp, (2 marks)\n(iii) the power loss in the wires, (2 marks)\n(iv) the efficiency of the circuit supplying power to the lamp. (2 marks)\n(b) To reduce the power loss in the wires, an a.c. power supply and two transformers are used as shown in the figure below.\n(i) In the figure below, draw wires to connect the terminals of the components according to the figure above. (3 marks)\n(ii) Explain how the arrangement can reduce the power loss in the wires. (3 marks)",
+      "images": [
+        "images/q54_1.png",
+        "images/q54_2.png",
+        "images/q54_3.png"
+      ],
+      "marking_scheme": "(a)(i) R = V^2 / P = 12^2 / 24 = 6 Ω [2]\n(ii) I = P / V = 24 / 12 = 2 A [2]\n(iii) Power loss in the cables = I^2 R = (2)^2 (4) = 16 W [2]\n(iv) Efficiency = (P_out / P_in) x 100% [1] = (24 / (24 + 16)) x 100% = 60% [1]\n(b)(i) <Two wires connected from power supply to the left side of a transformer> [1]\n<Two wires connected from the transformer to the right side of another transformer> [1]\n<Two wires connected from the left side of the other transformer to the lamp> [1]\n(ii) Transformer T1 steps up the voltage. [1] The current through the cable is reduced. [1] As power dissipated in the cables is equal to I^2 R, so the power loss is reduced. [1]",
+      "marking_scheme_images": [
+        "images/q54_ms.png"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKCE 1997 Paper I - 7",
+      "question": "Two students suggest using a 24 V d.c. supply and a 24 V a.c. supply separately to operate a lamp X rated at '6 V, 12 W'.\n(a) A student connects X in series with a 24 V d.c. supply and a resistor R (see the Figure above). If X works at its rated value,\n(i) find the current flowing through X, (2 marks)\n(ii) find the voltage drop across R, (1 mark)\n(iii) find the resistance of R, (2 marks)\n(iv) what percentage of the electric power provided by the d.c. supply is dissipated in R? (3 marks)\n(b) The other student suggests that X can also be made to work by using a 24 V a.c. supply together with a transformer.\n(i) Draw a circuit diagram to show how X, the a.c. supply and the transformer are connected. (2 marks)\n(ii) What is the advantage of using this method over the one shown in the above Figure? (1 mark)\n(iii) Determine the turns ratio (primary to secondary) of the transformer for X to work at its rated value, and calculate the primary current if the transformer is 100% efficient. (4 marks)",
+      "images": [
+        "images/q55.png"
+      ],
+      "marking_scheme": "(a)(i) Current through X = P / V = 12 / 6 [1] = 2 A [1]\n(ii) Voltage drop across R = 24 - 6 = 18 V [1]\n(iii) Resistance of R = V / I = 18 / 2 [1] = 9 Ω [1]\n(iv) Percentage = (2(18) / 2(24)) x 100% [2] = 75% [1]\n(b)(i) <Correct connection of circuit> [1] <Correct symbols> [1]\n(ii) This method can reduce the power loss in the circuit. [1]\n(iii) Turns ratio = V_p / V_s = 24 / 6 [1] = 4 [1]; Primary current = P / V = 12 / 24 [1] = 0.5 A [1]",
+      "marking_scheme_images": [
+        "images/q55_ms.png"
+      ]
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 10",
+      "question": "(a) A transformer is used to operate a '110 V, 1000 W' electric cooker at its rated value from the 220 V a.c. mains supply in Hong Kong. The primary coil of the transformer has 5000 turns and the efficiency of the transformer is 80%. Find\n(i) the number of turns in the secondary coil of the transformer, (2 marks)\n(ii) the operating resistance of the cooker, (2 marks)\n(iii) the power input of the transformer, (2 marks)\n(iv) the current flowing in the primary coil of the transformer. (2 marks)\n(b) Figure 1 shows a travel cooker and the label attached on it. The cooker has a voltage selector switch shown in Figure 2.\n(i) A fuse is installed in the cooker. Explain the function of the fuse. (2 marks)\n(ii) Two students make the following remarks about using the cooker in Hong Kong:\nJohn: The voltage selector switch should be set to 120 V and the output of the cooker would be 360 W.\nPeter: The voltage selector switch should be set to 240 V and the output of the cooker would be less than 360 W.\nExplain whether each of the above remarks is correct. (4 marks)",
+      "images": [
+        "images/q56.png"
+      ],
+      "marking_scheme": "(a)(i) V_p / V_s = N_p / N_s => 220 / 110 = 5000 / N_s [1] => N_s = 2500 [1]\n(ii) P = V^2 / R [1] => 1000 = 110^2 / R => R = 12.1 Ω [1]\n(iii) Efficiency = (Output power / Input power) x 100% [1] => 80% = (1000 / P_in) x 100% => P_in = 1250 W [1]\n(iv) P = VI [1] => 1250 = I(220) => I = 5.7 A [1]\n(b)(i) If an excessive large current flows through the cooker [1], the fuse will melt (blow) and break the circuit. [1]\n(ii) John is not correct. The selector switch should not be set to 120 V, as the applied voltage in Hong Kong is 220 V, which is much higher than the rated voltage. [1] The fuse of the cooker will blow. [1]\nPeter is correct. The switch should be set to 240 V, as applied voltage in Hong Kong is 220 V. [1] Since the applied voltage is slightly less than 240 V, the output power would be less than 360 W. [1]"
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 5",
+      "question": "The above figure shows how electrical power generated in a power station is transmitted over long distances to consumers.\n(a) State the function of the transformer T1. (1 mark)\n(b) Explain why a.c. and high voltages are used for long distance power transmission. (3 marks)",
+      "images": [
+        "images/q57.png"
+      ],
+      "marking_scheme": "(a) T1 is used to step up the voltage. [1]\n(b) An a.c. voltage is used because it can be stepped up or down by transformers efficiently. [1] Stepping up the voltage can reduce the current passing through the cables. [1] This can reduce the power loss in the cables. [1]"
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 10",
+      "question": "The Figure above shows an electric toothbrush. It consists of a brush unit and a charging unit.\n(a) Inside the brush unit, there is a 1.2 V rechargeable cell for driving a motor. When the toothbrush is in operation, the current flowing through the motor is 1.8 A. Calculate\n(i) the power consumed by the motor, and\n(ii) the energy consumed by the motor in 3 minutes. (4 marks)\n(b) When the energy stored in the cell has been used up, the brush unit is placed on the charging unit to recharge the cell. The charging unit is connected to the mains supply and its label is also shown in the above Figure. It takes 16 hours to recharge the cell fully. Calculate the energy drawn by the charging unit from the mains supply in 16 hours. (2 marks)\n(c) The cell inside the brush unit is connected to coil X located at the bottom of the unit. Another coil Y is located inside the charging unit with a soft-iron bar fixed inside it. When the brush unit is placed on the charging unit, the soft-iron bar lies inside coil X.\n(i) The brush unit and the charging unit are completely covered by plastic cases and there is no metal contact between them. Explain how a current is produced in the brush unit to recharge the cell. (3 marks)\n(ii) If coil Y has 11 000 turns, estimate the number of turns of coil X. Assume the output voltage of coil X is 3 V a.c. (2 marks)\n(iii) State the function of the soft-iron bar. (1 mark)\n(d) The charging unit is fitted with a two-pin plug as shown in the above Figure.\n(i) To which two wires of the mains supply should the pins of the plug be connected? (1 mark)\n(ii) Suggest one reason why it is safe for the charging unit to be fitted with a two-pin plug. (1 mark)",
+      "images": [
+        "images/q58.png"
+      ],
+      "marking_scheme": "(a)(i) P = VI = (1.2) x (1.8) [1] = 2.16 W [1]\n(ii) E = Pt = (2.16) x (3 x 60) [1] = 388.8 J (OR 389 J) [1]\n(b) E = Pt = (3) x (16 x 60 x 60) [1] = 172 800 J (OR 173 000 J or 173 kJ) [1]\n(c)(i) When the charging unit is connected to the mains supply, an alternating current flows through coil Y. [1] A changing magnetic field is set up in coil Y and hence in coil X. [1] An induced voltage is set up in coil X to recharge the cell. [1]\n(ii) By V_p / V_s = N_p / N_s => 220 / 3 = 11000 / N_x [1] => N_x = 150. Coil X has 150 turns. [1]\n(iii) The soft iron bar can increase the strength of the magnetic field. [1]\n(d)(i) The pins should be connected to the live and neutral wires. [1]\n(ii) Any ONE of the following: The charging unit has no metal case / has a completely insulated plastic cover / is double-insulated. [1]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 12",
+      "question": "Josephine conducts an investigation on transformers. She sets up a circuit as shown in Figure 1.\n(a) Josephine varies the input voltage V1 to the transformer and records the corresponding output voltage V2. The results are shown in Table 1. In Figure 2, plot a graph of V2 against V1. Hence draw a conclusion for this investigation. (2 marks)\n(b) Josephine wants to study the relationship between the output voltage and the number of turns in the secondary coil of the transformer. Describe how she can conduct the experiment. (2 marks)\n(c) Josephine adds a bulb to the circuit as shown in Figure 3 above. Suggest a method that Josephine can use to estimate the efficiency of the transformer. Additional apparatus may be used if necessary. (3 marks)",
+      "images": [
+        "images/q59_1.png",
+        "images/q59_2.png",
+        "images/q59_3.png"
+      ],
+      "marking_scheme": "(a) Graph plotted; The output voltage V2 is proportional to the input voltage V1. [1]\n(b) She should vary the number of turns of the secondary coil n2, and measure the corresponding output voltage V2. [1] The input voltage V1 and the number of turns of the primary coil n1 should remain unchanged. [1]\n(c) Josephine should use ammeters to measure the primary current I1 and secondary current I2, [1] and calculate the input power V1 I1 and the output power V2 I2. [1] The efficiency of the transformer can then be estimated by (V2 I2 / V1 I1) x 100%. [1]",
+      "marking_scheme_images": [
+        "images/q59_ms.png"
+      ]
+    },
+    {
+      "id": 60,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 12",
+      "question": "The Figure below shows a setup to generate electricity. A magnet is set into rotation between two fixed solenoids. The output terminals X and Y are connected to a light bulb.\n(a) Explain how alternating current is generated in the above setup. (3 marks)\n(b) The bulb is now removed from the setup. X and Y are then connected to the primary coil of a transformer. The secondary voltage output of the transformer is found to be 12 V. If the turns ratio of the primary coil to the secondary coil is 1 : 8, find the primary voltage. (2 marks)\n(c) State the advantages of using\n(i) a.c., and\n(ii) high voltages\nfor long distance power transmission. (2 marks)",
+      "images": [
+        "images/q60.png"
+      ],
+      "marking_scheme": "(a) The current is induced when the magnetic field between the two solenoids is changing. [1] By Lenz's law, the induced current flows in a direction to oppose the change. [1] When the magnet rotates towards a solenoid, the induced current flows in one direction, and when the magnet rotates away from the solenoid, the induced current flows in the opposite direction. [1]\n(b) V_p / V_s = N_p / N_s [1] => V_p / 12 = 1 / 8 => V_p = 1.5 V [1]\n(c)(i) Easy to step up during transmission. [1]\n(ii) Reduce power loss. [1]"
+    },
+    {
+      "id": 61,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 12",
+      "question": "The Figure below shows the power transmission of a bell system in a school. A signal generator in the school office produces a 10 V a.c. signal and is connected to HK as shown in the figure. The signal is then stepped up to 100 V and transmitted to a classroom through a long transmission cable. Assume all transformers are 100% efficient.\n(a) The primary coil of transformer X has 500 turns. Find the number of turns in the secondary coil. (1 mark)\n(b) Each wire of the transmission cable, MP and NQ, has a resistance of 80 Ω. Assume the current through the wires is 0.1 A.\n(i) Find the voltage across MP. (2 marks)\n(ii) Find the voltage across PQ. (1 mark)\n(iii) Find the power delivered to the loudspeaker. (2 marks)\n(c) Suggest TWO methods to increase the power delivered to the loudspeaker with the same 10 V a.c. signal. (2 marks)",
+      "images": [
+        "images/q61.png"
+      ],
+      "marking_scheme": "(a) N_s = 500 x (100 / 10) = 5000 [1]\n(b)(i) V = IR [1] = (0.1)(80) = 8 V [1]\n(ii) V_PQ = 100 - 8 - 8 = 84 V [1]\n(iii) P = VI [1] = (84)(0.1) = 8.4 W [1] (OR P = VI - I^2 R = (100)(0.1) - (0.1)^2(80 x 2) = 8.4 W)\n(c) (1) Deliver the power through the cable using a higher voltage (OR Increase the number of turns in the secondary coil of transformer X). [1]\n(2) Use thicker wires for the cable (OR Decrease the resistance of the cable). [1]"
+    },
+    {
+      "id": 62,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 10",
+      "question": "(a) A magnet is dropped through a copper coil C1 as shown in Figure (a). C1 is connected to a resistor.\n(i) What is the magnetic pole induced at end U of C1 as the magnet approaches it? (1 mark)\n(ii) If the resistor is disconnected and the circuit becomes open, it is found that the magnet passes through C1 in shorter time. Explain this phenomenon. (2 marks)\n(b) Now, C1 and another copper coil of smaller number of turns, C2, are wound on a soft iron core as shown in Figure (b) to make a transformer. C2 is connected to an a.c. supply.\n(i) What is the use of the transformer? (1 mark)\n(ii) Suggest two ways to improve the efficiency of the transformer. (2 marks)\n(iii) Another power supply is connected to PQ to replace the a.c. supply. The variation of the current through C2 with time is shown in Figure (c). A current flowing from P to Q through C2 is taken as positive. Tom claims that no induced current will be produced in C1 as the current in C2 has no change in direction. Comment on whether Tom's claim is correct or not. (3 marks)",
+      "images": [
+        "images/q62_1.png",
+        "images/q62_2.png",
+        "images/q62_3.png"
+      ],
+      "marking_scheme": "(a)(i) South pole [1]\n(ii) No induced current can flow in the open circuit. [1] The magnet then passes through the solenoid without any resistive magnetic force. [1]\n(b)(i) To step up the voltage. [1]\n(ii) Use thicker wires in the coils. [1] Use laminated core. [1]\n(iii) As the magnitude of the current is varying, C2 produces a varying magnetic field. [1] C1 will still experience changing magnetic field. [1] Current will be induced in C1 and hence, Tom's claim is wrong. [1]"
+    },
+    {
+      "id": 63,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 13",
+      "question": "Josephine conducts an investigation on transformers. Primary and secondary coils are wound on two soft-iron C-cores to form a transformer. She set up a circuit as shown in Figure 1.\n(a) Josephine varies the input voltage V1 to the transformer and records the corresponding output voltage V2. The results are shown in Table 1. Figure 2 shows the graph of V2 against V1. Draw a conclusion for this investigation. (1 mark)\n(b) Deduce the value of V2 that will be produced when V1 equals 8.0 V. (1 mark)\n(c) Josephine wants to study the relationship between the output voltage and the number of turns in the secondary coil of the transformer. Describe how she can conduct the experiment. (2 marks)\n(d) Josephine adds a bulb to the circuit as shown in Figure 3 above. Suggest how Josephine can estimate the efficiency of the transformer. State the measurement(s) she must take. Additional apparatus may be used if necessary. (3 marks)",
+      "images": [
+        "images/q63_1.png",
+        "images/q63_2.png",
+        "images/q63_3.png"
+      ],
+      "marking_scheme": "(a) The output voltage V2 is directly proportional to the input voltage V1. <accept V2 ∝ V1> [1]\n(b) V2 = 8.0 x (10 / 6) = 13.3 V <accept 13.2 to 13.6 V> [1]\n(c) The input voltage V1 and the number of turns of the primary coil N1 should remain unchanged. [1] She should vary the number of turns of the secondary coil N2 of the transformer, and measure the corresponding output voltage V2. [1] The relationship can then be studied.\n(d) Josephine may use ammeters to measure the primary current I1 and secondary current I2. [1] She can then calculate the input power V1 I1 and the output power V2 I2. [1] The efficiency can then be estimated by: efficiency = (output power / input power) x 100%. [1]"
+    },
+    {
+      "id": 64,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 10",
+      "question": "Read the following passage about ignition coils and answer the questions that follow.\nIgnition coil: An ignition coil is used to produce sparks from the battery of a car to ignite the fuel in the engine. It is used to produce high-voltage pulses from a low-voltage d.c. supply. An ignition coil consists of two coils of insulated copper wire that are wound around a common iron core. One coil, called the primary coil, is made from relatively few (tens or hundreds) turns of thick copper wire. The other coil, called the secondary coil, typically consists of many (thousands) turns of thin copper wire. When an electric current is passed through the primary coil, a magnetic field is created. The iron core guides most of the primary coil's magnetic field to the secondary coil. When the current in the primary coil is suddenly interrupted, a high voltage pulse of many thousand volts is developed across the secondary coil. This voltage is then sufficient to cause an electrical discharge to produce a spark.\n(a) Explain why a voltage is developed across the secondary coil when the current in primary coil is suddenly interrupted. (2 marks)\n(b) Suggest one reason why the voltage developed across the secondary coil is very large. (1 mark)\n(c) Assume input power to the primary coil equals to the output power of the secondary coil, explain why thick wire should be used to construct the primary coil. (2 marks)",
+      "marking_scheme": "(a) When the primary current is suddenly interrupted, the magnetic field through the secondary coil changes. [1] An e.m.f. is induced across the secondary coil. [1]\n(b) The number of turns of the secondary coil is much larger than that of the primary coil. [1] OR The rate of change of magnetic flux is very large. [1]\n(c) By V_p I_p = V_s I_s, as secondary voltage is higher, the primary current is larger. [1] In order to minimize the heating effect of the primary current, thick wire of smaller resistance should be used. [1]"
+    },
+    {
+      "id": 65,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 9",
+      "question": "Suppose now the heater is connected to a sinusoidal a.c. power supply. The peak value of the voltage of the a.c. power supply is 15 V. How would the output power of the heater change? (2 marks)",
+      "images": [
+        "images/q65.png"
+      ],
+      "marking_scheme": "The r.m.s. voltage of the a.c. supply = 15 / √2 = 10.6 V [1]. This value is smaller than 12 V, thus the power output of the heater decreases. [1]"
+    },
+    {
+      "id": 66,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 9",
+      "question": "Read the following description about the 'shaver supply unit' in bathrooms and answer the questions that follow.\nThe danger of electric shock is particularly high in bathrooms. Normal electric socket outlets should not be installed in bathrooms. As electric shavers and toothbrushes are becoming popular these days, a special unit, called 'shaver supply unit' is now common in bathrooms to provide electricity just for these low power consumption electric appliances (see the Figure). The shaver supply unit consists of a transformer in which the secondary is not earthed and is completely isolated from the 220 V a.c. mains supply connecting to the primary. It can be used with 220 V or 110 V shavers.\n(a) Explain why the chance of electric shock is high in bathrooms. (2 marks)\n(b) Explain what would happen if the human body touches\n(i) the live wire of the mains supply in the primary circuit; (2 marks)\n(ii) one of the conducting wires in the shaver circuit outlet. (2 marks)\n(c) What is the turns ratio of the primary coil to the secondary coil of the transformer so as to provide 110 V? (1 mark)",
+      "images": [
+        "images/q66.png"
+      ],
+      "marking_scheme": "(a) In bathroom, humid air and mist contain much water that is a conductor. [1] The water provides a conducting path between the human body and the source of electricity. [1] (OR The water lowers the resistance between the human body and the source of electricity. [1])\n(b)(i) The human body would get electric shock [1] because current flows through the body to the Earth and returns to the Neutral wire. [1]\n(ii) The human body will not get electric shock [1] because there is no return path for the current (OR there is no complete circuit). [1]\n(c) Turns ratio = 2 : 1 <accept turns ratio = 2>"
+    },
+    {
+      "id": 67,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 8",
+      "question": "In the circuit shown in the Figure, resistors R1 and R2 represent the heating elements in a heater using mains supply. Both resistors are immersed in water. The heater can be operated in two modes, namely, heating and keeping warm, and it is controlled by the switch S. The power consumed by the heater in the heating mode is 550 W and in the mode of keeping warm is 88 W. The mains voltage is 220 V a.c.\n(a) In which mode is the heater operating when switch S is open? (1 mark)\n(b) Find the resistance of R1. (2 marks)\n(c) When switch S is closed, calculate the current passing through resistor R2. (3 marks)\n(d) What is the peak value of the sinusoidal current flowing through the heater when switch S is closed? (2 marks)",
+      "images": [
+        "images/q67.png"
+      ],
+      "marking_scheme": "(a) keeping warm [1]\n(b) P = V^2 / R => 88 = 220^2 / R1 [1] => R1 = 550 Ω [1]\n(c) Power given out by the resistor R2 = 550 - 88 = 462 W [1]; P = VI [1] => 462 = 220 I2 => I2 = 2.1 A [1] (OR Total current = 550 / 220 = 2.5 A [1], Current in R1 = 220 / 550 = 0.4 A [1], Current in R2 = 2.5 - 0.4 = 2.1 A [1])\n(d) Peak current = √2 x 2.5 [1] = 3.54 A [1]"
+    },
+    {
+      "id": 68,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 8",
+      "question": "Electricity generated from power plants are transmitted at a high voltage through overhead cables in suburban areas.\n(a) Each overhead cable consists of 40 strands of identical transmission lines bundled together.\n(i) One single strand of transmission line has a cross-sectional area of 1.3 x 10^-5 m^2 and resistivity 2.6 x 10^-8 Ω m. Find the resistance per km of a single strand of transmission line. (2 marks)\n(ii) Explain why the resistance per km of an overhead cable is much smaller than that of a single strand of transmission line. Estimate the resistance per km of an overhead cable. (2 marks)\n(iii) Hence, explain why a bird can stand with both feet on a high-voltage cable without getting an electric shock. (2 marks)\n(b) Electrical power of 180 MW is transmitted at a voltage of 400 kV through an overhead cable.\n(i) Calculate the current carried by the overhead cable. (2 marks)\n(ii) Show that less than 0.1% of the electrical power is lost after transmitted through a total of 10 km of overhead cable. (2 marks)\n(iii) As the voltage drop across this overhead cable is negligible, a voltage of 400 kV at the cable's end is stepped down by an ideal transformer with turns ratio 12 : 1.\n(I) Find the secondary voltage from the transformer. (1 mark)\n(II) State ONE factor leading to energy loss in a practical transformer and suggest the corresponding measure for improvement. (2 marks)",
+      "images": [
+        "images/q68_1.png",
+        "images/q68_2.png"
+      ],
+      "marking_scheme": "(a)(i) Consider a length of 1000 m: R = ρl / A = (2.6 x 10^-8 x 1000) / (1.3 x 10^-5) = 2.0 Ω [1]. Resistance per km = 2.0 Ω km^-1 [1].\n(ii) The strands are connected in parallel (OR The cross-sectional area of cable is greater than each transmission line). [1] Resistance of cable per km = 2.0 / 40 = 0.05 Ω km^-1 [1].\n(iii) The resistance of the bird's body is much larger than that of the short segment of the overhead cable (OR The potential difference across the feet is very small). [1] Hence, negligible current flows through the bird's body. [1]\n(b)(i) By P = VI [1] => 180 x 10^6 = (400 x 10^3) I => I = 450 A [1]\n(ii) R = 0.05 x 10 = 0.5 Ω; P_loss = I^2 R = (450)^2 x 0.5 = 101 250 W [1]; Percentage of power loss = (101250 / (180 x 10^6)) x 100% = 0.05625% < 0.1% [1]\n(iii)(I) V_s = 400 x (1 / 12) = 33.3 kV [1]\n(II) Heating loss due to the heating effect of current in the resistance of coils [1]; Use thicker wires for the coils [1] (OR Power loss due to eddy current induced in the soft iron core [1]; Use laminated soft iron core [1])."
+    }
+  ]
+}

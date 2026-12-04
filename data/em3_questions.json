@@ -1,0 +1,1189 @@
+{
+  "topic": "EM3 : Domestic Electricity",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 33",
+      "question": "DC, = 1 x 189 x =. So In the circuit shown, Yis a 5 A fuse, Z and X are 3 A fuses. When the switch K is open the current passing through the 21 Q resistor is 2.4 A. When K is closed, which of the fuses will be blown ?",
+      "image": "images/q1.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1982 Paper I - 26",
+      "question": "The table below shows the voltage and power rating for various electrical appliances. Which of the electric appliances has the smallest working resistance ? Appliance Voltage Power / W",
+      "options": [
+        "A. Air-conditioner 200 2000 )",
+        "B. Television 200 250",
+        "C. Heater 100 2000",
+        "D. Hair-dryer 100 20"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 28",
+      "question": "A set of Christmas tree lights consists of 20 bulbs in series, Each bulb has a rating of “10 V 5 W”. One of the bulbs burns out and Jimmy goes to buy 2 replacement. When he gets back, he finds that although the new bulb is marked 5 W, it looks dimmer than the others when the lights are turned on. The most probable reason for this is that the new bulb",
+      "options": [
+        "A. has a smaller current flowing through it.",
+        "B. has a filament with a higher resistance.",
+        "C. has been shorted accidentally.",
+        "D. is designed to work at a lower voltage. SS T |"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II-29",
+      "question": "- Fifteen bulbs, each labelled ‘200 V 60 W’, are connected in parallel to a 200 V supply. Which of the following fuses should be used in the circuit 7 AO 2A B. 3A Cc. 4A D SA",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 35",
+      "question": "Fight 100 W lamps and one 1000 W heater are all connected in parallel to a mains supply of 200 V. Which of the following should be used ?",
+      "options": [
+        "A. SA fuse",
+        "B. 10A fuse",
+        "C. 30A fuse",
+        "D. 50 A fuse"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 30",
+      "question": "Which of the following has the greatest current when it is operated at 200 V ?",
+      "options": [
+        "A. alamp with a resistance of 400 Q",
+        "B. arice-cooker with rating of 400 W at 200 V",
+        "C. an electric iron with rating of 400 W at 220 V",
+        "D. ahair-dryer with rating of 600 W at 200 V :"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1984 Paper Il - 27",
+      "question": "Two heaters of rating ‘1 kW, 200 V’ and ‘2 kW, 200 V’ respectively are connected in series to a 200 V supply. What is the total power consumed by the heaters 7",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1984 Paper Il - 35",
+      "question": "In the figure shown, S'is a switch to turn on and off the electric fan, X, Y and xX Z are wires to be connected to the three terminals of a plug. How should X, AY Yand Z be connected to the three pins (E, L and N) of a given plug ? Sot Earth Live Neutral Zz",
+      "image": "images/q8.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1985 Paper Il - 37",
+      "question": "Electric bulbs R are of rating “40 W, 200 V” and eleciric bulbs S are of rating “60 W, 200 V”. Which of the following combinations would produce the maximum brightness if connecled to the same voltage ?",
+      "image": "images/q9_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1986 Paper IL- 36",
+      "question": "P and Q are bulbs of rating “40 W, 200 V” while R and S are of rating “60 W, 200 V’. Which of the following circuits gives the maximum brightness ? (Assume all circuits are connected to the same voltage.) -",
+      "image": "images/q10_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1986 Paper IL-32",
+      "question": ": An electric heater of rating “2000 W, 200 V” and an electric cooker of rating “S00 W, 200 V” are connected in parallel to * a200 V ac. source. The total power of the two appliances is .",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 29",
+      "question": "The circuit shows a lamp of rating ‘6 V, 9 W’ connecied in series with a resistor R and a 9 V battery. What should be the resistance of R if the lamp is to work as rated ? 9v— 6V OW",
+      "image": "images/q12.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1987 Paper I - 27",
+      "question": "Xx Z D In the three-pin plug as shown, X, Y and Z are respectively connected to the xX Y Zz",
+      "image": "images/q13.png",
+      "options": [
+        "A. earth neutral live",
+        "B. earth live neutral",
+        "C. neutral earth live",
+        "D. neutral live earth"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HISCE 1988 Paper Il - 33",
+      "question": "A 3-pin plug is connected to a boiler of rating “2000 W, 200 V”. Which of the following statements is/are true 7 {1} A5 A fuse should be used in the circuit. (2) The fuse should be placed on the brown wire of the cable. {3} The yellow and green wire of the cable should be connected to the earth pin.",
+      "options": [
+        "A. (J) only",
+        "B. (3}only",
+        "C. (1). & (2) only",
+        "D. (2}.& (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1989 Paper IL - 39",
+      "question": "[i 2 3 cS A standard three-pin socket on the wall is shown in the figure. Which of the following is correct ? Pin (i) Pin (2) Pin (3)",
+      "image": "images/q15.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 37",
+      "question": "= Operating voltage 220 V /50 Hz Power 1500 W Fuse Rating 30A The diagram shows the label attached to an electric appliance. How much electrical energy is supplied to the appliance in 2 hours ?",
+      "image": "images/q16.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II- 28",
+      "question": "For safety, the correct way of connecting the fuse and switch to electrical appliances should be",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1991 Paper IE -36",
+      "question": "Two light bulbs 4 and B of ratings ‘10 W, 6 V’ and ‘5 W, 6 V’ respectively are connected in series to a 6 V battery. Which of the following is/are correct ? (1) The resistance of A is smaller than that of 2. (2) The current through 4 is the same as that through B. (3) 4 is brighter than B.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 33",
+      "question": "Which of the following is NOT a correct unit for the corresponding physical quantity ? Physical quantity Unit",
+      "options": [
+        "A. charge coulomb",
+        "B. current ampere",
+        "C. resistance ohm.",
+        "D. voltage joule"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 30",
+      "question": "The diagram shows the label attached to a rice cooker. Which of the 5 following statements is/are true when the cooker is working at its rated Operating voltage 220V/ 50 Hz values ? Power 500 W (1) The resistance of the cooker is 96.8 9. (2) The cooker draws a current of 4.4 A from the mains supply. (3) The cooker consumes 1 kWh of electrical energy in 2 hours.",
+      "image": "images/q20.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1994 Paper IL- 29",
+      "question": "Which of the following diagrams correctly shows the connection of the wires of an iron to the pins of a plug ? (L:Live, N: Neutral, & : Earth)",
+      "image": "images/q21_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1995 Paper Il - 28",
+      "question": "Which of the following values is equivalent to one kilowatt hour 7",
+      "options": [
+        "A. 1000 W",
+        "B. 1000J",
+        "C. 3.6x« 10°W",
+        "D. 3.6% 10°F"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1995 Paper I - 35",
+      "question": "PIs] c Fuse X{Brown) ©>|| Rv ¥ (Blue) o@ O os) Z (Green / yellow) The diagram above shows a three-pin plug and the wires connected to it. To which of the pins should each of the wires X, Y and Z be connected ? P Q R",
+      "image": "images/q23.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1995 Paper IL - 30",
+      "question": "es H A Christmas tree is illuminated with four strings of light bulbs. Each string has ten identical light bulbs connected in series as shown in the figure, If one light bulb suddenly burns out, which of the following will happen ?",
+      "image": "images/q24.png",
+      "options": [
+        "A. Only that light bulb will go out,",
+        "B. One light bulb in each string will go out.",
+        "C. One string of light bulbs will go out.",
+        "D. All of the light bulbs will go out."
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 34",
+      "question": "Live wire 200 V S eid ee Neutral wire Heating clement = The switch S and the fuse of an iron are incorrectly fitted in the neutral wire as shown above. Which of the following statements is correct ? :",
+      "image": "images/q25.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1997 Paper IL - 28",
+      "question": "The kilowatt-hour is a unit of",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 30",
+      "question": "Which of the following statements about the earth wire in an electric iron is/are correct ? (1) The earth wire should be connected to the metal bady of the iron. (2) Ifthe iron is working properly, no current pass through the earth wire. (3) In case the neutral wire is broken, the earth wire provides a spare wire for the return path to the mains socket.",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II -33",
+      "question": "Power supply Connecting wires of Electrical appli total resistance R appliance An electric appliance is connected to a power supply of voltage V by long connecting wires of total resistance R as shown in the circuit. It is found that the current passing through the appliance is only ale where J, is the current required for the appliance to work at its rated value. Which of the following changes could increase the current through the appliance to 4? Voltage of power supply Total resistance of connecting wires",
+      "image": "images/q28.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "IKCE 2000 Paper IL- 35",
+      "question": "= a ~ Fuse - —_——t . - / = . Yy To mains supply Metal case Heating element ae i The above diagram shows the main parts of an electric iron, In which of the following situations will the fuse blow when the switch is closed ? (1) The insulation at contact point. X is worn out so that the wire touches the metal case. (2) The insulation at contact point Y is worn out se that the wire touches the metal case. (3) The heating element is broken.",
+      "image": "images/q29.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2001 Paper It-31",
+      "question": "Which of the following diagrams shows the correct connection of the fuse and switch of an electric kettle to ihe mains supply ? (L: live, N : neutral, E ; earth) - A. B. Lo—s< - Le . N No—0e A E Bo ¢c. D. Lo Lo—s\"o Noe N Ee Bo",
+      "image": "images/q30_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2001 Paper 1-32",
+      "question": "Two electric heaters X and Y are of ratings ‘110 V, 40 W’ and ‘110 V, 80 W’ respectively. Which of the below deductions about the two heaters is/are correct 7 (1) The operating resistance of X is twice that of Y. (2) X will consume a power of 80 W when it is connected to a 220 V mains supply. (3) Both heaters work at their rated values when they are connected in series to a 220 V mains supply.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) &(3) oly"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2002 Paper JI - 34",
+      "question": "Three identical lamps L;, L, and Ls of ratings ‘6 V, 12 W’ are connected 6V | to a6 V battery as shown in the figure. Which of the following statements is correct ?",
+      "image": "images/q32.png",
+      "options": [
+        "A. The voltage across La is 3 V. Ly",
+        "B. The current passing through L1 is 2 A. Ls",
+        "C. The total power drawn from the battery is 12 W.",
+        "D. The total power dissipated in Z; and Lz is smaller than that in La."
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 36",
+      "question": "- Live wire oO Gan, Oy far BB | by Be, S i a nly: SSE ss Stabe » in { “ell i b w ie~ Neutral wire If the live and neutral wires of an electric kettle are mistakenly interchanged inside the plug as shown above, which of the following will happen ?",
+      "image": "images/q33.png",
+      "options": [
+        "A. The kettle will not operate.",
+        "B. The fuse of the kettle will blow.",
+        "C. The metal case of the kettle will still stand at a high voltage even when the switch of the kettle is off.",
+        "D. The heating element of the kettle will still stand at a high voltage even when the switch of the kettle is off. SS"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 34",
+      "question": "Vv Hl oF a a Three light bulbs P, Q and R of ratings ‘24 V, 80 W’, ‘12 V, 80 W’ and ‘12 V, 40 W’ respectively are connected in parallel toa 12 V battery. Which of the bulbs will be the brightest, and which will be the dimmest ? The brightest The dimmest",
+      "image": "images/q34.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2003 Paper IL - 35",
+      "question": "The photograph shows a three-pin plug of an appliance. Which of the following is a PinP function of pin P ? a |",
+      "image": "images/q35.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 36",
+      "question": "ENERGY LABEL y os BE CY BRE Brand [AF Model 219 Annual Energy Consumption kWh/year 250 SPER STING Actual consumption will depend on where the appliance is located and how it is used. Assume 260 washes per year. PMEERF ESHER UBREMARA > PREFER 260 + Energy Efficiency Grade x SESSA A) Washing Machine Category i672 #505! EEL Registration Number fERREICRES The figure shows the energy label of a washing machine. If the average working time per wash is 1.8 hours, estimate the average clectric power consumed by the machine.",
+      "image": "images/q36.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2004 Paper Il - 33",
+      "question": "One day, Donald used the following electrical appliances at home : [Appice | Rating | __Duration _| Cost of eesti 220'V, 2500 W 220 V,270W tmp | 220 v, 150 Which of the following relationships is correct ? Ay Cy>G,>Cs B G>a>G C G@>G>c D G>G>c",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2005 Paper If - 20",
+      "question": "The following table shows three electrical appliances which Clara used in a certain month : 220 V, 1200 W 250 hours 220 V, 250 W Calculate the cost of electricity used. Note : 1 kW h of electricity costs § 0.86.",
+      "options": [
+        "A. $62.25",
+        "B. $73.79",
+        "C. $282.94",
+        "D. $536.64"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 21",
+      "question": "Ifa 15 A fuse is installed in the plug of an electric kettle of rating value ‘220 V, 900 W’, which of the following descriptions is correct ?",
+      "options": [
+        "A. The kettle will not operate.",
+        "B. The kettle will be short-circuited.",
+        "C. The output power of the kettle will be increased.",
+        "D. The chance of the kettle being damaged by an excessive current will be increased."
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2006 Paper I- 24",
+      "question": "An electrical appliance is protected by a fuse in a domestic circuit. When the appliance is switched on, the fuse blows immediately. Which of the following statements is/are possible reason(s) for this phenomenon ? (1) The resistance of the appliance is too large. (2) The appliance is short-circuited, (@) The rated value of the fuse is too small.",
+      "options": [
+        "A. (1) only",
+        "B. (3)only",
+        "C. (1) & @) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2006 Paper Il - 40",
+      "question": "1 Two light.bulbs are marked ‘220 V, 50 W’ and ‘220 V, 100 W’ respectively. If they are connected in series to a 220 V mains supply, what is the current drawn from the mains supply ?",
+      "options": [
+        "A. O15 A",
+        "B. 023A",
+        "C. 046A",
+        "D. 068A 5"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2006 Paper I - 21",
+      "question": "kWh - 220V 50Hz circular disc CD ¢ 600 revolutions / kWh The figure shows the label of a kilowatt-hour meter connected to a mains supply. When an appliance is switched on for 2 minutes, the circular disc rotates through 24 complete revolutions, What is the electric power consumed by the appliance ?",
+      "image": "images/q42.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 41",
+      "question": "In the circuit shown, the resistors represent the heating elements in a s rice cooker. The resistances of the elements are SR and R respectively. The rice-cooker can be operated in two modes, namely, cooking and keeping warm. The power consumed by the cooker in the cooking 5R R mede is 600 W when Sis closed. What is the power consumed by the rice-cooker in the mode of keeping warm when Sis open ?",
+      "image": "images/q43.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 39",
+      "question": "An electric appliance draws a current 2 A when it is operating at 220 ¥. Which of the following is the best description of the current and the voltage of each wire of the electric appliance when it is connected to a 220 V mains supply 7 Live wire Neutral wire Earth wire Current Voltage Current Voltage Current Voltage A 2A 220V 1A 220 V 1A i) B. 2A 220 V 2A 220 V 0 0 Lc 2A 220V 2A 0 0 0 D. 2A 220 V i) 0 9 i)",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2007 Paper Il - 18",
+      "question": "A household circuit breaker is marked ‘220 V, 15 A’. Now an electric iron rated ‘220 V, 1100 W’ and a cooker rated “220 V, 550 W’ are connected in parallel to the mains socket. How many light bulbs rated ‘220 V, 100W’ at most can still be - connected in parallel to the mains without triggering the circuit breaker ? - A 12 B. 16 ‘ Cc. 17 . D. 20",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2008 Paper I-22",
+      "question": "A lighting system consists of 3 bulbs, each rated ‘220 V 30 W’. These three bulbs should be connected in parallel to the 220 V mains supply. However, the bulbs are wrongly connected in series to the mains supply. What is the power dissipation of the wrongly connected system ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2009 Paper I-18",
+      "question": "Two identical bulbs, X and Y, are connected in parallel to the mains, x The current passing through X is 0.4 A. What is the energy consumed = by the two bulbs in 5 hours 7",
+      "image": "images/q47.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2009 Paper I - 20",
+      "question": "The power ratings and resistances of two light bulbs are “24 W, 6 2” and \"9 W, 4 Q” respectively, If these two light bulbs are connected in parallel to a power supply, what is the maximum current drawn from the power supply so that both light bulbs are working within the rated power ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2009 Paper III - 23",
+      "question": "xX you. Z Which of the following is the correct connection of X, Y and Z to the mains 7 x ¥ Z",
+      "image": "images/q49.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 41",
+      "question": "A mains healer bas two identical heating elements of same resistance R. 8, Sy = R R S Sy ™~ mains When S| and 52 are closed and 53 is open, the power of the heater is P, What is the power of the heater when Sj and S: are open and S; is closed ?",
+      "image": "images/q50.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 2010 Paper IL-16",
+      "question": "The photo below shows the back of a microwave oven. NTE PR eA WANT AR emma TT Hiuusiaanenie ac Brae oy Power supply : 220V — 50Hz Rep He betel: y Power consumption : 1150 W Reet eg Be oe cae em} | Microwave output : 750 W SS CN Oy t pe sues A ee) | Microwave frequency: 2450 MHz Lect 2 es ener ‘ es Byaoabgedlat oc te Rega 0g CT Se A eae sees Which of the following statements is/are correct ? (1) The current flowing through the microwave oven is about 3.4 A. (2) Around 65% of elecirical energy is converted into energy carried by microwave. (3) The wavelength of the microwave emitted is about 0.12 m.",
+      "image": "images/q51.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 20",
+      "question": "metal case live L neutral o_o earth heating element In the figure above, the kettle is wired incorrectly. Which of the following statements is correct when point P is accidentally connected to the metal case ?",
+      "image": "images/q52.png",
+      "options": [
+        "A. The kettle will still operate at its rated value when S is closed.",
+        "B. The fuse will blow when S is closed.",
+        "C. The heating element will burn out when Sis closed.",
+        "D. A current will flow through the live wire even when S is open."
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 2016 Paper II - 19",
+      "question": "ra Vv | R i 2t-© o—— In the circuit above, the rating of the bulb is “6 V, 12 W”. Find the resistance of R so that the bulb will work at its rated value.",
+      "image": "images/q53.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 2011 Paper It - 11",
+      "question": "| As shown in the figure, a 2 Ww light bulb is immersed into 50 g of water. to power thermometer The bulb is operating at its rated value. After 10 minutes, the supply temperature of the water increases by 4.5°C. Estimate the amount of foam cover : light emitted during the 10 minutes. cs waesind ‘Sai Be dala Given : specific heat capacity of water = 4200 J kg\"! °C Vf } light bulb (Ga) '",
+      "image": "images/q54.png",
+      "options": [
+        "A. 2557 transparent",
+        "B. 690] water plastic cup",
+        "C. 9455",
+        "D. 1200]"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I-22",
+      "question": "Torch bulbs marked “3 V, 1.5 W”, are to be used in a circuit by using 6 V battery. What should be the number of bulbs connected in the circuit if the steady current drawn from the battery is to be 2 A and cach bulb gives normal brightness ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 43",
+      "question": "A set of Christmas tree lights consists of 20 light bulbs in series connected fo a supply of 200 V. Each light bulb has a rating of \"10 V,5 W\". When one bulb burns out, Jenny goes to buy a replacement. When she gets back, she finds that although the new bulb is marked 5 W, the light it gives is dimmer than the other bulbs. Which of the following is a possible reason ? (1) The supply voltage has dropped below 200 V. (2) The current through the circuit is less than 0.5 A. (3) The rated voltage of the new bulb is less than 10 V.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Ina household circuit, as more lamps are switched on, which of the following statements are correct 7 (1) The equivalent resistance of the whole circuit increases. (2) The total power consumption increases. (3) The total current drawn increases.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & @) ’"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements conceming the fuse in an electrical appliance are correct 7 (1) A fuse is made of a metal with low melting point. (2) Ifthe fuse in an electrical appliance is blown, it should not be replaced by a piece of copper wire. (3) ifcopper is used to replace the blown fuse, it will cause short circuit of the appliance as copper has low resistance. ~",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. @) &() only =",
+        "D. (1), 2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Small light bulbs of rating “12 V, 6 W” are to be used ina circuit. The voltage of the power supply is 24 V and the current drawn from the supply is 2 A. What is the number of light bulbs connecting in the circuit so that each light bulb is under normal rating ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements concerning two light bulbs with rated values, ‘200 V, 100 W’ and ‘200 V, 40 W’, are correct ? (1) The energy dissipated by the ‘200 V, 100 W’ light bulb is greater than that of the ‘200 V, 40 W’ light bulb when they work at their rated values. (2) The current flowing through the ‘200 V, 100 W’ light bulb is greater than that of the ‘200 V, 40 W’ light bulb when they work at their rated values, (3) The resistance of the ‘200 V, 100 W’ light bulb is greater than that of the ‘200 V, 40 W’ light bulb when they work at their rated values.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & () only",
+        "C. (2) & (3) only",
+        "D. (1); 2) & 3)"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following concerning the household circuit is/are correct ? (1) Fuse should be installed in the live wire of an electrical appliance. (2) Switch should be installed in the neutral wire of an electrical appliance. (3) Current always flows from the live wire through the appliance to the neutral wire.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) &(3) only _"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements concerning two light bulbs with rated values, ‘200 V, 100 W’ and ‘200 V, 40 W’, is/are _ correct ? (1) The resistance of the ‘200 V, 100 W’ light bulb is greater than that of the ‘200 V, 40 W’ light bulb. (2) The current flowing through the ‘200 V, L00 W’ light bulb is greater than that of the ‘200 V, 40 W? light bulb when they are connected in series. (3) The power dissipated by the ‘200 V, 100 W’ light bulb is smaller than that of the ‘200 V, 40 W? light bulb when they are connected in series.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only F",
+        "D. (2) & (3) only se ea ee ee en er oe a v | EMS : Domestic Electricity"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 26",
+      "question": "= Ifa 15 A fuse is installed in the plug of an electric kettle of rating value ‘220 V, 900 W’, state what happens when the kettle is plugged in and switched on.",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 25",
+      "question": "The table shows three electrical appliances which Clara used in a certain month : 220 V, 1200 W 250 hours Calculate the cost of electricity used. Note : 1 kW h of electricity costs $ 0.86.",
+      "options": [
+        "A. $62.25",
+        "B. $73.79",
+        "C. $282.94",
+        "D. $536.64"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA -~ 30",
+      "question": "X ; ——— a N metal case heating element me The figure above shows the main parts of an electric iron. In which of the following situations will the fuse blow when the switch is closed 7 .",
+      "image": "images/q65.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 33",
+      "question": "= The figure shows a simple domestic circuit for an electric iron. The fuse will blow when which of the following points are short-circuited ? x (1) Xand ¥ Neutral electric iron. Q) YandZ — pa (3) XandZ",
+      "image": "images/q66.png",
+      "options": [
+        "A. (1) only V5,",
+        "B. (3) only Earth",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only OOOO"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 33",
+      "question": "Which of the following domestic electrical appliances consumes a power close to 1 kW in normal working conditions ?",
+      "options": [
+        "A. an electric fan",
+        "B. amicrowave oven",
+        "C. a fluorescent lamp",
+        "D. aTVset"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 28",
+      "question": "Which statement is NOT a reason why mains socket at home are connected in parallel instead of a series circuit ?",
+      "options": [
+        "A. Electrical appliances connected to different sockets can be switched on or off independently.",
+        "B. Voltage supplied to each socket is fixed and all electrical appliances can operate at their rated voltage.",
+        "C. The current supplied can be reduced and thinner cables can then be used.",
+        "D. When an electrical appliance breaks down and becomes an open circuit, other appliances can still work normally."
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HIKDSE 2015 Paper JA - 29",
+      "question": "An electric iron of 1800 W sold in Hong Kong (220 V 50 Hz) is connected to a 110 V 60 Hz mains socket in another country, How does its performance compare on the same ironing setting ?",
+      "options": [
+        "A. The electric iron does not work because the a.c. supply is 60 Hz instead of 50 Hz.",
+        "B. The electric iron is as hot as it is used in Hong Kong.",
+        "C. The electric iron is hotter than when it is used in Hong Kong.",
+        "D. The electric iron is colder than when it is used in Hong Kong."
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 28",
+      "question": "A television set in stand-by mode consumes 1.5 W. If it is in this mode for 16 hours a day, estimate the carbon dioxide (CO2) emission due to the electricity consumed in stand-by mode in a 30-day month. Given : 1 kW h of electricity consumed corresponds to 0.8 kg CO2 emission from the power station.",
+      "options": [
+        "A. 0.576 kg",
+        "B. 0.720 kg",
+        "C. S576 kg",
+        "D. 720kg"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper JA - 25",
+      "question": "Which of the following statements about the use of a fuse is correct ?",
+      "options": [
+        "A. A fuse should be installed in the neutral wire.",
+        "B. A fuse is not required in an electrical appliance with double insulation.",
+        "C. A 5A fuse is suitable for a heater of rating ‘220 V, 1500 W’.",
+        "D. The melting point of a fuse should be lower than that of copper."
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper LA - 24",
+      "question": "Three identical resistors are arranged as shown. The rated power of cach resistor is 12 W. If no resistor exceeds its rated power, what is the maximum power dissipation in such an arrangement ?",
+      "image": "images/q72.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "AKDSE 2020 Paper LA-24",
+      "question": "figure shows te Light oe ar. a aay aang Part Of & domestic lighting circuit in which the bulb Z does not light up when Live -. ‘Neutral ¢ § L b ¢ ‘The circuit is then checked with switch S closed, Using a voltage tester to touch points 4 and ¢ in turns, the tester indicates that both points are at high voltage. When touching points a and d in turns, the tester indicates only point a is at high voltage. Which of the following can be a reason for the fault ?",
+      "image": "images/q73.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "CHKDSE 2020 Paper IA-25> The battery shown has a capacity of 1100 mAh. How much energy is delivered when the battery operates saely at a current of 250 mA for one hour ? Assume that the battery's operating voltage remains at 3.7 V during that period. 250 % soacneme * 3600) F",
+      "image": "images/q74.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 75,
+      "type": "long",
+      "year": "HKCE 2002 Paper I-7",
+      "question": "24V\n4\n= Sf\n= Heating coil and fan\nIna science project competition, a student constructs a hand-dryer. He connects an electric fan of rating ‘20 W, 24 V’ and\na heating coi] to a 24 V power supply as shown in the Figure 1. When switch S is closed, the fan will operate at its rated\nvalue.\n(a) Axe the fan and the heating coil connected in series or in parallel ? Explain your answer. (2 marks)\n(b) Ifthe output power of the heating coil is 200 W, find :\n(i) _ the operating resistance of the heating coil,\n(ii) the total current drawn from the power supply when S is closed. (4 marks)",
+      "images": [
+        "images/q75.png"
+      ],
+      "marking_scheme": "(a) The fan and the heating coil are connected in parallel. 1]\nSo that they can operate at their rated values. 01] ~\n7 aed\no) @ k= — Uy ~\nP ie\n2\ncae 2.88 Q [i]\n200\n= P\ng@ rat ey)\nVv\n\\ = 204200 _ DITA (1\n24\nPEt eek\n+ |"
+    },
+    {
+      "id": 76,
+      "type": "long",
+      "year": "HKCE 2003 Paper I- 8",
+      "question": "wslieie to sonssauenll\nEerie Pe\np)) \\ ee water tank\nm 5 CSRS se ae\nFigure 1 shows a travel steam iron with a rated power output of 1100 W. The water tank in the iron is filled with water.\na When the iron is turned on, water drips continuously from the tank to a hot plate inside the iron, generating steam for\n= ironing clothes. Assume the initial temperature of the water drops is 20°C.\nGiven: Specific heat capacity of water = 4200 J kg! °C\",\nspecific latent heat of vaporization of water = 2.26 x 10°Jkg\"!.\n(a) Calculate the energy required to vaporize 1 kg of water at 20°C into steam. (2 marks)\na\n10. (b) Assume that 80% of the power output of the iron is used to generate steam, Estimate the maximum mass of steam that\ncan be generated by the iron in 1s. (2 marks)\n(c) The iron is designed to operate at 220 V or 110 V with the same power output of 1100 W.\n(i) Ineach of the following cases, find the resistance of the heating element of the iron :\n(1) when operating at 220 V,\n(2) when operating at 110 V. 3 marks)\nGi)\nFigure 2\nL (Live wire)\nN Weutral wire)\nE (Earth wire)\nThe heating element of the iron consists of two identical resistance wires as shown in Figure 2.\n(1) Draw twe diagrams to show how the resistance wires are connected when the iron is operating at 220 V and\nat 110 V respectively. (3 marks)\n(2) What is the resistance of each resistance wire ? (1 mark)\nii) A tourist switches the iron to the 220 V mode but connects it to a 110 V supply. Explain whether the iron can\nfunction normally. (3 marks)\nee\n|",
+      "images": [
+        "images/q76a.png",
+        "images/q76b.png"
+      ],
+      "marking_scheme": "(a) B= mip + meAT\n= (1) (2.26 x 105) + (1) (4200) (100 - 20) tl}\n= = 25960003 rt\n= (b) Useful energy output in 1 s = (1100) (1) x 80% = 880J y\n- Maximum mass of steam generated in is = —880_ = 3.39 x 10+ kg [J\n2596000\n5 v?\n© @ dk = — 1\nP Qj\n2\n= 220)\" < saa ty\n1100\n2\n» R= WO\" 210 1\n@) ‘TOO (1)\ndi) a) 220 V mode HOV mode\nL (Live wire) L (Live wire)\nN (Neutral wire) N (Neutral wire)\nE (Barth wire) E (Garth wire)\n<In 220 V mode, the two resistors are in series > [1]\n<In 110 V mode, the two resistors are in parallel > {1}\n<All the connections are correct > (1]\n(2) Resistance of each wire = 222 [1]\n_ (iii) The iron cannot function properly, . Q)\n- When the iron is in 220 V mode, its resistance is 44 Q.\n2\nThus the power output = a = 275 W 0\nThis power is much smaller than the rated value. (1)",
+      "marking_scheme_images": [
+        "images/q76_ms.png"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "long",
+      "year": "HKCE 2006 Paper I-6",
+      "question": "al Ma aN\nBrand er: ae\nAw |\nModel mat [HKt2 |\na aa | go\nSERARME even\nSea\n‘sista ioroarcn estes\nReannimyacnoinsenen sera]\nRinenn naawontenynun tn\nEneigy Efionecy Grader 4\nne\ntie Rated Capacity 24.1 litres\neee | | > Po\nEEL Regist atva Number [HKEAA-OON | a 3 = 24.3 minutes\n+ sagen mete tmunrinesrmere, (5°C + 65°C)\nSmaart eee ee\nSeen eames\nThe above Figure shows the energy label of a water healer from which some information is listed in the above Table.\nGiven: mass of | litre of water = 1 kg,\nspecific heat capacity of water = 4200 Jkg™) °Ct :\n(a) The heating element of a water heater is usually installed on the lower position of the water tank. Suggest one reason for\nthis design. (1 mark)\n(b) Using the information in the above Table,\n|\n(i), estimate the energy required to heat a full tank of water from 15°C to 65°C, (2 marks)\n(ii) hence estimate the current drawn by the water heater when it is operating at 220 V. (3 marks)\n(c} Explain why thick wires are used to connect the water heater to the mains supply. (2 marks)\nme a\nEe .\nEEE\n{ =n\n’ .",
+      "images": [
+        "images/q77.png"
+      ],
+      "marking_scheme": "(a) The water can he heated uniformly by convection. oy\n(@) @ E = meat ea]\n= (24.1) (4200) (65 - 15) = 5.06 x 10°F [i]\ntL @®) Gi) B= Pr ty\n(9.06 x 105) = P(243 x 60) 2 P= 3470 W\nPe=VI ea\n(3470) = (220)1 2 1 158A [1]\n(c) Thick wires has smaller resistance, (1]\nthus reduce the heating effect of current on the wires. (1)\nOR\nThin wires are not used since their resistance is greater {1]\nand thus the wires may be over-heated. ea]"
+    },
+    {
+      "id": 78,
+      "type": "long",
+      "year": "HKCE 2008 Paper 1-7",
+      "question": "Figure 1 shows a ceiling lamp in Jack’s home. The lamp has two filament light bulbs, each rated “220 V 40 W”. The lamp is\nturned on or off by a switch (see Figure 2) on the wall.\n—, oe\nfilament LE { be : Ey\nlight bulbs sae Staal’. Neaizen\nFigure 1 Figure 2\n(a) Give two advantages of connecting the two light bulbs to the 220 V mains supply in parallel. (2 marks)\nNT\na\n(b) Explain why the switch should be connected to the live wire of the mains supply. (2 marks)\nee\nee\npu ES\nee\n(c) Jack decides to replace each filament light bulb with an energy saving bulb of the same brightness, The Table below\nshows the details of the two kinds of bulbs. Considering the price of the bulbs and the electricity fee, find the total\nmoney saved per energy saving bulb after operating for 4000 hours.\n|\n- $0.95/kWh\n(3 marks)\nig\nNeen ee eee ee ee ee ee\nee Ee\neee -\nSe ee _\"=\" -\nee\nee eee\nee\nNe ee\nSennen ee\nrn\na\n= Se aEEEEEIEEEEIEEEIEEEEEeaEaaiieniaeaiiad |\n- DSE Physics - Section D : Question PD - EM3 - Q/ 13",
+      "images": [
+        "images/q78a.png",
+        "images/q78b.png"
+      ],
+      "marking_scheme": "(a) Both light bulbs can work under rated voltage. {1]\nWhen one light bulb burns out, the other light bulb can still work. ipa\n(b) When the switch is off, the light bulb is cut off from high voltage. (1)\nThus no electric shock occurs when the light bulb is touched. ea\n(c) Total cost of filament light bulb = 5 + 4000 x = «0.95 = $157 fl]\nTotal cost of energy saving bulb = 35 + 4000 x wa x0.95 = $65.4 Ww\nTotal money saved = 157 — 65.4 = $91.6 1]"
+    },
+    {
+      "id": 79,
+      "type": "long",
+      "year": "HKCE 2010 Paper I-9",
+      "question": "A hair dryer with a plastic case has three settings of power output : high, medium and low. The settings are selected by the\nuse of a switch device. The Figure below shows the circuits of these three settings in random order. All the resistors in the\n- heating element have the same resistance of 50 ©. The hair dryer is connected to 220 V a.c, mains supply.\n{ '\npe | H ' f\nt\neireuitlY ' i H H to 220 Vac.\n\\ H ; Hl mains supply\n4 H ' '\nee :\nheating element switch device\naa Ti ea oe\n: — i—9 H\n' o—+\n' ' ' me mains supply\n; H ' H\nheating element switch device\neniieimiienienia, ee ae\nH ‘ ‘ 1\nH ‘\n1 ' t H\ncircuit Z H i ' to 220 Vac.\n\\ ‘ ' ‘ mains supply\nj t ' i\n; heating element switch device\n(a) Find the power delivered by circuit Y. (3 marks)\neee\n~ (b) Fill in.X, Y and Z in the appropriate spaces in the below Table. (1 mark)\na\neo\na\n(c) Explain why the hair dryer does not need an earth wire. (1 mark)\n$$\nEEE",
+      "images": [
+        "images/q79a.png",
+        "images/q79b.png"
+      ],
+      "marking_scheme": "(a) Equivalent resistance: R = 50x50 _ 259 i]\n50 +50\n2\np= Ol}\nR\nz\n= 220\" = 1936 W <accept 1940 W> ft]\n25\n) [1]\n(c) Any ONE of the following : [1]\n% ~The hair dryer has a plastic case.\n%* ~The case of the hair dryer is an insulator.\n* ~The hair dryer has double insulation.\nmw me a we eee ee\nT |",
+      "marking_scheme_images": [
+        "images/q79_ms.png"
+      ]
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 9",
+      "question": "12 V d.c. power supply\nL C\nOO OO\njoulemeter\nA 12 V heater is operated under a steady d.c. voltage of 12 V. The energy consumed by the heater in 2 minutes is measured\nby a joulemeter as shown in the Figure. The initial and final readings of the joulemeter are 126 J and 2525 J respectively.\n(a) Estimate the electrical power of the heater. (2 marks)\nee\n(>) Hence, find the current through the heater. (2 marks)\n(c) ASA fuse is installed in the power supply. Explain whether the fuse will blow if another identical heater is connected\nin parallel with the original heater. (2 marks)\n_—_——_—__—$S—_$—S—_$__———$$_ $$$ —— a\neo DSE Physics - Section D : Question PD - EM3 -Q/15",
+      "images": [
+        "images/q80.png"
+      ],
+      "marking_scheme": "@) p= Z = (2526-126) tu)\n1 2x60\n= 20W eu\n(0) By P= VI\n. (20) = (12) Oj\n“ P= 167A 1)\n(c) Total current = 1.67x2 = 3.34A fi]\nAs the total current is less than 5 A, the fuse will not blow. {1]"
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB -8",
+      "question": "In the circuit shown in the Figure, resistors X, and R2 represent the heating elements in a heater using mains supply. Both\nresistors are immersed in water.\nheater\niS\n1’? (~) 220 Vac.\n'\ni\ntobekostsects,\nae Hy ter\nte | :\nbel Pose ee ase\nPe 8 Sines B tea\n\\ fir chet: RPE OE Ree eke\nipierararertete ener\nThe heater can be operated in two modes, namely, heating and keeping warm, and it is controlled by the switch §. The power\nconsumed by the heater in the heating mode is 550 W and in the mode of keeping warm is 88 W. The mains voltage\nis 220 V ac.\n(a) In which mode is the heater operating when switch S is open ? (1 mark)\n(b) Find the resistance of Ry. (2 marks)\n{c) When switch Sis closed, calculate the current passing through resistor R2. G marks)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(3) keeping warm [4]\n) By p= FO\nR\n88) = 220° 1]\nR\nRi = 5500 (]\n(c) Power given out by the resistor R, = 550-88 = 462 W (i)\nBy P= ¥1\n. (462) = (220) Ir (]\noh=2LA 1"
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 8",
+      "question": "The Figure shows the schematic diagram of an electric heater consisting of four identical heating elements, each having a\nrated value of 500 W 220 V’. A user can use the rotary switch to select one of the three modes of operation X, Y, Z. Wires\nA, B, C from the heater are connected to the 220 V a.c. mains via a 3-pin plug.\nH { 1] oX rotary |\n} metal case op switch |\n‘of electric i\nheater {_ 3} oZ |\n{_ 4} oS\n| -—-——*te\n{a} Find the resistance R of a heating element. (i mark)\n8 eee ee ae aaa a ae\nee\n*\n16. (b) What is the total power dissipated when mode X is selected ? Assume that the resistance of each heating element\nyemains unchanged. (2 marks)\n(c) Without the need of calculations, explain which mode of operation has the largest total power dissipation. | (2 marks) =\n(d) @) Iffuses 3 A, 5 A and 13 A are available, determine which will be the most suitable to limit an excess current. Show\nyour work, (3 marks)\n(ii) A student claims that since a.c. is used for the heater, the switch Scan be installed in either wire 4 or wire B.\nComment on this claim. (2 marks)\n(iii) If a fault resulted in the live wire having contact with the metal case of the heater, which wire, 4, B or C, could\nprevent an electric shock of a person touched the case of the heater 7 Explain. (2 marks)",
+      "images": [
+        "images/q82.png"
+      ],
+      "marking_scheme": "(@ R= 220 = 9689 ty\n(500)\n) p= Ve _@20y\" (\nR,  (96.8+96.8)\n= 250W en\nOR\nPoa Pp ee 0)\" sw (1\nR (96.8)\nTotal power = 125 x2 = 250W fy\nOR ,\nr= Y= _ @20) = 136A\nRy (96.8+96.8)\nP = I? Reg = (1.136)? x (96.8 x 2) = 250 W {4\n16. (c) Mode Z has the largest power dissipation, (J\nsince the equivalent resistance of mode Z is the smallest. fi]\n() (i) Mode Z draws the largest current. {1] 7\np= 220 9 = 4554 iy\n96.8 .\nOR ~\np= 500 x2 = 455.4 iw\n220\nThe 5 A fuse would be the most suitable one. {1]\nGi) The claim is not correct. The switch must be installed in the wire A which is the live wire {1]\nso that the heater is cut off from high voltage when the switch is off. eb\n(iii) Wire C is the Earth wire that could prevent an electric shock {]\nsince current would be conducted from the case through this wire to the Earth. 85]\n|\n|"
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKDSE 2018 Paper IB - 8",
+      "question": "(a) Figure 1 shows the schematic diagram of an electric heater which can operate in two modes, namely, ‘heating’ and\n‘keeping warm’. The heating elements of resistances 4R and R are connected to the mains supply via a 3-way switch\nwith its two poles tied together. That is, both poles can be connected to one of the three pairs of terminals X, Y or Z.\n(LS 3-way switch -\nAR an -\nmetal case i a cy\nof electric i ye\nfi 1 heater all j 3\nigure i x -\n— 1 =\n1 Zo H\nMains supply\n@) To which pairs of terminals, X, Y or Z, should the switch connect to when the heater is in ‘heating’ mode ?\n(1 mark)\nwa OO\n17. (a) The power consumed by the heater in ‘heating’ mode is 800 W.\nii) Calculate the current drawn from the 220 V mains supply when the heater is in ‘heating’ mode. (2 marks}\n~ (iii) Find the power consumed by the heater in the mode of ‘keeping warm’. (3 marks)\n(b) Figure 2 shows a simplified domestic circuit connected to an electrical appliance via a fuse, a meter M, a residual current\ncircuit breaker (RCCB) and a switch.\nmetal case\nfuse M switch x poe\nLe—}— om inn ers\nFigure 2 — | OCR\nne if\noh\n(i) What physical quantity does the meter Mrecord ? (1 mark)\n(ii) An RCCB is a kind of safety device that cuts off the supply automatically whenever there is a small difference\nbetween the currents in the live (L) and neutral (N) wires, State, in each of the following situations, which\ndevice(s) will respond (i.e, the fuse blows and/or the RCCB cuts off the supply).\n(1) A short circuit occurs between points X and Y. (1 mark)\n(2) A short circuit occurs between point Y and the metal case of the appliance. (I mark)\nThere is question in next page\n|",
+      "images": [
+        "images/q83a.png",
+        "images/q83b.png"
+      ],
+      "marking_scheme": "@ @ Tox 1\nGP VI» (800) = (220)7 Fh\n2 1= 3.644 is\n2 2 2\n(ii) By P= Py Ve\nR 4k 4R\n2.\n». (800) = 3.220)\" mW\n4R\no R= 75.6259\nTo keep warm :\n2\np= = 220) t]\n4R 4 (75.625)\n' = 160W {1]\nOR _\n2 2 2 ro\ngo = 4 P= 1]\n{ R 4R 4k _\nv ra\nPrac = — 1\n‘wart TR 0]\n= (800)x = 160 w t]\n5\n(b) @ electrical energy 0]\nii) (1) only the fuse blows 135]\n{2) only the RCCB cuts off the supply f]\n+ — — |"
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKDSE 2019 Paper-IB-8",
+      "question": "Figure 8.1 shows a household electrical wiring circuit. ‘The mains cable (containing live wire 1 an\nneutral wire N} ig connected to a consumer unit via a kilowatt-hour meter Mf At the consumer unit, the wire\nbranch out into a number of parallel circuits.\nConsumer unit\nPaes eee\nM | fuse X\nom) il i td\nTo 220V =a N : Earth\nmains supply ——-=I-loo 00 '\nil ;\nms ss [ase bs\n(front view)\n(8) Indicate on Figure &.1 how the mains socket should be connected to wires Y, ¥ and Z. (i mark\n(b) Lighting sets 2, and Ly of power ratings 300 W and 450 W respectively are connected in parallel to th\nbranch with fuse X.\nG) State one advantage of connecting L, and fin parallel instead of in series to the branch. (1 mark\nGi) Tffuses marked 3 A, 5A, 10 A and 13 A are available, which one is the most suitable to be fuse !\nExplain your choice, ° (3 mar\n(c} The kitchen unit includes the following electrical appliances:\nrating effective time of operation\nat rated yalue per day\na refrigerator _ 220 'V, 500 W 8 hours\nan electric kettle 220 V, 2000 W ~ 0,S hour\nén induction cooker 220 V, 3000 W Zhours\nHow much should be paid per day to run these appliances if 1 kW h of electrical energy costs $0.9 ?\n_ G marks",
+      "images": [
+        "images/q84.png"
+      ],
+      "marking_scheme": "{a} a EerthNL | -\nmains socket 1A\n& Yo)\n- 1\nth} (i) + Tfone of the lighting sets / circuits fails, the other 1A\n(in parallel} can still operate, ie. both work | Any\nindependently. . ~ ONE\n~ Both can work at the rated power.\n~ Any reasonable answer\n1\nta ——\nPalV feds gt 0\n(300+ 450) = 1(220) VO ¥ 220 220 din\nT= 3409091 AwG41A 1A\nThus $ A fhse should be used, LA\n3\n(c) Electrical energy used per day\n=O.500KW xX SR+2KWOSH+3KWx oh iM\n=1LkKWh ;\nCost * $0.9 /kWh x 11 kWh iM\n$9.9 1A\nae:",
+      "marking_scheme_images": [
+        "images/q84_ms.png"
+      ]
+    }
+  ]
+}

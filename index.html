@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HKDSE Physics 歷屆試題互動練習</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mark-badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e40af;
+      font-weight: 600;
+      font-size: 0.75rem;
+      padding: 0 0.375rem;
+      border-radius: 0.25rem;
+      margin-left: 0.25rem;
+    }
+    .nav-grid::-webkit-scrollbar { width: 6px; }
+    .nav-grid::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold shadow-sm">
+          <i data-lucide="atom" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">HKDSE Physics 互動試題庫</h1>
+          <p class="text-xs text-slate-500">By Topic 練習 · 自訂題數 · MC 即時對答案 · 長題目 Marking Scheme</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <select id="topicSelect" class="text-sm font-medium bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-lg px-3 py-2 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer">
+        </select>
+        <button id="openImportBtn" type="button" class="inline-flex items-center gap-1.5 text-sm font-medium bg-indigo-50 hover:bg-indigo-100 text-indigo-700 px-3 py-2 rounded-lg border border-indigo-200 transition">
+          <i data-lucide="upload" class="w-4 h-4"></i>
+          <span>匯入課題 (.zip/.json)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Stats & Filter Bar -->
+    <div class="bg-slate-50/80 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 flex-wrap">
+          <div class="inline-flex rounded-lg bg-white border border-slate-200 p-0.5 shadow-sm" role="group">
+            <button type="button" data-type-filter="all" class="filter-btn px-3 py-1 text-xs font-medium rounded-md bg-indigo-600 text-white">全部</button>
+            <button type="button" data-type-filter="mc" class="filter-btn px-3 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900">MC 選擇題</button>
+            <button type="button" data-type-filter="long" class="filter-btn px-3 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900">長題目</button>
+          </div>
+
+          <!-- Question Count & Shuffle Controls -->
+          <div class="inline-flex items-center gap-1.5 bg-white border border-slate-200 rounded-lg px-2 py-1 shadow-sm">
+            <span class="text-xs text-slate-500">題數:</span>
+            <select id="countSelect" class="text-xs font-medium text-slate-800 bg-transparent focus:outline-none cursor-pointer">
+              <option value="all">全部題目</option>
+              <option value="10">10 題</option>
+              <option value="20">20 題</option>
+              <option value="30">30 題</option>
+              <option value="50">50 題</option>
+              <option value="custom">自訂</option>
+            </select>
+            <input id="customCountInput" type="number" min="1" max="999" value="15" class="hidden w-14 text-xs border border-slate-200 rounded px-1.5 py-0.5 focus:outline-none focus:ring-1 focus:ring-indigo-500">
+            <label class="inline-flex items-center gap-1 text-xs text-slate-600 cursor-pointer select-none border-l border-slate-200 pl-2 ml-0.5">
+              <input id="shuffleCheck" type="checkbox" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+              <span>隨機</span>
+            </label>
+            <button id="reshuffleBtn" type="button" title="重新抽題" class="inline-flex items-center gap-1 text-xs font-medium text-indigo-600 hover:text-indigo-800 border-l border-slate-200 pl-2">
+              <i data-lucide="shuffle" class="w-3.5 h-3.5"></i>
+              <span class="hidden sm:inline">重抽</span>
+            </button>
+          </div>
+
+          <div class="relative">
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+            <input id="searchInput" type="text" placeholder="搜尋年份或關鍵字 (如 2014)..." class="pl-8 pr-3 py-1.5 text-xs bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 w-44 sm:w-52">
+          </div>
+
+          <label class="inline-flex items-center gap-1.5 text-xs text-slate-600 cursor-pointer select-none ml-1">
+            <input id="wrongOnlyCheck" type="checkbox" class="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500">
+            <span>只看錯題</span>
+          </label>
+        </div>
+
+        <div class="flex items-center gap-4 text-xs">
+          <div class="flex items-center gap-1.5 text-slate-600">
+            <span>MC 得分：</span>
+            <span id="scoreDisplay" class="font-bold text-indigo-700">0 / 0 (0%)</span>
+          </div>
+          <div class="flex items-center gap-1.5 text-slate-600 hidden sm:flex">
+            <span>長題已閱：</span>
+            <span id="longProgressDisplay" class="font-bold text-emerald-700">0 / 0</span>
+          </div>
+          <button id="resetProgressBtn" type="button" class="text-slate-500 hover:text-rose-600 font-medium underline underline-offset-2">重置進度</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 py-5 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+    <!-- Left Sidebar: Question Navigator -->
+    <aside class="lg:col-span-3 bg-white rounded-xl border border-slate-200 shadow-sm p-4 lg:sticky lg:top-32">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-sm font-bold text-slate-800 flex items-center gap-1.5">
+          <i data-lucide="layout-grid" class="w-4 h-4 text-indigo-600"></i>
+          <span>題目導覽</span>
+          <span id="filteredCountBadge" class="text-xs font-normal text-slate-500 ml-1"></span>
+        </h2>
+        <button id="toggleNavBtn" type="button" class="lg:hidden text-xs text-indigo-600 font-medium">展開/收起</button>
+      </div>
+      <div id="navContainer" class="nav-grid grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-64 lg:max-h-[60vh] overflow-y-auto pr-1">
+      </div>
+      <div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap gap-3 text-[11px] text-slate-500">
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-500 inline-block"></span>答對 / 已閱</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-rose-500 inline-block"></span>答錯</span>
+        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-sm bg-slate-200 inline-block"></span>未作答</span>
+      </div>
+    </aside>
+
+    <!-- Right Main Panel: Active Question -->
+    <section class="lg:col-span-9 flex flex-col gap-4">
+      <div id="questionCard" class="bg-white rounded-xl border border-slate-200 shadow-sm p-5 sm:p-7">
+      </div>
+
+      <!-- Bottom Prev/Next Bar -->
+      <div class="flex items-center justify-between bg-white rounded-xl border border-slate-200 shadow-sm px-4 py-3">
+        <button id="prevBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-medium rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          <span>上一題</span>
+        </button>
+        <span id="pageIndicator" class="text-xs sm:text-sm font-medium text-slate-500"></span>
+        <button id="nextBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-medium rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed">
+          <span>下一題</span>
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightboxModal" class="fixed inset-0 bg-slate-900/80 z-50 hidden items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full bg-white rounded-xl p-3 shadow-2xl flex flex-col items-center">
+      <button id="closeLightboxBtn" type="button" class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-white text-slate-700 shadow-md flex items-center justify-center hover:bg-slate-100">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="放大圖片" class="max-h-[82vh] w-auto object-contain rounded">
+    </div>
+  </div>
+
+  <!-- Import Topic Modal -->
+  <div id="importModal" class="fixed inset-0 bg-slate-900/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-base font-bold text-slate-900">匯入新課題 (.zip / .json)</h3>
+        <button id="closeImportBtn" type="button" class="text-slate-400 hover:text-slate-600">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+        可直接上傳打包好的課題壓縮檔（內含 <code class="bg-slate-100 px-1 rounded">questions.json</code> 及 <code class="bg-slate-100 px-1 rounded">images/</code> 資料夾），或純文字 <code class="bg-slate-100 px-1 rounded">.json</code> 題庫檔，匯入後即可馬上練習。
+      </p>
+      <label class="flex flex-col items-center justify-center border-2 border-dashed border-indigo-200 hover:border-indigo-400 rounded-xl p-6 cursor-pointer bg-indigo-50/40 transition">
+        <i data-lucide="file-up" class="w-8 h-8 text-indigo-500 mb-2"></i>
+        <span class="text-sm font-medium text-indigo-700">點擊選擇 .zip 或 .json 檔案</span>
+        <input id="importFileInput" type="file" accept=".zip,.json" class="hidden">
+      </label>
+      <p id="importStatus" class="text-xs mt-3 text-slate-500 min-h-[1rem]"></p>
+    </div>
+  </div>
+
+  <!-- Confirm Reset Modal -->
+  <div id="resetModal" class="fixed inset-0 bg-slate-900/60 z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-5 shadow-xl border border-slate-200">
+      <h3 class="text-base font-bold text-slate-900 mb-1.5">重置目前顯示課題進度？</h3>
+      <p class="text-xs text-slate-600 mb-4">這會清除目前所選課題的所有 MC 作答紀錄與長題目複習狀態。</p>
+      <div class="flex justify-end gap-2">
+        <button id="cancelResetBtn" type="button" class="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50">取消</button>
+        <button id="confirmResetBtn" type="button" class="px-3 py-1.5 text-xs font-medium rounded-lg bg-rose-600 text-white hover:bg-rose-700">確定重置</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BUILTIN_TOPICS = [];
+
+    const state = {
+      topics: BUILTIN_TOPICS,
+      activeTopicId: BUILTIN_TOPICS[0] ? BUILTIN_TOPICS[0].id : 'all',
+      typeFilter: 'all',
+      searchQuery: '',
+      wrongOnly: false,
+      countLimit: 'all',
+      customCount: 15,
+      shuffle: false,
+      currentIndex: 0,
+      sessionQuestions: [],
+      progress: {}
+    };
+
+    const STORAGE_KEY = 'hkdse_physics_practice_v1';
+
+    function loadProgress() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) state.progress = JSON.parse(saved);
+      } catch (e) {}
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+      } catch (e) {}
+    }
+
+    function getQState(topicId, qid) {
+      if (!state.progress[topicId]) state.progress[topicId] = {};
+      if (!state.progress[topicId][qid]) state.progress[topicId][qid] = {};
+      return state.progress[topicId][qid];
+    }
+
+    function resolveImageSrc(topic, path) {
+      if (!path) return '';
+      if (path.startsWith('data:') || path.startsWith('http')) return path;
+      if (topic.imageMap && topic.imageMap[path]) return topic.imageMap[path];
+      const base = path.split('/').pop();
+      if (topic.imageMap && topic.imageMap[base]) return topic.imageMap[base];
+      if (topic.imageBase) return `${topic.imageBase}/${base}`;
+      return path;
+    }
+
+    function getSelectedTopics() {
+      if (state.activeTopicId === 'all') return state.topics;
+      const found = state.topics.find(t => t.id === state.activeTopicId);
+      return found ? [found] : state.topics;
+    }
+
+    function rebuildSession() {
+      const selectedTopics = getSelectedTopics();
+      const q = state.searchQuery.trim().toLowerCase();
+      let pool = [];
+
+      selectedTopics.forEach(topic => {
+        topic.data.questions.forEach(item => {
+          if (state.typeFilter !== 'all' && item.type !== state.typeFilter) return;
+          if (state.wrongOnly) {
+            const qs = getQState(topic.id, item.id);
+            if (item.type !== 'mc' || !qs.selected || qs.isCorrect) return;
+          }
+          if (q) {
+            const hay = `${topic.label} ${item.year || ''} ${item.question || ''} ${item.id}`.toLowerCase();
+            if (!hay.includes(q)) return;
+          }
+          pool.push({ topic, q: item });
+        });
+      });
+
+      if (state.shuffle) {
+        for (let i = pool.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [pool[i], pool[j]] = [pool[j], pool[i]];
+        }
+      }
+
+      const limit = state.countLimit === 'custom'
+        ? Math.max(1, Number(state.customCount) || 1)
+        : (state.countLimit === 'all' ? pool.length : Number(state.countLimit));
+
+      state.sessionQuestions = pool.slice(0, limit);
+      state.currentIndex = 0;
+    }
+
+    function formatMarkingScheme(text) {
+      if (!text) return '';
+      return text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/\[(\d+)\]/g, '<span class="mark-badge">[$1]</span>');
+    }
+
+    function renderTopicSelect() {
+      const sel = document.getElementById('topicSelect');
+      sel.innerHTML = '';
+      const totalCount = state.topics.reduce((acc, t) => acc + t.data.questions.length, 0);
+      const allOpt = document.createElement('option');
+      allOpt.value = 'all';
+      allOpt.textContent = `全部課題 (${totalCount} 題)`;
+      if (state.activeTopicId === 'all') allOpt.selected = true;
+      sel.appendChild(allOpt);
+
+      const groups = new Map();
+      state.topics.forEach(t => {
+        const g = t.group || '其他課題';
+        if (!groups.has(g)) groups.set(g, []);
+        groups.get(g).push(t);
+      });
+      groups.forEach((items, gName) => {
+        const og = document.createElement('optgroup');
+        og.label = gName;
+        items.forEach(t => {
+          const opt = document.createElement('option');
+          opt.value = t.id;
+          opt.textContent = `${t.label} (${t.data.questions.length} 題)`;
+          if (t.id === state.activeTopicId) opt.selected = true;
+          og.appendChild(opt);
+        });
+        sel.appendChild(og);
+      });
+    }
+
+    function renderStats() {
+      const items = state.sessionQuestions;
+      let mcDone = 0, mcCorrect = 0, longTotal = 0, longDone = 0;
+      items.forEach(({ topic, q }) => {
+        const qs = getQState(topic.id, q.id);
+        if (q.type === 'mc') {
+          if (qs.selected) {
+            mcDone++;
+            if (qs.isCorrect) mcCorrect++;
+          }
+        } else {
+          longTotal++;
+          if (qs.reviewed) longDone++;
+        }
+      });
+      const pct = mcDone > 0 ? Math.round((mcCorrect / mcDone) * 100) : 0;
+      document.getElementById('scoreDisplay').textContent = `${mcCorrect} / ${mcDone} (${pct}%)`;
+      document.getElementById('longProgressDisplay').textContent = `${longDone} / ${longTotal}`;
+    }
+
+    function renderNavigator() {
+      const filtered = state.sessionQuestions;
+      const container = document.getElementById('navContainer');
+      document.getElementById('filteredCountBadge').textContent = `(${filtered.length})`;
+      container.innerHTML = '';
+      if (filtered.length === 0) {
+        container.innerHTML = '<p class="col-span-full text-xs text-slate-400 py-2">沒有符合條件的題目</p>';
+        return;
+      }
+      filtered.forEach(({ topic, q }, idx) => {
+        const qs = getQState(topic.id, q.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = idx + 1;
+        btn.title = `${topic.label} #${q.id}`;
+        let cls = 'h-8 rounded-md text-xs font-semibold transition border ';
+        if (idx === state.currentIndex) {
+          cls += 'ring-2 ring-indigo-500 ring-offset-1 ';
+        }
+        if (q.type === 'mc' && qs.selected) {
+          cls += qs.isCorrect
+            ? 'bg-emerald-500 text-white border-emerald-600'
+            : 'bg-rose-500 text-white border-rose-600';
+        } else if (q.type === 'long' && qs.reviewed) {
+          cls += 'bg-emerald-500 text-white border-emerald-600';
+        } else {
+          cls += 'bg-slate-100 hover:bg-slate-200 text-slate-700 border-slate-200';
+        }
+        btn.className = cls;
+        btn.addEventListener('click', () => {
+          state.currentIndex = idx;
+          renderAll();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function openLightbox(src) {
+      const modal = document.getElementById('lightboxModal');
+      document.getElementById('lightboxImg').src = src;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderQuestion() {
+      const filtered = state.sessionQuestions;
+      const card = document.getElementById('questionCard');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const pageInd = document.getElementById('pageIndicator');
+
+      if (filtered.length === 0) {
+        card.innerHTML = `
+          <div class="text-center py-12 text-slate-500">
+            <p class="text-sm font-medium">找不到符合條件的題目，請調整課題、題型或搜尋條件。</p>
+          </div>`;
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        pageInd.textContent = '0 / 0';
+        return;
+      }
+
+      if (state.currentIndex >= filtered.length) state.currentIndex = 0;
+      if (state.currentIndex < 0) state.currentIndex = 0;
+
+      const { topic, q } = filtered[state.currentIndex];
+      const qs = getQState(topic.id, q.id);
+
+      prevBtn.disabled = state.currentIndex === 0;
+      nextBtn.disabled = state.currentIndex === filtered.length - 1;
+      pageInd.textContent = `第 ${state.currentIndex + 1} / ${filtered.length} 題`;
+
+      const imgList = [];
+      if (q.image) imgList.push(q.image);
+      if (Array.isArray(q.images)) imgList.push(...q.images);
+
+      const imagesHtml = imgList.length > 0 ? `
+        <div class="my-4 flex flex-col gap-3 items-center bg-slate-50 p-3 rounded-xl border border-slate-200">
+          ${imgList.map(p => {
+            const src = resolveImageSrc(topic, p);
+            return `<img src="${src}" alt="題目附圖" class="max-w-full max-h-96 h-auto rounded border border-slate-200 bg-white cursor-zoom-in shadow-xs zoomable-img">`;
+          }).join('')}
+          <span class="text-[11px] text-slate-400">點擊圖片可放大檢視</span>
+        </div>` : '';
+
+      const typeBadge = q.type === 'mc'
+        ? '<span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">MC 選擇題</span>'
+        : '<span class="px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-50 text-amber-700 border border-amber-200">長題目 Structured</span>';
+
+      const yearBadge = q.year
+        ? `<span class="px-2.5 py-0.5 text-xs font-medium rounded-full bg-slate-100 text-slate-600 border border-slate-200">${q.year}</span>`
+        : '';
+
+      let bodyHtml = '';
+
+      if (q.type === 'mc') {
+        const answered = Boolean(qs.selected);
+        const optionsHtml = (q.options || []).map((optText, i) => {
+          const letter = ['A', 'B', 'C', 'D'][i] || optText.charAt(0);
+          let btnCls = 'w-full text-left px-4 py-3 rounded-xl border text-sm transition flex items-start gap-3 ';
+          if (!answered) {
+            btnCls += 'bg-white hover:bg-indigo-50/70 border-slate-200 hover:border-indigo-300 text-slate-800 cursor-pointer';
+          } else if (letter === q.answer) {
+            btnCls += 'bg-emerald-50 border-emerald-500 text-emerald-900 font-medium';
+          } else if (letter === qs.selected && qs.selected !== q.answer) {
+            btnCls += 'bg-rose-50 border-rose-500 text-rose-900';
+          } else {
+            btnCls += 'bg-slate-50 border-slate-200 text-slate-400';
+          }
+          return `<button type="button" data-opt="${letter}" class="mc-opt-btn ${btnCls}">
+            <span class="font-bold shrink-0">${letter}.</span>
+            <span>${optText.replace(/^[A-D]\.\s*/, '')}</span>
+          </button>`;
+        }).join('');
+
+        const expHtml = answered ? `
+          <div class="mt-5 p-4 rounded-xl border ${qs.isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200'}">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-sm font-bold ${qs.isCorrect ? 'text-emerald-800' : 'text-rose-800'}">
+                ${qs.isCorrect ? '✓ 回答正確！' : `✗ 回答錯誤，正確答案是 ${q.answer}`}
+              </span>
+              <button type="button" id="retryMcBtn" class="text-xs font-medium text-slate-600 hover:text-slate-900 underline">重做此題</button>
+            </div>
+            <p class="text-sm text-slate-700 whitespace-pre-line leading-relaxed">${q.explanation || '（無額外解析）'}</p>
+          </div>` : '';
+
+        bodyHtml = `
+          <div class="mt-5 grid grid-cols-1 gap-2.5">${optionsHtml}</div>
+          ${expHtml}
+        `;
+      } else {
+        const msImgs = Array.isArray(q.marking_scheme_images) ? q.marking_scheme_images : [];
+        const msImgsHtml = msImgs.length > 0 ? `
+          <div class="mt-3 flex flex-col gap-2 items-center bg-white p-3 rounded-lg border border-emerald-200">
+            ${msImgs.map(p => `<img src="${resolveImageSrc(topic, p)}" alt="Marking Scheme 圖表" class="max-w-full max-h-80 h-auto rounded cursor-zoom-in zoomable-img">`).join('')}
+          </div>` : '';
+
+        const msBox = qs.msVisible ? `
+          <div class="mt-4 p-4 sm:p-5 rounded-xl bg-emerald-50/60 border border-emerald-200">
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="text-sm font-bold text-emerald-900">Marking Scheme 評分準則</h4>
+            </div>
+            <div class="text-sm text-slate-800 whitespace-pre-line leading-relaxed">${formatMarkingScheme(q.marking_scheme || '（此題暫無 Marking Scheme）')}</div>
+            ${msImgsHtml}
+          </div>` : '';
+
+        bodyHtml = `
+          <div class="mt-5">
+            <label class="block text-xs font-medium text-slate-500 mb-1.5">草稿 / 作答筆記（可選）：</label>
+            <textarea id="longNoteInput" rows="3" placeholder="在此記下計算步驟或要點..." class="w-full text-sm p-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">${qs.note || ''}</textarea>
+            <div class="mt-3 flex flex-wrap items-center gap-2.5">
+              <button type="button" id="toggleMsBtn" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white transition">
+                <i data-lucide="${qs.msVisible ? 'eye-off' : 'eye'}" class="w-4 h-4"></i>
+                <span>${qs.msVisible ? '隱藏 Marking Scheme' : '顯示 Marking Scheme'}</span>
+              </button>
+              <button type="button" id="toggleReviewedBtn" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-lg border transition ${qs.reviewed ? 'bg-emerald-50 border-emerald-400 text-emerald-800' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'}">
+                <i data-lucide="check-circle" class="w-4 h-4"></i>
+                <span>${qs.reviewed ? '已完成複習' : '標記為已複習'}</span>
+              </button>
+            </div>
+            ${msBox}
+          </div>
+        `;
+      }
+
+      card.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-base font-bold text-indigo-700">#${state.currentIndex + 1}</span>
+            ${typeBadge}
+            ${yearBadge}
+          </div>
+          <span class="text-xs text-slate-400">${topic.label} · 原題號 #${q.id}</span>
+        </div>
+        <div class="mt-4 text-sm sm:text-base text-slate-800 whitespace-pre-line leading-relaxed">${q.question}</div>
+        ${imagesHtml}
+        ${bodyHtml}
+      `;
+
+      card.querySelectorAll('.zoomable-img').forEach(img => {
+        img.addEventListener('click', () => openLightbox(img.src));
+      });
+
+      if (q.type === 'mc') {
+        card.querySelectorAll('.mc-opt-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            if (qs.selected) return;
+            const chosen = btn.dataset.opt;
+            qs.selected = chosen;
+            qs.isCorrect = (chosen === q.answer);
+            saveProgress();
+            renderAll();
+          });
+        });
+        const retryBtn = document.getElementById('retryMcBtn');
+        if (retryBtn) {
+          retryBtn.addEventListener('click', () => {
+            delete qs.selected;
+            delete qs.isCorrect;
+            saveProgress();
+            renderAll();
+          });
+        }
+      } else {
+        const noteInput = document.getElementById('longNoteInput');
+        if (noteInput) {
+          noteInput.addEventListener('input', (e) => {
+            qs.note = e.target.value;
+            saveProgress();
+          });
+        }
+        const toggleMsBtn = document.getElementById('toggleMsBtn');
+        if (toggleMsBtn) {
+          toggleMsBtn.addEventListener('click', () => {
+            qs.msVisible = !qs.msVisible;
+            if (qs.msVisible && !qs.reviewed) qs.reviewed = true;
+            saveProgress();
+            renderAll();
+          });
+        }
+        const toggleRevBtn = document.getElementById('toggleReviewedBtn');
+        if (toggleRevBtn) {
+          toggleRevBtn.addEventListener('click', () => {
+            qs.reviewed = !qs.reviewed;
+            saveProgress();
+            renderAll();
+          });
+        }
+      }
+    }
+
+    function renderAll() {
+      renderStats();
+      renderNavigator();
+      renderQuestion();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // Event bindings
+    document.getElementById('topicSelect').addEventListener('change', (e) => {
+      state.activeTopicId = e.target.value;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.typeFilter = btn.dataset.typeFilter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-3 py-1 text-xs font-medium rounded-md text-slate-600 hover:text-slate-900';
+        });
+        btn.className = 'filter-btn px-3 py-1 text-xs font-medium rounded-md bg-indigo-600 text-white';
+        rebuildSession();
+        renderAll();
+      });
+    });
+
+    document.getElementById('countSelect').addEventListener('change', (e) => {
+      state.countLimit = e.target.value;
+      const customEl = document.getElementById('customCountInput');
+      if (state.countLimit === 'custom') {
+        customEl.classList.remove('hidden');
+      } else {
+        customEl.classList.add('hidden');
+      }
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('customCountInput').addEventListener('input', (e) => {
+      state.customCount = e.target.value;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('shuffleCheck').addEventListener('change', (e) => {
+      state.shuffle = e.target.checked;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('reshuffleBtn').addEventListener('click', () => {
+      state.shuffle = true;
+      document.getElementById('shuffleCheck').checked = true;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('wrongOnlyCheck').addEventListener('change', (e) => {
+      state.wrongOnly = e.target.checked;
+      rebuildSession();
+      renderAll();
+    });
+
+    document.getElementById('prevBtn').addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    document.getElementById('nextBtn').addEventListener('click', () => {
+      if (state.currentIndex < state.sessionQuestions.length - 1) {
+        state.currentIndex++;
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    document.getElementById('toggleNavBtn').addEventListener('click', () => {
+      document.getElementById('navContainer').classList.toggle('hidden');
+    });
+
+    document.getElementById('closeLightboxBtn').addEventListener('click', () => {
+      const m = document.getElementById('lightboxModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+    document.getElementById('lightboxModal').addEventListener('click', (e) => {
+      if (e.target.id === 'lightboxModal') {
+        e.target.classList.add('hidden');
+        e.target.classList.remove('flex');
+      }
+    });
+
+    // Reset Modal
+    document.getElementById('resetProgressBtn').addEventListener('click', () => {
+      const m = document.getElementById('resetModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    });
+    document.getElementById('cancelResetBtn').addEventListener('click', () => {
+      const m = document.getElementById('resetModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+    document.getElementById('confirmResetBtn').addEventListener('click', () => {
+      getSelectedTopics().forEach(t => {
+        state.progress[t.id] = {};
+      });
+      saveProgress();
+      const m = document.getElementById('resetModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      renderAll();
+    });
+
+    // Import Modal
+    document.getElementById('openImportBtn').addEventListener('click', () => {
+      const m = document.getElementById('importModal');
+      document.getElementById('importStatus').textContent = '';
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    });
+    document.getElementById('closeImportBtn').addEventListener('click', () => {
+      const m = document.getElementById('importModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+
+    document.getElementById('importFileInput').addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const statusEl = document.getElementById('importStatus');
+      statusEl.textContent = '正在讀取檔案...';
+      try {
+        if (file.name.endsWith('.json')) {
+          const txt = await file.text();
+          const data = JSON.parse(txt);
+          const id = 'custom_' + Date.now();
+          state.topics.push({ id, label: data.topic || file.name, data, imageMap: {} });
+          state.activeTopicId = id;
+          renderTopicSelect();
+          rebuildSession();
+          renderAll();
+          document.getElementById('closeImportBtn').click();
+        } else if (file.name.endsWith('.zip')) {
+          const zip = await JSZip.loadAsync(file);
+          const jsonFile = zip.file(/questions\.json$/i)[0] || zip.file(/\.json$/i)[0];
+          if (!jsonFile) throw new Error('壓縮檔內找不到 JSON 檔案');
+          const data = JSON.parse(await jsonFile.async('string'));
+          const imageMap = {};
+          const imgEntries = Object.keys(zip.files).filter(k => !zip.files[k].dir && /\.(png|jpg|jpeg|webp)$/i.test(k));
+          for (const key of imgEntries) {
+            const b64 = await zip.files[key].async('base64');
+            const ext = key.split('.').pop().toLowerCase();
+            const mime = ext === 'webp' ? 'image/webp' : (ext === 'jpg' || ext === 'jpeg' ? 'image/jpeg' : 'image/png');
+            const dataUri = `data:${mime};base64,${b64}`;
+            imageMap[key] = dataUri;
+            imageMap[key.split('/').pop()] = dataUri;
+          }
+          const id = 'custom_' + Date.now();
+          state.topics.push({ id, label: data.topic || file.name.replace(/\.zip$/i, ''), data, imageMap });
+          state.activeTopicId = id;
+          renderTopicSelect();
+          rebuildSession();
+          renderAll();
+          document.getElementById('closeImportBtn').click();
+        }
+      } catch (err) {
+        statusEl.textContent = '匯入失敗：' + err.message;
+        statusEl.className = 'text-xs mt-3 text-rose-600';
+      }
+      e.target.value = '';
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
+      if (e.key === 'ArrowLeft') document.getElementById('prevBtn').click();
+      if (e.key === 'ArrowRight') document.getElementById('nextBtn').click();
+    });
+
+    // Init
+    async function initApp() {
+      loadProgress();
+      try {
+        const res = await fetch('data/topics.json');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const manifest = await res.json();
+        const loaded = await Promise.all(manifest.map(async (item) => {
+          const r = await fetch(item.file);
+          if (!r.ok) throw new Error(`無法載入 ${item.file}`);
+          const data = await r.json();
+          return { id: item.id, group: item.group, label: item.label, imageBase: item.imageBase, data, imageMap: {} };
+        }));
+        state.topics = loaded;
+        state.activeTopicId = loaded[0] ? loaded[0].id : 'all';
+        renderTopicSelect();
+        rebuildSession();
+        renderAll();
+      } catch (err) {
+        const card = document.getElementById('questionCard') || document.querySelector('main');
+        if (card) {
+          card.innerHTML = `
+            <div class="bg-amber-50 border border-amber-200 rounded-2xl p-6 text-amber-900 max-w-2xl mx-auto my-8">
+              <h2 class="text-lg font-bold mb-2">請透過網站伺服器開啟（不可直接雙擊本機檔案）</h2>
+              <p class="text-sm leading-relaxed mb-3">
+                瀏覽器出於安全限制，直接雙擊開啟本機 <code class="bg-amber-100 px-1 rounded">index.html</code> 時無法讀取外部 JSON 題庫。
+              </p>
+              <p class="text-sm leading-relaxed">
+                請將整個解壓縮後的資料夾直接拖曳至 <strong>Netlify Drop</strong>、<strong>Cloudflare Pages</strong> 或上傳至 <strong>GitHub Pages</strong>，透過生成的網址開啟即可正常使用全部 31 個課題。
+              </p>
+            </div>`;
+        }
+      }
+    }
+    initApp();
+  </script>
+</body>
+</html>

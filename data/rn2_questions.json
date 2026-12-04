@@ -1,0 +1,893 @@
+{
+  "topic": "RA2 : Atomic Model",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 40",
+      "question": "A radioactive nuclide ᴬ_Z X undergoes radioactive decay inside a cloud chamber. The radiations emitted are subjected to a magnetic field and the resulting tracks are as shown in the figure. What are the atomic number and the mass number of the remaining nuclide?",
+      "image": "images/q1.png",
+      "options": [
+        "A. Atomic Number: Z - 2, Mass Number: A - 4",
+        "B. Atomic Number: Z + 1, Mass Number: A - 4",
+        "C. Atomic Number: Z + 1, Mass Number: A",
+        "D. Atomic Number: Z - 1, Mass Number: A - 4"
+      ],
+      "answer": "A",
+      "explanation": "The magnetic field is directed out of paper and the magnetic force is towards the right. By Fleming's Left-hand rule, current is upwards (same as motion), so the radiation is positively charged (α-particle). ᴬ_Z X -> ᴬ⁻⁴_{Z-2} Y + ⁴_2 He."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 39",
+      "question": "The two isotopes ³⁵₁₇Cl and ³⁷₁₇Cl of chlorine have different\n(1) numbers of protons\n(2) number of neutrons\n(3) chemical properties",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Both have 17 protons. (2) Neutrons in ³⁵Cl = 18; in ³⁷Cl = 20. (3) Isotopes have identical chemical properties."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 31",
+      "question": "Which of the following statements concerning isotopes of an element is/are correct?\n(1) They have the same number of neutrons.\n(2) They have the same chemical and physical properties.\n(3) They have the same atomic number but different mass numbers.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Isotopes have different numbers of neutrons but the same number of protons. (2) Different mass numbers result in different physical properties. (3) Definition of isotopes."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 35",
+      "question": "Which of the following represents an alpha decay?\n(1) ²³⁸₉₂U -> ²³⁴₉₀Th\n(2) ²¹⁵₈₅At -> ²¹¹₈₃Bi\n(3) ²¹⁰₈₁Tl -> ²¹⁰₈₂Pb",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Mass decreases by 4, atomic number by 2 (α decay). (2) Mass decreases by 4, atomic number by 2 (α decay). (3) Mass unchanged, atomic number +1 (β decay)."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 24",
+      "question": "The atomic structure of isotopes of the same element differ from each other by having different numbers of",
+      "options": [
+        "A. electrons.",
+        "B. neutrons.",
+        "C. electrons and protons.",
+        "D. electrons and neutrons."
+      ],
+      "answer": "B",
+      "explanation": "Isotopes have different numbers of neutrons but the same number of protons and electrons."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 34",
+      "question": "An ancient piece of wood was tested for its age by carbon-14 dating method. The normal emission rate from 2 g of carbon from a living plant is 20 counts per minute. If the rate from 2 g of carbon from the wood is 5 counts per minute, and the half-life of carbon 14 is 5700 years, what is the approximate age of the wood in years? (Background radiation may be neglected.)",
+      "options": [
+        "A. 5700 × 4",
+        "B. 5700 × 2",
+        "C. 5700 / 2",
+        "D. 5700 / 4"
+      ],
+      "answer": "B",
+      "explanation": "20 --(5700 yr)--> 10 --(5700 yr)--> 5. Two half-lives elapsed => Age = 5700 × 2."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 43",
+      "question": "During radioactive decay, ²³⁰₉₀X becomes ²²⁶₉₀Y. Which of the following statements would be correct?\n(1) The change would involve α decay only.\n(2) One α particle and two β particles would be emitted.\n(3) X and Y are two isotopes of the same element.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Mass number drops by 4 (one α), atomic number stays 90 (2 - 2 = 0, so two β particles emitted). Both have atomic number 90, so they are isotopes."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 40",
+      "question": "A U-235 nucleus would change to Ac-227 through a series of decay:\n²³⁵₉₂U --X--> ²³¹₉₀Th --Y--> ²³¹₉₁Pa --Z--> ²²⁷₈₉Ac\nWhat kind of particles are emitted at stages X, Y and Z in the radioactive decay chain shown above?",
+      "options": [
+        "A. X: α, Y: α, Z: β",
+        "B. X: β, Y: α, Z: β",
+        "C. X: β, Y: β, Z: α",
+        "D. X: α, Y: β, Z: α"
+      ],
+      "answer": "D",
+      "explanation": "U(235,92) -> Th(231,90): α; Th(231,90) -> Pa(231,91): β; Pa(231,91) -> Ac(227,89): α."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 38",
+      "question": "The atomic number of Tin is 50 and its mass number is 112. Which of the following is an isotope of Tin?",
+      "options": [
+        "A. ¹¹²₄₈X",
+        "B. ¹¹⁴₅₀X",
+        "C. ¹¹²₅₂X",
+        "D. ¹¹²₆₂X"
+      ],
+      "answer": "B",
+      "explanation": "Isotopes have the same atomic number (50) but different mass number (114)."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 39",
+      "question": "²³⁵₉₂U eventually decays to ²⁰⁷₈₂Pb. What is the number of α particles and β particles emitted during the decay?",
+      "options": [
+        "A. α: 7, β: 4",
+        "B. α: 7, β: 10",
+        "C. α: 14, β: 10",
+        "D. α: 28, β: 4"
+      ],
+      "answer": "A",
+      "explanation": "235 = 207 + 4x => x = 7 α-particles. 92 = 82 + 2(7) - y => y = 4 β-particles."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 41",
+      "question": "If the nucleus of an atom is represented by the symbol ²¹⁴₈₃X, it means that this atom has\n(1) 131 protons in its nucleus.\n(2) 83 electrons outside its nucleus.\n(3) 214 neutrons in its nucleus.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "Protons = 83; electrons = 83; neutrons = 214 - 83 = 131."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 39",
+      "question": "²³⁸₉₂U decays by emitting two α particles and two β particles. Which of the following represents the resulting nuclide?",
+      "options": [
+        "A. ²³⁴₉₀Th",
+        "B. ²³⁴₉₂U",
+        "C. ²³²₈₈Ra",
+        "D. ²³⁰₉₀Th"
+      ],
+      "answer": "D",
+      "explanation": "A = 238 - 2×4 = 230; Z = 92 - 2×2 + 2×1 = 90 (²³⁰₉₀Th)."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 39",
+      "question": "Which of the following symbols represents a neutron?",
+      "options": [
+        "A. ⁰₀n",
+        "B. ¹₀n",
+        "C. ⁰₁n",
+        "D. ¹₁n"
+      ],
+      "answer": "B",
+      "explanation": "A neutron has mass number 1 and charge 0: ¹₀n."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 40",
+      "question": "A radioactive nuclide W decays to a nuclide Z by emitting one α-particle and two β-particles as shown below.\nW --β--> X --α--> Y --β--> Z\nWhich of the following statements about nuclides W, X, Y and Z is/are correct?\n(1) W and Z are isotopes.\n(2) X has the greatest atomic number.\n(3) Y has the greatest mass number.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Let W be ¹⁰⁰₅₀W -> ¹⁰⁰₅₁X -> ⁹⁶₄₉Y -> ⁹⁶₅₀Z. (1) W and Z both have Z=50 (isotopes). (2) X has greatest Z=51. (3) W and X have mass 100 > Y's 96."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 40",
+      "question": "Which of the following is not an application of radioactivity?",
+      "options": [
+        "A. Carbon-14 dating",
+        "B. Examination of foetuses (babies not yet born)",
+        "C. Killing cancer cells in human bodies",
+        "D. Sterilization of food"
+      ],
+      "answer": "B",
+      "explanation": "Examination of foetuses uses ultrasound, not radioactivity."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 41",
+      "question": "In a factory producing aluminium sheets of 1 mm thickness, a thickness gauge is used to monitor the thickness of aluminium sheets. Which of the following states the correct radioactive source to be used in the thickness gauge and the reason behind?",
+      "image": "images/q16.png",
+      "options": [
+        "A. Source: α, Reason: The amount of α particles passing through aluminium depends on its thickness.",
+        "B. Source: β, Reason: The amount of β particles passing through aluminium depends on its thickness.",
+        "C. Source: β, Reason: β particles are less harmful to human beings.",
+        "D. Source: γ, Reason: γ radiation has the greatest penetrating power."
+      ],
+      "answer": "B",
+      "explanation": "β particles are partly absorbed by thin sheets of aluminium, so the amount passing through depends on thickness."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 39",
+      "question": "A nucleus X emits a beta particle to form a daughter nucleus Y. Which of the following statements is/are correct?\n(1) X and Y have the same number of neutrons.\n(2) The number of protons in X is greater than that in Y by 1.\n(3) The total numbers of neutrons and protons in X and Y are equal.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "ᴬ_Z X -> ᴬ_{Z+1} Y + ⁰_{-1}e. Mass number A (total neutrons and protons) is equal."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 39",
+      "question": "The above diagram shows the mass number A and atomic number Z of a few nuclides. The isotope of neptunium (Np) shown decays by emitting an α particle and then a β particle. Which of the following represents the resulting nuclide?",
+      "image": "images/q18.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "²³⁷₉₃Np --α--> ²³³₉₁X --β--> ²³³₉₂S."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 40",
+      "question": "Which of the following applications of radioactivity makes use of the fact that a radioactive nuclide has a constant half-life?",
+      "options": [
+        "A. Carbon-14 dating",
+        "B. Preservation of food",
+        "C. Smoke detectors",
+        "D. Thickness gauge"
+      ],
+      "answer": "A",
+      "explanation": "Carbon-14 dating relies on the constant half-life of C-14 to determine the age of ancient remains."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 41",
+      "question": "The below shows part of a radioactive series.\nP --α--> Q --β--> R --β--> S\nWhich of the following nuclei are isotopes of the same element?",
+      "options": [
+        "A. P and Q",
+        "B. P and R",
+        "C. P and S",
+        "D. Q and S"
+      ],
+      "answer": "C",
+      "explanation": "P(Z) -> Q(Z-2) -> R(Z-1) -> S(Z). P and S have the same atomic number Z."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 39",
+      "question": "Radium (²²⁶₈₈Ra) decays by emitting an α particle to form a product nucleus X. Which of the following shows the correct equation for this decay?",
+      "options": [
+        "A. ²²⁶₈₈Ra + α -> ²³⁰₉₀X",
+        "B. ²²⁶₈₈Ra -> ²²⁴₈₆X + α",
+        "C. ²²⁶₈₈Ra -> ²²²₈₆X + α",
+        "D. ²²⁶₈₈Ra -> ²²⁶₈₉X + α"
+      ],
+      "answer": "C",
+      "explanation": "²²⁶₈₈Ra -> ²²²₈₆X + ⁴₂α."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 42",
+      "question": "Which of the following is/are application(s) of radioactivity?\n(1) to estimate the age of ancient remains\n(2) to kill bacteria in food\n(3) to transmit signals over long distances",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Carbon-14 dating; (2) gamma irradiation of food; (3) microwaves are used for long-distance signal transmission."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 40",
+      "question": "A radioactive isotope ²³⁴₉₀Th undergoes a series of decay processes to form a daughter ²⁰⁶₈₂Pb. How many α-particles and β-particles have been emitted in this decay process?",
+      "options": [
+        "A. No. of α-particles: 6, No. of β-particles: 7",
+        "B. No. of α-particles: 7, No. of β-particles: 6",
+        "C. No. of α-particles: 7, No. of β-particles: 8",
+        "D. No. of α-particles: 8, No. of β-particles: 7"
+      ],
+      "answer": "B",
+      "explanation": "234 = 206 + 4x => x = 7 α-particles. 90 = 82 + 2(7) - y => y = 6 β-particles."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 42",
+      "question": "Which of the following are essential criteria in choosing radioactive sources as medical tracers in human bodies?\n(1) The sources should have a short half-life.\n(2) The radiation emitted should have a weak ionizing power.\n(3) The radiation emitted should not be deflected by an electric field.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Short half-life reduces harm to the body. (2) Weak ionizing power reduces harm. (3) Deflection in electric field is not a criterion."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 42",
+      "question": "In order to detect cracks in an underground oil pipe, an engineer proposes adding a radioactive source to the oil. Which of the following sources is most suitable?",
+      "options": [
+        "A. a γ source with a half-life of a few hours",
+        "B. a γ source with a half-life of several years",
+        "C. an α source with a half-life of a few hours",
+        "D. an α source with a half-life of several years"
+      ],
+      "answer": "A",
+      "explanation": "γ has great penetrating power to pass through the pipe and ground; a short half-life of a few hours reduces environmental harm."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 25",
+      "question": "A thorium nucleus (²³⁴₉₀Th) decays by emitting a β particle to form a daughter nucleus X. Which of the following equations represents this decay?",
+      "options": [
+        "A. ²³⁴₉₀Th -> ²³⁰₈₈X + β",
+        "B. ²³⁴₉₀Th -> ²³⁴₈₉X + β",
+        "C. ²³⁴₉₀Th -> ²³³₉₀X + β",
+        "D. ²³⁴₉₀Th -> ²³⁴₉₁X + β"
+      ],
+      "answer": "D",
+      "explanation": "β is ⁰_{-1}β, so mass number stays 234 and atomic number becomes 91."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 43",
+      "question": "X --α--> Y --β--> Z\nP --β--> Q --β--> R --α--> S\nIn the above two decay series, P and Y are two isotopes of the same element. Which of the following pairs of nuclides may be isotopes?\n(1) X and R\n(2) Y and S\n(3) Z and Q",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Let Z(P) = Z(Y) = n. Then Z(X) = n+2, Z(Z) = n+1; Z(Q) = n+1, Z(R) = n+2, Z(S) = n. All three pairs have matching atomic numbers."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 27",
+      "question": "Some fresh foods are exposed to γ radiations from radioactive isotopes for a short time so that the micro-organisms in the foods can be killed. Why are the irradiated foods not harmful to people who eat them?",
+      "options": [
+        "A. γ radiation is an electromagnetic wave.",
+        "B. γ radiation has a high penetrating power.",
+        "C. γ radiation does not have a high ionizing power.",
+        "D. γ radiation does not make the foods radioactive."
+      ],
+      "answer": "D",
+      "explanation": "Exposing food to γ radiation does not make the food radioactive, as no radioactive source remains in the food."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 25",
+      "question": "In the upper atmosphere, neutrons are produced by the action of cosmic rays. These neutrons interact with nitrogen nuclei as shown in the following reaction:\n¹₀n + ¹⁴₇N -> X + ¹₁H\nElement X will then emit a β particle. The nuclear reaction is as follows: X -> Y + ⁰_{-1}β.\nWhat is the final product Y?",
+      "options": [
+        "A. ¹⁴₆C",
+        "B. ¹³₆C",
+        "C. ¹⁴₇N",
+        "D. ¹³₇N"
+      ],
+      "answer": "C",
+      "explanation": "X is ¹⁴₆C. Then ¹⁴₆C -> ¹⁴₇N + ⁰_{-1}β. Final product Y is ¹⁴₇N."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 25",
+      "question": "X --α--> Y --β--> Z\nThe above shows part of a decay series. Which of the following deductions is/are correct?\n(1) X and Z are isotopes of the same element.\n(2) X has two more neutrons than Z.\n(3) Z has one more proton than Y.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Let X be ¹⁰⁰₅₀X -> ⁹⁶₄₈Y -> ⁹⁶₄₉Z. (1) Z(X)=50 ≠ Z(Z)=49. (2) N(X)=50, N(Z)=47 (3 more). (3) Z has 49 protons, Y has 48 protons."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 25",
+      "question": "The diagram shows the mass number and atomic number of a radioactive nuclide K. After undergoing the following decays, it becomes Z.\nK --α--> X --β--> Y --γ--> Z\nWhich of the following nuclides represents Z?",
+      "image": "images/q31.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "A",
+      "explanation": "K is (234, 84) -> X(230, 82) -> Y(230, 83) -> Z(230, 83), which is P."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 24",
+      "question": "A ²³⁸₉₂U nuclide undergoes a certain number of α and β decays and becomes ²¹⁰₈₂Pb. Find the number of β particles emitted.",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "answer": "C",
+      "explanation": "238 = 210 + 4α => α = 7. 92 = 82 + 2×7 - β => β = 4."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 33",
+      "question": "A stationary radioactive nucleus of mass number N emits an alpha particle, leaving a daughter nucleus of mass number N - 4. The ratio of the kinetic energy of the alpha particle to the kinetic energy of the daughter nucleus is",
+      "options": [
+        "A. (N - 4) / 4",
+        "B. N / (N - 4)",
+        "C. (N - 4)² / N",
+        "D. (N - 4)² / 4²"
+      ],
+      "answer": "A",
+      "explanation": "By conservation of momentum, p_α = p_nucleus. Since KE = p²/(2m), KE ∝ 1/m, so KE_α / KE_nucleus = m_nucleus / m_α = (N - 4) / 4."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 45",
+      "question": "A stationary U-238 nucleus undergoes α-decay. What is the ratio of the kinetic energy of the daughter nucleus to that of the α-particle?",
+      "options": [
+        "A. 238 : 4",
+        "B. 4 : 238",
+        "C. 234 : 4",
+        "D. 4 : 234"
+      ],
+      "answer": "D",
+      "explanation": "KE_daughter / KE_α = m_α / m_daughter = 4 / (238 - 4) = 4 / 234."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 44",
+      "question": "²²⁶₈₈Ra decays to ²²²₈₆Rn with a half-life of 1600 years. Which of the following statements is/are correct?\n(1) Alpha particle is given out in the decay.\n(2) All ²²⁶₈₈Ra has decayed after 3200 years.\n(3) The half-life of ²²⁶₈₈Ra can be shortened by heating.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) ²²⁶₈₈Ra -> ²²²₈₆Rn + ⁴₂He. (2) Takes infinite time to decay completely. (3) Half-life is unaffected by temperature."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 43",
+      "question": "²²⁶₈₈Ra undergoes a series of decay to become the stable end-product ²⁰⁶₈₂Pb. What is the number of β-particles emitted in this series?",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 10",
+        "D. 14"
+      ],
+      "answer": "A",
+      "explanation": "226 = 206 + 4x => x = 5. 88 = 82 + 2(5) - y => y = 4 β-particles."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 44",
+      "question": "In β-decay, a neutron inside the nucleus changes into a proton and an electron, which is emitted as a β-particle. Radioactive nuclide plutonium ²⁴⁴₉₄Pu becomes lead ²⁰⁸₈₂Pb after a series of alpha and beta decays. Throughout the whole process, how many neutrons inside a ²⁴⁴₉₄Pu nucleus have undergone such change?",
+      "options": [
+        "A. 3",
+        "B. 6",
+        "C. 9",
+        "D. 12"
+      ],
+      "answer": "B",
+      "explanation": "244 = 208 + 4a => a = 9 α-particles. 94 = 82 + 9×2 - b => b = 6 β-particles. Thus 6 neutrons underwent β-decay."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 42",
+      "question": "A radioactive source having a half-life of 5.3 years has an initial activity of 2500 Bq. A cancer treatment requires 10 seconds of irradiation of this source to give a certain number of radiation particles on a cancer site. If the same treatment is required after 2 years by this radioactive source, what should be the time of irradiation to give the same number of radiation particles?",
+      "options": [
+        "A. 13 s",
+        "B. 15 s",
+        "C. 18 s",
+        "D. 21 s"
+      ],
+      "answer": "A",
+      "explanation": "After 2 years, A = 2500 × (1/2)^(2/5.3) = 1925 Bq. Since ΔN = A Δt, 2500 × 10 = 1925 × t => t = 13 s."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 36",
+      "question": "Isotopes of an element have different mass number A and neutron number N. Which of the following N - A plots correctly shows the relationship of N and A for any given element?",
+      "image": "images/q39_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "A = Z + N => N = A - Z, a straight line with slope +1 and negative y-intercept (-Z)."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 34",
+      "question": "²³⁸₉₂U undergoes α - β - β - α decay and becomes a nuclide X. What are the atomic number and mass number of X?",
+      "options": [
+        "A. atomic number: 90, mass number: 230",
+        "B. atomic number: 90, mass number: 234",
+        "C. atomic number: 88, mass number: 230",
+        "D. atomic number: 88, mass number: 234"
+      ],
+      "answer": "A",
+      "explanation": "Z = 92 - 2 + 1 + 1 - 2 = 90. A = 238 - 4 - 0 - 0 - 4 = 230."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 31",
+      "question": "Nucleus W decays to nucleus Z as shown: W --α--> X --β--> Y --β--> Z\nWhich of the following statements is/are correct?\n(1) Nucleus X has 1 more proton than nucleus Y.\n(2) Nucleus W has 2 more neutrons than nucleus X.\n(3) W and Z are isotopes of the same element.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Let W be ¹⁰⁰₅₀W -> ⁹⁶₄₈X -> ⁹⁶₄₉Y -> ⁹⁶₅₀Z. (1) X has 1 fewer proton than Y. (2) W has 50 neutrons, X has 48 (2 more). (3) W and Z both have 50 protons."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 33",
+      "question": "A piece of ancient wood is dated using carbon-14 dating method. It registers a corrected count rate of 11.0 counts per minute while a fresh wood sample cut from the same kind of trees gives a corrected count rate of 15.6 counts per minute. What is the approximate age of the wood found in the archaeological site? Given: half-life of carbon-14 is 5730 years.",
+      "options": [
+        "A. 890 years",
+        "B. 1300 years",
+        "C. 2000 years",
+        "D. 2900 years"
+      ],
+      "answer": "D",
+      "explanation": "11.0 = 15.6 × (1/2)^(t/5730) => t = 2888 ≈ 2900 years."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 32",
+      "question": "X and Y are two radioactive nuclides. The ratio of the mass of an atom of X to that of an atom of Y is 1 : 2. The half-lives of X and Y are T and 2T respectively. If two samples consisting of purely X and Y respectively have the same initial mass, find the ratio of the number of undecayed nuclei of X to that of Y after a period of 4T.",
+      "options": [
+        "A. 1 : 4",
+        "B. 1 : 2",
+        "C. 1 : 1",
+        "D. 2 : 1"
+      ],
+      "answer": "B",
+      "explanation": "Initial nuclei ratio N_X0 : N_Y0 = 2 : 1 (let 2N₀ and N₀). After 4T: N_X = 2N₀ (1/2)^(4T/T) = 1/8 N₀; N_Y = N₀ (1/2)^(4T/2T) = 1/4 N₀. Ratio N_X : N_Y = 1 : 2."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 31",
+      "question": "Nuclide P can decay into nuclide T through either process P -> Q -> R -> T or process P -> Q -> S -> T as shown. Which deductions below are correct?\n(1) P and T are isotopes of the same element.\n(2) Q and S have the same number of protons.\n(3) S has one more neutron than R.",
+      "image": "images/q44.png",
+      "options": [
+        "A. (1) and (2) only",
+        "B. (1) and (3) only",
+        "C. (2) and (3) only",
+        "D. (1), (2) and (3)"
+      ],
+      "answer": "B",
+      "explanation": "From P(a, b) -> Q(a, b+1) -> R(a-4, b-1) -> T(a-4, b), and Q -> S(a, b+2) -> T(a-4, b). (1) P and T both have atomic number b (isotopes). (2) Q has b+1, S has b+2 protons. (3) N(S) = a - (b+2) = a - b - 2; N(R) = (a-4) - (b-1) = a - b - 3, so S has 1 more neutron than R."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 32",
+      "question": "The decay constant of a radioisotope of an element",
+      "options": [
+        "A. is random.",
+        "B. depends on pressure and temperature.",
+        "C. is directly proportional to the number of nucleons in the isotope.",
+        "D. is an identifying characteristic of that isotope."
+      ],
+      "answer": "D",
+      "explanation": "The decay constant is an intrinsic, identifying characteristic of a radioisotope, independent of pressure and temperature."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 33",
+      "question": "Two radioactive samples P and Q are freshly prepared. It is found that when 15/16 of all the nuclei of P have decayed, 63/64 of all the nuclei of Q have also decayed. Find the ratio (half-life of P) / (half-life of Q).",
+      "options": [
+        "A. 1 : 4",
+        "B. 2 : 3",
+        "C. 3 : 2",
+        "D. 4 : 1"
+      ],
+      "answer": "C",
+      "explanation": "1 - 15/16 = 1/16 = (1/2)^4 (4 half-lives of P); 1 - 63/64 = 1/64 = (1/2)^6 (6 half-lives of Q). Since 4 t_P = 6 t_Q, t_P / t_Q = 6 / 4 = 3 : 2."
+    },
+    {
+      "id": 47,
+      "type": "long",
+      "year": "HKCE 1980 Paper I - 9",
+      "question": "(a) A factory aims at producing aluminium sheets of 1 mm thickness. A radioactive source and a detector is used to monitor the thickness of the aluminium sheet manufactured as shown in the figure below.\n(i) State what type of source (α, β or γ) should be used. (1 mark)\n(ii) Explain briefly why the other two types of source are not used. (2 marks)\n(b) Give TWO other applications of radioactivity. (2 marks)",
+      "images": [
+        "images/q47.png"
+      ],
+      "marking_scheme": "(a) (i) β should be used. [1]\n(ii) α is not used because it is totally absorbed by the aluminium sheet (or its penetrating power is too weak). [1]\nγ is not used because the count rate would not be affected significantly by the aluminium sheet (or its penetrating power is too strong). [1]\n(b) Any TWO of: radiotherapy, estimate the age of archaeological samples, medical tracer, sterilization, leakage test of underground oil pipes, smoke detection. (Thickness gauge NOT acceptable.) [2]"
+    },
+    {
+      "id": 48,
+      "type": "long",
+      "year": "HKCE 1981 Paper I - 9",
+      "question": "(a) ²³⁸₉₂U is a radioactive source giving α, β and γ radiations.\n(i) If ²³⁸₉₂U decays by emitting four α-particles and two β-particles, what will be the atomic number and mass number of the resulting nucleus? (6 marks)\n(ii) A GM counter is placed at A as shown in Figure 1 about 20 cm from the source. What types of radiation can be received by the counter at A? (2 marks)\n(iii) An electric field is applied across the metal plates M and N as shown in Figure 2 so that M is connected to the positive terminal and N is connected to the negative terminal of a voltage supply. The GM counter is now moved to B about 20 cm from the source. Describe and explain what happens to the count-rate. (2 marks)\n(b) A volume of solution containing a radioactive isotope with an activity of 4400 Bq is now injected into the blood stream of a patient. After 20 hours the activity of 10 cm³ of blood becomes 2 Bq. If the half-life of the isotope is 10 hours, estimate the volume of blood inside the person. (3 marks)\n(c) If an α-particle is emitted from an atom of ²²⁴₈₈Ra during the decay process, what will be the mass number and the atomic number of the daughter atom? (2 marks)",
+      "images": [
+        "images/q48.png"
+      ],
+      "marking_scheme": "(a) (i) Atomic number = 92 - 4×2 + 2 = 86 [3]; Mass number = 238 - 4×4 = 222 [3]\n(ii) β and γ [2]\n(iii) Count-rate decreases [1] since only background radiation can be detected at point B. [1]\n(b) After 20 hours: A = 4400 × (1/2)^2 = 1100 [1]\nBy 10 / V = 2 / 1100 [1] => Volume of blood = 5500 cm³ [1]\n(c) Mass number = 224 - 4 = 220 [1]; Atomic number = 88 - 2 = 86 [1]"
+    },
+    {
+      "id": 49,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 8",
+      "question": "(a) What are the mass numbers of\n(i) α-particles,\n(ii) β-particles, and\n(iii) neutrons? (3 marks)\n(b) The parent α source is ²²⁶₈₈Ra. If the daughter nucleus of Ra after α decay is ᴬ_Z X, write down the equation of the α-decay. (3 marks)\n(c) If ²³⁴₉₁X decays by emitting one α particle and one β particle to form a stable product nucleus Y, what will be the atomic number and mass number of Y? (2 marks)\n(d) The above figure shows a radioactive decay series: A -> B -> C -> D -> E.\n(i) State what particles are emitted at each stage. (4 marks)\n(ii) What is the mass number of C? (1 mark)",
+      "images": [
+        "images/q49.png"
+      ],
+      "marking_scheme": "(a) (i) 4 [1]; (ii) 0 [1]; (iii) 1 [1]\n(b) ²²⁶₈₈Ra -> ²²²₈₆X + ⁴₂α [3]\n(c) atomic number = 91 - 2 + 1 = 90 [1]; mass number = 234 - 4 = 230 [1]\n(d) (i) A->B: α particle [1]; B->C: β particle [1]; C->D: α particle [1]; D->E: α particle [1]\n(ii) Mass number of C = 141 + 92 = 233 [1]"
+    },
+    {
+      "id": 50,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 7",
+      "question": "(a) Two metal plates X and Y are connected to a sensitive ammeter and an extra high tension supply (E.H.T.). A lead box P is placed near the metal plates as shown in the below figure.\n(i) Sketch the electric field pattern between X and Y. The direction of the field should be shown. (2 marks)\n(ii) If a radioactive source emitting α particles is placed in P, the ammeter shows that a current is flowing. Explain why there is a current. (2 marks)\n(iii) Explain what happens to the ammeter reading if the source in (ii) is replaced by one emitting γ rays? (2 marks)\n(iv) Suppose now a radioactive source ²³⁴₉₁Pa is placed in P. ²³⁴₉₁Pa decays by emitting a β particle and γ rays to form a daughter nucleus U.\n(1) Write down an equation for the decay. (1 mark)\n(2) On the below figure, sketch and label the paths of the radiation emitted by the source. (2 marks)\n(b) Leaks in underground oil pipes can be detected by adding a small amount of radioactive source into the oil being pumped. Oil flows out from the leaks and radioactivity is detected on the ground around the leaks.\n(i) Which type of source (α, β or γ) is suitable? Explain briefly. (2 marks)\n(ii) Two sources emitting the suitable type of radiation of half-lives 50 years and 10 hours are available. Which one should be used? Explain briefly. (3 marks)",
+      "images": [
+        "images/q50_1.png",
+        "images/q50_2.png"
+      ],
+      "marking_scheme": "(a) (i) <Direction of electric field lines is downwards> [1]; <The electric field lines are parallel and evenly spaced> [1]\n(ii) Air molecules are ionized by α particles. [1] The ions then move to the metal plates to conduct a current. [1]\n(iii) The ammeter reading decreases (or becomes zero) [1] since the ionizing power of γ radiation is very weak. [1]\n(iv) (1) ²³⁴₉₁Pa -> ²³⁴₉₂U + ⁰_{-1}β + γ [1]\n(2) <β is deflected upwards> [1]; <γ is not deflected> [1]\n(b) (i) A γ source should be used [1] since the penetrating power of γ is high enough to reach the ground. [1]\n(ii) The source with half-life 10 hours should be used [1] because it gives less pollution / causes less harmful effect to the environment as its activity disappears quickly. [2]",
+      "marking_scheme_images": [
+        "images/q50_ms1.png",
+        "images/q50_ms2.png"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 7",
+      "question": "In an experiment to measure the half-life of a radioactive isotope of sodium in a place where the background count rate is 100 counts per minute, the following result is obtained:\n(a) Suggest TWO major sources of background radiation. (2 marks)\n(b) Plot the graph of the CORRECTED count rate against time on graph paper. Hence find the half-life of the isotope. (6 marks)\n(c) By considering its half-life, state whether the isotope is suitable to be used for injecting into a patient's vein so as to investigate his blood circulation. Give your reason. (3 marks)",
+      "images": [
+        "images/q51_1.png",
+        "images/q51_2.png"
+      ],
+      "marking_scheme": "(a) Any TWO of: cosmic radiation from space, radiation from rocks, radiation from air, radiation from food. [2]\n(b) <Two axes labelled correctly> [1], <Suitable scales chosen> [1], <At least 5 points plotted correctly> [1], <Smooth curve drawn> [1], Table/corrected values [1]; Half-life = 15 hours <14-16 hours acceptable> [1]\n(c) Yes, it is suitable. [1] The half-life is long enough for the doctor to diagnose the patient [1] and short enough to cause less harmful effect on the patient. [1]",
+      "marking_scheme_images": [
+        "images/q51_ms.png"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 6",
+      "question": "The below figure shows part of a decay series.\n(a) From the figure, name the particle which is emitted in each of the following changes:\n(i) A -> B;\n(ii) B -> C. (2 marks)\n(b) State two nuclides in the series which are isotopes of each other. (1 mark)\n(c) The final stable nuclide of the series is X, whose atomic number is 82 and the number of neutrons is 126.\n(i) Find the mass numbers of A and X. (2 marks)\n(ii) Find the total number of α particles emitted from A to X. (2 marks)\n(d) Some of the nuclides in the figure also emit γ-radiation when they decay. However, it is impossible to identify these nuclides from the figure. Explain briefly. (2 marks)\n(e) A GM counter is placed 20 cm from a radioactive source which undergoes the decay as shown in the above figure. The corrected count rates obtained in three consecutive minutes are 1027, 1011 and 1018 counts per minute respectively.\n(i) What type(s) of radiation emitted by the source can reach the counter? Explain briefly. (2 marks)\n(ii) Explain what is meant by a CORRECTED count rate. (2 marks)\n(iii) Explain briefly why the three readings differ from each other. (2 marks)",
+      "images": [
+        "images/q52.png"
+      ],
+      "marking_scheme": "(a) (i) α particle [1]; (ii) β particle [1]\n(b) A and D (or B and E) [1]\n(c) (i) Mass number of A = 142 + 90 = 232 [1]; Mass number of X = 126 + 82 = 208 [1]\n(ii) Total number of α particles emitted = (232 - 208)/4 = 6 [2]\n(d) γ emission does not change the atomic number and mass number of the nuclide. [2]\n(e) (i) β and γ radiation can reach the counter because their ranges in air are longer than 20 cm. [2]\n(ii) A corrected count rate is equal to the recorded count rate minus the background count rate. [2]\n(iii) The readings differ due to the random nature of radiation. [2]"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 6",
+      "question": "A factory produces detergent contained in plastic bottles. The following method is used to monitor the amount of detergent contained in each bottle: a radioactive source is placed on one side of the conveyor belt at the level to which the detergent is expected to fill and a detector is placed at the same level on the other side as shown in the figure above.\n(a) Which type of radioactive source (α, β or γ) should be used? Explain briefly why the other two types are not suitable. (3 marks)\n(b) Suggest one suitable detector for the above system. (1 mark)\n(c) Explain how the monitoring system can detect bottles of detergent that have not been filled up to the required level. (3 marks)\n(d) Two sources emitting the suitable type of radiation of half-lives 10 minutes and 5 years are available.\n(i) Explain what is meant by the half-life of a radioactive source. (2 marks)\n(ii) Which source should be used? Explain briefly. (3 marks)\n(e) State two safety precautions that factory workers should take when handling radioactive sources. (2 marks)",
+      "images": [
+        "images/q53.png"
+      ],
+      "marking_scheme": "(a) A β source should be used. [1] An α source is not suitable because α particles cannot pass through the container. [1] A γ source is not suitable because γ radiation is too penetrating. [1]\n(b) A GM tube (or GM counter) [1]\n(c) If a bottle not filled up to the required level passes the source, the counter will record a much higher reading than that when an acceptable bottle passes [2], since the radiation does not pass through the detergent and hence is not absorbed. [1]\n(d) (i) The time taken for half of the number of undecayed nuclei in the source to decay (or activity to fall to half of its initial value). [2]\n(ii) The source with half-life 5 years should be used [1] because the source decays slowly / its activity is stable for a long time. [2]\n(e) Any TWO of: wearing film badges, working behind lead-glass windows, handling with forceps/remote robots, wearing protective coveralls/gloves, not pointing at people, storing in lead castles. [2]"
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "HKCE 1997 Paper I - 6",
+      "question": "Two metal plates are connected to a high voltage d.c. supply and a galvanometer as shown in the Figure above. When a radioactive source X emitting α particles is placed very near the metal plates, the galvanometer shows that a current is flowing. When X is moved a small distance away from the two plates, the galvanometer reading quickly drops to zero.\n(a) Explain why there is a current and why it is present only when X is very near the metal plates. (3 marks)\n(b) ²²⁰₈₆X decays by emitting an α particle to form a stable nucleus Y. Write down an equation for the decay. What is the neutron number of Y? (3 marks)\n(c) How would the galvanometer reading be affected if X is replaced by a β source? Explain briefly. (2 marks)\n(d) X is placed very near the metal plates and the galvanometer reading is recorded every 30 seconds. The results obtained are shown below:\n(i) Plot a graph of current against time on graph paper. (4 marks)\n(ii) Hence find the half-life of X. (Note: You may assume that the activity of the source is directly proportional to the current.) (1 mark)\n(e) Explain why X is not suitable for use as tracers. (1 mark)",
+      "images": [
+        "images/q54_1.png",
+        "images/q54_2.png",
+        "images/q54_3.png"
+      ],
+      "marking_scheme": "(a) Some air molecules are ionized by the α-particles. [1] The ions then move to the two respective plates to form a current. [1] As α-particles have a very short range in air, the source must be placed very close to the plates. [1]\n(b) ²²⁰₈₆X -> ²¹⁶₈₄Y + ⁴₂α [2]; The neutron number of Y is 132. [1]\n(c) The galvanometer reading decreases (or becomes very small) [1] because the ionizing power of β-particles is weaker. [1]\n(d) (i) <Labelled axes with units> [1], <An appropriate scale> [1], <Correct points plotted> [1], <Smooth curve> [1]\n(ii) From the graph, half-life = 52 s <50 s to 54 s acceptable> [1]\n(e) Any ONE of: penetrating power of α-particles is too low / half-life of X is too short. [1]",
+      "marking_scheme_images": [
+        "images/q54_ms.png"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKCE 1998 Paper I - 6",
+      "question": "The radioactive isotope of sodium, ²⁴₁₁Na, decays by emitting a β particle to form a stable isotope of magnesium (Mg).\n(a) Write down an equation for the decay. (2 marks)\n(b) Suppose you are given the following apparatus: a GM counter, a sheet of paper and a 5 mm thick aluminium sheet.\nDescribe how you can demonstrate that ²⁴₁₁Na emits β particles and does not emit α particles. (4 marks)\n(c) The half-life of ²⁴₁₁Na is 15 hours. A sample of ²⁴₁₁Na with an activity of 32 × 10³ disintegrations per second is injected into the blood stream of a patient. After 45 hours, 6 cm³ of blood is taken out from the patient's body and its activity is found to be 5 disintegrations per second.\n(i) How many half-lives of ²⁴₁₁Na will have elapsed after 45 hours? (1 mark)\n(ii) Estimate the volume of blood in the patient's body. (3 marks)\n(iii) Suggest two reasons for using ²⁴₁₁Na in this dilution test. (2 marks)\n(d) State an application of radioactive isotopes, other than tracers, in each of the following fields:\n(i) Medicine (1 mark)\n(ii) Industry (1 mark)",
+      "marking_scheme": "(a) ²⁴₁₁Na -> ²⁴₁₂Mg + ⁰_{-1}β [2]\n(b) Hold GM tube close to source and note reading. [1] Insert a piece of paper; count rate remains unaffected => no α particles. [2] Insert the aluminium sheet; count rate drops significantly => emits β particles. [1]\n(c) (i) 45 / 15 = 3 [1]\n(ii) Total activity after 45 h = 32 × 10³ × (1/2)³ = 4000 [1]; V / 6 = 4000 / 5 [1] => V = 4800 cm³ [1]\n(iii) Any TWO of: half-life long enough for diagnosis, half-life short enough to reduce harm, daughter Mg is stable/harmless. [2]\n(d) (i) Radiotherapy / sterilization of medical equipment [1]; (ii) Thickness gauge / food preservation / leakage detection / smoke detector [1]"
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 11",
+      "question": "(a) X and Y are two radioactive nuclides with half-lives of 12 hours and 2.6 years respectively. Both two nuclides decay by emitting a β particle to form stable product nuclides.\n(i) After emitting a β particle, how would the atomic number and mass number of nuclide X be changed? (2 marks)\n(ii) Describe the changes in activity (in disintegrations per second) of a specimen of nuclide X and a specimen of Y after one day. (2 marks)\n(iii) Comment on the following statement: 'The mass of the specimen containing nuclide X will be reduced by approximately half in 12 hours.' (2 marks)\n(b) A factory produces aluminium sheets 1 mm in thickness. The thickness of the sheets is monitored by a gauge as shown in the figure below. A β source is used in the gauge.\n(i) Explain why α and γ sources are not used in the gauge. (2 marks)\n(ii) Which of the nuclides (X or Y) is more suitable to use as the radioactive source? Explain your answer. (2 marks)\n(iii) The count rate recorded should be around 90 counts per second when the thickness of the aluminium sheet is 1 mm. On a certain day when the gauge is operating properly, the following data are recorded:\nDescribe and explain the variation in the readings in the above table. (4 marks)",
+      "images": [
+        "images/q56_1.png",
+        "images/q56_2.png"
+      ],
+      "marking_scheme": "(a) (i) Atomic number increases by one. [1] Mass number remains unchanged. [1]\n(ii) Activity of X falls to a quarter of its original value. [1] Activity of Y remains approximately unchanged. [1]\n(iii) As the mass of β particles emitted is very small, [1] the mass of the specimen would almost remain unchanged after 12 hours. [1]\n(b) (i) α source: penetrating power too low. [1] γ source: penetrating power too high. [1]\n(ii) Nuclide Y is more suitable [1] as its activity remains stable over a longer period of time. [1]\n(iii) Reading remains steady from t = 0 to 50 s and 80 to 100 s [1]; small variation is due to random nature of radioactive decay. [1] Reading drops significantly from t = 60 to 70 s [1]; the aluminium sheet in this period is thicker than normal. [1]"
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 10",
+      "question": "Iodine-131 (¹³¹₅₃I) is a radioisotope which decays by emitting a β-particle and γ rays. It is used in hospitals to test the kidneys of patients. During the test, an iodine-131 solution is injected into the bloodstream of a patient. As the blood passes through the kidney, iodine-131 will be absorbed by the kidney and eventually excreted out of the body with urine. If the kidney is not functioning properly, both the absorption and excretion rates of iodine-131 will decrease. A γ-detector is placed near the kidneys of the patient to detect the activity of the radiation coming from the kidneys as shown in the above figure.\n(a) Using X to denote the daughter nucleus, write down an equation for the decay of an iodine-131 nucleus. (2 marks)\n(b) Explain why the β-particles emitted by iodine-131 fail to reach the detector. (1 mark)\n(c) The half-life of iodine-131 is 8 days.\n(i) State the meaning of 'half-life'. (2 marks)\n(ii) For safety purposes, the activity of iodine-131 solution in the test should not exceed 1.5 × 10⁶ disintegrations per second. When an iodine-131 solution is prepared, its activity is 6 × 10⁶ disintegrations per second. How many days after preparation would the solution be suitable for the test? (2 marks)\n(iii) The above graph shows the variation of the activities of the radiation detected from the right and left kidneys of a patient with time. Which kidney do you think is not functioning properly? Explain your answer. (3 marks)\n(iv) Besides iodine-131, technetium-99m is another radioisotope that can be used in the kidney test. Technetium-99m emits γ radiation only and its half-life is 6 hours. Which of these two sources do you think is more preferable for use in the kidney test? Explain your answer. (4 marks)",
+      "images": [
+        "images/q57_1.png",
+        "images/q57_2.png"
+      ],
+      "marking_scheme": "(a) ¹³¹₅₃I -> ¹³¹₅₄X + ⁰_{-1}β (or + γ) [2]\n(b) The β particles fail to pass through / are absorbed by the human body. [1]\n(c) (i) Time taken for the activity of the source to drop to half of its initial value. [2]\n(ii) No. of half-lives = 2 [1]; suitable after 2 × 8 = 16 days [1]\n(iii) The left kidney is not functioning properly [1] since the activity in the left kidney increases at a lower rate. [2]\n(iv) Technetium-99m is more preferable [1] since it has a shorter half-life [1] and does not emit β particles, [1] so it causes less harmful effect to the patient. [1]"
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 9",
+      "question": "Figure 1 shows a smoke detector. The circuit inside the detector is shown in Figure 2. A small amount of the radioisotope americium-241 (²⁴¹₉₅Am) is placed between two electrodes. The two electrodes are connected to a battery and an alarm circuit. The detector has slots in it to allow air flow.\n(a) An americium-241 nucleus decays by emitting an α-particle to form a daughter nucleus neptunium (Np), with a half-life of 432 years.\n(i) Write down an equation for the decay of an americium-241 nucleus. (2 marks)\n(ii) Find the number of neutrons in the daughter nucleus. (1 mark)\n(b) Under normal conditions, a small current flows in the circuit inside the detector. However, when smoke particles enter the detector, the current drops significantly. This triggers the alarm to sound.\n(i) Explain why a current flows between the electrodes under normal conditions. (3 marks)\n(ii) Suggest one possible reason why the current drops when smoke particles enter the detector. (2 marks)\n(c) Explain why it is preferable for the radioactive source used in smoke detectors to have a long half-life. (2 marks)\n(d) Carbon-14 (¹⁴₆C) is a radioisotope which decays by emitting β particles and has a half-life of 5700 years. Explain whether this source is suitable for use in smoke detectors or not. (2 marks)\n(e) People are concerned about the biological hazards of radiation. If you are the manufacturer of the above described smoke detector, how would you explain to the public that using the detector will not pose any health hazard? (2 marks)",
+      "images": [
+        "images/q58.png"
+      ],
+      "marking_scheme": "(a) (i) ²⁴¹₉₅Am -> ²³⁷₉₃Np + ⁴₂α [2]\n(ii) Number of neutrons = 237 - 93 = 144 [1]\n(b) (i) α-particles ionize air to give ions. [2] Ions move to the electrodes to give a current. [1]\n(ii) Smoke particles block the movement of charged particles, [1] so fewer ions reach the electrodes and current drops. [1]\n(c) Activity remains stable for a long period of time, [1] so the detector can be used longer without frequent replacement. [1]\n(d) As β particles have weaker ionizing power, [1] the current will be extremely small, so Carbon-14 is not suitable. [1]\n(e) Any ONE of: radiation dose is very small / much less than background radiation / very weak source / α-particles have very short range in air. [2]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 7",
+      "question": "Read the following passage about Iodine-131 therapy and answer the questions that follow.\nIodine-131 is a radioisotope which emits β and γ radiation. It can be used for thyroid cancer treatment.\nA patient suffering from thyroid cancer will first undergo an operation to have the thyroid gland removed. However, some thyroid tissue may remain in the neck of the patient or may be carried in the blood stream to other parts of the body. Iodine-131 is then used to trace and get rid of the remaining thyroid tissue in the body.\nIodine-131 therapy consists of two stages. In Stage 1, the patient will take a low dose of Iodine-131 to trace the remaining thyroid tissue. A detector is placed near the patient to monitor the activity of the radiation coming from the patient.\nIn case any remaining thyroid tissue is spotted in Stage 1, the patient will then take a higher dose of Iodine-131 in Stage 2. The iodine will be absorbed by the thyroid tissue and the radiation emitted can kill the cancer cells.\nSpecial hospital rooms are designed for patients who receive Stage 2 of the therapy. The rooms have metallic shielding in the doors and reinforced walls. Inside the rooms, there are plastic covers on the furniture, doors, handles and switches.\n(a) Explain why, in Stage 1, β radiation from the patient cannot be detected by the detector. (1 mark)\n(b) In Stage 2, which kind of radiation is more effective in killing cancer cells? Explain your answer. (2 marks)\n(c) State one special feature of the hospital rooms designed for patients receiving Stage 2 of the therapy and explain its function. (2 marks)",
+      "marking_scheme": "(a) The penetrating power of β radiation is too low / cannot penetrate through human body. [1]\n(b) β radiation is more effective [1] since its ionizing power is higher than γ radiation. [1]\n(c) Metallic shielding in doors and walls prevents radiation from leaking out [2] (OR plastic covers prevent other persons using the room from being contaminated [2])."
+    },
+    {
+      "id": 60,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 7",
+      "question": "Radon-222 (Rn-222) has a half-life of 3.8 days and undergoes a radioactive decay series as shown in the Figure below to become a stable nuclide Lead-206 (Pb-206).\n(a) Estimate the mass of undecayed Rn-222 after 15.2 days if its initial mass is 1 × 10⁻⁵ g. (2 marks)\n(b) State the nuclear radiation emitted in process (1) indicated in the above Figure. (1 mark)\n(c) Write down a nuclear equation for process (2) indicated in the above Figure. (2 marks)\n(d) Determine the total number of α particles and the total number of β particles emitted in the radioactive decay series from Rn-222 to Pb-206. (4 marks)",
+      "images": [
+        "images/q60.png"
+      ],
+      "marking_scheme": "(a) Number of half-lives = 15.2 / 3.8 = 4 [1]; Mass left = 1 × 10⁻⁵ × (1/2)⁴ = 6.25 × 10⁻⁷ g [1]\n(b) α [1]\n(c) ²¹⁴₈₂Pb -> ²¹⁴₈₃Bi + ⁰_{-1}β [2]\n(d) 222 - 206 = 4a => a = 4 [2]; 86 - 82 = 4×2 - b => b = 4 [2]"
+    },
+    {
+      "id": 61,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 8",
+      "question": "Read the following passage about low-level radioactive waste and answer the questions that follow.\nLow-level Radioactive Waste\nIndustrial, medical and educational institutions in Hong Kong generate small amounts of low-level radioactive waste. Such waste produces no detectable heat output and is of low radioactive level. Weakened radiation sources from hospitals and educational institutions are examples of low-level radioactive waste.\nFor many years, most of the waste had been stored in disused tunnels and hospitals. The Government considers that in the long run the low-level radioactive waste should be stored in a purpose-built facility. After about two years of construction, the Low-level Radioactive Waste Storage Facility (the Facility) (see the Figure below) at Siu A Chau, an uninhabited island to the southwest of Lantau Island, was successfully commissioned and began its operation in July 2005. It comprises a shielded waste storage vault, a fully equipped laboratory, an automatic control room, an advanced wastewater treatment plant and specially designed waste reception and processing area. The radiation levels inside and outside the Facility are continuously monitored to ensure safe operation.\n(a) State one characteristic of low-level radioactive waste. (1 mark)\n(b) Explain why Siu A Chau is suitable for the storage of low-level radioactive waste. (1 mark)\n(c) Suggest an instrument to monitor the radiation levels inside and outside the Facility. (1 mark)\n(d) In hospitals, radioactive sources are used as tracers. The radioactive source is injected into a patient's body and the radiation level is monitored with detectors outside the body. Explain why γ source is suitable for using as tracers. (2 marks)",
+      "images": [
+        "images/q61.png"
+      ],
+      "marking_scheme": "(a) Produces no detectable heat output / has a low radioactive level. [1]\n(b) It is an uninhabited place. [1]\n(c) GM counter (or GM tube) / photographic film [1]\n(d) Weak ionizing power (less harmful to body) OR strong penetrating power (can pass through body to be detected outside). [2]"
+    },
+    {
+      "id": 62,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 7",
+      "question": "Carbon-14 dating can be used to identify the age of some objects. Living organisms contain a constant proportion of carbon-14. After an organism dies, the amount of carbon-14 in it decreases due to decays. We can estimate the age of an object by measuring the activity of carbon it contains.\n(a) Carbon-14 undergoes decay as shown in the following nuclear equation, where D denotes the daughter nucleus.\n¹⁴₆C -> ʸ_ₓD + β\nFind the values of x and y. (2 marks)\n(b) In a piece of wood found, the activity of 10 g of carbon is 35 disintegrations per minute. It is known that the activity due to 10 g of carbon in a living plant is 140 disintegrations per minute. Estimate the age of this piece of wood. Given that the half-life of carbon-14 is 5700 years. (3 marks)",
+      "marking_scheme": "(a) x = 7 [1]; y = 14 [1]\n(b) 35 = 140 (1/2)^n => n = 2 [2]; Age = 2 × 5700 = 11400 years [1]"
+    },
+    {
+      "id": 63,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 7",
+      "question": "It is known that plutonium-238 (²³⁸₉₄Pu) decays by emitting one α particle.\n(a) Write a nuclear equation for the decay of plutonium-238. Use the symbol Y as the daughter nucleus. (2 marks)\n(b) A sample of plutonium-238 is put in a cloud chamber. Some tracks are seen.\n(i) Describe the tracks that are seen. (1 mark)\n(ii) No tracks can be seen when the sample is covered by a piece of paper. Explain. (2 marks)\n(c) Plutonium-238 can be used in heater units in spacecrafts for outer space missions. It is known that the power of the heater unit is directly proportional to the activity of plutonium-238 contained. Each heater unit has a power of 2 W when it is newly manufactured. How long can a newly manufactured heater unit last if the minimum power output required is 0.25 W?\nGiven: half-life of plutonium-238 = 87.7 years (3 marks)",
+      "marking_scheme": "(a) ²³⁸₉₄Pu -> ²³⁴₉₂Y + ⁴₂He (or ⁴₂α) [2]\n(b) (i) Straight / thick tracks [1]\n(ii) α radiation has weak penetrating power, [1] so it is stopped by the paper. [1]\n(c) 2 -> 1 -> 0.5 -> 0.25 W (3 half-lives) [2]; Time = 3 × 87.7 = 263.1 years <accept 263 years> [1]"
+    },
+    {
+      "id": 64,
+      "type": "long",
+      "year": "HKAL 1993 Paper IIB - 12",
+      "question": "The figure below shows the decay series for an isotope of uranium: ²³⁵₉₂U.\n(a) Name the particles emitted when\n(i) Uranium (U) decays to Thorium (Th); and (1 mark)\n(ii) Thorium (Th) decays to Protactinium (Pa). (1 mark)\n(b) Given that the half-life of ²³⁵₉₂U is 7.1 × 10⁸ years, what would be the percentage of ²³⁵₉₂U left in a sample after a period of 10⁸ years? (3 marks)",
+      "images": [
+        "images/q64.png"
+      ],
+      "marking_scheme": "(a) (i) α particle [1]; (ii) β particle [1]\n(b) k = ln 2 / (7.1 × 10⁸) = 9.76 × 10⁻¹⁰ year⁻¹ [1]; N/N₀ = e^(-9.76×10⁻¹⁰ × 10⁸) = 0.907 [1] => percentage left = 90.7% [1]"
+    },
+    {
+      "id": 65,
+      "type": "long",
+      "year": "HKAL 1995 Paper I - 10",
+      "question": "The age of a sample of rock containing potassium-40 can be estimated by observing its activity. Potassium-40 decays to give the stable isotope of Argon. The activity of a sample is found to be 1.6 Bq while the original activity of a similar rock having the same mass is 4.8 Bq. The half-life of potassium-40 is 1.3 × 10⁹ years.\n(a) (i) Find the decay constant of potassium-40. (2 marks)\n(ii) Give the physical meaning of the decay constant of a radioactive isotope. (2 marks)\n(b) Find the age of the rock sample. (2 marks)\n(c) Give two factors that determine the activity of a radioactive source. (2 marks)",
+      "marking_scheme": "(a) (i) k = ln 2 / (1.3 × 10⁹) = 5.33 × 10⁻¹⁰ year⁻¹ (or 1.69 × 10⁻¹⁷ s⁻¹) [2]\n(ii) Probability of decay of the nuclei present per unit time. [2]\n(b) 1.6 = 4.8 e^(-kt) => t = 2.06 × 10⁹ years (or 6.50 × 10¹⁶ s) [2]\n(c) Number of undecayed nuclei present [1] and decay constant (or half-life). [1]"
+    },
+    {
+      "id": 66,
+      "type": "long",
+      "year": "HKAL 2009 Paper I - 8",
+      "question": "Carbon-14 dating is used in archaeological study to determine the age of an ancient sample.\n(Given: mass of one mole of carbon-12 = 12.0 g and half-life of carbon-14 = 5730 years)\n(a) (i) Calculate the decay constant k, in s⁻¹, of carbon-14. (2 marks)\n(ii) The relative abundance of carbon-14 in living things is only one carbon-14 atom for every 7.2 × 10¹¹ atoms of carbon-12. Calculate the activity for 1 g of carbon in living things. (3 marks)\n(b) (i) Explain the origin of carbon-14 in the atmosphere and why the abundance of carbon-14 in living things, such as plants, remains more or less constant. (3 marks)\n(ii) An archaeologist measured an activity of 2 Bq from 60 g of carbon in a piece of ancient bone. Use the result in (a), estimate the age of the bone. (3 marks)",
+      "marking_scheme": "(a) (i) k = ln 2 / (5730 × 365 × 24 × 3600) = 3.84 × 10⁻¹² s⁻¹ [2]\n(ii) N = (1/12) × 6.02 × 10²³ × 1/(7.2 × 10¹¹) = 6.97 × 10¹⁰ [1]; A = kN = 3.84 × 10⁻¹² × 6.97 × 10¹⁰ = 0.268 Bq (accept 0.267 Bq) [2]\n(b) (i) Formed when neutrons from cosmic rays collide with nitrogen: ¹⁴₇N + ¹₀n -> ¹⁴₆C + ¹₁p [1]. Taken up by plants as CO₂ for photosynthesis (or animals through eating) [1]; exchange maintains constant abundance until death. [1]\n(ii) Activity per gram = 2/60 = 0.0333 Bq [1]; 0.0333 = 0.268 e^(-kt) [1] => t = 5.43 × 10¹¹ s = 17200 years [1]"
+    },
+    {
+      "id": 67,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 9",
+      "question": "Carbon-14 dating can be used to identify the age of some objects which have the ¹⁴C isotope, as it is radioactive and decays by emitting a β-particle. A piece of wood sample is examined using carbon-14 dating and its activity is 0.2 Bq. The half-life of ¹⁴C is 5730 years. Given: 1 year = 3.16 × 10⁷ s\n(a) Calculate the decay constant of ¹⁴C in s⁻¹. Hence find the number of ¹⁴C nuclei in this wood sample. (3 marks)\nAssume that living organisms contain a constant proportion of carbon-14 in the ratio of ¹⁴C / ¹²C = 1.3 × 10⁻¹² during its life time via intake of carbon dioxide (CO₂) from the atmosphere.\n(b) The carbon content of this wood sample is found to contain a total of 1 × 10²³ carbon nuclei. Estimate the number of ¹⁴C nuclei in the sample originally when it died. (1 mark)\n(c) Estimate the age of this wood sample in years using the results found in (a) and (b). (2 marks)",
+      "marking_scheme": "(a) k = ln 2 / (5730 × 3.16 × 10⁷) = 3.83 × 10⁻¹² s⁻¹ [1]; A = kN => 0.2 = 3.83 × 10⁻¹² N [1] => N = 5.22 × 10¹⁰ [1]\n(b) N₀ = (1 × 10²³) × (1.3 × 10⁻¹²) = 1.3 × 10¹¹ [1]\n(c) 5.22 × 10¹⁰ = 1.3 × 10¹¹ e^(-3.83×10⁻¹² t) [1] => t = 2.38 × 10¹¹ s = 7540 years <accept 7500 to 7600 years> [1]"
+    },
+    {
+      "id": 68,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 9",
+      "question": "Part of the decay series of uranium-238 (U-238) is shown below. The end product lead-206 (Pb-206) is stable.\n²³⁸₉₂U --α (4.5×10⁹ years)--> Th --β (21 days)--> Pa -> ... -> ²⁰⁶₈₂Pb\n(a) When a U-238 nucleus decays to a Pb-206 nucleus, how many α-particle(s) and β-particle(s) are emitted? (2 marks)\n(b) As the first decay in the above chain from U to Th has a half-life much longer than those of subsequent decays, the decay from U-238 to Pb-206 can be simplified to a single decay with half-life 4.5 × 10⁹ years:\n²³⁸₉₂U --(4.5×10⁹ years)--> ²⁰⁶₈₂Pb\nSuppose that a uranium-bearing rock contains only U-238 and no Pb-206 at the time when it was formed long ago by solidification of molten material. In a particular sample of the rock, it is found that at present, the ratio (number of Pb-206 atoms) / (number of U-238 atoms) = 2/3.\n(i) Estimate the age of the rock. Assume that all Pb-206 atoms come from the decay of U-238 originally present in the sample and ignore the small number of U-238 atoms which have decayed but have not yet become Pb-206. (2 marks)\n(ii) State, with a reason, whether the answer in (b)(i) is an overestimate or underestimate of the age of the rock if some Pb-206 atoms have actually been lost. (2 marks)\n(iii) The graph in the Figure below shows how the number of U-238 atoms in the sample varies with time t subsequently while t = 0 denotes the present time. On the same Figure, sketch a graph to show the variation of the number of Pb-206 atoms in the sample with time. (2 marks)",
+      "images": [
+        "images/q68.png"
+      ],
+      "marking_scheme": "(a) 238 = 206 + 4 n_α => n_α = 8 [1]; 92 = 82 + 8(2) + n_β(-1) => n_β = 6 [1]\n(b) (i) 3/5 = (1/2)^(t / 4.5×10⁹) [1] => t = 3.32 × 10⁹ years <accept 3.3 × 10⁹ years> [1]\n(ii) Underestimate [1]: original number of U-238 was greater / more U-238 decayed, so longer time elapsed. [1]\n(iii) <Initial no. of Pb-206 is at 2 units; final no. of Pb is at 4.5 units> [2]",
+      "marking_scheme_images": [
+        "images/q68_ms.png"
+      ]
+    },
+    {
+      "id": 69,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 10",
+      "question": "Dust may adhere to the surfaces of photos and films due to electrostatic attraction. To remove the dust effectively, a special brush with a thin slice of polonium-210 (²¹⁰₈₄Po) fixed near the brush hair as shown in the below Figure may be used. Polonium-210 undergoes α decay and the daughter nucleus lead (Pb) is stable.\n(a) Write a nuclear equation for the decay of polonium-210. (2 marks)\n(b) Briefly explain how the α particles help clean the charged dust. (2 marks)\n(c) Briefly explain why the polonium-210 slice must be fixed near to the brush hair. (1 mark)\n(d) The manufacturer recommends that the brush should be returned to the factory for replacement of the polonium-210 slice every year. Taking the activity of a newly replaced polonium-210 slice as 1 unit, find its activity after one year (365 days). Given: half-life of polonium-210 is 138 days. (2 marks)",
+      "images": [
+        "images/q69.png"
+      ],
+      "marking_scheme": "(a) ²¹⁰₈₄Po -> ²⁰⁶₈₂Pb + ⁴₂He <accept ⁴₂α> [2]\n(b) α particles ionize air molecules; [1] ions neutralize charges on dust (or film surface). [1]\n(c) α has a short range of a few centimetres in air. [1]\n(d) A = 1 × (1/2)^(365/138) = 0.160 unit [2]"
+    },
+    {
+      "id": 70,
+      "type": "long",
+      "year": "HKDSE 2018 Paper IB - 10",
+      "question": "(a) Part of the decay series of radium-226 (Ra-226) is shown below. Ra-226 decays to radon (Rn) by emitting an α particle with half-life 1600 years. The end product in the series is lead (Pb), which is stable.\n²²⁶₈₈Ra --α--> Rn -> ... -> Pb\n(i) ²⁰⁶₈₂Pb, ²⁰⁷₈₂Pb and ²⁰⁸₈₂Pb are three stable isotopes of lead. State, with a reason, which isotope can be the end product in this series. (2 marks)\n(ii) In a certain laboratory, a Ra-226 source has been used for 50 years. Estimate the percentage of undecayed Ra-226 left after this period. (2 marks)\n(b) Spark counter can show the ionizing power of radiations. The Figure indicated the main features of a type of spark counter in school laboratories.\nA spark counter consists of a fine metal wire mounted a few mm beneath an earthed metal gauze. The wire is connected to the positive terminal of an E.H.T. (Extra High Tension) supply so that a very intense electric field is set up between the wire and the metal gauze. When a Ra-226 source is brought near the gauze, sparks giving out flashes of light and crackling sound are produced at irregular intervals.\n(i) Explain why the sparks occur at irregular intervals. (1 mark)\nA Ra-226 source used in school laboratories is usually said to emit α, β as well as γ radiations.\n(ii) Explain why β radiation is also emitted even though the source is primarily an α-emitter. (1 mark)\n(iii) Why is the sparking mainly caused by α radiation rather than β or γ radiation? Suggest a simple way to verify this. (2 marks)",
+      "images": [
+        "images/q70.png"
+      ],
+      "marking_scheme": "(a) (i) 226 - 206 = 20, which is a multiple of 4 (for α). [1] ∴ ²⁰⁶₈₂Pb is the end product. [1]\n(ii) N/N₀ = (1/2)^(50/1600) = 97.9% <accept 98%> [2]\n(b) (i) Due to random nature of radiation. [1]\n(ii) Some of the daughter products of Ra-226 may emit β particles. [1]\n(iii) Ionizing power of β and γ are weaker than α. [1] Raise the source beyond range of α (or insert paper), sparks will cease. [1]"
+    }
+  ]
+}

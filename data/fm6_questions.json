@@ -1,0 +1,597 @@
+{
+  "topic": "FM6 : Projectile Motion",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 34",
+      "question": "Two small balls A and B are launched simultaneously from the top of a building. A is projected horizontally with an initial velocity of 10 m s⁻¹ and B is projected at an angle of 60° above the horizontal with an initial velocity of 20 m s⁻¹. The motion of both A and B is in the same plane and air resistance is negligible. Which of the following statements is/are correct when they are travelling in air?\n(1) Balls A and B travel equal vertical distances in equal times.\n(2) Balls A and B travel equal horizontal distances in equal times.\n(3) Balls A and B never meet.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Vertical speed of A is 0 m s⁻¹, while vertical speed of B is 20 sin 60° = 17.3 m s⁻¹, so they travel different vertical distances in equal times.\n(2) True: Horizontal speed of B is 20 cos 60° = 10 m s⁻¹, equal to that of A.\n(3) True: Both experience the same acceleration g, so B is always above A and they never meet."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 7",
+      "question": "A small particle is released from P and slips down a smooth curve to Q, at the edge of a table 2 m high, where it travels horizontally. It then leaves the table and travels freely under gravity until it hits the ground at R, at a horizontal distance of 3 m from Q. What is the vertical distance h of P above Q?",
+      "image": "images/q2.png",
+      "options": [
+        "A. 1.13 m",
+        "B. 1.33 m",
+        "C. 2.50 m",
+        "D. 3.00 m"
+      ],
+      "answer": "A",
+      "explanation": "From Q to R: y = ½gt² ⇒ 2 = ½(9.81)t² ⇒ t = 0.6386 s.\nx = u_x t ⇒ 3 = u(0.6386) ⇒ u = 4.70 m s⁻¹.\nFrom P to Q: mgh = ½mu² ⇒ 9.81h = ½(4.70)² ⇒ h = 1.13 m."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 2",
+      "question": "A ball is thrown horizontally from the top of a building at a speed of 20 m s⁻¹. What will be the speed of the object after 3 s?",
+      "options": [
+        "A. 20.0 m s⁻¹",
+        "B. 25.0 m s⁻¹",
+        "C. 30.0 m s⁻¹",
+        "D. 35.6 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "v_y = u_y + gt = 0 + 9.81 × 3 = 29.43 m s⁻¹; v_x = 20 m s⁻¹.\nv = √(29.43² + 20²) = 35.6 m s⁻¹."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 5",
+      "question": "A particle is projected with a speed of 10 m s⁻¹ downwards from P at an angle of 30° to the horizontal. The particle rebounds from the ground at Q as shown in the above figure. If the collision is perfectly elastic, and assume the ground is smooth, what is the horizontal distance QR when it reaches the ground at R? (Take g to be 10 m s⁻²)",
+      "image": "images/q4.png",
+      "options": [
+        "A. 10.0 m",
+        "B. 13.0 m",
+        "C. 26.0 m",
+        "D. 43.5 m"
+      ],
+      "answer": "C",
+      "explanation": "From P to Q: v_y² = u_y² + 2a_y y = (10 sin 30°)² + 2(10)(10) = 225 ⇒ v_y = 15 m s⁻¹.\nAfter elastic rebound at Q, initial upward v_y = 15 m s⁻¹. For Q to R: 0 = 15t + ½(−10)t² ⇒ t = 3 s.\nQR = v_x t = (10 cos 30°)(3) = 26.0 m."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 4",
+      "question": "As shown in the above figure, a hunter aims his gun at a monkey which is at rest at the point M, and his gun makes an angle θ with the horizontal. When the gun is fired, the monkey releases itself from M with zero initial velocity. In order that the bullet can hit the monkey, the angle θ depends on\n(1) u, the initial speed of the bullet.\n(2) h, the vertical height of the monkey above the level of the gun.\n(3) d, the horizontal distance of the gun from the monkey.",
+      "image": "images/q5.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "To aim at the monkey, tan θ = h/d, so θ depends on h and d. Since both bullet and monkey accelerate downwards at g, they meet regardless of u."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 4",
+      "question": "Two small balls A and B are placed at the edge of a table. When ball A is pushed slightly to fall vertically to the ground, ball B is projected horizontally at the same instant and it reaches the ground through a parabolic path. If air resistance is neglected, which of the following statements is/are correct?\n(1) Balls A and B reach the ground at the same time.\n(2) Balls A and B have the same acceleration during their motion in air.\n(3) Balls A and B have the same vertical velocity on reaching the ground.",
+      "image": "images/q6.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Both A and B have zero initial vertical velocity and the same vertical acceleration g, so they reach the ground at the same time with the same vertical velocity."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 6",
+      "question": "A bomber is flying horizontally to the right with constant velocity. It releases three bombs one by one at a constant time interval. If air resistance is neglected, which of the following diagrams best shows the positions of the bomber and the bombs at a certain time instant?",
+      "image": "images/q7.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "The bomber and all released bombs have the same constant horizontal velocity, so the bombs remain vertically below the bomber. Because vertical speed increases with time, earlier bombs are spaced further apart vertically."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 3",
+      "question": "A ball is projected horizontally from a table surface with an initial speed u. It hits the ground with a speed v. If air resistance is neglected, what is the time of flight of the ball in air?",
+      "options": [
+        "A. (v − u) / (2g)",
+        "B. (v − u) / g",
+        "C. √(v² − u²) / (2g)",
+        "D. √(v² − u²) / g"
+      ],
+      "answer": "D",
+      "explanation": "Horizontal velocity remains u, so v² = u² + v_y² ⇒ v_y = √(v² − u²). Since v_y = gt, t = √(v² − u²) / g."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 6",
+      "question": "A particle is projected horizontally towards a vertical wall at a horizontal distance of 1.2 m away. It hits the wall at a point which is 0.8 m below its initial horizontal level. If air resistance is neglected, what is the speed of the particle when it hits the wall?",
+      "image": "images/q9.png",
+      "options": [
+        "A. 2.65 m s⁻¹",
+        "B. 3.45 m s⁻¹",
+        "C. 3.95 m s⁻¹",
+        "D. 4.95 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "Vertically: 0.8 = ½(9.81)t² ⇒ t = 0.404 s, v_y = 9.81 × 0.404 = 3.96 m s⁻¹.\nHorizontally: u = 1.2 / 0.404 = 2.97 m s⁻¹.\nFinal speed v = √(2.97² + 3.96²) = 4.95 m s⁻¹."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 3",
+      "question": "A ball is projected at an elevation angle of 45° to the horizontal with an initial kinetic energy E₀. Neglecting air resistance, what is the kinetic energy of the ball when it is moving halfway up?",
+      "options": [
+        "A. ¼ E₀",
+        "B. ½ E₀",
+        "C. ⅔ E₀",
+        "D. ¾ E₀"
+      ],
+      "answer": "D",
+      "explanation": "At 45°, initial KE is split equally: ½E₀ horizontal (constant) and ½E₀ vertical. Halfway up, half of the vertical KE becomes PE, leaving ¼E₀ vertical KE. Total KE = ½E₀ + ¼E₀ = ¾E₀."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 3",
+      "question": "A small particle is projected horizontally into the air. The figure shows part of the stroboscopic picture. The side of each square of the grid is 5 cm long. Estimate the frequency of the stroboscopic lamp used. (Neglect air resistance and take g to be 10 m s⁻².)",
+      "image": "images/q11.png",
+      "options": [
+        "A. 5.8 Hz",
+        "B. 7.1 Hz",
+        "C. 10.0 Hz",
+        "D. 12.5 Hz"
+      ],
+      "answer": "C",
+      "explanation": "Let T be the strobe period. Vertically from the 3 visible positions (0, 3 squares = 0.15 m, 8 squares = 0.40 m):\nΔy₁ = 0.15 = u_y T + ½gT², Δy₂ = 0.40 = u_y(2T) + ½g(2T)².\nSubtracting 2Δy₁ from Δy₂: 0.10 = gT² = 10T² ⇒ T = 0.1 s ⇒ f = 1/T = 10.0 Hz."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 3",
+      "question": "As shown in the figure, a gun aims directly at a point P which is 40 m from the gun. The barrel of the gun makes an angle θ with the vertical. If the speed of the bullet is 50 m s⁻¹, what is the separation between the bullet and point P when the bullet is vertically below P? (Neglect air resistance and take g to be 10 m s⁻²)",
+      "image": "images/q12.png",
+      "options": [
+        "A. 3.2 m",
+        "B. 4.8 m",
+        "C. 7.8 m",
+        "D. It cannot be found as the value of θ is not known."
+      ],
+      "answer": "A",
+      "explanation": "Time to reach vertically below P: t = (40 sin θ) / (50 sin θ) = 0.8 s. The vertical drop below the line of sight is ½gt² = ½(10)(0.8)² = 3.2 m."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 4",
+      "question": "Five bombs are released from a bomber flying horizontally with a constant velocity. They are released one by one at one-second intervals. Neglecting air resistance, state\n(1) the positions of the five bombs in the air at any instant before landing on the ground,\n(2) the landing positions of the five bombs on the ground?",
+      "options": [
+        "A. (1) They lie on a parabola. | (2) They are evenly spaced.",
+        "B. (1) They lie on a parabola. | (2) They are unevenly spaced.",
+        "C. (1) They lie on a straight line. | (2) They are evenly spaced.",
+        "D. (1) They lie on a straight line. | (2) They are unevenly spaced."
+      ],
+      "answer": "C",
+      "explanation": "(1) Every bomb has the same horizontal velocity as the aircraft, so they lie on a vertical straight line below it.\n(2) All bombs have the same time of flight, so landing spacing Δx = v_x Δt is constant (evenly spaced)."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 3",
+      "question": "As shown in the above figure, a small ball is projected horizontally with a speed of 1.6 m s⁻¹ from the point P on a wall inside a room. The ball hits the smooth horizontal floor at Q and rebounds to the point R on the opposite wall. If air resistance is neglected, which of the following statements must be true?",
+      "image": "images/q14.png",
+      "options": [
+        "A. There is no loss of kinetic energy of the ball for the collision at Q.",
+        "B. The ball hits R with a horizontal velocity.",
+        "C. The total time of flight along the path PQR is 0.5 s.",
+        "D. If the ball is projected with the same horizontal speed at a point P', vertically above P, the total time of flight from P' to the opposite wall would be longer."
+      ],
+      "answer": "C",
+      "explanation": "Horizontal velocity remains constant at 1.6 m s⁻¹ (smooth floor), so total time t = (0.6 + 0.2) / 1.6 = 0.5 s."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 7",
+      "question": "A small particle is projected horizontally towards a vertical wall 2.5 m away. It hits the wall 1.5 m below the initial horizontal level. At what angle to the vertical does the particle hit the wall?",
+      "image": "images/q15.png",
+      "options": [
+        "A. 34°",
+        "B. 40°",
+        "C. 53°",
+        "D. 56°"
+      ],
+      "answer": "B",
+      "explanation": "Time to hit wall: 1.5 = ½(9.81)t² ⇒ t = 0.553 s.\nv_x = 2.5 / 0.553 = 4.52 m s⁻¹; v_y = √(2 × 9.81 × 1.5) = 5.42 m s⁻¹.\nAngle to vertical: tan θ = v_x / v_y = 4.52 / 5.42 ⇒ θ = 40°."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 7",
+      "question": "As shown in the above figure, a small ball is released from the point A. It makes a perfectly elastic collision at B on a slope and then rebounds horizontally. The ball finally reaches C on the ground. The vertical separation of AB and BC are both equal to h. If air resistance is neglected, which of the following statements is/are correct?\n(1) The acceleration of the ball is constant throughout the motion from A to C.\n(2) The time for the ball to move from A to B is equal to that for it to move from B to C.\n(3) The kinetic energy of the ball just before colliding at C is twice that at B.",
+      "image": "images/q16.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: During impact at B, the normal reaction changes the acceleration.\n(2) True: Both A→B and B→C start with u_y = 0 and fall vertical distance h.\n(3) True: Elastic collision at B means no KE loss; KE at C = mg(2h) = 2 × KE at B."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 4",
+      "question": "As shown in the figure, a small ball is projected from the point A on the ground with an angle of elevation. It rebounds at B on the incline and travels back to A along the same path. Which statements about the ball must be correct?\n(1) The ball hits the incline at B normally.\n(2) The ball undergoes perfectly elastic collision at B.\n(3) The time taken for the ball to go from A to B is equal to that for it to return from B to A.",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "To retrace the exact same path back to A, the ball must hit the incline perpendicularly (normally) at B and rebound with the same speed (perfectly elastic), taking the same time to return."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 7",
+      "question": "A small ball of mass 0.2 kg is projected from point O on the ground with a certain initial velocity as shown. It reaches a maximum height of 1.8 m at point P. Find the magnitude of the change in momentum, in N s, of the ball from O to P. Neglect air resistance and take g to be 10 m s⁻².",
+      "image": "images/q18.png",
+      "options": [
+        "A. 1.2",
+        "B. 1.6",
+        "C. 2.4",
+        "D. It cannot be determined since the angle of projection is not given."
+      ],
+      "answer": "A",
+      "explanation": "Horizontal momentum is unchanged. Vertically: 0 = u_y² + 2(−10)(1.8) ⇒ u_y = 6 m s⁻¹.\nChange in vertical momentum = 0.2 × 6 = 1.2 N s."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 6",
+      "question": "A small ball is released from rest at the top of a building. After a while another ball is projected horizontally from the same position. Before reaching the ground, which quantity of the two balls will remain unchanged? Neglect air resistance.\n(1) their acceleration\n(2) the difference in the vertical component of their velocities\n(3) the difference in their heights above the ground",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Both have constant acceleration g.\n(2) Since both accelerate at g, Δv_y remains constant.\n(3) The height difference increases with time because the first ball is always moving faster downwards."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A ball of mass 2 kg is projected upwards with an angle of 30° inclined with the horizontal. It was found that the kinetic energy of the ball at the maximum height is 108 J. What is the initial speed of the ball?",
+      "image": "images/q20.png",
+      "options": [
+        "A. 8 m s⁻¹",
+        "B. 12 m s⁻¹",
+        "C. 15 m s⁻¹",
+        "D. 18 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "At maximum height, v_y = 0, so KE = ½m(u cos 30°)² = 108 ⇒ ½(2)u² cos²30° = 108 ⇒ u = 12 m s⁻¹."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A ball is projected horizontally from the top of a building. It reaches the ground at a point 40 m from the building, making an angle of 45° with the horizontal as shown in the above figure. What is the height of the building? Take the acceleration due to gravity g to be 10 m s⁻².",
+      "image": "images/q21.png",
+      "options": [
+        "A. 20 m",
+        "B. 30 m",
+        "C. 40 m",
+        "D. 80 m"
+      ],
+      "answer": "A",
+      "explanation": "Since landing angle is 45°, v_y = v_x = u. Using v_y = gt ⇒ u = gt. Also x = ut = 40 ⇒ gt² = 40 ⇒ t = 2 s.\nHeight y = ½gt² = ½(10)(2)² = 20 m."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "An angry bird is at a height of 10 m above the ground. A green pig is at a horizontal distance of 55 m from the angry bird with a height of 12 m above the ground. In order that the angry bird can hit the green pig, what should be the launch angle (made with the horizontal) of the shot if the time of flight is 2.5 s?",
+      "options": [
+        "A. 28.5°",
+        "B. 30.7°",
+        "C. 32.5°",
+        "D. 35.2°"
+      ],
+      "answer": "B",
+      "explanation": "u_x = 55 / 2.5 = 22 m s⁻¹.\n12 − 10 = u_y(2.5) + ½(−9.81)(2.5)² ⇒ u_y = 13.06 m s⁻¹.\ntan θ = 13.06 / 22 ⇒ θ = 30.7°."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A ball is projected horizontally with an initial speed of u at a certain height above the ground. It then reaches the ground after a time t and the landing position is at a horizontal distance R from the starting point. What would the corresponding values be if the initial speed of the ball is changed to 2u?",
+      "options": [
+        "A. Time taken: 2t | Horizontal distance: 2R",
+        "B. Time taken: 2t | Horizontal distance: R",
+        "C. Time taken: t | Horizontal distance: 4R",
+        "D. Time taken: t | Horizontal distance: 2R"
+      ],
+      "answer": "D",
+      "explanation": "Time of flight depends only on vertical height, so it stays t. Horizontal distance R = ut doubles to 2R."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A particle is projected from the ground with a certain speed making an angle of 35° with the ground. After 4.5 s, it reaches the ground. Determine the horizontal distance moved by the particle.",
+      "options": [
+        "A. 128 m",
+        "B. 142 m",
+        "C. 164 m",
+        "D. 186 m"
+      ],
+      "answer": "B",
+      "explanation": "0 = (u sin 35°)(4.5) − ½(9.81)(4.5)² ⇒ u = 38.48 m s⁻¹.\nHorizontal range = (38.48 cos 35°)(4.5) = 142 m."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A heavy ball is projected horizontally from top of a building with an initial speed of 10 m s⁻¹. It hits the ground with a speed of 15 m s⁻¹. If air resistance is neglected, what is the height of the building?",
+      "options": [
+        "A. 3.09 m",
+        "B. 6.37 m",
+        "C. 8.15 m",
+        "D. 9.28 m"
+      ],
+      "answer": "B",
+      "explanation": "v_y² = 15² − 10² = 125. Using v_y² = 2gy ⇒ 125 = 2(9.81)y ⇒ y = 6.37 m."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A particle is projected with speed 25 m s⁻¹ at an angle of dip of 30° on the edge of a vertical cliff 20 m above point P as shown in the above figure. The particle then follows a parabolic path to reach the point Q at the bottom of an incline which makes an angle of 30° with the horizontal. Calculate the distance PQ of the incline. Take g to be 10 m s⁻².",
+      "image": "images/q26.png",
+      "options": [
+        "A. 40 m",
+        "B. 50 m",
+        "C. 60 m",
+        "D. 70 m"
+      ],
+      "answer": "B",
+      "explanation": "Let PQ = d. Horizontally: d cos 30° = (25 cos 30°)t ⇒ d = 25t.\nVertically: 20 + d sin 30° = (25 sin 30°)t + ½(10)t² ⇒ 20 = 5t² ⇒ t = 2 s ⇒ d = 50 m."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A ball is projected horizontally at the top of a building with a speed of 12 m s⁻¹. The height of the building above the ground is 18 m. What is the speed of the ball when it lands on the ground if air resistance is negligible?",
+      "options": [
+        "A. 15.6 m s⁻¹",
+        "B. 22.3 m s⁻¹",
+        "C. 25.6 m s⁻¹",
+        "D. 28.9 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "By conservation of energy: ½u² + gh = ½v² ⇒ ½(12)² + (9.81)(18) = ½v² ⇒ v = 22.3 m s⁻¹."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 11",
+      "question": "A football player kicks a ball on the ground. The ball leaves the ground with speed v and hits the bar at X with a speed of 17 m s⁻¹. X is 2 m above the ground. Neglect air resistance, what is the value of v?",
+      "image": "images/q28.png",
+      "options": [
+        "A. 15.8 m s⁻¹",
+        "B. 18.1 m s⁻¹",
+        "C. 19.0 m s⁻¹",
+        "D. 23.3 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "By conservation of energy: ½v² = ½(17)² + (9.81)(2) ⇒ v = 18.1 m s⁻¹."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 12",
+      "question": "A bomber aircraft is 1 km above the ground and is flying horizontally at a speed of 200 m s⁻¹. The aircraft is going to release a bomb to destroy a target on the ground. How long before flying over the target should the bomb be released? Assume that the bomber aircraft and the target are in the same vertical plane and neglect air resistance.",
+      "options": [
+        "A. 5.6 s",
+        "B. 10.1 s",
+        "C. 14.3 s",
+        "D. It cannot be calculated as the horizontal distance between the aircraft and the target is not known."
+      ],
+      "answer": "C",
+      "explanation": "Time of fall: y = ½gt² ⇒ 1000 = ½(9.81)t² ⇒ t = 14.3 s."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 13",
+      "question": "A particle is projected into the air at time t = 0 and it performs a parabolic motion before landing on the ground as shown. Which graph represents the variation of the kinetic energy (KE) of the particle with time before landing? Neglect air resistance.",
+      "images": [
+        "images/q30a.png",
+        "images/q30b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "PE varies quadratically with time, so KE = Total Energy − PE is an upward-opening parabola. At the highest point, horizontal velocity u cos θ is non-zero, so minimum KE > 0."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 10",
+      "question": "A particle is projected horizontally towards a vertical wall 1.0 m away. It hits the wall at a position 0.8 m vertically below its point of projection. At what speed is it projected? Neglect air resistance.",
+      "image": "images/q31.png",
+      "options": [
+        "A. 2.0 m s⁻¹",
+        "B. 2.5 m s⁻¹",
+        "C. 5.0 m s⁻¹",
+        "D. 6.3 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Vertically: 0.8 = ½(9.81)t² ⇒ t = 0.404 s.\nHorizontally: u = 1.0 / 0.404 = 2.5 m s⁻¹."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 10",
+      "question": "The above stroboscopic picture shows a particle projected horizontally at position P into the air in a vertical plane. Subsequently the particle reaches positions Q and R such that the time interval between P and Q is equal to that between Q and R. Each square of the grid measures 1.25 cm × 1.25 cm. Find the particle's speed of projection at P. Neglect air resistance.",
+      "image": "images/q32.png",
+      "options": [
+        "A. 0.3 m s⁻¹",
+        "B. 0.4 m s⁻¹",
+        "C. 0.5 m s⁻¹",
+        "D. 0.6 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "Between P and Q: y = 1 square = 0.0125 m, x = 2 squares = 0.025 m.\n0.0125 = ½(9.81)T² ⇒ T = 0.0505 s.\nu = 0.025 / 0.0505 = 0.5 m s⁻¹."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 9",
+      "question": "Marbles P and Q of the same mass are shot horizontally. They hit the horizontal ground at points R and S respectively as shown. Neglect air resistance. Which of the following statements is INCORRECT?",
+      "image": "images/q33.png",
+      "options": [
+        "A. The initial speed of marble P is smaller than that of marble Q.",
+        "B. The time of flight of marble P is shorter than that of marble Q.",
+        "C. The potential energy loss of marble P is greater than that of marble Q.",
+        "D. The acceleration of marbles P and Q is the same during the flight."
+      ],
+      "answer": "B",
+      "explanation": "Marble P falls from a greater height, so its time of flight is longer (not shorter) than marble Q. Thus B is incorrect."
+    },
+    {
+      "id": 34,
+      "type": "long",
+      "year": "HKAL 1996 Paper I - 1",
+      "question": "A ping-pong ball is struck at the point A, which is 0.40 m vertically above the edge X of the table. The ball then moves with a horizontal velocity u. It then just passes the net to reach the table at point B. After rebounding from the table, it reaches the highest point C, which is 0.25 m above the table. The length of the table XY is 2.70 m. The net is 0.15 m high and it is placed exactly at the middle of the table. Take g to be 10 m s⁻². Neglect the effect of air resistance.\n(a) Calculate the initial velocity u of the ping-pong ball. (2 marks)\n(b) Calculate the speed of the ball just before it hits the table at B. (2 marks)\n(c) If point C is at 0.25 m above the table, draw the graph of vertical velocity, v_y, of the ball against time from A to C. Take downward direction as positive. (t_A, t_B and t_C on the time axis are the times when the ball is at A, B and C respectively.) (3 marks)",
+      "images": [
+        "images/q34a.png",
+        "images/q34b.png"
+      ],
+      "marking_scheme": "(a) By y = ½gt² (consider the motion from A to the net):\n(0.40 − 0.15) = ½(10)t² ⇒ t = 0.224 s [1]\nBy x = ut: 1.35 = u(0.224) ⇒ u = 6.03 m s⁻¹ [1]\n\n(b) Conservation of energy from A to B:\n½mu² + mgh = ½mv² [1]\n½(6.03)² + (10)(0.40) = ½v² ⇒ v = 6.66 m s⁻¹ [1]\n(OR: v_y² = 0 + 2(10)(0.4) ⇒ v_y = 2.828 m s⁻¹ [1]; v = √(6.03² + 2.828²) = 6.66 m s⁻¹ [1])\n\n(c) Before collision: v_y = √(2 × 10 × 0.4) = 2.8 m s⁻¹.\nAfter collision: v_y = −√(2 × 10 × 0.25) = −2.2 m s⁻¹.\n• Uniform acceleration shown [1]\n• Correct slope [1]\n• Correct shape [1]",
+      "marking_scheme_images": [
+        "images/q34_ms.png"
+      ]
+    },
+    {
+      "id": 35,
+      "type": "long",
+      "year": "HKAL 2000 Paper I - 1",
+      "question": "As shown in the above figure, a car travels on a horizontal road towards the left. When it hits the ramp, it takes off from the ramp with an initial speed u and follows a projectile path to hit the top of the road sign which is 5 m high above the road and 30 m away from the ramp. Take the acceleration due to gravity to be 10 m s⁻².\n(a) Sketch the possible trajectories of the car in the air for a certain take-off speed in the above figure. (2 marks)\n(b) Assume that the car hit the road sign at the highest point in its trajectory. Neglect air resistance and the size of the car.\n  (i) Calculate the time t of flight before the car hit the road sign. (2 marks)\n  (ii) Calculate the take-off speed u and the projection angle θ of the car. (3 marks)\n(c) Braking marks of 39 m long was found on the road in front of the ramp. Forensic measurements on the marks by the police indicated that the braking force was about 8000 N on the car of mass 1000 kg. Estimate the speed of the car just before applying the brakes. Assume that the speed of the car on hitting the ramp is equal to the projection speed of the car from the ramp. (2 marks)",
+      "images": [
+        "images/q35.png"
+      ],
+      "marking_scheme": "(a) See diagram:\n• One trajectory hits the road sign at a shorter time (before highest point) [1]\n• One trajectory hits the road sign after reaching the highest point [1]\n\n(b)(i) At the highest point, v_y = 0.\nBy v_y² = u_y² + 2ay: 0 = u_y² + 2(−10)(5) ⇒ u_y = 10 m s⁻¹ [1]\nBy v_y = u_y + at: 0 = 10 + (−10)t ⇒ t = 1 s [1]\n\n(b)(ii) By x = u_x t: 30 = u_x(1) ⇒ u_x = 30 m s⁻¹ [1]\nu = √(10² + 30²) = 31.6 m s⁻¹ [1]\nBy tan θ = u_y / u_x = 10 / 30 ⇒ θ = 18.4° [1]\n\n(c) By F = ma: 8000 = 1000a ⇒ a = 8 m s⁻² (accept −8 m s⁻²) [1]\nBy v² = u² + 2as: (31.6)² = u² + 2(−8)(39) ⇒ u = 40.3 m s⁻¹ [1]\n(OR: ½mu² = ½mv² + Fs ⇒ ½(1000)u² = ½(1000)(31.6)² + (8000)(39) [1] ⇒ u = 40.3 m s⁻¹ [1])",
+      "marking_scheme_images": [
+        "images/q35_ms.png"
+      ]
+    },
+    {
+      "id": 36,
+      "type": "long",
+      "year": "HKAL 2003 Paper I - 7",
+      "question": "A ball is kicked to move with an initial velocity of 10 m s⁻¹, making an angle of 40° with the horizontal. The ball then just passes a block of height 1.6 m, reaching the highest point D, and finally hits the ground at E as shown in the below figure. Neglect air resistance and the size of the ball.\n(a) Draw an arrow to indicate the direction of acceleration of the ball at C. (1 mark)\n(b) Calculate the speed of the ball at C. (2 marks)\n(c) Calculate the height of the ball at D. (2 marks)\n(d) The ball finally reaches the point E. Calculate the distance between A and E. (3 marks)",
+      "images": [
+        "images/q36.png"
+      ],
+      "marking_scheme": "(a) Arrow should be vertically downwards, as it is the acceleration due to gravity. [1]\n\n(b) ½mu² = ½mv² + mgh ⇒ ½(10)² = ½v² + (9.81)(1.6) [1] ⇒ v = 8.28 m s⁻¹ [1]\n(OR: v_y² = (10 sin 40°)² + 2(−9.81)(1.6) ⇒ v_y = 3.15 m s⁻¹ [1]; v_x = 10 cos 40° = 7.66 m s⁻¹; v = √(3.15² + 7.66²) = 8.28 m s⁻¹ [1])\n\n(c) v_y² = u_y² + 2ay ⇒ 0 = (10 sin 40°)² + 2(−9.81)h [1] ⇒ h = 2.11 m [1]\n\n(d) At E, vertical displacement y is zero.\nBy y = u_y t + ½a_y t²: 0 = (10 sin 40°)t + ½(−9.81)t² [1] ⇒ t = 1.31 s [1]\nDistance AE: x = (10 cos 40°)(1.31) = 10.0 m [1]",
+      "marking_scheme_images": [
+        "images/q36_ms.png"
+      ]
+    },
+    {
+      "id": 37,
+      "type": "long",
+      "year": "HKAL 2007 Paper I - 1",
+      "question": "As shown in the above figure, Billy tries to pass a ball to Roy, standing 38 m away from him. Billy throws the ball from a point 2 m above the ground with an initial speed of 20 m s⁻¹ at an angle of elevation of 35°. The mass of the ball is 0.42 kg. Take the acceleration due to gravity to be 10 m s⁻². Neglect air resistance and the size of the ball.\n(a) Assume the throwing action of Billy starts from rest and the gain in gravitational potential energy of the ball during the throwing action can be neglected.\n  (i) Find the work done on the ball by Billy in the throwing action. (2 marks)\n  (ii) If the throwing action lasts for 0.15 s, calculate the average power that Billy delivers to the ball. (2 marks)\n(b) Determine the height h that Roy should place his hands there so as to catch the ball. (3 marks)",
+      "images": [
+        "images/q37.png"
+      ],
+      "marking_scheme": "(a)(i) W = ½mu² = ½(0.42)(20)² [1] = 84 J [1]\n(ii) P = W / t = 84 / 0.15 [1] = 560 W [1]\n\n(b) Horizontally: x = u cos θ × t ⇒ 38 = 20 cos 35° × t ⇒ t = 2.32 s [1]\nVertically: y = u_y t + ½a_y t² = (20 sin 35°)(2.32) + ½(−10)(2.32)² = −0.298 m [1]\nh = 2 − 0.298 = 1.70 m [1]"
+    },
+    {
+      "id": 38,
+      "type": "long",
+      "year": "HKAL 2009 Paper I - 2",
+      "question": "As shown in the above figure, a skier of mass 84 kg slides down a ramp from rest at the start point which is 30 m above the end of the ramp. The skier attains a speed of 21 m s⁻¹ when he leaves the ramp and makes the ski jump at an angle 10° below the horizontal. He eventually lands on a slope at horizontal distance of 60 m from the lower end of the ramp. Neglect air resistance and take the acceleration due to gravity to be 10 m s⁻².\n(a) Find the work done against friction by the skier when he slides down the ramp. (3 marks)\n(b) Calculate the skier's time of flight in air after he leaves the ramp. (2 marks)\n(c) Find the magnitude and direction of the skier's velocity at landing. (3 marks)\n(d) For safety reasons, the direction of the skier's velocity just before landing and the slope there should differ by no more than 5°. Find the minimum value of the angle of inclination ϕ of the slope there. (1 mark)",
+      "images": [
+        "images/q38.png"
+      ],
+      "marking_scheme": "(a) mgh = ½mv² + W [1]\n(84)(10)(30) = ½(84)(21)² + W [1]\nW = 6678 J (accept 6670 J to 6700 J) [1]\n\n(b) x = u_x t ⇒ 60 = (21 cos 10°) × t [1] ⇒ t = 2.90 s [1]\n\n(c) v_x = 21 cos 10° = 20.7 m s⁻¹\nv_y = 21 sin 10° + (10)(2.90) = 32.6 m s⁻¹ [1]\nResultant speed: v = √(20.7² + 32.6²) = 38.6 m s⁻¹ (accept 38.6 to 39.1 m s⁻¹) [1]\nBy tan θ = 32.6 / 20.7 ⇒ θ = 57.6° below horizontal (accept 57.5° to 58.0°) [1]\n\n(d) ϕ = 57.6° − 5° = 52.6° (accept 52.5° to 53.0°) [1]"
+    },
+    {
+      "id": 39,
+      "type": "long",
+      "year": "HKAL 2011 Paper I - 1",
+      "question": "In the above figure, a player strikes a tennis ball of mass 60 g horizontally with a racket at P at a height of 1.25 m above the ground. The ball then hits the ground at Q and rebounds so that it just goes over an obstacle at R at its highest point of its path. The horizontal distance between PQ is 3.5 m. Neglect air resistance and take g to be 10 m s⁻².\n(a) Calculate the time of flight of the ball from P to Q. (2 marks)\n(b) Find the horizontal and vertical components of the velocity of the ball at Q just before it hits the ground. (2 marks)\n(c) During the impact with the ground at Q, the vertical component of the ball's velocity is reduced by 20%.\n  (i) Assume that the ground is smooth, calculate the speed of the ball just after impact at Q. (2 marks)\n  (ii) Find the magnitude of the average force exerted by the ground on the ball during the impact at Q if the contact time of the ball and the ground is 0.04 s. (3 marks)\n(d) Estimate the height h of the obstacle. (2 marks)\n(e) If friction exists between the ball and the ground, decide whether the ball would take path A or B as shown in the Figure below. Explain your answer. (2 marks)",
+      "images": [
+        "images/q39a.png",
+        "images/q39b.png"
+      ],
+      "marking_scheme": "(a) By y = ½gt²: 1.25 = ½(10)t² [1] ⇒ t = 0.5 s [1]\n\n(b) By x = v_x t: 3.5 = v_x(0.5) ⇒ v_x = 7 m s⁻¹ [1]\nBy v_y = gt: v_y = (10)(0.5) = 5 m s⁻¹ [1]\n\n(c)(i) v_y' = 5 × 80% = 4 m s⁻¹ [1]\nv = √(4² + 7²) = 8.06 m s⁻¹ [1]\n\n(c)(ii) Average force is normal reaction R:\nR − mg = (mv_y' − mv_y) / t [1]\nR − (0.06)(10) = [(0.06)(4) − (0.06)(−5)] / 0.04 [1]\nR = 14.1 N [1]\n\n(d) By v_y² = u_y² + 2a_y y: 0 = 4² + 2(−10)h [1] ⇒ h = 0.8 m [1]\n\n(e) Path B. Horizontal speed is reduced after impact at Q due to friction [1], so the ball rebounds at a larger angle with the horizontal [1]."
+    },
+    {
+      "id": 40,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 3",
+      "question": "A smooth curved rail PQR is fixed on a horizontal bench as shown. P is at a height h above the bench surface. A small metal ball X of mass 0.03 kg is released from rest at P. When the ball X reaches R, it moves horizontally and collides head-on with another metal ball Y of mass 0.04 kg which is initially at rest on the rail. Immediately after the collision, ball X comes to rest while ball Y moves off the bench horizontally with a speed of 3 m s⁻¹. Neglect air resistance.\n(a) What is the speed of ball X just before it collides with ball Y? (1 mark)\n(b) Find the value of h. (2 marks)\n(c) Ball Y lands on the ground at S which is at a horizontal distance of 1.2 m from the bench. Find the height H of the bench. (3 marks)\n(d) Ball X is now released at Q such that ball Y moves off the bench horizontally with a smaller speed after collision. Would the time of flight of ball Y change? Explain briefly. (2 marks)",
+      "images": [
+        "images/q40.png"
+      ],
+      "marking_scheme": "(a) Conservation of momentum: (0.03)v = (0.04)(3) ⇒ v = 4 m s⁻¹ [1]\n\n(b) mgh = ½mv² ⇒ (0.03)(9.81)h = ½(0.03)(4)² [1] ⇒ h = 0.815 m [1]\n\n(c) By x = u_x t: 1.2 = 3t ⇒ t = 0.4 s [1]\nBy y = ½gt²: H = ½(9.81)(0.4)² [1] = 0.785 m [1]\n\n(d) The time of flight remains unchanged [1], as the time of flight is independent of the horizontal speed of the projectile (or: the vertical initial speed and vertical displacement remain unchanged) [1]."
+    },
+    {
+      "id": 41,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 5",
+      "question": "(a) A bow and arrow is a kind of projectile weapon. The string of a bow is drawn taut by a hunter with a force of 60 N and an arrow of mass 0.2 kg is held stationary as shown in the Figure below.\n  (i) Find the tension of the string. Neglect the weight of the arrow. (2 marks)\n  (ii) Estimate the energy stored in the taut string if the initial speed of the arrow is 45 m s⁻¹ when released. Assume that the bow is rigid and neglect the mass of the string. (2 marks)\n(b) The hunter stands at about 60 m away from a tree as shown in the Figure below. He uses the bow to release the arrow in order to shoot a coconut held by a monkey (not shown in the figure) in the tree. The coconut is at a height of 25 m from the ground. The hunter aims directly at the coconut and the arrow leaves the bow at a speed of 45 m s⁻¹ making an angle of 20° to the horizontal. At the moment the hunter releases the arrow, the monkey drops the coconut such that it falls vertically from rest. Neglect air resistance and the arrow's size.\n  (i) Find the time taken for the arrow to hit the coconut. (2 marks)\n  (ii) Find the height of the coconut from the ground at the moment the arrow hits it. (2 marks)",
+      "images": [
+        "images/q41a.png",
+        "images/q41b.png"
+      ],
+      "marking_scheme": "(a)(i) 2T cos 75° = 60 [1] ⇒ T = 116 N [1]\n(a)(ii) Energy stored = KE of arrow = ½mv² = ½(0.2)(45)² [1] = 202.5 J (accept 203 J) [1]\n\n(b)(i) By x = u_x t: 60 = (45 cos 20°)t [1] ⇒ t = 1.42 s [1]\n(b)(ii) For coconut: s = ½gt² = ½(9.81)(1.42)² = 9.89 m [1]\nHeight of coconut = 25 − 9.89 = 15.1 m [1]"
+    },
+    {
+      "id": 42,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 4",
+      "question": "(a) A steel ball bearing is released from rest at time t = 0. A stroboscopic photo is taken at 0.05 s time intervals. The results are shown in Figure 1. Neglect air resistance.\n  (i) Estimate the acceleration due to gravity using the data in Figure 1. (2 marks)\n  (ii) The bearing is now projected horizontally instead of released from rest. The bearing is projected at time t = 0, and a stroboscopic photo is taken at 0.05 s time intervals. The first and the last image of the stroboscopic photo are shown using circles (○) in Figure 2. For reference, the stroboscopic photo of the bearing released from rest is also shown in the figure using crosses (×).\n    (1) In Figure 2, mark the positions of the projected bearing in the stroboscopic photo using circles (○). (2 marks)\n    (2) Given that the bearing is projected horizontally with an initial speed of 1 m s⁻¹, use the results of (a)(i) to calculate the speed of the projected bearing when the last image was taken. (3 marks)\n(b) If a small ball is released from rest from the top of a cliff, the speed of the ball becomes constant after a period of time. By considering the forces acting on the ball and using Newton's laws of motion, explain why the speed of the ball becomes constant. (3 marks)",
+      "images": [
+        "images/q42a.png",
+        "images/q42b.png"
+      ],
+      "marking_scheme": "(a)(i) By s = ut + ½at²: 0.11 = ½g(0.05 × 3)² [1] ⇒ g = 9.78 m s⁻² [1]\n\n(a)(ii)(1) See diagram: correct horizontal positions (evenly spaced columns) [1] and correct vertical positions (aligned with crosses ×) [1].\n\n(a)(ii)(2) v_x = 1 m s⁻¹\nv_y = u_y + at = 0 + (9.78)(0.05 × 3) = 1.47 m s⁻¹ [1]\nv = √(1² + 1.47²) [1] = 1.78 m s⁻¹ [1]\n(OR: ½mv_x² + mgh = ½mv² ⇒ ½(1)² + (9.78)(0.11) = ½v² [1+1] ⇒ v = 1.78 m s⁻¹ [1])\n\n(b) The air resistance acting on the ball increases as its speed increases [1]. When the air resistance equals the weight of the ball, net force on the ball is zero [1]. By Newton's first law, the ball then travels with constant speed (or by Newton's second law, acceleration is zero) [1].",
+      "marking_scheme_images": [
+        "images/q42_ms.png"
+      ]
+    }
+  ]
+}

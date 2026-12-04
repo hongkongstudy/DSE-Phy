@@ -1,0 +1,1280 @@
+{
+  "topic": "WA3 : Reflection and Refraction of Light",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 16",
+      "question": "A light ray passes through a spherical air bubble in water. Which of the following represents the path of the emergent ray?",
+      "image": "images/q1.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "A",
+      "explanation": "Normal is the line passing through the contact point and the centre of sphere. From water to air: denser medium to less dense medium => bend away from normal => the upper light ray is correct. From air to water: less dense medium to denser medium => bend towards normal => ray P is correct."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 28",
+      "question": "A fixed object is placed in front of a plane mirror. If the mirror is moved 0.10 m away from the fixed object, how far will the image move?",
+      "options": [
+        "A. 0.05 m",
+        "B. 0.10 m",
+        "C. 0.20 m",
+        "D. 0.40 m"
+      ],
+      "answer": "C",
+      "explanation": "Mirror is moved 0.10 m away => Object distance increases by 0.10 m and image distance increases by 0.10 m => Distance between object and image increases by 0.20 m => Image moves by 0.20 m (for a fixed object)."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 17",
+      "question": "When light enters from one medium into another, which of the following will be changed?\n(1) The frequency of the light\n(2) The wavelength of the light\n(3) The velocity of the light",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Frequency remains unchanged during the refraction of light from one medium into another.\n(2) True: Wavelength must change during the refraction.\n(3) True: Since velocity depends on medium, velocity must change when light travels from one medium to another."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 18",
+      "question": "A point light source is placed in a liquid. Rays from the source leave the liquid surface through a circular area of diameter 24 cm. The refractive index of the liquid is 1.25. The depth of the source below the liquid surface is",
+      "options": [
+        "A. 9 cm",
+        "B. 15 cm",
+        "C. 16 cm",
+        "D. 18 cm"
+      ],
+      "answer": "A",
+      "explanation": "sin c = 1 / 1.25 => c = 53.1°. tan(53.1°) = 12 / d => d = 9 cm.",
+      "explanation_image": "images/q4_ms.png"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 21",
+      "question": "A ray of light I passes from a liquid L into air makes an angle of incidence of 42°. If the refractive index of the liquid L is 1.35, the most probable emergent ray of light is",
+      "image": "images/q5.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "sin c = 1 / 1.35 => c = 48°. i = 42° => i < c, so total internal reflection does not occur. Liquid -> air (denser to less dense) => light ray bends away from normal => Ray Q is the correct emergent light ray under refraction."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 18",
+      "question": "Which of the following statements about the properties of light is/are correct?\n(1) The speed of light in vacuum is independent of its wavelength.\n(2) The wavelength of light will change when it enters a less dense medium.\n(3) The frequency of light will change when it enters a less dense medium.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: The speed of light in vacuum is a universal constant, not affected by any factors.\n(2) True: When light enters a less dense medium, e.g. from glass to air, the wavelength must increase.\n(3) False: Frequency must be unchanged when light enters a less dense medium."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 16",
+      "question": "In the diagram, PQR represents the path of a ray of light incident on a semi-circular glass slab. Q is the centre of the slab. Which of the directions W, X, Y or Z correctly indicates the subsequent path of the refracted ray?",
+      "image": "images/q7.png",
+      "options": [
+        "A. W",
+        "B. X",
+        "C. Y",
+        "D. Z"
+      ],
+      "answer": "B",
+      "explanation": "Incident ray passes through centre of circle => incident ray lies on the normal => i = 0° => r = 0° => emergent ray does not change direction from glass to air (X)."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 19",
+      "question": "As shown in the diagram, the apparent position of the aeroplane seen by the diver at the bottom of the small pond is at",
+      "image": "images/q8.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "A",
+      "explanation": "The observer is in water => apparent height of the aeroplane is greater than the real height due to refraction => image of aeroplane should be above the object, thus it appears at position P."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 18",
+      "question": "In the diagram shown, a light ray passes from medium Y to medium X and emerges to medium Y again. The refractive index of medium X is smaller than that of medium Y. Which of the following represents the path of the emergent ray?",
+      "image": "images/q9.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "C",
+      "explanation": "From Y to X: optically denser medium to less dense medium => bend away from normal => the right ray is correct. From X to Y: optically less dense medium to denser medium => bend towards normal => ray R is correct."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 18",
+      "question": "A ray of light passes from air into a glass block. Which of the following ray diagrams is/are correct? (Given that the critical angle of glass is 42°.)",
+      "image": "images/q10.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: angle between incident ray and normal = 48° => i > c => total internal reflection occurs => no refracted ray.\n(2) True: Incident angle i = 45° => i > c => total internal reflection occurs.\n(3) True: Incident angle i = 60° => i > c => total internal reflection occurs."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 19",
+      "question": "Which of the following best describes a ray of light travelling from water to air?",
+      "image": "images/q11_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "C",
+      "explanation": "A: refracted angle != reflected angle. B: There must be a reflected ray. C: incident angle = reflected angle and refracted ray bends away from normal. D: There exists no top left light ray."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 16",
+      "question": "The refractive indices of water and glass are 1.33 and 1.5 respectively. In which of the following cases will total internal reflection occur?",
+      "image": "images/q12.png",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) False: Glass is an optically denser medium than air, thus total internal reflection would never occur.\n(2) True: From water to air, light travels from denser to less dense medium. For water, sin c = 1/1.33, critical angle c = 48.8°, thus i > c, total internal reflection occurs.\n(3) False: Glass is a denser medium than water as its refractive index is greater, thus total internal reflection would never occur."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 11",
+      "question": "Which of the following phenomena is/are caused by refraction of light?\n(1) A swimming pool appears shallower than it really is.\n(2) A metre rule appears bent when dipped in water.\n(3) A spectrum is formed when white light passes through a prism.",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: due to refraction of light ray from water to air bends away from normal.\n(2) True: due to refraction of light ray from water to air bends away from normal.\n(3) True: due to refraction of different colours of light having different refractive index in glass."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 13",
+      "question": "The diagram shows a light ray travelling from liquid to air. Find the refractive index of the liquid.",
+      "image": "images/q14.png",
+      "options": [
+        "A. 0.71",
+        "B. 1.33",
+        "C. 1.41",
+        "D. 1.50"
+      ],
+      "answer": "C",
+      "explanation": "n = sin(theta_air) / sin(theta_liquid) = sin 45° / sin 30° = 1.41."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 13",
+      "question": "Which of the following devices involve(s) total internal reflection of light as they work?\n(1) Optical fibres\n(2) A prismatic periscope\n(3) A plane mirror",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: Optical fibres make use of total internal reflection for transmission of signal without loss of energy.\n(2) True: A prismatic periscope uses two prisms to reflect light under total internal reflection so that no multiple images are formed.\n(3) False: Plane mirror makes use of reflection, but not total internal reflection."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 14",
+      "question": "A ray of light travels in air and strikes a semi-circular glass block at an angle of incidence 42°. The critical angle of the glass is 42°. Which of the following diagrams best shows the subsequent path(s) of the ray?",
+      "image": "images/q16_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "From air to glass => from less dense medium to denser medium => refracted ray bends towards the normal. Some of the incident ray undergoes reflection to give the reflected ray."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 17",
+      "question": "A ray of light travelling in air enters a semi-circular glass block as shown. Different values of the angle of incidence θ and the corresponding values of the angle of refraction φ are measured. Which of the below expressions represents the refractive index of the glass?",
+      "image": "images/q17.png",
+      "options": [
+        "A. the slope of the graph of sin θ against sin φ",
+        "B. the slope of the graph of sin φ against sin θ",
+        "C. the slope of the graph of θ against φ",
+        "D. the slope of the graph of φ against θ"
+      ],
+      "answer": "A",
+      "explanation": "n = sin(θ_air) / sin(θ_medium) = sin θ / sin φ => slope of the graph of sin θ against sin φ = refractive index of the glass n."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 14",
+      "question": "A ray of red light travels in air and strikes a triangular glass prism at an angle of incidence 45°. The critical angle of red light for the glass is 42°. Which of the following diagrams best shows the path of the ray?",
+      "image": "images/q18_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Air -> glass: less dense to denser => bend towards normal => either A or D is correct. Glass -> air: denser to less dense => bend away from normal => D is correct."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 15",
+      "question": "Which of the following phenomena involve(s) total internal reflection of light?\n(1) The sparkling of a diamond.\n(2) The formation of a mirage.\n(3) A ruler appearing bent when dipped in water.",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: Diamond cutting makes use of total internal reflection to give sparkling effect.\n(2) True: Mirage occurs when light in air undergoes total internal reflection.\n(3) False: The ruler that seems bent involves refraction only."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 18",
+      "question": "Which of the following phenomena is/are caused by the refraction of light?\n(1) If a man who is spear-fishing aims his spear at where the fish appears to be, he will miss it.\n(2) A spectrum is formed when white light passes through a prism.\n(3) A light ray is transmitted through a curved glass fibre.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: Due to refraction of light, the actual position of the fish is different from the image of the fish.\n(2) True: Different colours of light undergo different degree of refraction to give the spectrum.\n(3) False: A glass fibre makes use of total internal reflection to transmit the light ray."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 16",
+      "question": "A beam consisting of red and violet light travels in a glass block with an air cavity. The cavity is in the shape of a prism as shown above. Which of the following diagrams best shows the subsequent path of the beam?",
+      "images": [
+        "images/q21.png",
+        "images/q21_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Direction of travel: (1) Enter into air cavity => denser -> less dense => bends away from normal. (2) Leave the air cavity => less dense -> denser => bends towards the normal. In addition, red light should have the least deviation."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 13",
+      "question": "A ray of light travels in air and strikes a rectangular glass block at an angle of incidence 50°. The critical angle of the glass is 42°. Which of the following diagrams best shows the path of the ray?",
+      "images": [
+        "images/q22.png",
+        "images/q22_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Air -> glass: The light bends towards the normal. Glass -> air: The light bends away from normal."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 18",
+      "question": "A student uses two triangular prisms to construct a periscope as shown above. Which of the following shows the image of the object as seen by the observer?",
+      "images": [
+        "images/q23.png",
+        "images/q23_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "As shown in the figure, the image observed by the eye is inverted.",
+      "explanation_image": "images/q23_ms.png"
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 16",
+      "question": "A ray of light enters a glass prism and travels along the path as shown above. Find the refractive index of the glass.",
+      "image": "images/q24.png",
+      "options": [
+        "A. 1.07",
+        "B. 1.37",
+        "C. 1.47",
+        "D. 1.50"
+      ],
+      "answer": "C",
+      "explanation": "Angle between edge of the glass block and incident light = 47°. c = 90° - 47° = 43°. As the emergent angle is 90°, the incident angle 43° is the critical angle of glass. n = 1 / sin 43° = 1.47."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 14",
+      "question": "A ray of light travels in air and strikes a glass block as shown above. Which of the following diagrams best shows the path of the ray?",
+      "images": [
+        "images/q25.png",
+        "images/q25_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "air -> glass, optically denser, the ray will bend towards normal. glass -> air, optically less dense, the ray will bend away from normal.",
+      "explanation_image": "images/q25_ms.png"
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 13",
+      "question": "A ray of light travels in air and strikes a glass prism as shown above. Which of the following diagrams best shows the path of the ray?",
+      "images": [
+        "images/q26.png",
+        "images/q26_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "When light travels from air into glass, it bends towards the normal. When light travels from glass to air, it bends away from the normal.",
+      "explanation_image": "images/q26_ms.png"
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 14",
+      "question": "The photograph shows the image of a tree formed by the surface of a pool of calm water. Which of the following phenomena explains the formation of the image?",
+      "image": "images/q27.png",
+      "options": [
+        "A. reflection",
+        "B. total internal reflection",
+        "C. refraction",
+        "D. diffraction"
+      ],
+      "answer": "A",
+      "explanation": "The pool of calm water acts as a plane mirror to give the image."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 13",
+      "question": "Eric stands 1 m in front of a plane mirror. Martha stands 2 m behind Eric as shown above. Find the distance between Eric and the image of Martha formed by the mirror.",
+      "image": "images/q28.png",
+      "options": [
+        "A. 2 m",
+        "B. 3 m",
+        "C. 4 m",
+        "D. 6 m"
+      ],
+      "answer": "C",
+      "explanation": "Images of Martha and Eric are at the same distance behind the mirror as the objects. Thus, image of Martha is at 3 m behind the mirror. Distance between Eric and image of Martha = 1 + 3 = 4 m."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 10",
+      "question": "The diagram shows the image of a clock formed in a plane mirror. What is the time displayed by the clock at this instant?",
+      "image": "images/q29.png",
+      "options": [
+        "A. 3:58",
+        "B. 4:02",
+        "C. 7:58",
+        "D. 8:02"
+      ],
+      "answer": "A",
+      "explanation": "Since the image formed by a plane mirror is laterally inverted, the object should be as shown in the figure. Thus the actual time is 3:58.",
+      "explanation_image": "images/q29_ms.png"
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 19",
+      "question": "Which of the following surfaces produce diffuse reflection when parallel light rays fall on them?\n(1) a blackboard in the classroom\n(2) a polished metal surface\n(3) a page in this question book",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: The blackboard has rough surface and thus gives diffuse reflection.\n(2) False: A polished metal surface has very smooth surface and thus gives regular reflection, not diffuse reflection.\n(3) True: The paper surface of a page in this book is rough and thus gives diffuse reflection."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 32",
+      "question": "A light ray enters normally from the air into a right-angled prism and is totally internally reflected at face AB as shown below. Based on this optical phenomenon, which of the following is/are the possible value(s) for the refractive index of the material of the prism?\n(1) 1.35\n(2) 1.45\n(3) 1.55",
+      "image": "images/q31.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Since the incident angle is 45°, as total internal reflection occurs, i > c => 45° > c or c < 45°. By sin c = 1/n: (1) n=1.35 gives c=47.8° (>45°, false); (2) n=1.45 gives c=43.6° (<45°, true); (3) n=1.55 gives c=40.2° (<45°, true)."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 11",
+      "question": "A pencil is placed in front of a vertical plane mirror as shown in the figure above. Which of the following shows the correct position of the image?",
+      "images": [
+        "images/q32.png",
+        "images/q32_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "The image formed by a plane mirror is virtual, erect and same size.",
+      "explanation_image": "images/q32_ms.png"
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 35",
+      "question": "John wants to estimate the speed of a cloud in the following experiment. The cloud is moving horizontally at a height of 3000 m above the ground. He looks at the image of the cloud in a mirror of 0.6 m wide placed on the horizontal ground 1.5 m below his eye level. He finds that the image of the cloud takes 20 s to move across the mirror. What is the approximate speed of the cloud?",
+      "image": "images/q33.png",
+      "options": [
+        "A. 0.03 m s^-1",
+        "B. 0.06 m s^-1",
+        "C. 60 m s^-1",
+        "D. 150 m s^-1"
+      ],
+      "answer": "C",
+      "explanation": "By similar triangles, d / 0.6 = 3001.5 / 1.5 => d = 1200.6 ≈ 1200 m. Speed of the cloud: v = d / t = 1200 / 20 = 60 m s^-1.",
+      "explanation_image": "images/q33_ms.png"
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 13",
+      "question": "A light ray is incident from water onto an air bubble as shown above. Which light ray best represents the emergent ray?",
+      "image": "images/q34.png",
+      "options": [
+        "A. W",
+        "B. X",
+        "C. Y",
+        "D. Z"
+      ],
+      "answer": "A",
+      "explanation": "The light bends away from the normal from water to air. The light then bends towards the normal from air to water.",
+      "explanation_image": "images/q34_ms.png"
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 14",
+      "question": "Figure (a) shows a light ray travelling from air into medium X. The angle of incidence is 50° and the angle of refraction is r. Another light ray travelling from medium X to air is shown in Figure (b). The angle of incidence is 35° and the angle of refraction is also equal to r. What is angle r?",
+      "image": "images/q35.png",
+      "options": [
+        "A. 26.1°",
+        "B. 41.5°",
+        "C. 42.5°",
+        "D. 48.5°"
+      ],
+      "answer": "B",
+      "explanation": "n_X = sin(θ_air) / sin(θ_X). sin 50° / sin r = n_X = sin r / sin 35° => r = 41.5°."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 13",
+      "question": "In the figure, a plane mirror MN of height h is mounted in an adjustable vertical position on a vertical wall. E is an observer's eye which is 1 m from the wall and 1.5 m above the ground. PQ is a vertical post of height 3 m and is 4 m behind the observer. Looking into the mirror the observer can see the whole image of the post. What is the minimum value of h?",
+      "image": "images/q36.png",
+      "options": [
+        "A. 0.5 m",
+        "B. 0.6 m",
+        "C. 1.5 m",
+        "D. 2.0 m"
+      ],
+      "answer": "A",
+      "explanation": "Consider the image at the same distance behind the mirror. The image height is 3 m and the image distance is 5 m. By similar triangles, h / 3 = 1 / (1 + 5) => h = 0.5 m.",
+      "explanation_image": "images/q36_ms.png"
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 17",
+      "question": "A ray of light is travelling from glass to air as shown in the figure. Which of the following ratios is the refractive index of glass?",
+      "image": "images/q37.png",
+      "options": [
+        "A. sin θ / sin φ",
+        "B. sin φ / sin θ",
+        "C. sin(90° - θ) / sin(90° - φ)",
+        "D. sin(90° - φ) / sin(90° - θ)"
+      ],
+      "answer": "D",
+      "explanation": "n = sin(θ_air) / sin(θ_glass) = sin(90° - φ) / sin(90° - θ)."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 38",
+      "question": "Which of following statements about total internal reflection is/are correct?\n(1) The angle of incidence is less than the critical angle.\n(2) Both reflected and refracted rays appear.\n(3) The ray is travelling from an optically denser medium to an optically less dense medium.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: The angle of incidence should be greater than the critical angle for total internal reflection to occur.\n(2) False: No refracted ray appears if total internal reflection occurs.\n(3) True: Total internal reflection occurs only if the ray travels from an optically denser medium to an optically less dense medium."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 16",
+      "question": "A light ray undergoes reflection and refraction at an air-glass boundary as shown. PQ is perpendicular to RS. OX, OY and OZ are the paths of the light rays. Which of the following deductions is/are correct?\n(1) OX is the path of the incident ray.\n(2) RS is the air-glass boundary.\n(3) The light ray travels from glass to air.",
+      "image": "images/q39.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: OZ should be the incident ray with incident angle of 30°.\n(2) False: PQ should be the air-glass boundary.\n(3) True: The light ray travels from glass to air as shown, OX is the refracted ray and OY is the reflected ray.",
+      "explanation_image": "images/q39_ms.png"
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 34",
+      "question": "X, Y and Z are three 45° - 90° - 45° triangular prisms made of different transparent materials. A ray incident normally at one face is found to undergo refraction and reflection in each prism as shown in the figures above. Which of the following is the correct order of the refractive indices of the prisms?",
+      "image": "images/q40.png",
+      "options": [
+        "A. X > Y > Z",
+        "B. X > Z > Y",
+        "C. Y > Z > X",
+        "D. Z > Y > X"
+      ],
+      "answer": "B",
+      "explanation": "In X, total internal reflection occurs at i=45°, thus c < 45°. In Y, total internal reflection does not occur at i=45°, thus c > 45°. In Z, total internal reflection just occurs at i=45°, thus c = 45°. Critical angles: Y > Z > X. By n = 1/sin c, refractive indices: X > Z > Y."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 15",
+      "question": "Two coloured lights, X and Y, travel from vacuum to glass. They undergo refraction and travel along the same path in glass. Which of the following descriptions about the two coloured lights is correct?",
+      "image": "images/q41.png",
+      "options": [
+        "A. Glass has a greater refractive index for X and X travels with the same speed as Y in vacuum.",
+        "B. Glass has a greater refractive index for X and X travels slower than Y in vacuum.",
+        "C. Glass has a smaller refractive index for X and X travels with the same speed as Y in vacuum.",
+        "D. Glass has a smaller refractive index for X and X travels faster than Y in vacuum."
+      ],
+      "answer": "A",
+      "explanation": "Both rays have the same refracted angle but the incident angle of X is greater than that of Y. By n = sin i / sin r, greater incident angle i gives greater refractive index n, thus X has greater refractive index in glass. Since both X and Y are electromagnetic waves, they must have the same speed in vacuum.",
+      "explanation_image": "images/q41_ms.png"
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 13",
+      "question": "A student performs an experiment to find the refractive index of a material and the result is shown below. Which of the following set of data is likely to be wrong?",
+      "image": "images/q42.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "In refraction, the ratio of sin i / sin r should be approximately constant (P: 1.41, Q: 1.71, R: 1.41, S: 1.42). The data of Q gives a different ratio, thus it should be wrong.",
+      "explanation_image": "images/q42_ms.png"
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 38",
+      "question": "A ray of light enters a transparent rectangular block and travels along the path as shown in the figure above. Find angle θ.",
+      "image": "images/q43.png",
+      "options": [
+        "A. 33°",
+        "B. 57°",
+        "C. 59°",
+        "D. 75°"
+      ],
+      "answer": "A",
+      "explanation": "From the figure, critical angle c is 50°. n = 1 / sin 50° = 1.305. When light enters from air, incident angle is i and refracted angle is 40°. 1.305 = sin i / sin 40° => i = 57° => θ = 90° - 57° = 33°.",
+      "explanation_image": "images/q43_ms.png"
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 38",
+      "question": "Telecommunication companies nowadays use optical fibres to transmit data. What are the advantages of using optical fibres over copper wires in transmitting data?\n(1) Less data loss in the transmission.\n(2) Data can be transmitted at a higher rate.\n(3) For the same data transmission rate, optical fibres take up less space.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: Since total internal reflection occurs along the optical fibre, less data is lost in transmission.\n(2) True: Light waves can carry more data than radio waves, thus data can be transmitted at a higher rate.\n(3) True: Optical fibres are thinner than copper wires, thus they take up less space."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 15",
+      "question": "When a light ray travels from air to glass, which of the following descriptions about the changes of the speed, the frequency and the wavelength of the ray is correct?",
+      "options": [
+        "A. Speed: remains unchanged | Frequency: increases | Wavelength: decreases",
+        "B. Speed: remains unchanged | Frequency: decreases | Wavelength: increases",
+        "C. Speed: decreases | Frequency: remains unchanged | Wavelength: decreases",
+        "D. Speed: increases | Frequency: remains unchanged | Wavelength: increases"
+      ],
+      "answer": "C",
+      "explanation": "When light travels from air to glass, speed decreases, frequency remains unchanged, and wavelength decreases."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 14",
+      "question": "A clear image of a bird is formed by a calm water surface as shown in the above figure. Which of the following statements about the image is/are correct?\n(1) The image is real.\n(2) A clear image is formed as regular reflection occurs.\n(3) If the bird is closer to the water surface, the size of the image increases.",
+      "image": "images/q46.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: The image is virtual since the calm water surface acts as a plane mirror that can only give virtual image.\n(2) True: If the water surface is calm, then regular reflection occurs to give a clear image.\n(3) False: The size of the image must be always same as the object, and is not affected by the object distance."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 39",
+      "question": "A ray of light enters a transparent rectangular block from air and emerges. Which of the following ray diagrams is/are impossible? The dotted lines represent normal to the surfaces.",
+      "image": "images/q47.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Possible: critical angle is 50°, refracted angle is 40° when light enters the block.\n(2) Possible: refracted angle is 45° when light enters, incident angle is 45° when light leaves.\n(3) Impossible: critical angle is 40°, but refracted angle is 50° when light enters the block (impossible since angle in air would exceed 90°)."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 15",
+      "question": "The speed of light in a transparent material is 1.6 × 10^8 m s^-1. Find the critical angle for that material.",
+      "options": [
+        "A. 28.1°",
+        "B. 32.2°",
+        "C. 41.8°",
+        "D. 48.0°"
+      ],
+      "answer": "B",
+      "explanation": "n = v_a / v_m = (3 × 10^8) / (1.6 × 10^8) = 1.875. n = 1 / sin c => 1.875 = 1 / sin c => c = 32.2°."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 13",
+      "question": "A beam of light travels from a medium X to air. When the incident angle θ varies from 0° to 90°, the light intensity of the refracted ray varies as shown in the graph. What is the ratio of the speed of light in air to that in medium X?",
+      "image": "images/q49.png",
+      "options": [
+        "A. 1 : 2",
+        "B. 1 : 3",
+        "C. 2 : 1",
+        "D. 2 : 3"
+      ],
+      "answer": "C",
+      "explanation": "Intensity of refracted beam drops to zero when θ = 30°, thus critical angle c = 30°. Refractive index n_X = 1 / sin 30° = 2. Therefore v_air / v_X = n_X = 2 : 1."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 12",
+      "question": "When a beam of light travels from glass to air, the emergent light in air shows an increase in\n(1) frequency.\n(2) speed.\n(3) wavelength.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Frequency remains unchanged when light travels from glass to air.\n(2) True: Light travels with a greater speed in air than in glass.\n(3) True: Wavelength must increase when light travels from glass to air, as λ ∝ v during refraction."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 13",
+      "question": "A light ray passes through three media of refractive indexes n1, n2 and n3 respectively as shown. The boundaries between the three media are parallel. Which of the following relations for n1, n2 and n3 is correct?",
+      "image": "images/q51.png",
+      "options": [
+        "A. n1 > n3 > n2",
+        "B. n3 > n1 > n2",
+        "C. n1 > n2 > n3",
+        "D. n2 > n1 > n3"
+      ],
+      "answer": "B",
+      "explanation": "By n1 sin θ1 = n2 sin θ2 = n3 sin θ3 => n ∝ 1 / sin θ. Since θ2 > θ1 > θ3 => n3 > n1 > n2."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 15",
+      "question": "X and Y are two parallel boundaries separating media (1), (2) and (3). A light ray undergoes total internal reflection at the boundary X and then refracts at Y as shown. Arrange the speeds of light in the three media in descending order.",
+      "image": "images/q52.png",
+      "options": [
+        "A. (1) > (2) > (3)",
+        "B. (1) > (3) > (2)",
+        "C. (2) > (3) > (1)",
+        "D. (3) > (1) > (2)"
+      ],
+      "answer": "B",
+      "explanation": "Since total internal reflection occurs when light travels from (2) to (1), there is no refraction in medium (1), thus sin θ1 > 1. From the figure, θ3 > θ2 => sin θ1 > sin θ3 > sin θ2. As v ∝ sin θ => v1 > v3 > v2."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 9",
+      "question": "The refractive indices of water and glass are 1.33 and 1.50 respectively. Which of the following statements is/are correct?\n(1) Light travels faster in water than in glass.\n(2) The frequency of light is reduced when it travels from water to glass.\n(3) Light bends away from the normal when it travels from water to glass.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Since v ∝ 1/n, water has smaller refractive index, thus speed of light in water is faster.\n(2) False: Frequency is unchanged during refraction.\n(3) False: Glass has greater refractive index, thus light bends towards the normal from water to glass."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 9",
+      "question": "A diver at a depth of d below the water surface looks up and finds that the sky appears to be within a circle of radius r. Which of the [following] correctly gives the expression for the critical angle of water?",
+      "options": [
+        "A. tan c = r / d",
+        "B. sin c = r / d",
+        "C. tan c = d / r",
+        "D. sin c = d / r"
+      ],
+      "answer": "A",
+      "explanation": "This is the fisheye's view, a daily life example of total internal reflection. The semi-vertical angle is the critical angle. Thus tan c = r / d.",
+      "explanation_image": "images/q54_ms.png"
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 15",
+      "question": "A point source of light is situated at the bottom of a swimming pool. It is found that a circular patch of radius 1.7 m is illuminated on the water surface. Find the depth of water in the pool. Given: refractive index of water = 1.33",
+      "options": [
+        "A. 1.2 m",
+        "B. 1.3 m",
+        "C. 1.4 m",
+        "D. 1.5 m"
+      ],
+      "answer": "D",
+      "explanation": "sin c = 1 / 1.33 => c = 48.8°. tan c = r / d => tan 48.8° = 1.7 / d => d = 1.5 m."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 15",
+      "question": "The diagram shows the image of a clock formed in a plane mirror. What is the time displayed by the clock?",
+      "image": "images/q56.png",
+      "options": [
+        "A. 3:58",
+        "B. 4:02",
+        "C. 7:58",
+        "D. 8:02"
+      ],
+      "answer": "A",
+      "explanation": "Since the image formed by a plane mirror is erect but laterally inverted, the object should be as shown in the figure. Thus the actual time is 3:58.",
+      "explanation_image": "images/q56_ms.png"
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 20",
+      "question": "As shown in the figure, a ray of light travels from medium 1 to medium 2, and then enters medium 3. The boundaries are parallel to each other. Arrange the speed of light, c, in the three media in ascending order.",
+      "image": "images/q57.png",
+      "options": [
+        "A. c1 < c2 < c3",
+        "B. c3 < c1 < c2",
+        "C. c2 < c3 < c1",
+        "D. c2 < c1 < c3"
+      ],
+      "answer": "D",
+      "explanation": "During refraction, speed v ∝ sin θ. As θ2 < θ1 < θ3 => c2 < c1 < c3.",
+      "explanation_image": "images/q57_ms.png"
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 17",
+      "question": "A certain monochromatic light passes through medium X as shown above. What is the refractive index of medium X?",
+      "image": "images/q58.png",
+      "options": [
+        "A. 1.25",
+        "B. 1.33",
+        "C. 1.50",
+        "D. 1.65"
+      ],
+      "answer": "B",
+      "explanation": "Wavelength in air = 4 units. Wavelength in medium X = 3 units. Refractive index n = λ_air / λ_X = 4 / 3 = 1.33."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 20",
+      "question": "A ray of light is travelling from a transparent medium X to air making an angle of 40° with the boundary plane as shown. If the angle between the refracted ray in air and the reflected ray in medium X is 70°, find the refractive index of medium X.",
+      "image": "images/q59.png",
+      "options": [
+        "A. sin 40° / sin 30°",
+        "B. sin 30° / sin 40°",
+        "C. sin 60° / sin 50°",
+        "D. sin 50° / sin 60°"
+      ],
+      "answer": "C",
+      "explanation": "Incident angle in medium X = 90° - 40° = 50°. By Law of reflection, reflected angle = 50°. Refracted angle in air = 180° - 70° - 50° = 60°. Refractive index n = sin 60° / sin 50°.",
+      "explanation_image": "images/q59_ms.png"
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 21",
+      "question": "White light can be resolved into its component colours by using a glass prism. Which of the following statements is/are correct?\n(1) The refractive indices of glass for different component colours are not the same.\n(2) Red light travels faster than violet light in a vacuum.\n(3) The frequencies of all the component colours are reduced when entering the prism.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Different colours of light have different speeds in glass, thus the refractive indices of glass for different colours are different.\n(2) False: In vacuum, all colours travel with the same speed.\n(3) False: The frequencies remain unchanged during refraction."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 15",
+      "question": "The figure shows the path of a light ray travelling from medium I to medium III separated by parallel boundaries. Arrange in ascending order the speed of light in the respective media.",
+      "image": "images/q61.png",
+      "options": [
+        "A. I < III < II",
+        "B. II < III < I",
+        "C. III < I < II",
+        "D. III < II < I"
+      ],
+      "answer": "C",
+      "explanation": "Draw the normal lines. From the graph, θ3 < θ1 < θ2. As sin θ ∝ v => v3 < v1 < v2.",
+      "explanation_image": "images/q61_ms.png"
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 20",
+      "question": "A beam of white light is separated into different colours after entering a glass prism because lights of different colours",
+      "options": [
+        "A. are diffracted to different extents by the prism.",
+        "B. undergo total internal reflection at different angles inside the prism.",
+        "C. travel at different speeds in vacuum.",
+        "D. travel at different speeds in glass."
+      ],
+      "answer": "D",
+      "explanation": "Different colours have different speeds in glass, thus different colours have different refractive index in glass and undergo different degrees of refraction to split (disperse) into a visible light spectrum."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 17",
+      "question": "A parallel-sided glass sheet separates water from air. A ray of light in water is incident at an angle θ on the glass sheet and finally emerges into air along the glass-air interface as shown. Find θ. Given: refractive index of water is 1.33.",
+      "image": "images/q63.png",
+      "options": [
+        "A. 41.2°",
+        "B. 48.8°",
+        "C. 53.1°",
+        "D. It depends on the refractive index of glass."
+      ],
+      "answer": "B",
+      "explanation": "By n_w sin θ_w = n_g sin θ_g = n_a sin θ_a => (1.33) sin θ = (1) sin 90° => θ = 48.8°."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 17",
+      "question": "In the figure above, XO is a light ray incident on the glass-air boundary plane PQ. Which of the following gives the refractive index of glass?",
+      "image": "images/q64.png",
+      "options": [
+        "A. sin 56° / sin 44°",
+        "B. sin 44° / sin 34°",
+        "C. sin 56° / sin 46°",
+        "D. sin 46° / sin 34°"
+      ],
+      "answer": "D",
+      "explanation": "Refractive index n = sin(θ_air) / sin(θ_glass) = sin(90° - 44°) / sin(90° - 56°) = sin 46° / sin 34°."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 20",
+      "question": "The figure shows the image seen when a plane mirror is placed in front of a cardboard with a design on its front surface. Which diagram below shows the design on the cardboard?",
+      "images": [
+        "images/q65.png",
+        "images/q65_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Since the image formed by a plane mirror must be erect and laterally inverted, the object should be the one shown in option D."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 13",
+      "question": "Monochromatic light travels with the same incident angle from media X and Y respectively to another medium Z as shown. The corresponding refracted rays in Z make angles α and β respectively with the boundary plane (with α > β). Which medium, X or Y, has a greater refractive index? In which medium, X or Y, does light travel faster?",
+      "image": "images/q66.png",
+      "options": [
+        "A. Greater refractive index: X | Light travels faster: X",
+        "B. Greater refractive index: X | Light travels faster: Y",
+        "C. Greater refractive index: Y | Light travels faster: X",
+        "D. Greater refractive index: Y | Light travels faster: Y"
+      ],
+      "answer": "C",
+      "explanation": "Since α > β, the angle of refraction in Z (measured from normal: 90° - α and 90° - β) is smaller for light from X than from Y. With the same incident angle, medium Y has a greater refractive index and light travels faster in medium X."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 16",
+      "question": "A transverse wave propagates along a stretched string. Which graph below correctly shows the variation of the speed v of the wave with its frequency f?",
+      "image": "images/q67_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "The wave speed v on a stretched string depends only on the properties of the medium (tension and mass per unit length), not on the frequency f, so v is constant."
+    },
+    {
+      "id": 68,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 6",
+      "question": "The figure above shows a ray of light entering a semi-circular plastic block in direction AO and is refracted into the air along OE. Part of the light is then reflected along OB. A set of readings for different angles θ and φ are measured. The results are tabulated as follows:\nθ: 10°, 15°, 20°, 25°, 30°\nφ: 16.1°, 24.5°, 33.2°, 42.5°, 53.1°\n(a) (i) Plot the graph of sin φ (vertical axis) against sin θ (horizontal axis) on a piece of graph paper using a scale of 1 cm to 0.05. (5 marks)\n(ii) Find the slope of the graph and state its physical meaning. (3 marks)\n(iii) Calculate the critical angle of the plastic. (2 marks)\n(b) Briefly describe the change in brightness of (i) the refracted ray OE and (ii) the reflected ray OB, as angle θ is gradually increased from 0° to nearly 90°. (3 marks)\n(c) Describe briefly ONE application of total internal reflection in everyday life. (2 marks)",
+      "images": [
+        "images/q68_1.png",
+        "images/q68_2.png"
+      ],
+      "marking_scheme": "(a)(i) Correct label of axis [1], Correct scale [1], Correct points (1/2 mark each, up to max 2 marks) [2], Straight line [1].\n(ii) Slope = 0.8 / 0.5 = 1.6 (from 1.58 to 1.66 accepted) [2]. The slope is equal to the refractive index of the plastic [1].\n(iii) sin c = 1 / n = 1 / 1.62 => c = 38.1° (from 36.5° to 39.7° accepted) [2].\n(b)(i) Brightness of OE gradually decreases [1] and becomes zero after θ = c [1]. (ii) Brightness of OB gradually increases and then becomes very bright after θ = c [1].\n(c) Optical fibres [1] used in telecommunication [1] (OR Endoscope [1] to examine internal organs of patient [1]).",
+      "marking_scheme_images": [
+        "images/q68_ms.png"
+      ]
+    },
+    {
+      "id": 69,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 3",
+      "question": "The figure above shows a ray of red light entering a semi-circular glass block in the direction AC. The angle of incidence at C is 30°. The critical angle of red light for the glass block is 39°.\n(a) How would the frequency, wavelength and speed of the ray be affected when it enters the glass block? (3 marks)\n(b) When the ray reaches C, it splits into two. On the above figure, sketch the two rays. (3 marks)\n(c) Calculate (i) the refractive index of the glass block, and (2 marks) (ii) the angle of refraction of the ray on leaving the glass block. (2 marks)\n(d) What happens if the ray reaches C with an angle of incidence greater than 39°? (1 mark)\n(e) A periscope consists of two right-angled prisms. (i) Draw a ray diagram to show how the periscope works. (3 marks) (ii) State one advantage of using right-angled prisms over plane mirrors. (1 mark)",
+      "images": [
+        "images/q69.png"
+      ],
+      "marking_scheme": "(a) The frequency remains unchanged [1]. The speed of the ray decreases [1]. The wavelength of the ray decreases [1].\n(b) Reflected ray drawn correct [1], refracted ray drawn [1], refracted ray bent away from normal [1].\n(c)(i) n = 1 / sin c = 1 / sin 39° = 1.59 [2]. (ii) sin θ / sin 30° = 1.59 => θ = 52.7° [2].\n(d) Total internal reflection occurs [1].\n(e)(i) Correct position of prisms [1], correct orientation of prisms [1], correct light ray [1]. (ii) Any ONE: Prisms do not have multiple reflections / Prisms do not give multiple images / The image will be clearer / The image will be brighter [1].",
+      "marking_scheme_images": [
+        "images/q69_ms1.png",
+        "images/q69_ms2.png"
+      ]
+    },
+    {
+      "id": 70,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 3",
+      "question": "Thin glass fibres can be used as a light guide.\n(a) Explain, with the aid of a diagram, how a light ray is transmitted along a curved glass fibre. (3 marks)\n(b) State one application of light guides. (1 mark)",
+      "marking_scheme": "(a) Diagram showing light ray travels from end to the other end [1] and a few total internal reflections occur [1]. The ray travels along the glass fibre by total internal reflection [1].\n(b) Any ONE: Telecommunications / Endoscope for internal examination of patients [1].",
+      "marking_scheme_images": [
+        "images/q70_ms.png"
+      ]
+    },
+    {
+      "id": 71,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 3",
+      "question": "A ray of light travelling in the direction AO in air enters a semi-circular glass block as shown in the figure above. The ray is refracted along OB in the glass block. Different values of the angle of incidence θ are used and the corresponding values of the angle of refraction φ are measured. The following result is obtained:\nθ: 15°, 20°, 25°, 30°, 35°, 40°\nφ: 9.0°, 12.9°, 16.3°, 19.0°, 22.3°, 25.1°\n(a) Using a scale of 1 cm to 0.05, plot the graph of sin θ (vertical axis) against sin φ (horizontal axis) on graph paper. (5 marks)\n(b) Find the slope of the graph and state its physical meaning. (3 marks)\n(c) A student predicts that total internal reflection will occur when θ = 45°. Is he right or wrong? Explain briefly. (3 marks)",
+      "images": [
+        "images/q71_1.png",
+        "images/q71_2.png"
+      ],
+      "marking_scheme": "(a) Correct labelled axes [1], Correct scale [1], Correct points [2], Straight line [1].\n(b) Slope = 0.64 / 0.42 = 1.52 (1.48 to 1.56 acceptable) [2]. The slope represents the refractive index of glass [1].\n(c) He is wrong [1] because total internal reflection would not happen [1] when light travels from air to glass (from a less dense medium to a denser medium) [1].",
+      "marking_scheme_images": [
+        "images/q71_ms.png"
+      ]
+    },
+    {
+      "id": 72,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 3",
+      "question": "A boy 1.5 m tall stands a few metres in front of a plane mirror AB which is hung on a vertical wall. The boy's eyes are 1.4 m above the ground. He can see all of himself in the mirror. In Figure 1, PQ represents the boy and E is his eyes.\n(a) State three properties of the boy's image as formed by the mirror. (2 marks)\n(b) In Figure 1, draw (1) the image of the boy formed by the mirror, (2) the paths of two rays, one from P and one from Q, to show how the rays reach his eyes. (4 marks)\n(c) Using (b), or otherwise, find the minimum length of the mirror AB for the boy to see all of himself. (2 marks)\n(d) If the boy moves a few steps towards the mirror and the length of the mirror is equal to that found in part (c), can the boy still see all of himself in the mirror? In Figure 2, draw a ray diagram to illustrate your answer. (3 marks)",
+      "images": [
+        "images/q72_1.png",
+        "images/q72_2.png"
+      ],
+      "marking_scheme": "(a) Any THREE: virtual, erect, same size as the object, laterally inverted, image distance is equal to the object distance [2].\n(b) Position of image correct [1], height of image correct [1], ray from P correctly reflected [1], ray from Q correctly reflected [1].\n(c) Minimum length of mirror = distance between points X and Y = 0.75 m (±0.03 m) [2].\n(d) Yes, the boy can still see all of himself [1]. Ray from P correctly reflected from P' [1], ray from Q correctly reflected from Q' [1].",
+      "marking_scheme_images": [
+        "images/q72_ms1.png",
+        "images/q72_ms2.png"
+      ]
+    },
+    {
+      "id": 73,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 5",
+      "question": "A diver stays at a depth of 3 m under water in a lake. When the diver looks upwards, the scene above the water surface is compressed into a circular patch of radius r at the water surface as shown in the above figure. The refractive index of water is 1.33.\n(a) Calculate (i) the critical angle of the water, (2 marks) (ii) the radius r. (2 marks)\n(b) A fisherman stands beside the lake as shown in the above figure. Can the diver see the fisherman? Draw a ray diagram in the above figure to illustrate your answer. (2 marks)",
+      "images": [
+        "images/q73.png"
+      ],
+      "marking_scheme": "(a)(i) sin c = 1 / n = 1 / 1.33 => c = 48.8° [2]. (ii) tan c = r / d => tan 48.8° = r / 3 => r = 3.43 m (accept 3.42 m) [2].\n(b) As shown in the diagram, the diver can see the fisherman [1]. A ray drawn from the body of the fisherman into the diver's eye [1].",
+      "marking_scheme_images": [
+        "images/q73_ms.png"
+      ]
+    },
+    {
+      "id": 74,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 7",
+      "question": "A ray of light travelling in air in the direction PO enters a semi-circular glass block as shown in Figure 1 above. The ray travels along the direction OQ inside the block. Different values of the angle of incidence θ and the corresponding values of φ, the angle between OQ and the normal, are measured. The following results are obtained:\nθ: 0, 15°, 30°, 45°, 60°\nφ: 0, 9.5°, 19.0°, 27.0°, 34.0°\n(a) (i) Name the wave phenomenon shown in the above figure. (1 mark)\n(ii) Using a scale of 1 cm to 0.1, plot a graph of sin θ against sin φ on graph paper. (5 marks)\n(iii) Using the graph in (ii), find the critical angle of the glass. (3 marks)\n(iv) If the glass block is replaced with a Perspex block with a smaller refractive index, on the same graph in (ii), draw the graph of sin θ against sin φ you expect to obtain. (2 marks)\n(b) Given that the refractive index of diamond is 2.4 and the refractive index of glass is about 1.6, explain why a diamond sparkles more than a piece of glass of similar shape. [Hint: You may consider the paths of rays entering the diamond and the glass from the top (see Figure 2).] (3 marks)",
+      "images": [
+        "images/q74_1.png",
+        "images/q74_2.png",
+        "images/q74_3.png"
+      ],
+      "marking_scheme": "(a)(i) refraction [1].\n(ii) 2 axes labeled correctly [1], Correct scale [1], Correct points [2], A best straight line through the origin [1].\n(iii) Slope = n = (0.62 - 0) / (0.40 - 0) = 1.55 (accept 1.52 to 1.58) [1]. sin c = 1 / 1.55 [1] => c = 40.2° (accept 39° to 41°) [1].\n(iv) Straight line through origin [1], slope smaller than in (ii) but > 1 [1].\n(b) As refractive index of diamond is larger than glass, critical angle of diamond is smaller than glass [1]. Therefore, more light undergoes total internal reflection inside diamond than glass [1]. So more light leaves the upper surface and makes diamond more sparkling [1].",
+      "marking_scheme_images": [
+        "images/q74_ms.png"
+      ]
+    },
+    {
+      "id": 75,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 1",
+      "question": "(a) A plane mirror can be used as a rear-view driving mirror. State one advantage and one disadvantage of using the plane mirror as a driving mirror. (2 marks)\n(b) The Figure above shows an ambulance. Explain why the word AMBULANCE is printed in the form as shown in the figure. (2 marks)",
+      "images": [
+        "images/q75.png"
+      ],
+      "marking_scheme": "(a) Advantage: the plane mirror can give same size images [1]. Disadvantage: the plane mirror has multiple reflection that makes the image not clear [1].\n(b) The drivers of cars in front can see the word 'AMBULANCE' in the right way [1] through the rear-view driving mirror [1]."
+    },
+    {
+      "id": 76,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 1",
+      "question": "The Figure above shows the structure of part of a pair of binoculars, which consists of two triangular prisms.\n(a) In the figure below, complete the path of the ray. (1 mark)\n(b) Give one advantage of using triangular prisms over plane mirrors in making binoculars. (1 mark)",
+      "images": [
+        "images/q76_1.png",
+        "images/q76_2.png"
+      ],
+      "marking_scheme": "(a) Completed ray diagram [1].\n(b) Advantage (any ONE): Using prisms can prevent multiple reflection (prevent formation of multiple images) / The image formed is clearer (or brighter) [1].",
+      "marking_scheme_images": [
+        "images/q76_ms.png"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 2",
+      "question": "(a) A ray of light travels from water to air with an angle of incidence 30°. The refractive index of water is 1.33.\n(i) Find the angle of refraction of the ray in air. (2 marks)\n(ii) Find the critical angle of water. (2 marks)\n(b) Peter places a coin in an empty cup. As shown in the above Figure, he cannot see the coin. After pouring some water into the cup, he finds that he can see the coin without changing the position of the cup or his eyes. In the above Figure, draw a ray diagram to illustrate how Peter can see the coin. (2 marks)",
+      "images": [
+        "images/q77.png"
+      ],
+      "marking_scheme": "(a)(i) By n = sin(θ_air) / sin(θ_water) [1], 1.33 = sin(θ_air) / sin 30° => θ_air = 41.7° [1].\n(ii) sin c = 1 / n = 1 / 1.33 [1] => c = 48.8° [1].\n(b) Ray diagram from coin bending away from normal at water surface into Peter's eye [2].",
+      "marking_scheme_images": [
+        "images/q77_ms.png"
+      ]
+    },
+    {
+      "id": 78,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 1",
+      "question": "Figure 1 shows a set-up used to study the relationship between the angle of incidence α and the angle of refraction β of a ray of light travelling from air into a semi-circular glass block. Figure 2 shows a graph of sin α against sin β.\n(a) Find the slope of the graph in Figure 2 and state its physical meaning. (3 marks)\n(b) Philip predicts that if α is increased to 50°, total internal reflection will occur. Explain whether he is correct or not. (2 marks)",
+      "images": [
+        "images/q78_1.png",
+        "images/q78_2.png"
+      ],
+      "marking_scheme": "(a) slope = 0.62 / 0.4 = 1.55 (1.50 to 1.60 acceptable) [2]. The slope is the refractive index of the glass [1].\n(b) He is not correct [1]. Total internal reflection will not occur when light travels from a less dense medium to a denser medium [1]."
+    },
+    {
+      "id": 79,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 10",
+      "question": "Optical fibres are widely used in telephone communication. The voice signals are transmitted in the form of light through optical fibres.\n(a) Figure 1 shows a light ray travelling towards an optical fibre.\n(i) In Figure 1, sketch the subsequent path of the ray. (2 marks)\n(ii) Name the wave phenomenon that occurs as the ray travels inside the fibre. (1 mark)\n(b) State two advantages of using optical fibres over copper wires in telephone communication. (2 marks)",
+      "images": [
+        "images/q79.png"
+      ],
+      "marking_scheme": "(a)(i) Reflected angle = incident angle during internal reflection [1], all correct [1]. (ii) total internal reflection [1].\n(b) Any TWO: Optical fibres can transmit signals with less loss than copper wires / Optical fibres can carry more information than copper wires / Optical fibres are much lighter and thinner than copper wires [2].",
+      "marking_scheme_images": [
+        "images/q79_ms.png"
+      ]
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 5",
+      "question": "The Figure below shows a playground after raining. Images can be seen on the calm water surface of the wet ground.\n(a) Explain why images can be seen on the calm water surface. (2 marks)\n(b) The Figure below shows an object AB above the water surface PQ. In the Figure, (i) draw the reflected rays of the incident rays x and y; (ii) hence, draw the image of AB. (4 marks)",
+      "images": [
+        "images/q80_1.png",
+        "images/q80_2.png"
+      ],
+      "marking_scheme": "(a) The calm water surface gives a smooth reflecting surface [1]. Regular reflection occurs at the water surface [1].\n(b) Reflected ray of x drawn correctly [1], reflected ray of y drawn correctly [1], dotted lines extended correctly [1], image drawn correctly [1].",
+      "marking_scheme_images": [
+        "images/q80_ms.png"
+      ]
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 10",
+      "question": "A teacher performs an experiment by directing a red light beam from air normally to the straight edge of a semi-circular glass block with centre O (see Figure 1). The refractive index of glass is 1.48.\n(a) Find the critical angle of the glass block. (2 marks)\n(b) If θ = 45°, (i) describe and explain what happens when the light beam hits point X. (2 marks) (ii) complete the path of the light beam in Figure 1 until it finally emerges from the glass block to the air. (2 marks)\n(c) If the light beam travels in the same direction but with a shorter distance from O, with θ < 40°, sketch the path of the refracted beam at Y and mark the angle of refraction as r in Figure 2. (2 marks)",
+      "images": [
+        "images/q81_1.png",
+        "images/q81_2.png"
+      ],
+      "marking_scheme": "(a) n = 1 / sin c => 1.48 = 1 / sin c => c = 42.5° [2].\n(b)(i) The angle of incidence θ (45°) is greater than the critical angle [1], thus total internal reflection occurs at X [1]. (ii) Total internal reflection drawn at X [1], all rays correct [1].\n(c) Refracted ray comes out from Y and bends away from the normal [1], angle r marked correctly [1].",
+      "marking_scheme_images": [
+        "images/q81_ms1.png",
+        "images/q81_ms2.png"
+      ]
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 4",
+      "question": "It is known that the refractive index of glass is different for light of different wavelengths. Figure (a) shows a blue light ray passing through a glass prism. Some angles are measured as shown.\n(a) Determine the refractive index of glass for blue light. (2 marks)\nIt is known that the refractive index of glass for red light is smaller than that for blue light.\n(b) Now, the blue light ray is replaced by a red light ray as shown in Figure (b). The dotted line (- - - - -) shows the original path of the blue light ray. Sketch the path of the red light ray in Figure (b). (2 marks)",
+      "images": [
+        "images/q82_1.png",
+        "images/q82_2.png"
+      ],
+      "marking_scheme": "(a) n = sin i / sin r = sin 60° / sin 36° = 1.47 [2].\n(b) Path of red light ray sketched with smaller deviation than blue light [2].",
+      "marking_scheme_images": [
+        "images/q82_ms.png"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKDSE Practice Paper 1B - 6",
+      "question": "The Figure below shows the following apparatus: A low voltage power supply, a ray box with a single slit, a full scale protractor and a semi-circular glass block. Describe how to use the above apparatus to measure the critical angle of the semi-circular glass block. (5 marks)",
+      "images": [
+        "images/q83.png"
+      ],
+      "marking_scheme": "Connect the ray box to the power supply (and switch it on) [1]. Put the semi-circular glass block onto the protractor; the centre of the semi-circular glass block should coincide with the centre of the paper protractor [1]. Direct a light ray into the glass block through the curved side towards its centre [1]. Vary the incident angle in the glass block until the refracted ray is parallel to the straight edge of the glass block [1]. Read the incident angle from the protractor and the critical angle of the glass block can be obtained [1]."
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 5",
+      "question": "The Figure above shows the cross-section of glass block ABC. ABC is a quarter circle with its centre at A. A ray of red light is incident at P on face AB and the refracted ray strikes the face AC at Q as shown.\n(a) Calculate the refractive index of the glass for red light. (2 marks)\n(b) Explain why the ray is totally reflected when it strikes the face AC at Q. (2 marks)\n(c) In the Figure, sketch the subsequent path of the ray until it finally emerges from the block to the air. (2 marks)\n(d) If the incident ray is a ray of white light, what can be observed when it finally emerges from the block? (1 mark)",
+      "images": [
+        "images/q84_1.png",
+        "images/q84_2.png"
+      ],
+      "marking_scheme": "(a) n = sin θ_a / sin θ_g = sin(90° - 30°) / sin(90° - 54°) = 1.47 [2].\n(b) sin c = 1 / 1.47 => c = 42.9° (accept 42.7°) [1]. At Q, incident angle i = 54° > critical angle c, total internal reflection occurs at Q [1].\n(c) The ray is totally reflected at Y with reflected angle = incident angle [1], the ray bends away from normal at the curved surface [1].\n(d) The white light dispersed into a spectrum (splits into different colours) [1].",
+      "marking_scheme_images": [
+        "images/q84_ms.png"
+      ]
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 6",
+      "question": "Read the following description about a mirage and answer the questions that follow.\nA mirage is often seen on highways during hot summers. Pools of water seem to cover the roadway far ahead. Distant objects appear to be reflected by the surface of the 'water'. The phenomenon is caused by the difference in refractive index between the hot air near the road surface and the cooler air above it. The refractive index of cool air is greater than that of hot air, but the differences are so small that the subsequent deviations of light rays are tiny. Sufficiently large temperature difference between the hot air near the road surface and the above cooler air over a short height (i.e. high temperature gradient) and light rays travelling along sufficient long path lengths are required to form a mirage.\nThe Figure above shows the mirage seen on a highway. This photo was taken with a telephoto lens which gives the perception that the viewer is very close to the car ahead.\nFigure 1 and 2 illustrate the principle of the phenomenon. Air of different temperature is simplified to several layers and modeled as parallel slabs as shown in Figure (b). The bending of the light ray from distant objects is much exaggerated. θ1, θ2, θ3 and θ4 denote the angles of incidence at various boundaries of air layers.\n(a) State ONE essential condition for a mirage to be observed. (1 mark)\n(b) (i) Referring to Figure 2, deduce the relationship between θ1, θ4 and refractive index n1, n4. For total internal reflection just to occur at R, θ4 can be taken as 90°. Hence, find the corresponding value of θ1 if n1 = 1.000261 and n4 = 1.000221. (3 marks)\n(ii) Find L in Figure 1 if h = 1.5 m. (Note: α + θ1 = 90° in Figure 2.) (2 marks)\n(c) A thirsty traveller in a vast desert sees similar mirages such that a 'water source' appears at W which is distance L away like the one in Figure 1. If he walks a distance L towards the 'water source', how far would the 'water source' appear to him? Explain your answer. (2 marks)",
+      "images": [
+        "images/q85_1.png",
+        "images/q85_2.png",
+        "images/q85_3.png"
+      ],
+      "marking_scheme": "(a) Any ONE: Total internal reflection occurs / High temperature gradient near the road surface / Light rays travel sufficient long path lengths [1].\n(b)(i) n1 sin θ1 = n2 sin θ2 = n3 sin θ3 = n4 sin θ4 => n1 sin θ1 = n4 sin θ4 [1]. (1.000261) sin θ1 = (1.000221) sin 90° [1] => θ1 = 89.5° (accept 89.488°) [1].\n(ii) α = 90° - θ1 = 0.5° (or 0.512°). h / L = tan α [1] => 1.5 / L = tan 0.5° => L = 172 m (accept 167.7 m to 172.0 m) [1].\n(c) The water source still appears the same distance away [1] because the image is caused by the reflection of light of distant objects at the same angle [1]."
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 7",
+      "question": "(a) A light ray enters a rectangular plastic block ABCD from air at point E, and the angle of incidence is θ. The light ray emerges along face BC as shown in Figure (a). The refractive index of the plastic is 1.36.\n(i) Find the critical angle of the plastic. (2 marks)\n(ii) Find the value of θ. (3 marks)\n(iii) If the light ray enters the plastic block at point E with an angle of incidence larger than θ, sketch the path of the light ray in Figure (a). (2 marks)\n(b) A student designs a periscope using two plastic prisms, the refractive index of the plastic is 1.36. As shown in Figure (b), an object is placed in front of the periscope.\n(i) Complete the path of the light ray from the object in Figure (b), and explain why the periscope fails to work. (3 marks)\n(ii) What can be used to replace the two plastic prisms so that the periscope can work properly? (1 mark)",
+      "images": [
+        "images/q86_1.png",
+        "images/q86_2.png"
+      ],
+      "marking_scheme": "(a)(i) sin c = 1 / n = 1 / 1.36 => c = 47.3° [2].\n(ii) Angle of refraction at E: r = 90° - 47.3° = 42.7° [1]. By 1.36 = sin θ / sin 42.7° [1] => θ = 67.3° (accept 62.7°) [1].\n(iii) Correct refraction at E [1], correct refraction at BC [1].\n(b)(i) Ray passes straight/refracts through prism [1]. The angle of incidence of the light ray from the object is less than the critical angle of the plastic prism [1]. Total internal reflection will not occur [1].\n(ii) Glass prism OR Plane mirror [1].",
+      "marking_scheme_images": [
+        "images/q86_ms1.png",
+        "images/q86_ms2.png"
+      ]
+    }
+  ]
+}

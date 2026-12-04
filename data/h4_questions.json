@@ -1,0 +1,942 @@
+{
+  "topic": "HG4 : General Gas Law",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 13",
+      "question": "6 x 10^-3 m^3 of a gas is contained in a vessel at 91°C and a pressure of 4 x 10^5 Pa. If the density of the gas at s.t.p. (0°C and 10^5 Pa) is 1.2 kg m^-3, what is the mass of the gas ?",
+      "options": [
+        "A. 7.2 g",
+        "B. 14.4 g",
+        "C. 21.6 g",
+        "D. 28.8 g"
+      ],
+      "answer": "C",
+      "explanation": "By P1 V1 / T1 = P2 V2 / T2 => (4×10^5)(6×10^-3)/(91+273) = (10^5) V2 / 273 => V2 = 0.018 m^3. Mass = density × volume = 1.2 × 0.018 = 0.0216 kg = 21.6 g."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 14",
+      "question": "An inexpansible vessel contains 1.2 kg of a gas at 300 K. What is the mass of gas expelled from the vessel if it is heated from 300 K to 400 K under constant pressure ?",
+      "options": [
+        "A. 0.9 kg",
+        "B. 0.75 kg",
+        "C. 0.6 kg",
+        "D. 0.3 kg"
+      ],
+      "answer": "D",
+      "explanation": "V1 / 300 = V2 / 400 => V1 / V2 = 3/4. 1/4 volume of gas is expelled, so mass expelled = 1.2 × 1/4 = 0.3 kg."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 12",
+      "question": "A fixed mass of gas has its temperature changed from 127°C to 27°C at constant pressure. The ratio of the new volume to the old volume is",
+      "options": [
+        "A. 27 : 127",
+        "B. 127 : 27",
+        "C. 3 : 4",
+        "D. 4 : 3"
+      ],
+      "answer": "C",
+      "explanation": "V1 / T1 = V2 / T2 => V2 / V1 = (27 + 273) / (127 + 273) = 300 / 400 = 3 : 4."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 12",
+      "question": "The initial pressure of a fixed mass of gas at 25°C is 2 x 10^5 Pa. What would its pressure be if the gas were reduced to half of its original volume and its temperature were increased to 95°C ?",
+      "options": [
+        "A. 1.23 x 10^5 Pa",
+        "B. 3.24 x 10^5 Pa",
+        "C. 4.94 x 10^5 Pa",
+        "D. 15.2 x 10^5 Pa"
+      ],
+      "answer": "C",
+      "explanation": "(2×10^5) V / (25 + 273) = P2 (0.5 V) / (95 + 273) => P2 = 4.94 × 10^5 Pa."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 22",
+      "question": "If the pressure of a fixed mass of gas of initial volume V is doubled and its absolute temperature halved, its volume becomes",
+      "options": [
+        "A. (1/4) V",
+        "B. (1/2) V",
+        "C. 2 V",
+        "D. 4 V"
+      ],
+      "answer": "A",
+      "explanation": "P V / T = (2P) V2 / (0.5 T) => V2 = V / 4."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 17",
+      "question": "In the experiment shown in the diagram, volume of the air inside the syringe is 25 ml when the pressure is 1.0 x 10^5 N m^-2. What is the volume of the air when the pressure is 0.5 x 10^5 N m^-2 ? (Assume that mass of the air in the syringe is constant.)",
+      "image": "images/q6.png",
+      "options": [
+        "A. 30 ml",
+        "B. 50 ml",
+        "C. 70 ml",
+        "D. 100 ml"
+      ],
+      "answer": "B",
+      "explanation": "P1 V1 = P2 V2 => (1.0 × 10^5)(25) = (0.5 × 10^5) V2 => V2 = 50 ml."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 20",
+      "question": "Which of the following graphs correctly shows the relation between the pressure (P) and the volume (V) of a fixed mass of gas under constant temperature ?",
+      "image": "images/q7_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "PV = constant => P proportional to 1/V, so P-V graph is a hyperbola (curve B)."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 22",
+      "question": "A cylinder contains a gas at a pressure of 10^5 Pa and a temperature of 20°C. It is compressed to half of its original volume and the temperature increases to 55°C. What is the final pressure of the gas ?",
+      "options": [
+        "A. 0.56 x 10^5 Pa",
+        "B. 0.73 x 10^5 Pa",
+        "C. 1.79 x 10^5 Pa",
+        "D. 2.24 x 10^5 Pa"
+      ],
+      "answer": "D",
+      "explanation": "(10^5) V / (20 + 273) = P2 (0.5 V) / (55 + 273) => P2 = 2.24 × 10^5 Pa."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 19",
+      "question": "The pressure of a fixed mass of gas at 25°C is 2 x 10^5 Pa. How would its pressure be if the gas were reduced to half its volume and its temperature were increased to 95°C ?",
+      "options": [
+        "A. 1.23 x 10^5 Pa",
+        "B. 2.47 x 10^5 Pa",
+        "C. 4.94 x 10^5 Pa",
+        "D. 15.2 x 10^5 Pa"
+      ],
+      "answer": "C",
+      "explanation": "(2×10^5) V / (25 + 273) = P2 (0.5 V) / (95 + 273) => P2 = 4.94 × 10^5 Pa."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 20",
+      "question": "The apparatus shown is used to study the relation between the temperature and the pressure of a fixed mass of gas at constant volume. Which of the following is NOT correct ?",
+      "image": "images/q10.png",
+      "options": [
+        "A. Stir the water before taking a reading.",
+        "B. Immerse the whole flask in water.",
+        "C. Prevent the thermometer from touching the bottom of the beaker.",
+        "D. Connect the Bourdon gauge to the flask with a long tube."
+      ],
+      "answer": "D",
+      "explanation": "A long tube means the volume of air in the tube is not negligible and cannot be heated by the water."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 17",
+      "question": "Which of the following graphs correctly shows the variation of volume V with absolute temperature T of a fixed mass of gas at constant pressure ?",
+      "image": "images/q11_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "V / T = constant => V proportional to T, a straight line passing through the origin (0 K)."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 19",
+      "question": "The apparatus shown in the figure is used to study the relation between the volume and temperature of a fixed mass of gas at constant pressure. Which of the following statements is/are correct ?\n(1) Immersing the whole gas column in water.\n(2) Sealing the capillary tube at both ends.\n(3) Preventing the thermometer from touching the bottom of the beaker.",
+      "image": "images/q12.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Immerse whole column so all gas is heated. (2) Sealing both ends prevents constant pressure. (3) Bottom of beaker is hotter than water."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 21",
+      "question": "A column of gas is compressed slowly as shown in the figure above. Which of the following graphs correctly shows the relation between the gas pressure P and the length of the gas column h ?",
+      "images": [
+        "images/q13.png",
+        "images/q13_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Boyle's Law: PV = constant and V proportional to h => P proportional to 1/h, so P against 1/h is a straight line passing through the origin."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 21",
+      "question": "The absolute temperature of a fixed mass of gas is T. If the pressure and volume of the gas are both doubled, its absolute temperature becomes",
+      "options": [
+        "A. (1/4) T",
+        "B. (1/2) T",
+        "C. 2 T",
+        "D. 4 T"
+      ],
+      "answer": "D",
+      "explanation": "PV / T = (2P)(2V) / T2 => T2 = 4 T."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 18",
+      "question": "Which of the following graphs correctly shows the relation between the pressure P and the absolute temperature T of a fixed mass of gas at constant volume ?",
+      "image": "images/q15_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "P / T = constant => P proportional to T, a straight line passing through the origin of 0 K."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 19",
+      "question": "The pressure of a fixed mass of gas at 30°C is 3 x 10^5 Pa. What would be its pressure if the volume of the gas is doubled and its temperature is increased to 60°C ?",
+      "options": [
+        "A. 1.65 x 10^5 Pa",
+        "B. 3.00 x 10^5 Pa",
+        "C. 5.46 x 10^5 Pa",
+        "D. 6.59 x 10^5 Pa"
+      ],
+      "answer": "A",
+      "explanation": "(3×10^5) V / (30 + 273) = P2 (2V) / (60 + 273) => P2 = 1.65 × 10^5 Pa."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 20",
+      "question": "The above apparatus is used to study the relationship between the pressure and volume of a fixed mass of gas at constant temperature. Which of the following can improve the accuracy of the experiment ?\n(1) Pressing the piston quickly.\n(2) Using a large syringe.\n(3) Using a short length of rubber tubing.",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Pressing quickly raises temperature. (2) Larger syringe and (3) shorter tubing make gas volume in tubing negligible."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 21",
+      "question": "The graph shows the result obtained when an experiment is performed to study Boyle's Law. What do the axes of the graph represent ?",
+      "image": "images/q18.png",
+      "options": [
+        "A. y axis: Volume | x axis: Temperature",
+        "B. y axis: Volume | x axis: 1/Temperature",
+        "C. y axis: Pressure | x axis: Volume",
+        "D. y axis: Pressure | x axis: 1/Volume"
+      ],
+      "answer": "D",
+      "explanation": "Boyle's Law: PV = constant => P proportional to 1/V, giving a straight line through the origin."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 22",
+      "question": "The volume of a fixed mass of gas is V. If the pressure of the gas is doubled and its absolute temperature is reduced to half of the initial value, the volume of the gas becomes",
+      "options": [
+        "A. V / 4.",
+        "B. V / 2.",
+        "C. 2 V.",
+        "D. 4 V."
+      ],
+      "answer": "A",
+      "explanation": "PV / T = (2P) V2 / (0.5 T) => V2 = V / 4."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 16",
+      "question": "The temperature of two gases are 0°C and 100°C respectively. Express the temperature difference of the two gases in absolute temperature scale.",
+      "options": [
+        "A. 0 K",
+        "B. 100 K",
+        "C. 273 K",
+        "D. 373 K"
+      ],
+      "answer": "B",
+      "explanation": "ΔT = (100 + 273) - (0 + 273) = 100 K."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 18",
+      "question": "Which of the following graphs correctly shows the relation between the pressure P and volume V of a fixed mass of gas at constant temperature ?",
+      "image": "images/q21_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "PV = constant => P proportional to 1/V, so P against 1/V is a straight line passing through the origin."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 17",
+      "question": "A fixed mass of gas at 120°C is heated at constant volume so that its pressure is tripled. Find the new temperature of the gas.",
+      "options": [
+        "A. 40°C",
+        "B. 360°C",
+        "C. 906°C",
+        "D. 1179°C"
+      ],
+      "answer": "C",
+      "explanation": "P / (120 + 273) = 3P / (θ2 + 273) => θ2 = 906°C."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 18",
+      "question": "A cylinder contains a fixed mass of gas at a pressure of 10^5 N m^-2 and a temperature of 27°C. The cylinder is compressed to half of its original volume and the pressure increases to 3 x 10^5 N m^-2. Find the final temperature of the gas.",
+      "options": [
+        "A. 40.5°C",
+        "B. 177°C",
+        "C. 313.5°C",
+        "D. 450°C"
+      ],
+      "answer": "B",
+      "explanation": "(10^5) V / (27 + 273) = (3×10^5)(0.5 V) / T2 => T2 = 450 K = 177°C."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 23",
+      "question": "The curve C in the graph shows the P-V relation of a fixed mass of ideal gas at a certain temperature. Point X denotes the initial state of the gas. The state of the gas is now changed along the path shown from X to Y, then from Y to Z, and finally from Z back to X along the curve C. Which of the following statements is/are correct ?\n(1) The temperature of the gas remains unchanged in the transition from X to Y.\n(2) The temperature of the gas decreases in the transition from Y to Z.\n(3) The temperature of the gas remains unchanged in the transition from Z to X.",
+      "image": "images/q24.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) X->Y: P constant, V increases => T increases. (2) Y->Z: V constant, P decreases => T decreases. (3) Z->X: along isotherm C => T constant."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 20",
+      "question": "The above apparatus is used to study the relation between pressure and temperature of a fixed mass of gas at constant volume. Which of the following can improve the accuracy of the experiment ?\n(1) using a larger flask\n(2) using a shorter length of rubber tubing to connect the gauge and the flask\n(3) setting up a control experiment with the burner removed",
+      "image": "images/q25.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Larger flask and (2) shorter tubing make gas volume in tubing negligible. (3) No control apparatus is needed."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 21",
+      "question": "The graph shows the V-T relation of a fixed mass of ideal gas. Point X denotes the initial state of the gas. The gas changes its state from X to Y, then from Y to Z and finally from Z back to X along the path shown. Which of the following statements about the pressure of the gas is/are correct ?\n(1) The pressure remains unchanged in the transition from X to Y.\n(2) The pressure increases in the transition from Y to Z.\n(3) The pressure decreases in the transition from Z to X.",
+      "image": "images/q26.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) X->Y: line through origin => P constant. (2) Y->Z: T constant, V decreases => P increases. (3) Z->X: V constant, T decreases => P decreases."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 22",
+      "question": "The above graph shows the result obtained when an experiment is performed to study the relation between the pressure and temperature of a fixed mass of gas at constant volume. Which of the following statements is/are correct ?\n(1) The y- and x-axes denote the pressure and temperature of the gas respectively.\n(2) The slope of the graph denotes the volume of the gas.\n(3) The intercept y0 denotes the absolute zero temperature.",
+      "image": "images/q27.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) P vs θ (°C). (2) Slope = nR/V, related to V but not V itself. (3) Absolute zero is at -273°C on the x-axis."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 20",
+      "question": "The difference in absolute temperature of two bodies is 100 K. Express the temperature difference in degree Celsius.",
+      "options": [
+        "A. -173°C",
+        "B. 100°C",
+        "C. 273°C",
+        "D. 373°C"
+      ],
+      "answer": "B",
+      "explanation": "1 K interval = 1°C interval, so ΔT = 100 K = 100°C."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 23",
+      "question": "A tyre of a car is filled with air at a temperature of 20°C and a pressure of 200 kPa. After driving for some time, the temperature of the air inside the tyre increases to 30°C and the capacity of the tyre increases by 1%. Find the pressure inside the tyre.",
+      "options": [
+        "A. 188 kPa",
+        "B. 205 kPa",
+        "C. 273 kPa",
+        "D. 297 kPa"
+      ],
+      "answer": "B",
+      "explanation": "(200)(V) / (20 + 273) = P2 (1.01 V) / (30 + 273) => P2 = 205 kPa."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 24",
+      "question": "The above apparatus is used to study the relation between the pressure and volume of a fixed mass of gas at constant temperature. Which of the following can improve the accuracy of the experiment ?",
+      "image": "images/q30.png",
+      "options": [
+        "A. using a larger syringe",
+        "B. pushing the piston quickly",
+        "C. using a longer length of rubber tubing",
+        "D. setting a control experiment with the bourdon gauge removed"
+      ],
+      "answer": "A",
+      "explanation": "Using a larger syringe makes the volume of air inside the rubber tubing negligible."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 14",
+      "question": "Two vessels X and Y contain equal masses of an ideal gas. X has a greater volume than Y. When the temperature θ changes, which of the following represents the variation of the pressure P of the gas in each vessel with temperature θ ?",
+      "image": "images/q31_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "P = (nR/V)(θ + 273). X has greater volume => smaller slope. Both lines extrapolate to -273°C."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 20",
+      "question": "A metal vessel with a small opening contains 1.2 kg of gas at 300 K. Find the mass of gas expelled from the vessel if it is heated from 300 K to 400 K under constant pressure.",
+      "options": [
+        "A. 0.25 kg",
+        "B. 0.30 kg",
+        "C. 0.60 kg",
+        "D. 0.75 kg"
+      ],
+      "answer": "B",
+      "explanation": "n2 / n1 = 300 / 400 = 3/4. Mass expelled = 1.2 × (1 - 3/4) = 0.30 kg."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 17",
+      "question": "An inexpansible vessel contains air at 50°C. What percentage of air remains in the vessel if it is heated to 150°C under constant pressure ?",
+      "options": [
+        "A. 76%",
+        "B. 67%",
+        "C. 63%",
+        "D. 53%"
+      ],
+      "answer": "A",
+      "explanation": "n2 / n1 = (50 + 273) / (150 + 273) = 323 / 423 = 0.76 = 76%."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 16",
+      "question": "A cylinder fitted with a smooth piston contains an ideal gas as shown below. Firstly, the piston is held fixed and the gas is cooled. Secondly, the piston is pushed inwards slowly under constant temperature. If i is the initial state and f is the final state, which of the following graphs represents the variation of gas pressure P with gas volume V ?",
+      "images": [
+        "images/q34.png",
+        "images/q34_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "1st: fixed piston & cooled => V constant, P drops vertically. 2nd: pushed inward slowly => T constant, V decreases, P increases along hyperbola."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 20",
+      "question": "The pressure of an ideal gas in a container is P0. If the number of gas molecules is halved, the volume of the container is doubled and the temperature is kept constant, what would then be the pressure in the container ?",
+      "options": [
+        "A. (1/4) P0",
+        "B. (1/2) P0",
+        "C. P0",
+        "D. 2 P0"
+      ],
+      "answer": "A",
+      "explanation": "P' (2V) = (0.5 n) R T => P' = (1/4) P0."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 37",
+      "question": "Two different containers X and Y of volume V and 4V respectively are connected by a narrow tube as shown. Initially the tap S is closed and an ideal gas is contained in X at a pressure of 400 kPa while container Y is evacuated. The tap S is then opened. Which of the following statements is correct when equilibrium is finally reached ?",
+      "image": "images/q36.png",
+      "options": [
+        "A. The gas pressure in X is 100 kPa.",
+        "B. There are still gas molecules moving through the tap S.",
+        "C. The product of pressure and volume of the gas in X is equal to that in Y.",
+        "D. The density of gas molecules in X is greater than that in Y."
+      ],
+      "answer": "B",
+      "explanation": "At equilibrium, P = 400V / 5V = 80 kPa. Molecules still interflow through S with zero net flow."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 4",
+      "question": "Which of the following quantities is/are vector ?\n(1) change of momentum\n(2) work\n(3) pressure",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Change of momentum is a vector; work and pressure are scalars."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 38",
+      "question": "The graph shows the relation between the pressure P and the absolute temperature T of a fixed mass of an ideal gas, which changes from state A to state B along the path AB. Which of the following statements is/are correct ?\n(1) The graph shows that P is directly proportional to T.\n(2) All the points on line AB satisfy the relation PV/T = constant.\n(3) From state A to state B, the volume V of the gas increases.",
+      "image": "images/q38.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Line does not pass through origin so P is not proportional to T. (2) PV/T = constant holds for all states. (3) Slope from origin to B is smaller than to A, so V_B > V_A."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 38",
+      "question": "A fixed mass of an ideal gas changes from state X to state Y, then to state Z as shown in the pressure P against volume V graph. Which of the below graphs best shows how the variation of the absolute temperature T of the gas with its volume V ?",
+      "images": [
+        "images/q39.png",
+        "images/q39_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "X->Y: P constant => T proportional to V (straight line through origin). Y->Z: PV changes from 5×3=15 to 2×5=10, so T decreases."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 37",
+      "question": "An ideal gas undergoes a change from state X to state Y, then to state Z as shown in the pressure P against volume V graph. Which of the following descriptions about the temperature of the gas at X, Y and Z is correct ?",
+      "image": "images/q40.png",
+      "options": [
+        "A. The temperature of the gas is lowest at X and highest at Y.",
+        "B. The temperature of the gas is lowest at X and highest at Z.",
+        "C. The temperature of the gas is lowest at Y and highest at X.",
+        "D. The gas has the same temperature at X, Y and Z."
+      ],
+      "answer": "A",
+      "explanation": "T proportional to PV. TX = 4k, TY = 6k, TZ = 5k => lowest at X, highest at Y."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 21",
+      "question": "A gas in a vessel of fixed volume leaks gradually. The gas changes from state X of pressure p and absolute temperature T0 to state Y of pressure 1.5p and absolute temperature 2T0 as shown in the pressure P against absolute temperature T graph. What percentage of the original mass of the gas leaks out from the vessel in this process ?",
+      "image": "images/q41.png",
+      "options": [
+        "A. 10%",
+        "B. 20%",
+        "C. 25%",
+        "D. 50%"
+      ],
+      "answer": "C",
+      "explanation": "pV = n1 R T0 and 1.5pV = n2 R (2T0) => n2 / n1 = 3/4. Percentage leaked = 1 - 3/4 = 25%."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 35",
+      "question": "The pressure P of a fixed mass of ideal gas varies with its volume V as shown in the above figure. Which of the following graph best shows the corresponding pressure-temperature (P - T) relationship ?",
+      "images": [
+        "images/q42.png",
+        "images/q42_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "At P=6, PV=24; at P=4, PV=32; at P=2, PV=24. Since T proportional to PV, T is largest at P=4 and equal at P=6 and P=2."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 28",
+      "question": "A closed container of volume 1 m^3 contains an ideal gas. The temperature of the gas is 25°C and the pressure of the gas is 1.01 x 10^5 Pa. Calculate the number of gas molecules in the container.",
+      "options": [
+        "A. 2.46 x 10^25",
+        "B. 2.93 x 10^25",
+        "C. 2.46 x 10^26",
+        "D. 2.93 x 10^26"
+      ],
+      "answer": "A",
+      "explanation": "PV = nRT => (1.01×10^5)(1) = n(8.31)(25+273) => n = 40.8 mol. N = 40.8 × 6.02×10^23 = 2.46 × 10^25."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 35",
+      "question": "A vessel contains an ideal gas at the temperature of 25°C and a pressure of 1.10 x 10^-7 Pa. Estimate the number of gas molecules per unit volume in the vessel.",
+      "options": [
+        "A. 2.67 x 10^13",
+        "B. 2.92 x 10^13",
+        "C. 3.19 x 10^14",
+        "D. 3.49 x 10^14"
+      ],
+      "answer": "A",
+      "explanation": "N/V = P NA / (RT) = (1.10×10^-7)(6.02×10^23) / ((8.31)(298)) = 2.67 × 10^13 m^-3."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "",
+      "question": "A car tyre has a constant volume of 0.025 m^3. It contains 1.2 mol of air at a pressure of 280 kPa. An air pump delivers 8 x 10^-3 mol of air into the tyre on each stroke of the pump. Calculate the minimum number of complete strokes of the pump so as to increase the air pressure in the tyre to 320 kPa. Assume the temperatures of air in the tyre and the pump are the same.",
+      "options": [
+        "A. 20",
+        "B. 21",
+        "C. 22",
+        "D. 23"
+      ],
+      "answer": "C",
+      "explanation": "n2 = 1.2 × (320/280) = 1.37 mol. 1.2 + N(8×10^-3) = 1.37 => N = 21.3 => min 22 strokes."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "",
+      "question": "A car tyre has a constant volume of 12500 cm^3. The pressure of the air in the tyre is 275 kPa at a temperature of 30°C. Assume air is an ideal gas, what is the amount of air in the tyre ?",
+      "options": [
+        "A. 1.2 mol",
+        "B. 1.4 mol",
+        "C. 1.6 mol",
+        "D. 1.8 mol"
+      ],
+      "answer": "B",
+      "explanation": "n = PV / (RT) = (275×10^3)(12500×10^-6) / ((8.31)(303)) = 1.4 mol."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "",
+      "question": "For air at room temperature of 25°C and atmospheric pressure of 10^5 Pa, calculate the order of magnitude of the number of molecules in 1 cm^3 of air.",
+      "options": [
+        "A. 10^25",
+        "B. 10^19",
+        "C. 10^16",
+        "D. 10^13"
+      ],
+      "answer": "B",
+      "explanation": "n = (10^5)(1×10^-6) / ((8.31)(298)) = 4.0×10^-5 mol. N = 4.0×10^-5 × 6.02×10^23 = 2.4 × 10^19 => order 10^19."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 3",
+      "question": "As the gas in a vessel of fixed volume is heated, it gradually leaks out. The gas in the vessel changes from state X to state Y along the path XY shown in the plot of pressure against absolute temperature. What percentage of the original mass of the gas leaks out from the vessel in this process ?",
+      "image": "images/q48.png",
+      "options": [
+        "A. 10%",
+        "B. 20%",
+        "C. 25%",
+        "D. 50%"
+      ],
+      "answer": "C",
+      "explanation": "pV = nX R T and 1.5pV = nY R (2T) => nY / nX = 3/4. Percentage leaked = 1 - 3/4 = 25%."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 3",
+      "question": "An ideal gas is contained in a closed vessel of fixed volume. The graph below shows the variation of pressure p of the gas against its Celsius temperature θ. If the number of gas molecules in the vessel is halved, which graph of the dotted line best shows the relationship between p and θ ?",
+      "images": [
+        "images/q49.png",
+        "images/q49_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "p = (nR/V)(θ + 273). Halving n halves the slope while keeping the x-intercept at -273°C unchanged."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 4",
+      "question": "The pressure of a fixed mass of an ideal gas at 10°C is 2 x 10^5 N m^-2. If the volume of the gas is reduced to half of its original volume and its temperature is increased to 100°C, what would the pressure be ?",
+      "options": [
+        "A. 1.00 x 10^5 N m^-2",
+        "B. 1.32 x 10^5 N m^-2",
+        "C. 4.00 x 10^5 N m^-2",
+        "D. 5.27 x 10^5 N m^-2"
+      ],
+      "answer": "D",
+      "explanation": "(2×10^5)(V)/(10+273) = P2(0.5 V)/(100+273) => P2 = 5.27 × 10^5 N m^-2."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 3",
+      "question": "A fixed mass of an ideal gas expands from state X to state Y through a process as represented in the pressure-volume graph below. If the temperature of the gas at state Y is 25 °C, what is its temperature at state X ?",
+      "image": "images/q51.png",
+      "options": [
+        "A. -74.3 °C",
+        "B. 16.7 °C",
+        "C. 37.5 °C",
+        "D. 174 °C"
+      ],
+      "answer": "D",
+      "explanation": "PV/T = constant => (3P)(V) / TX = (P)(2V) / (25 + 273) => TX = 1.5 × 298 = 447 K = 174 °C."
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1981 Paper I - 4",
+      "question": "A gas is contained in a cylinder fitted with a piston as shown in the below figure. Its volume is given by the calibration on the cylinder as 0.0015 m^3. The pressure reading on the Bourdon gauge is 2.5 x 10^5 N m^-2.\n(a) If the volume of the gas is reduced to 1/4 of its original value without altering its temperature, find the new pressure of the gas. (3 marks)\n(b) If the temperature of the gas is raised from its initial value of 27°C to 327°C, but with the volume kept constant at 0.0015 m^3, find the new pressure of the gas. (3 marks)",
+      "images": [
+        "images/q52.png"
+      ],
+      "marking_scheme": "(a) P1 V1 = P2 V2 [1] => (2.5 × 10^5)(0.0015) = P2 (0.0015 / 4) [1] => P2 = 10^6 Pa [1]\n(b) P1 / T1 = P2 / T2 [1] => (2.5 × 10^5)/(27 + 273) = P2 /(327 + 273) [1] => P2 = 5 × 10^5 Pa [1]"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 4",
+      "question": "The table below shows the relationship of the pressure and temperature of a fixed mass of a gas :\n(a) Plot the pressure-temperature graph for temperatures ranging from -300°C to 100°C and pressures ranging from 0 kPa to 140 kPa. (You are recommended to use a scale of 1 cm to represent 20°C and 1 cm to represent 10 kPa). (4 marks)\n(b) What is the intercept of your graph on the temperature axis ? (2 marks)\n(c) If the Celsius temperature is converted to a temperature in a new scale by adding the absolute value of the intercept you obtained in (b), find the relation between the pressure and the new temperature from your graph. (2 marks)\n(d) If the pressure of the gas in the experiment were increased to 150 kPa, what would be the temperature of the gas on the temperature scale you constructed in (c) ? (2 marks)\n(e) Draw a diagram to show the experimental set-up you would use to obtain the above data. State TWO precautions that should be taken in this experiment. (5 marks)",
+      "images": [
+        "images/q53_1.png",
+        "images/q53_2.png"
+      ],
+      "marking_scheme": "(a) <Two axes correctly labelled with proper units> [1] <Scale correctly marked> [1] <At least 4 points plotted correctly> [1] <Best fitted straight line correctly drawn and extrapolated> [1]\n(b) intercept = -295 °C <accept -285°C to -305°C> [2]\n(c) P/T = constant where T = θ + 295 OR P/(θ+295) = constant [2]\n(d) (88)/(0 + 295) = 150 / T [1] => T = 503 <accept 497 to 509> [1]\n(e) <diagram: flask in water [1], thermometer [1], Bourdon gauge [1]>\nAny TWO precautions: Rubber tubing as short as possible / Flask fully immersed / Water well stirred / Thermometer not touching bottom / Sufficient time allowed. [2]",
+      "marking_scheme_images": [
+        "images/q53_ms1.png",
+        "images/q53_ms2.png"
+      ]
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 4",
+      "question": "In the above figure, a mercury thread is trapped in a uniform bored capillary tube which is used in an experiment to verify the volume-temperature relationship. The following data are recorded :\n(a) Draw a diagram to show an experimental set-up and describe briefly the procedure in order to obtain the above data. (4 marks)\n(b) Name any TWO precautions in this experiment. (2 marks)\n(c) Plot the graph of L against θ with θ ranging from -300°C to 100°C. (3 marks)\n(d) What is the 'absolute zero' as obtained from this experiment ? (2 marks)\n(e) What is the relationship among L, θ and the 'absolute zero' in (d) ? (2 marks)\n(f) How does the pressure of the trapped air in the tube change with temperature ? (2 marks)",
+      "images": [
+        "images/q54_1.png",
+        "images/q54_2.png",
+        "images/q54_3.png"
+      ],
+      "marking_scheme": "(a) <diagram> [1] Tie the tube against a ruler and put them into a beaker of water. [1] Heat the water gently. [1] Record temperature θ and length L at certain intervals. [1]\n(b) Any TWO: Water well stirred / Air column completely immersed / Thermometer and tube not touching bottom / Allow sufficient time. [2]\n(c) <correct label and scale> [1] <correct points> [1] <best fit line> [1]\n(d) Absolute zero = -245°C <accept -240°C to -260°C> [2]\n(e) L / (θ + 245) = constant OR L proportional to (θ + 245) [2]\n(f) The pressure remains no change. [2]",
+      "marking_scheme_images": [
+        "images/q54_ms1.png",
+        "images/q54_ms2.png"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 4",
+      "question": "The below figure shows an experiment done by a student to find the variation of pressure of air inside a flask with temperature. The pressure P and the temperature θ are measured by Bourdon Gauge and a thermometer respectively.\n(a) The following data are recorded in the experiment: Using a scale that 2 cm represents 10 kN m^-2 and 1 cm represents 10°C, plot a graph of P against θ ranging from 0°C to 100°C. (5 marks)\n(b) Find the equation relating the pressure and temperature from the graph in (a). (2 marks)\n(c) The flask is then transferred into a trough of oil and the gauge reading is 118 kN m^-2. What is the temperature of the oil ? (2 marks)\n(d) Give THREE suggestions to improve the experimental setup as shown in the figure. (3 marks)",
+      "images": [
+        "images/q55_1.png",
+        "images/q55_2.png",
+        "images/q55_3.png"
+      ],
+      "marking_scheme": "(a) <correct label of 2 axes with units> [1] <correct scale and range> [1] <correct points plotted> [2] <straight line drawn> [1]\n(b) slope = (136 - 107)/(100 - 20) = 0.36 <0.34 to 0.38> [1], P-intercept = 100 <98 to 102> [1], P = 0.36 θ + 100\n(c) From graph or equation: θ = 50°C [2]\n(d) Any THREE: Immerse flask completely / Shorter rubber tubing / Use stirrer / Thermometer not touching bottom / Flask not touching bottom. [3]",
+      "marking_scheme_images": [
+        "images/q55_ms.png"
+      ]
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 4",
+      "question": "A student uses the set-up shown in the below figure to study the relationship between the pressure and volume of a fixed mass of gas at constant temperature. The piston is pushed in or pulled out to vary the volume of gas and the corresponding pressure is measured by the Bourdon gauge.\n(a) Should the rubber tubing be long or short ? Explain briefly. State TWO other precautions that should be taken to improve the accuracy of the experiment. (4 marks)\n(b) The following results are obtained in the experiment: Plot P against 1/V on graph paper, with P ranging from 0 to 160 kPa and 1/V ranging 0 to 8000 m^-3. What physical law is the student attempting to verify ? (5 marks)\n(c) The student uses another set of apparatus as shown in the above figure to measure the volume of a container. Initially the readings of the syringe and the gauge are 1.8 x 10^-4 m^3 and 100 kPa respectively. The piston is then completely pushed in and the reading of the gauge becomes 210 kPa. Assuming that temperature remains unchanged, calculate the volume of the container. (3 marks)",
+      "images": [
+        "images/q56_1.png",
+        "images/q56_2.png",
+        "images/q56_3.png",
+        "images/q56_4.png"
+      ],
+      "marking_scheme": "(a) Short [1] to reduce volume of gas inside tubing. [1] Any TWO: Move piston slowly / Lubricate piston / Do not take reading immediately. [2]\n(b) <Labelled axes> [1] <Appropriate scales> [1] <Correct points> [1] <Straight line> [1] Verifying Boyle's Law. [1]\n(c) P1 V1 = P2 V2 [1] => (100)(1.8 × 10^-4 + V) = (210)(V) [1] => V = 1.64 × 10^-4 m^3 [1]",
+      "marking_scheme_images": [
+        "images/q56_ms.png"
+      ]
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 9",
+      "question": "David uses the set-up shown in the above figure to study the relationship between the pressure P and temperature θ of a fixed mass of gas inside a flask A. The following results are obtained :\n(a) Using a scale of 1 cm to 10 kPa and 1 cm to 10°C, plot a graph of P against θ on graph paper, with P ranging from 0 to 140 kPa and θ ranging from 0 to 100°C. (4 marks)\n(b) From the graph in (a), David concludes that 'The pressure (in kPa) of the gas is directly proportional to its temperature (in °C).' Comment on David's conclusion. (2 marks)\n(c) State two precautions that should be taken to improve the accuracy of the experiment. (2 marks)\n(d) David uses a larger flask B to replace flask A and repeats the experiment. The volume of flask B is twice that of A. Assume that the masses of the gas in both flasks are the same.\n(i) Estimate the gas pressure in flask B at 0°C. (2 marks)\n(ii) On the graph in (a), draw the graph of P against θ you expect to obtain in this experiment. (1 mark)",
+      "images": [
+        "images/q57_1.png",
+        "images/q57_2.png",
+        "images/q57_3.png"
+      ],
+      "marking_scheme": "(a) <Two labelled axes> [1] <Correct scales> [1] <Points plotted> [1] <Best fitted line> [1]\n(b) Line does not pass through origin, so P is not proportional to θ; conclusion is incorrect. [2]\n(c) Any TWO: Immerse flask completely / Stir water / Shorter rubber tubing / Larger flask. [2]\n(d) (i) P1 V1 = P2 V2 => (95)(V) = P2 (2V) [1] => P2 = 47.5 kPa <46 to 49> [1]\n(ii) <Pressure halved at same temp and slope halved> [1]",
+      "marking_scheme_images": [
+        "images/q57_ms.png"
+      ]
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 2",
+      "question": "A metal can containing compressed gas at 200 kPa and 30°C is placed under direct sunlight for some time. If the temperature of the gas rises to 60°C, find the gas pressure inside the can. Assume that the volume of the can remains unchanged. (2 marks)",
+      "marking_scheme": "P1 / T1 = P2 / T2 [1] => 200 / (30 + 273) = P2 / (60 + 273) => P2 = 220 kPa [1]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 2",
+      "question": "Figure 1 shows a set-up to study the relation between the volume and temperature of a column of air trapped in a uniform capillary tube by a drop of paraffin oil. Figure 2 shows the position of the paraffin oil when the temperature of the water is 25°C. A half-metre rule is used to measure the length of the air column in cm.\n(a) Write down the length of the air column as shown in Figure 2. (1 mark)\n(b) Estimate the length of the air column when the temperature of the water is increased to 80°C. State one assumption in your calculation. (3 marks)",
+      "images": [
+        "images/q59.png"
+      ],
+      "marking_scheme": "(a) L1 = 4.7 cm [1]\n(b) By V-T relation: V proportional to L proportional to T => L1/T1 = L2/T2 => 4.7 / (25 + 273) = L2 / (80 + 273) [1] => L2 = 5.57 cm <accept 5.6 cm> [1]. Assume pressure inside air column is constant. [1]"
+    },
+    {
+      "id": 60,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 3",
+      "question": "The Figure above shows a set-up used to study the relationship between the pressure and volume of a column of air trapped in a glass tube at constant temperature. The cross-section of the glass tube is uniform.\n(a) The Table shows the results obtained. Plot a graph of P against 1/l on graph paper, with P ranging from 0 to 400 kPa, and 1/l ranging from 0 to 6 m^-1. Hence draw a conclusion for the experiment. (5 marks)\n(b) Suggest one precaution that should be taken to improve the accuracy of the experiment. (1 mark)",
+      "images": [
+        "images/q60_1.png",
+        "images/q60_2.png",
+        "images/q60_3.png"
+      ],
+      "marking_scheme": "(a) <Correct labelled axes> [1] <Appropriate scales> [1] <Correct points> [1] <Straight line> [1] Conclusion: Pressure is inversely proportional to volume. [1]\n(b) Any ONE: Press foot pump slowly / Do not take readings immediately / Wait for temperature to become steady. [1]",
+      "marking_scheme_images": [
+        "images/q60_ms.png"
+      ]
+    },
+    {
+      "id": 61,
+      "type": "long",
+      "year": "HKAL 1986 Paper IIB - 2",
+      "question": "The density of a gas is equal to 1.43 kg m^-3 at the standard temperature of 0°C and pressure of 1.01 x 10^5 Pa. What is the mass of 1 mole of the gas ? (2 marks)",
+      "marking_scheme": "PV = nRT => (1.01 × 10^5) V = (1)(8.31)(273) => V = 0.0225 m^3 [1]. M = ρV = (1.43)(0.0225) = 0.032 kg <accept 0.0321 or 0.0322 kg> [1]"
+    },
+    {
+      "id": 62,
+      "type": "long",
+      "year": "HKAL 1990 Paper IIB - 8",
+      "question": "A cylinder fitted with a piston contains 0.2 mol of an ideal gas at a pressure of 10^5 Pa and a temperature of 301 K. The gas is (1) first heated at constant pressure to 400 K, and then (2) compressed at the constant temperature of 400 K to its initial volume, and finally (3) cooled at constant volume to its initial pressure of 10^5 Pa and temperature of 301 K.\n(a) Find the initial volume V1 of the gas and determine its volume V2 after process (1) is completed. (2 marks)\n(b) Find the final pressure after the compression process of (2) is completed. (2 marks)\n(c) Hence sketch the above changes on a P - V diagram, inserting all the initial and final pressure and volume values for each of the processes (1), (2) and (3). (4 marks)",
+      "images": [
+        "images/q62.png"
+      ],
+      "marking_scheme": "(a) PV = nRT => (10^5) V1 = (0.2)(8.31)(301) => V1 = 5.00 × 10^-3 m^3 [1]; V2 / 400 = 5.00×10^-3 / 301 => V2 = 6.64 × 10^-3 m^3 [1]\n(b) (10^5)(6.64 × 10^-3) = P (5.00 × 10^-3) [1] => P = 1.33 × 10^5 Pa [1]\n(c) <Process (1) horizontal> [1] <Process (2) curve> [1] <Process (3) vertical> [1] <Correct values> [1]",
+      "marking_scheme_images": [
+        "images/q62_ms.png"
+      ]
+    },
+    {
+      "id": 63,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 2",
+      "question": "The Figure above shows an air column trapped by a small mercury thread inside a uniform capillary tube. The set-up is heated by a water bath. The length of the air column L is measured at various temperature θ. Some of the results are tabulated below :\n(a) Describe the procedure(s) to be done before taking a reading in order to ensure that the trapped air reaches the same temperature as the water. (2 marks)\n(b) Assume that length L increases linearly with temperature θ throughout.\n(i) Estimate the length of the air column when the temperature indicated by the thermometer is 65°C. (2 marks)\n(ii) Find the 'absolute zero' as obtained from this experiment. (2 marks)",
+      "images": [
+        "images/q63_1.png",
+        "images/q63_2.png"
+      ],
+      "marking_scheme": "(a) Remove the Bunsen burner to stop heating. [1] Well stir the water with the stirrer to ensure uniform temperature. [1]\n(b) (i) (65 - 20)/(92 - 20) = (L - 64)/(80 - 64) [1] => L = 74 mm [1]\n(ii) (20 - θ)/(92 - 20) = (64 - 0)/(80 - 64) [1] => θ = -268°C [1]"
+    },
+    {
+      "id": 64,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 2",
+      "question": "The aqua-lung (a cylinder containing compressed air) for divers has a capacity of 1.0 x 10^4 cm^3. When the aqua-lung is filled, the air inside has a pressure of 210 atm (atmospheric pressure) at 24°C. The air in the aqua-lung is allowed to expand through a pressure-reducing valve until its pressure equals that of the surrounding water before it is supplied to divers. Assume that the temperature of the air inside the aqua-lung is always equal to that of the surrounding water.\n(a) A diver stays in water of temperature 24°C and pressure 2.0 atm at a depth of 10 m. Find the total volume of air (in cm^3) available for the diver from the aqua-lung at this water pressure. (2 marks)\n(b) The supply of air in (a) is sufficient for the diver to remain at such a depth for 1 hour.\n(i) If the diver breathed in the same volume V0 (in cm^3) of air per minute, find V0. (1 mark)\n(ii) If the diver dives deeper where the water is of temperature 20°C and pressure 4.5 atm, estimate how long (in minutes) the air in a fully-filled aqua-lung would last. Assume that the diver breathes in the same volume of air per minute as that found in (i). (3 marks)",
+      "marking_scheme": "(a) P1 V1 = P2 V2 => (210)(1.0 × 10^4) = (2) V2 [1] => V2 = 1.05 × 10^6 cm^3 <accept 1.04 × 10^6 cm^3> [1]\n(b) (i) V0 = 1.05 × 10^6 / 60 = 1.75 × 10^4 cm^3 <accept 1.73 × 10^4 cm^3> [1]\n(ii) P1 V1 / T1 = P2 V2 / T2 => (210)(1.0 × 10^4)/(24 + 273) = (4.5) V2 /(20 + 273) [1] => V2 = 4.604 × 10^5 cm^3 [1]; Time = 4.604 × 10^5 / (1.75 × 10^4) = 26.3 min <accept 26.0 min> [1]"
+    },
+    {
+      "id": 65,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 2",
+      "question": "Judy uses the set-up shown in the Figure (a) to study the relationship between the pressure and volume of a fixed mass of gas at constant temperature. The volume V of the gas trapped is read directly from the syringe and the corresponding pressure p is measured by a data-logger via a pressure sensor.\n(a) The initial volume and pressure of the gas are 6.0 x 10^-5 m^3 and 1.0 x 10^5 Pa respectively at a room temperature of 25°C. Estimate the number of gas molecules trapped in the syringe. (3 marks)\n(b) The piston is then pushed in or pulled out to vary V and p such that several pairs of readings are recorded. Figure (b) shows the graph of V against 1/p plotted.\n(i) State ONE experimental precaution for keeping the gas temperature constant. (1 mark)\n(ii) The straight line graph does not pass through the origin but cuts the vertical axis at -V0 instead. Suggest what V0 stands for. (1 mark)\n(iii) If the experiment is repeated at a higher room temperature using this set-up with the same mass of the same gas, sketch the expected graph in Figure (b). (2 marks)",
+      "images": [
+        "images/q65_1.png",
+        "images/q65_2.png"
+      ],
+      "marking_scheme": "(a) By PV = nRT [1] => (1.0 × 10^5)(6.0 × 10^-5) = n(8.31)(25 + 273) [1] => n = 2.42 × 10^-3 mol. Number of molecules = 2.42 × 10^-3 × 6.02 × 10^23 = 1.46 × 10^21 [1]\n(b) (i) Process of pulling and pushing should be slow / Do not take readings immediately after moving piston. [1]\n(ii) V0 represents the volume of gas inside the rubber tubing. [1]\n(iii) <same y-intercept> [1] <greater slope> [1]",
+      "marking_scheme_images": [
+        "images/q65_ms.png"
+      ]
+    },
+    {
+      "id": 66,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 2",
+      "question": "A weather balloon of volume 0.52 m^3 is filled with helium gas of temperature 25 °C and pressure 100 kPa at ground level.\n(a) Find the amount of helium gas (in mol) in the balloon. (2 marks)\n(b) The following graphs show the variation of air temperature T and atmospheric pressure p with height x above ground level. The weather balloon is released and rises to the upper atmosphere. Assume that the temperature and pressure of the helium gas in the balloon are the same as those of the air outside at any height x.\n(i) A student believes that as the air temperature decreases in the first 10 km, the volume of the balloon decreases. Referring to the graphs above, explain qualitatively why this belief is not correct. (2 marks)\n(ii) In fact the weather balloon keeps on expanding when it rises. The air temperature becomes steady at 216 K from a height of 12 km onwards. When the balloon rises further beyond 12 km and its volume reaches 8 m^3,\n(1) estimate the gas pressure in the balloon; (2 marks)\n(2) hence find the corresponding height reached by the balloon. The variation of atmospheric pressure p with height x (in km) is given by p = p0 e^(-kx), where p0 is the atmospheric pressure at ground level and k = 0.138 km^-1. (2 marks)",
+      "images": [
+        "images/q66_1.png",
+        "images/q66_2.png"
+      ],
+      "marking_scheme": "(a) pV = nRT => (100 × 10^3)(0.52) = n(8.31)(273 + 25) [1M] => n = 21.0 (mol) [1A]\n(b) (i) Since pV = nRT => V = nRT/p [1A], the fractional decrease in pressure p with height is greater/faster than the fractional decrease in temperature T. [1A]\n(ii) (1) pV/T = constant => (100)(0.52)/(273+25) = p(8)/216 [1M] => p = 4.71 kPa [1A]\n(2) p = p0 e^(-kx) => 4.71 = 100 e^(-0.138 x) [1M] => x = 22.1 km [1A]"
+    }
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "topic": "HG1 : Temperature, Heat and Internal Energy",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 15",
+      "question": "When a mercury thermometer is immersed in melting ice and then in steam, the lengths of the mercury thread in the stem are respectively 2 cm and 22 cm. When the thermometer is put in a water bath, the length of the thread is 11 cm. What is the temperature of the water bath ?",
+      "options": [
+        "A. 40°C",
+        "B. 45°C",
+        "C. 50°C",
+        "D. 55°C"
+      ],
+      "answer": "B",
+      "explanation": "By θ / 100 = (l - l0) / (l100 - l0) => θ / 100 = (11 - 2) / (22 - 2) => θ = 45°C."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 13",
+      "question": "An equal quantity of heat is supplied to each of the following substances and the corresponding rises in temperature are recorded. Which of the following substances has the smallest specific heat capacity ?\nSubstance | Mass (kg) | Rise in temperature (°C)",
+      "options": [
+        "A. P | 2.5 | 5",
+        "B. Q | 3.0 | 4",
+        "C. R | 4.5 | 3",
+        "D. S | 5.0 | 3"
+      ],
+      "answer": "D",
+      "explanation": "By c = E / (m ΔT) proportional to 1 / (m ΔT). The smallest specific heat capacity corresponds to the largest product of mass and rise in temperature. S would be the substance with the smallest specific heat capacity."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 16",
+      "question": "The heat capacity of an object depends on its\n(1) material\n(2) mass\n(3) shape",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "As heat capacity = mass x specific heat capacity (C = m c), heat capacity depends on mass m and the material c but does not depend on shape."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 25",
+      "question": "Which of the following pairs of objects have different specific heat capacities ?",
+      "options": [
+        "A. 1 kg of water and 2 kg of water",
+        "B. 1 kg of liquid naphthalene and 1 kg of solid naphthalene",
+        "C. 1 kg of oil in a glass container and 1 kg of oil in a metal container",
+        "D. 1 kg of water at 15°C and 1 kg of water at 30°C"
+      ],
+      "answer": "B",
+      "explanation": "A. Same type of material (water) has the same specific heat capacity.\nB. Different states of the same substance have different specific heat capacities.\nC. Specific heat capacity is independent of the container.\nD. Specific heat capacity is independent of the temperature."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 12",
+      "question": "The graph shows the relationship between temperature and time when 1 kg of a liquid is heated by a 500 W immersion heater. Assuming no loss of heat, what is the specific heat capacity of the liquid ?",
+      "image": "images/q5.png",
+      "options": [
+        "A. 0.01 J kg^-1 °C^-1",
+        "B. 250 J kg^-1 °C^-1",
+        "C. 420 J kg^-1 °C^-1",
+        "D. 2500 J kg^-1 °C^-1"
+      ],
+      "answer": "B",
+      "explanation": "By E = Pt = mcΔT => (500)(20) = (1) c (60 - 20) => c = 250 J kg^-1 °C^-1."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 20",
+      "question": "A heater supplies energy to a liquid of mass 0.5 kg and specific heat capacity 4000 J kg^-1 °C^-1 contained in a vessel of negligible heat capacity. Assume that the heat exchange with the surroundings can be neglected. If the temperature of the liquid rises from 10°C to 70°C in 100 s, the power of the heater is",
+      "options": [
+        "A. 200 W",
+        "B. 1200 W",
+        "C. 1400 W",
+        "D. 12000 W"
+      ],
+      "answer": "B",
+      "explanation": "By E = Pt = mcΔT => P (100) = (0.5)(4000)(70 - 10) => P = 1200 W."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 20",
+      "question": "In the diagram shown, the water is initially at room temperature. The electric heater is switched on for 300 s and then switched off. Which of the following graphs correctly describes the variation of the reading of the thermometer ?",
+      "images": [
+        "images/q7.png",
+        "images/q7_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "At time = 300 s, the heater is still hot and still transfers heat to the water, so water temperature rises for a short while as shown in C and D. A short while after the heater is switched off, water starts to cool down, so the temperature of water drops and finally equals the initial room temperature as shown in D."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 18",
+      "question": "An energy of 16500 J is supplied to a metal block of mass 0.5 kg and its rise in temperature is 64°C. The specific heat capacity of the metal is",
+      "options": [
+        "A. (16500 × 0.5) / (64 + 273) J kg^-1 °C^-1",
+        "B. (16500 × 64) / 0.5 J kg^-1 °C^-1",
+        "C. 16500 / (64 × 0.5) J kg^-1 °C^-1",
+        "D. 16500 / ((64 + 273) × 0.5) J kg^-1 °C^-1"
+      ],
+      "answer": "C",
+      "explanation": "By E = mcΔT => c = E / (m ΔT) = 16500 / (0.5 × 64) J kg^-1 °C^-1."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 16",
+      "question": "Water is used as a coolant in motor car engines because",
+      "options": [
+        "A. water has a low specific heat capacity.",
+        "B. water has a high specific heat capacity.",
+        "C. water has a low specific latent heat of vaporization.",
+        "D. water has a high specific latent heat of vaporization."
+      ],
+      "answer": "B",
+      "explanation": "Water, with high specific heat capacity, can absorb a large amount of heat in the engine. Thus water is used as coolant."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 16",
+      "question": "An equal amount of energy is supplied to each of the following substance. Which one of them has the smallest rise in temperature ?\nSubstance | Mass / kg | Specific heat capacity / J kg^-1 °C^-1",
+      "options": [
+        "A. P | 1 | 4200",
+        "B. Q | 2 | 2300",
+        "C. R | 3 | 2200",
+        "D. S | 4 | 900"
+      ],
+      "answer": "C",
+      "explanation": "By E = mcΔT => ΔT = E / (mc) proportional to 1 / (mc). The smallest rise in temperature corresponds to the largest product of mass and specific heat capacity. R would be the substance with the smallest rise in temperature."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 18",
+      "question": "Which of the following statements about heat is/are true ?\n(1) Heat is used to describe the total energy stored in a body.\n(2) Heat is used to describe the energy transferred from one body to another as a result of a temperature difference between them.\n(3) A body's internal energy is increased when it is heated.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Internal energy is the total energy stored in a body; heat is a process to transfer energy.\n(2) It is the definition of heat.\n(3) When a body is heated, energy is transferred to the body and its internal energy must increase."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 18",
+      "question": "Which of the following phenomena concerning water can be explained by its high specific heat capacity ?\n(1) Water is used as a coolant in car engines.\n(2) Inland areas generally have hotter summers and colder winters than coastal areas of similar latitude and altitude.\n(3) The body temperature of human beings changes slowly even when the surrounding temperature changes sharply.",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Water has a high specific heat capacity to absorb heat in car engines.\n(2) Since water has a high specific heat capacity, its temperature change is smaller and thus coastal areas have less change of temperature while inland areas have larger change of temperature between summer and winter.\n(3) Since human beings contain large amount of water and water has a high specific heat capacity, body temperature changes more slowly than the surroundings."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 19",
+      "question": "The apparatus is used to find the specific heat capacity of a liquid. Which of the following can improve the accuracy of the experiment ?\n(1) Take the final temperature of the liquid immediately after switching off the power supply.\n(2) Cover the cup with a lid.\n(3) Stir the liquid throughout the experiment.",
+      "image": "images/q13.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) Heater is still hot and still transfers heat to the liquid after switched off. Thus the temperature should not be taken immediately but should wait for a short while until the liquid reaches the final temperature.\n(2) Covering the cup with a lid can reduce energy loss to surroundings and improve the accuracy.\n(3) Stirring can ensure uniform temperature of the liquid."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 20",
+      "question": "A heater with a power of 100 W is used to heat 0.3 kg of a liquid which has a specific heat capacity of 2000 J kg^-1 °C^-1. If the initial temperature of the liquid is 23°C, find its temperature after 2 minutes. Assume all the energy given out by the heater is absorbed by the liquid.",
+      "options": [
+        "A. ((100 × 120) / (0.3 × 2000) + 23) °C",
+        "B. (0.3 × 2000 × 23 × 2) / 100 °C",
+        "C. ((100 × 120 × 0.3) / 2000 + 23) °C",
+        "D. ((0.3 × 2000) / (100 × 120) + 23) °C"
+      ],
+      "answer": "A",
+      "explanation": "By E = Pt = mcΔT => (100)(2 × 60) = (0.3)(2000)(T - 23) => T = ((100 × 120) / (0.3 × 2000) + 23) °C."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 21",
+      "question": "The graph shows the variation of the temperature of liquid with time when the liquid is heated by a 400 W heater. The mass of the liquid is 2 kg. Find the specific heat capacity of the liquid. Assume all the energy given out by the heater is absorbed by the liquid.",
+      "image": "images/q15.png",
+      "options": [
+        "A. 83 J kg^-1 °C^-1",
+        "B. 480 J kg^-1 °C^-1",
+        "C. 1200 J kg^-1 °C^-1",
+        "D. 2400 J kg^-1 °C^-1"
+      ],
+      "answer": "C",
+      "explanation": "By E = Pt = mcΔT => (400)(60) = (2) c (25 - 15) => c = 1200 J kg^-1 °C^-1."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 19",
+      "question": "Which of the following statements about internal energy, heat and temperature is/are true ?\n(1) The internal energy of a body is a measure of the total kinetic energy and potential energy of the molecules in the body.\n(2) Two bodies of the same temperature always have the same amount of internal energy.\n(3) Heat is a measure of the energy transferred from one body to another as a result of temperature difference between the two bodies.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) It is the definition of internal energy.\n(2) Two bodies of different masses have different internal energy even if they are at the same temperature.\n(3) It is the definition of heat."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 16",
+      "question": "Equal masses of liquids X, Y and Z are separately heated. The graph shows the variation of the energies absorbed by the liquids with their temperatures. Let cX, cY and cZ be the specific heat capacities of X, Y and Z respectively. Which of the following relations is correct ?",
+      "image": "images/q17.png",
+      "options": [
+        "A. cX = cY > cZ",
+        "B. cX = cY < cZ",
+        "C. cX < cY = cZ",
+        "D. cX > cY = cZ"
+      ],
+      "answer": "D",
+      "explanation": "As E = mcΔT, slope = E / ΔT = mc proportional to c. As slope of X > slope of Y = slope of Z, cX > cY = cZ."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 22",
+      "question": "An object P has a higher temperature than another object Q. Which of the following statements is/are correct ?\n(1) The internal energy of P must be higher than that of Q.\n(2) The specific heat capacity of P must be higher than that of Q.\n(3) There will be a heat flow from P to Q when they are in contact.",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Internal energy also depends on mass of the body and the type of material.\n(2) Since P and Q are two different objects, they may have different specific heat capacities.\n(3) Heat always flows from a body of higher temperature to another body of lower temperature."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 20",
+      "question": "Equal amount of four different liquids are separately heated at the same rate. The initial temperatures of the liquids are all 20°C. The boiling points and specific heat capacities of the liquids are shown below. Which one of the following liquids will boil first ?\nLiquid | Boiling point / °C | Specific heat capacity / J kg^-1 °C^-1",
+      "options": [
+        "A. P | 50 | 1000",
+        "B. Q | 60 | 530",
+        "C. R | 80 | 850",
+        "D. S | 360 | 140"
+      ],
+      "answer": "B",
+      "explanation": "By E = Pt = mcΔT => t = (mcΔT) / P proportional to cΔT, where ΔT is the difference between the boiling point and 20°C. Among the four liquids, Q has the smallest cΔT, thus Q boils first."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 17",
+      "question": "The apparatus shown is used to measure the specific heat capacity of a cylindrical copper block. The result of the experiment is as follows:\nMass of copper block = m kg\nInitial temperature = 21°C\nFinal temperature = 47°C\nInitial joulemeter reading = R1 J\nFinal joulemeter reading = R2 J\nWhich of the following expressions gives the specific heat capacity of copper in J kg^-1 °C^-1 ?",
+      "image": "images/q20.png",
+      "options": [
+        "A. m(R2 - R1) / 26",
+        "B. (R1 - R2) / (26 m)",
+        "C. (R2 - R1) / (26 m)",
+        "D. m(R1 - R2) / 26"
+      ],
+      "answer": "C",
+      "explanation": "Since E = mcΔT => (R2 - R1) = m c (47 - 21) => c = (R2 - R1) / (26 m)."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 20",
+      "question": "The specific heat capacity of a metal is measured using the following method: A metal block is first immersed in boiling water for some time. The block is then transferred to a cup of cold water. After a while, the temperature of the water is measured.\nThe result of the experiment is as follows:\nMass of metal block = 0.8 kg\nMass of water in the cup = 0.3 kg\nInitial temperature of water in the cup = 23°C\nFinal temperature of water in the cup = 38°C\nFind the specific heat capacity of the metal (in J kg^-1 °C^-1).\n(Given : Specific heat capacity of water = 4200 J kg^-1 °C^-1.)",
+      "image": "images/q21.png",
+      "options": [
+        "A. 236",
+        "B. 381",
+        "C. 622",
+        "D. 953"
+      ],
+      "answer": "B",
+      "explanation": "Heat lost by the metal block = heat gained by water => mb cb ΔTb = mw cw ΔTw => (0.8) cb (100 - 38) = (0.3)(4200)(38 - 23) => cb = 381 J kg^-1 °C^-1."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 21",
+      "question": "The result obtained in the last question is found to be higher than the true value of the specific heat capacity of the metal. Which of the following is a probable reason ?",
+      "image": "images/q21.png",
+      "options": [
+        "A. Some hot water is still adhered to the metal block when the block is transferred to the cold water.",
+        "B. Some energy is lost to the surroundings when the metal block is transferred to the cold water.",
+        "C. Some energy is absorbed by the cup.",
+        "D. The temperature of the metal block is still higher than 38°C when the final temperature of the water in the cup is measured."
+      ],
+      "answer": "A",
+      "explanation": "By cb = (mw cw ΔTw) / (mb ΔTb):\nA. If some hot water is adhered to the metal block, ΔTw is greater and thus cb is higher than the true value.\nB. If some energy is lost to the surroundings, ΔTw is smaller and thus cb should be lower.\nC. If some energy is absorbed by the cup, ΔTw is smaller and thus cb should be lower.\nD. If the temperature of the metal block is still higher than 38°C, heat gained by water is smaller and thus ΔTw is smaller, so cb should be lower."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 19",
+      "question": "If there is no heat flow between two bodies when they are in contact, then the two bodies must have the same",
+      "options": [
+        "A. temperature.",
+        "B. internal energy.",
+        "C. specific heat capacity.",
+        "D. specific latent heat of vaporization."
+      ],
+      "answer": "A",
+      "explanation": "Heat must flow from a body of higher temperature to a body of lower temperature until they are at the same temperature. If there is no heat flow, the two bodies must be at the same temperature."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 22",
+      "question": "A student uses an electric kettle to heat 0.5 kg of water at 20°C. The water boils in 4 minutes. Estimate the output power of the kettle. The specific heat capacity of water is 4200 J kg^-1 °C^-1.",
+      "options": [
+        "A. 175 W",
+        "B. 700 W",
+        "C. 875 W",
+        "D. 1400 W"
+      ],
+      "answer": "B",
+      "explanation": "E = mcΔT = (0.5)(4200)(100 - 20) = 168 000 J. P = E / t = 168000 / (4 × 60) = 700 W."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 10",
+      "question": "Four liquids P, Q, R and S with the same mass are heated at the same rate. The graph below shows the variation of their temperatures with time. Which liquid has the highest specific heat capacity ?",
+      "image": "images/q25.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "C",
+      "explanation": "By E = Pt = mcΔT, slope = ΔT / t = P / (mc) proportional to 1/c. Since R has the smallest slope, R has the highest specific heat capacity c."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 35",
+      "question": "What physical properties does the temperature of an object represent ?\n(1) A measure of the degree of hotness of the object.\n(2) A measure of the internal energy of the object.\n(3) A measure of the average kinetic energy of the molecules of the object.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Temperature is a measure of the degree of hotness of an object.\n(2) Internal energy depends on temperature, but also depends on mass, material and state.\n(3) Temperature and average kinetic energy of the molecules are inter-related."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 10",
+      "question": "A 100 W immersion heater is used to heat 0.5 kg of water, which is being stirred by a stirrer. After 3 minutes, the water temperature increases from 25°C to 30°C. What is the estimated energy loss in this period ? Given : specific heat capacity of water = 4200 J kg^-1 °C^-1.",
+      "image": "images/q27.png",
+      "options": [
+        "A. 7500 J",
+        "B. 10500 J",
+        "C. 18000 J",
+        "D. 28500 J"
+      ],
+      "answer": "A",
+      "explanation": "E_supplied = Pt = (100)(3 × 60) = 18000 J. E_absorbed = mcΔT = (0.5)(4200)(30 - 25) = 10500 J. Energy loss = 18000 - 10500 = 7500 J."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 9",
+      "question": "Which of the following descriptions about internal energy are correct ?\n(1) Different masses of water at the same temperature have the same amount of internal energy.\n(2) A copper block has greater internal energy when it is hot than when it is cold.\n(3) Water at 0°C has greater internal energy than a block of ice of the same mass at 0°C.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) Internal energy depends on the mass of water; water of greater mass contains more internal energy.\n(2) Internal energy depends on temperature; hotter copper block contains more internal energy.\n(3) Internal energy depends on the state; water at liquid state contains more internal energy than that in solid state."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 33",
+      "question": "A bottle of 0.5 kg water and a bottle of 0.75 kg water have been stored in a refrigerator for a few days. Which of the following statements are correct ?\n(1) The temperatures of the two bottles of water are equal.\n(2) The average kinetic energy of the water molecules in the two bottles is equal.\n(3) The total potential energy of the water molecules in the two bottles is equal.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) After a long time, the temperature of the water is the same as the environmental temperature inside the refrigerator, thus their temperatures are equal.\n(2) Average kinetic energy depends on the temperature, thus their average KE is equal.\n(3) Total PE depends on the number of molecules; the bottle containing greater mass of water has more molecules, thus more total PE."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 33",
+      "question": "The figure shows the temperature-time graph of two objects X and Y when they are heated at the same power. Which of the following deductions are correct ?\n(1) The heat capacity of X is smaller.\n(2) If X and Y are made of the same material, the mass of X is smaller.\n(3) The specific heat capacity of X is smaller.",
+      "image": "images/q30.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) By E = Pt = CΔT, slope = ΔT/t = P/C proportional to 1/C. Object X has greater slope, thus X has smaller heat capacity C.\n(2) If they are made of the same material, they have the same specific heat capacity c. By C = mc proportional to m, as X has smaller C, X has smaller mass m.\n(3) As the two objects may have different masses, their relation of specific heat capacity c cannot be known."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 8",
+      "question": "Two liquids X and Y are heated by two different heaters. The energy supplied, the mass of the liquid and the temperature rises are recorded as follows.\nWhich of the following statements are correct ?\n(1) The heat capacity of X is larger than that of Y.\n(2) The specific heat capacity of X is larger than that of Y.\n(3) The heat capacity of X determined remains the same if the experiment is repeated by doubling the mass of X.",
+      "image": "images/q31.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) CX = E/ΔT = 24000/20 = 1200 J °C^-1 and CY = 18000/25 = 720 J °C^-1 => CX > CY.\n(2) cX = 24000/(0.3×20) = 4000 J kg^-1 °C^-1 and cY = 18000/(0.2×25) = 3600 J kg^-1 °C^-1 => cX > cY.\n(3) Heat capacity depends on the mass. If the mass is doubled, the heat capacity will also be doubled."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "",
+      "question": "What is the advantages of using mercury in a liquid-in-glass thermometer ?\n(1) It expands evenly with rise in temperature.\n(2) It is liquid over a convenient range.\n(3) It is transparent.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Mercury expands uniformly when temperature rises.\n(2) Mercury remains as liquid at least from 0°C to 100°C which is suitable for daily application.\n(3) Mercury is opaque."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following can increase the heat capacity of a cup of water ?\n(1) Increase the mass of the water\n(2) Increase the temperature of the water\n(3) Change the water to another cup",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Heat capacity = mass x specific heat capacity.\n(2) Heat capacity is independent of the temperature of the object.\n(3) Heat capacity is independent of the container."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "",
+      "question": "What happens when a cup of water at room temperature is heated ?\n(1) An increase in the total number of water molecules\n(2) An increase in molecular size\n(3) An increase in the average kinetic energy of the molecules",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Total number of water molecules remains unchanged.\n(2) Molecular size does not increase when temperature is increased.\n(3) When water is heated, its temperature increases; thus the average K.E. of water molecules increases."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following physical properties cannot be used to measure temperature ?",
+      "options": [
+        "A. Liquid volume",
+        "B. Resistance of metal",
+        "C. Mass",
+        "D. Gas pressure"
+      ],
+      "answer": "C",
+      "explanation": "Mass remains constant when temperature increases, whereas liquid volume, resistance of metal, and gas pressure in a fixed container all increase with temperature."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "",
+      "question": "The length between the 0°C mark and the 100°C mark is 20 cm. When the mercury level is 5 cm below the 100°C mark, the temperature is :",
+      "options": [
+        "A. 25°C",
+        "B. 50°C",
+        "C. 60°C",
+        "D. 75°C"
+      ],
+      "answer": "D",
+      "explanation": "If the mercury level is 5 cm below 100°C mark, then it is 15 cm above 0°C mark. By θ/100 = 15/20 => θ = 75°C."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "",
+      "question": "When a mercury thermometer is immersed in melting ice, the length of the mercury thread is 2 cm. When it is put into the steam above boiling water, the length of the thread is found to be 24 cm. What is the difference between each 1°C mark on the thermometer ?",
+      "options": [
+        "A. 0.22 cm",
+        "B. 0.24 cm",
+        "C. 2.20 cm",
+        "D. 22.0 cm"
+      ],
+      "answer": "A",
+      "explanation": "Length of mercury thread between 0°C mark and 100°C mark = 24 - 2 = 22 cm. Length between each 1°C mark = 22 / 100 = 0.22 cm."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "",
+      "question": "Heat is supplied at the same rate to equal amount of water and oil placed in similar containers. The temperature of the oil rises faster. Which of the following is the possible reason ?",
+      "options": [
+        "A. Oil has a lower density than water.",
+        "B. Oil has a higher boiling point than water.",
+        "C. Oil has a smaller specific heat capacity than water.",
+        "D. Oil evaporates less readily than water."
+      ],
+      "answer": "C",
+      "explanation": "By E = mcΔT, a smaller value of specific heat capacity c causes a greater rise of temperature ΔT."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "",
+      "question": "It takes 8 minutes to raise the temperature of 2 kg of a liquid by 40°C using a 2.5 kW heater. How long would it take to raise the temperature of 4 kg of the liquid by 20°C using a 5.0 kW heater ? (Assume no heat loss to the surroundings.)",
+      "options": [
+        "A. 2 minutes",
+        "B. 4 minutes",
+        "C. 16 minutes",
+        "D. 32 minutes"
+      ],
+      "answer": "B",
+      "explanation": "By E = Pt = mcΔT => t = mcΔT / P. t2/t1 = (m2/m1)(ΔT2/ΔT1)(P1/P2) = (4/2)(20/40)(2.5/5.0) = 0.5 => t2 = 4 minutes."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "",
+      "question": "A beaker contains 0.5 kg of water at 60°C. A cup containing 0.3 kg of water at 18°C is poured into the beaker. When the mixture reaches the final common temperature, 200 J of heat is lost to the surroundings. Calculate the final temperature of the mixture. Given : specific heat capacity of water is 4200 J kg^-1 °C^-1.",
+      "options": [
+        "A. 35.6°C",
+        "B. 44.2°C",
+        "C. 48.5°C",
+        "D. 54.2°C"
+      ],
+      "answer": "B",
+      "explanation": "Heat lost by the hot water = heat gained by the cold water + heat lost to surroundings => (0.5)(4200)(60 - θ) = (0.3)(4200)(θ - 18) + 200 => θ = 44.2°C."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "",
+      "question": "The variation of electrical resistance can be used to determine temperature. Suppose a thermistor has resistances of 8.4 Ω and 3.6 Ω at ice point and steam point respectively. Assume that the change of resistance with temperature is uniform as shown in the figure. What would be the temperature if the resistance of the metal wire is 5.8 Ω ?",
+      "image": "images/q41.png",
+      "options": [
+        "A. 42°C",
+        "B. 46°C",
+        "C. 54°C",
+        "D. 58°C"
+      ],
+      "answer": "C",
+      "explanation": "θ = ((5.8 - 8.4) / (3.6 - 8.4)) × 100 = 54°C."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 2",
+      "question": "In the figure below, a training pool B is located next to the main pool A. The training pool B has a smaller area and is shallower. If the pools are under the sunlight at the same time, which of the following statements about the rise in the water temperature of the two pools is correct ? Assume that the initial water temperatures of the pools are the same.",
+      "image": "images/q42.png",
+      "options": [
+        "A. The water temperature of training pool B rises faster because it is shallower.",
+        "B. The water temperature of training pool B rises faster because it has a smaller surface area.",
+        "C. The water temperature of main pool A rises faster because it is deeper.",
+        "D. The water temperature of main pool A rises faster because it has a larger surface area."
+      ],
+      "answer": "A",
+      "explanation": "Since pool B is shallower, the mass of water per unit area is less, so by E = mcΔT, the rise of temperature is faster."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 3",
+      "question": "Peter adds 50 g of milk at 20°C to 350 g of tea at 80°C, what is the final temperature of the mixture ?\nGiven : Specific heat capacity of milk = 3800 J kg^-1 °C^-1\nSpecific heat capacity of tea = 4200 J kg^-1 °C^-1",
+      "options": [
+        "A. 50.0°C",
+        "B. 72.5°C",
+        "C. 73.1°C",
+        "D. 77.4°C"
+      ],
+      "answer": "C",
+      "explanation": "By conservation of energy, heat gained by the milk = heat lost by the tea => (0.050)(3800)(θ - 20) = (0.350)(4200)(80 - θ) => θ = 73.1°C."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 1",
+      "question": "The graph below show how the electrical resistance R of three different circuit elements change with temperature θ. Which of the circuit elements can be used to measure temperature ?",
+      "image": "images/q44.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Since the resistance is constant and does not change with temperature, it is not suitable.\n(2) As the resistance increases with temperature, it is suitable.\n(3) As the resistance decreases with temperature, it is suitable."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 1",
+      "question": "Two metal blocks X and Y of the same mass and of initial temperatures 40°C and 30°C respectively are in good thermal contact as shown. The specific heat capacity of X is greater than that of Y. Which statements is correct when a steady state is reached ? Assume no heat loss to the surroundings.",
+      "image": "images/q45.png",
+      "options": [
+        "A. The temperature of block X is higher than that of block Y.",
+        "B. Their temperature becomes the same and is lower than 35°C.",
+        "C. Their temperature becomes the same and is higher than 35°C.",
+        "D. Their temperature becomes the same and is equal to 35°C."
+      ],
+      "answer": "C",
+      "explanation": "At steady state, the temperature must be the same. Heat lost by X = heat gained by Y => m cX ΔTX = m cY ΔTY. Since cX > cY => ΔTX < ΔTY. Thus the final temperature should be closer to 40°C, i.e., higher than 35°C."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 3",
+      "question": "When two objects P and Q are in contact, heat flows from P to Q. P must have a higher\n(1) temperature.\n(2) internal energy.\n(3) specific heat capacity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Heat must flow from object of higher temperature to that of lower temperature.\n(2) A body may have less internal energy than another body but higher temperature.\n(3) Different specific heat capacity would not affect the direction of flow of heat."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 2",
+      "question": "Two objects X and Y are heated separately by heaters of the same power. They are made of the same material. The graph shows the variation of temperature θ of X and Y with time t. What is the ratio of mass of X to that of Y ?",
+      "image": "images/q47.png",
+      "options": [
+        "A. 3 : 1",
+        "B. 2 : 1",
+        "C. 1 : 2",
+        "D. 2 : 3"
+      ],
+      "answer": "C",
+      "explanation": "By Pt = mcΔθ, since they are made of the same material, they have the same c. For the same time t and same power P, mX : mY = ΔθY : ΔθX = (60 - 40) : (60 - 20) = 20 : 40 = 1 : 2."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 2",
+      "question": "An electric kettle which contains 1 kg of water at room temperature takes 168 s to heat up the water to boiling point. The kettle's rated value is '220 V, 2000 W'. Assume that all the electrical energy consumed by the kettle is transferred to the water. Which of the following statements is/are correct ?\nGiven: specific heat capacity of water = 4200 J kg^-1 °C^-1\n(1) The initial temperature of the water is 20 °C.\n(2) The resistance of the kettle's heating element is about 24 Ω.\n(3) If the kettle is operated with 110 V, the time taken to heat up the water to boiling point will be doubled.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (1), (2) and (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) Pt = mcΔT => 2000 × 168 = 1 × 4200 × (100 - T0) => T0 = 20°C.\n(2) R = V^2 / P = 220^2 / 2000 = 24.2 Ω ≈ 24 Ω.\n(3) At 110 V (half voltage), power P = V^2/R becomes 1/4, so time taken is 4 times (not doubled)."
+    },
+    {
+      "id": 49,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 4",
+      "question": "The figure 1 above shows an experimental set-up to find the specific heat capacity of a liquid. The liquid X, contained in the plastic cup, is heated from room temperature by an immersion heater. The energy transferred through the heater is measured by a joulemeter. The heater is switched on for 330 s and then switched off. The variation of the temperature of the liquid with time is plotted in a graph shown in figure 2.\n(a) After the heater is switched off, the temperature of the liquid rises for a while and then falls. Explain why. (3 marks)\n(b) What is the maximum increase in the temperature of liquid X in this experiment ? (2 marks)\n(c) The initial and final readings of the joulemeter are 74050 J and 83770 J respectively. The mass of the liquid X is 0.2 kg. What is the specific heat capacity of the liquid, as found from this experiment ? Assume the heat capacity of the apparatus and the heat lost to the surroundings are negligible. (4 marks)\n(d) Although the plastic cup is made of poor conducting material, some energy is still lost to the surroundings. Should the result obtained in (c) be higher or lower than the true value of the specific heat capacity of the liquid X ? Explain briefly. (3 marks)\n(e) If a student forgets to cover the plastic cup with the lid, would he expect the maximum increase in temperature to be higher than, equal to or lower than the value obtained in (b) ? Explain briefly. (3 marks)",
+      "images": [
+        "images/q49.png"
+      ],
+      "marking_scheme": "(a) After switching off, the heater is still hot. [1]\nEnergy continues to transfer to the liquid. [1]\nAfter a while, heat is lost to the surroundings, thus temperature drops. [1]\n(b) Maximum increase in temperature = 86 - 32 [1] = 54°C [1]\n(c) E = mcΔT [1]\n(83770 - 74050) = (0.2) c (54) [2]\nc = 900 J kg^-1 °C^-1 [1]\n(d) Higher [1]\nMore energy is required to raise the same temperature of the liquid. [2]\n(e) Smaller [1]\nMore energy is lost to surroundings [2]"
+    },
+    {
+      "id": 50,
+      "type": "long",
+      "year": "HKCE 1986 Paper I - 4",
+      "question": "The below figure shows the apparatus which may be used to measure the specific heat capacity of water.\n(a) Draw a simple diagram to show how the apparatus can be set up for the experiment. (3 marks)\n(b) The following are readings taken in the experiment :\nThe rating of the heater = 12 V 40 W\nMass of water used = 200 g\nInitial temperature of the water = 25.1°C\nFinal temperature of the water = 53.2°C\nTime taken to heat up the water = 10 minutes\n(i) Calculate the specific heat capacity of water as measured from the experiment, given that the water is well-stirred throughout the experiment.\n(ii) Give two reasons why a polystyrene cup should be used in the experiment.\n(iii) Why should the water be stirred throughout the experiment ? (7 marks)\n(c) Describe, with the aid of a diagram, a method to check whether the power output of the heater is 40 W. Show how the actual power output of the heater can be calculated. (5 marks)",
+      "images": [
+        "images/q50.png"
+      ],
+      "marking_scheme": "(a) <heater immersed in water> [1]\n<heater connected to power supply> [1]\n<thermometer immersed in water> [1]\n(b) (i) Heat transferred to water: E = 40 × 60 × 10 = 24000 J [1]\nIncrease in temperature: ΔT = 53.2 - 25.1 = 28.1°C [1]\nBy E = mcΔT [1]\n(24000) = (0.2) c (28.1) => c = 4270 J kg^-1 °C^-1 [1]\n(ii) Energy absorbed by the polystyrene cup is small since its heat capacity is small. [1]\nEnergy lost to the surroundings is small since polystyrene is a poor conductor of heat. [1]\n(iii) To ensure that the temperature of water is uniform. [1]\n(c) The heater is connected to the power supply through a joulemeter. [1]\nThe energy given to the heater E is found by recording the initial and final readings of the joulemeter. [1]\nThe time taken t is found by a stop-watch. [1]\nThe power output of the heater is found by P = E / t [1]",
+      "marking_scheme_images": [
+        "images/q50_ms1.png",
+        "images/q50_ms2.png"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 6",
+      "question": "The specific heat capacity of water is 4200 J kg^-1 °C^-1.\n(a) What does this statement mean ? (2 marks)\n(b) Describe briefly, with the aid of a diagram, an experiment to measure the specific heat capacity of water. (5 marks)\n(c) A kettle with 1.6 kg of water is placed on top of an electric heater at 1000 W. It takes 14 minutes for the temperature of the water to increase from 20°C to 100°C.\n(i) Find (I) the energy released by the heater, and (II) the energy absorbed by the water during that time. (4 marks)\n(ii) Give TWO reasons to account for the difference of the values you obtained in (I) and (II). (2 marks)\n(d) The specific heat capacity of water is higher than most of the other liquids. Name TWO practical importance of this in daily life. (2 marks)",
+      "marking_scheme": "(a) It means that the energy needed to increase the temperature of 1 kg of water [1] through 1°C is 4200 J. [1]\n(b) Put known mass of water, m, into a polystyrene cup and then put the heater and thermometer into the water. [1]\nThe heater is then connected to the power supply through a joulemeter and the energy E given out from the heater is recorded. [1]\nThe increase of temperature ΔT is recorded by using the thermometer. [1]\nThe specific heat capacity of water is then found by c = E / (m ΔT). [1]\n(c) (i) (I) E = Pt = (1000) × (14 × 60) [1] = 840 000 J [1]\n(II) E = mcΔT = (1.6) × (4200) × (100 - 20) [1] = 537 600 J [1]\n(ii) There is heat lost to surrounding air. [1]\nSome heat is used to heat up the kettle. [1]\n(d) Water can be used as coolant in motor car. [1]\nWater causes the temperature of the sea to change much more slowly than that of the land. Thus the coastal areas have relatively cooler summers and warmer winters than inland areas. [1]",
+      "marking_scheme_images": [
+        "images/q51_ms.png"
+      ]
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 5",
+      "question": "The figure above shows the apparatus of an experiment to study the absorption of solar energy by gases. Identical flasks A and B are filled with carbon dioxide and air respectively. They are placed under sunlight and their temperatures are taken at 3-minute intervals. The results are as follows:\n(a) Using a scale that 2 cm represents 5°C and 2 cm represents 3 minutes, plot the temperature-time graphs for carbon dioxide and air on the same graph paper. (5 marks)\n(b) Why does each of the gases reach a steady temperature ? (2 marks)\n(c) The mass of carbon dioxide in flask A is 0.00196 kg and the mass of air in flask B is 0.00125 kg. The specific heat capacities of carbon dioxide and air are 640 J kg^-1 °C^-1 and 740 J kg^-1 °C^-1 respectively. Which flask of gas gains more energy to reach its steady temperature ? Show your calculations. (5 marks)\n(d) Each year the amount of carbon dioxide in the atmosphere is increased by billions of tons.\n(i) Suggest a possible effect on the mean temperature of the Earth. (1 mark)\n(ii) Suggest two methods to reduce the amount of carbon dioxide in the atmosphere. (2 marks)",
+      "images": [
+        "images/q52_1.png",
+        "images/q52_2.png",
+        "images/q52_3.png"
+      ],
+      "marking_scheme": "(a) <Correct scales> [1]\n<Correct labelled axes with units> [1]\n<Correct points for the curve of flask A> [1]\n<Correct points for the curve of flask B> [1]\n<2 smooth curves fitted to the points> [1]\n(b) The rate of heat lost by the gas to the surroundings [1] is just equal to the rate of heat absorption from the sun. [1]\n(c) Temperature rise of flask A = 48.8 - 28.0 = 20.8°C [1]\nEnergy absorbed by carbon dioxide in flask A = mcΔT = (0.00196)(640)(20.8) [1] = 26.1 J [1]\nEnergy absorbed by air in flask B = (0.00125)(740)(46.0 - 28.0) = 16.7 J [1]\nFlask A absorbs more energy [1]\n(d) (i) Temperature rises. [1]\n(ii) Plant more trees OR Stop deforestation. [1]\nAny ONE of: Use less fossil fuels / Use alternate sources of energy / Save electricity / Use less private cars. [1]",
+      "marking_scheme_images": [
+        "images/q52_ms.png"
+      ]
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "HKCE 1992 Paper I - 4",
+      "question": "A student uses the experimental set-up shown in the below figure to find the specific heat capacity of a metal. The cylindrical metal block is heated by an immersion heater of unknown power. The following results are obtained:\nMass of metal block = 1 kg\nInitial temperature of metal block = 29°C\nFinal temperature of metal block = 41°C\nEnergy supplied by the heater = 12300 J\n(a) Describe, with the help of a diagram, a method to measure the energy supplied by the heater. (4 marks)\n(b) Calculate the specific heat capacity of the metal. (2 marks)\n(c) The value obtained in (b) is found to be higher than the actual specific heat capacity of the metal. Suggest a reason for this and explain your answer briefly. (3 marks)\n(d) Suggest TWO improvements on the set-up to increase the accuracy of the experiment. (2 marks)\n(e) Is the above method suitable for finding the specific heat capacity of wood ? Explain briefly. (3 marks)",
+      "images": [
+        "images/q53.png"
+      ],
+      "marking_scheme": "(a) Connect a joulemeter to the heater from the power supply. [1]\nMeasure the initial and final readings of the joulemeter. [1]\nThe difference of the readings is the energy supplied by the heater. [1]\n<diagram> [1]\n(b) By E = mcΔT [1] => (12300) = (1) c (41 - 29) => c = 1025 J kg^-1 °C^-1 [1]\n(c) There is heat lost to surroundings, [1] so the energy supplied by the heater is greater than the actual energy absorbed by the metal (or temperature rise is smaller). [2]\n(d) Surround the metal block with insulating material. [1]\nPut some oil in the holes to ensure good thermal contact between the heater, thermometer and the metal. [1]\n(e) No. [1] Wood is a poor conductor of heat. [1] The wood cannot have uniform temperature throughout the wood. [1]",
+      "marking_scheme_images": [
+        "images/q53_ms.png"
+      ]
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 8",
+      "question": "An electric heater has two settings : 'Low' and 'High'. The power output of the heater is 1400 W at the 'Low' setting and 2200 W at the 'High' setting. The heater is used to cook an egg. The egg is first put into a pot containing 1 kg of water and the heater is operated at the 'High' setting. (See the above figure.) The temperature of the water is recorded every 30 s and the following results are obtained :\n(a) Using a scale of 1 cm to 5°C and 1 cm to 15 s, plot a graph of θ against t on graph paper. (4 marks)\n(b) (i) Find the energy supplied by the heater from t = 0 to t = 240 s. (2 marks)\n(ii) Find the energy absorbed by the water from t = 0 to t = 240 s. (Note : Specific heat capacity of water = 4200 J kg^-1 °C^-1.) (2 marks)\n(iii) State two reasons to account for the difference between your answers in (i) and (ii). (2 marks)\n(c) After the water boils, the heater is turned to the 'Low' setting and the water still boils afterwards. A student argues that this will lengthen the time required to cook the egg. Do you agree ? Explain your answer. (3 marks)\n(d) If less water is used in the above cooking process, on the graph in (a), draw the graph of θ against t you expect to obtain. (2 marks)",
+      "images": [
+        "images/q54_1.png",
+        "images/q54_2.png",
+        "images/q54_3.png"
+      ],
+      "marking_scheme": "(a) <Labelled axes with units> [1]\n<Correct scales> [1]\n<Correct points plotted> [1]\n<Correct curve> [1]\n(b) (i) E = P × t = 2200 × 240 [1] = 528 000 J [1]\n(ii) E = mcΔT = (1)(4200)(100 - 27) [1] = 306 600 J [1]\n(iii) Any TWO of: Some energy is lost to the surrounding / Some energy is absorbed by the egg / Some energy is absorbed by the pot. [2]\n(c) No, the time would not be lengthened. [1]\nAs the temperature of water remains at 100°C, [1] the rate of energy absorbed by the egg remains unchanged. [1]\n(d) <The curve has a steeper slope than (a)> [1]\n<The curve reaches 100°C eventually> [1]",
+      "marking_scheme_images": [
+        "images/q54_ms.png"
+      ]
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 4",
+      "question": "A student performs an experiment with the setup in the below Figure to measure the specific heat capacity of a liquid X. The joulemeter in the figure is used to measure energy consumed by the immersion heater. The increase in the reading of the joulemeter (E) for an increase of temperature of 10°C for different mass (m) of liquid X is recorded in the Table below.\n(a) State the importance of using a 'well insulated' container in the experiment. (1 mark)\n(b) (i) Plot a graph of E against m in the following figure. A scale of 1 cm to 0.5 kJ and 0.025 kg is used. (4 marks)\n(ii) Using the graph plotted in (b)(i), find the specific heat capacity of liquid X. (3 marks)\n(iii) Estimate the heat absorbed by the apparatus. (1 mark)\n(iv) If the experiment is repeated with liquid Y with a smaller specific heat capacity than liquid X and the increase in temperature is also 10°C, sketch a graph of E against m you would expect to obtain in the above figure, and label it as L. (2 marks)",
+      "images": [
+        "images/q55_1.png",
+        "images/q55_2.png"
+      ],
+      "marking_scheme": "(a) To reduce the heat lost to the surroundings. [1]\n(b) (i) <Two axes labelled with correct units> [1] <Correct scales used> [1] <Points correctly plotted> [1] <Best fitted line drawn> [1]\n(ii) Slope of the straight line = ((5.3 - 0.4) × 10^3) / 0.20 = 24500 [1]\nBy E = mcΔT + E_app [1] => slope = c ΔT => 24500 = c (10) => c = 2450 J kg^-1 °C^-1 <accept 2300 to 2600 J kg^-1 °C^-1> [1]\n(iii) Heat absorbed by the apparatus = y-intercept = 0.4 kJ <accept 0.2 to 0.6 kJ> [1]\n(iv) <Same y-intercept> [1] <Straight line with slope smaller as c is smaller, slope = cΔT> [1]",
+      "marking_scheme_images": [
+        "images/q55_ms.png"
+      ]
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 9",
+      "question": "The Figure above shows a microwave oven. Mary wants to conduct an experiment to estimate the useful output power of the oven. She is provided with the apparatus and material shown in the Figure below.\n(a) Describe how Mary should conduct the experiment. Specify all measurements that Mary has to take. State EITHER one precaution taken OR one assumption made when conducting this experiment. Write down an equation for calculating the useful output power. (5 marks)\n(b) The value obtained by Mary is found to be smaller than the specified power of the oven. Suggest one possible reason to account for this difference. (1 mark)\n(c) Explain whether increasing the mass of water used in the experiment would improve the accuracy of the experiment. (1 mark)",
+      "images": [
+        "images/q56_1.png",
+        "images/q56_2.png"
+      ],
+      "marking_scheme": "(a) Put the thermometer into the water to measure its initial temperature T1. [1]\nPut the beaker of water into the oven and turn on the oven. [1]\nUse the stop watch to record the time of heating t. [1]\nTake out the beaker of water from the oven and put the thermometer into the water to measure its final temperature T2.\nPrecautions / assumptions (Any ONE): Do not use the thermometer to stir the water / The heat capacity of the beaker is negligible compared with that of water / The heat lost to the surroundings is negligible / The energy given out by the microwaves is completely absorbed by the water. [1]\nOutput power = (0.2 × c × (T2 - T1)) / t, where c is the specific heat capacity of water. [1]\n(b) Some energy is absorbed by the beaker. OR Some energy is lost to the surrounding air. [1]\n(c) The percentage of energy lost would be smaller if larger quantity of water were used. This measure would improve the accuracy of the experiment. [1]"
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 1",
+      "question": "A solar water heater shown in Figure 1 is installed on the rooftop of a house. During the day, the heater heats up 1.5 m^3 of water to 80°C. At night, the hot water in the storage tank is circulated to the radiators (see Figure 2) in different rooms of the house to keep the rooms warm.\nGiven: density of water = 1000 kg m^-3\nspecific heat capacity of water = 4200 J kg^-1 °C^-1\n(a) Given that 15% of the energy is lost during the transfer of water, how much heat can be released from the system to the rooms when the water temperature drops to 60°C ? (3 marks)\n(b) Given that during night time the radiators maintain an average output power of 4.5 kW, how long can the radiators maintain this average power until the water temperature in the system drops to 60°C ? Give your answer in hours. (2 marks)\n(c) The rate of heat released by the solar water heating system during the time period calculated in (b) is in fact not constant and gradually drops. Explain why this is so. (1 mark)",
+      "images": [
+        "images/q57_1.png",
+        "images/q57_2.png"
+      ],
+      "marking_scheme": "(a) m = ρV = 1000 × 1.5 = 1500 kg [1]\nE = mcΔT × (1 - 15%) = (1500)(4200)(80 - 60) × (1 - 15%) [1] = 1.07 × 10^8 J [1]\n(b) E = Pt => (1.07 × 10^8) = (4.5 × 10^3) t [1] => t = 23778 s = 6.60 hours <accept 6.61 hours> [1]\n(c) The rate of heat transfer drops as the water temperature drops. OR The rate of heat transfer drops as the temperature difference drops. [1]"
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 1",
+      "question": "The above figure shows an experimental set-up to find the specific heat capacity of a metal. The metal block is wrapped by insulating material. A heater is connected to a power supply. It is switched on when the temperature of the metal block is 20°C and then switched off when the temperature reaches 43°C. The graph shows the variation of the temperature of the metal block with time.\n(a) Use the graph to find the duration time that the heater is switched on. (1 mark)\n(b) After the heater is switched off, the temperature of the metal block continues to rise for a while. Explain why. (1 mark)\n(c) Given: mass of the metal block = 0.80 kg; heater voltage = 12 V; heater current = 4.0 A.\n(i) By considering the maximum temperature rise of the metal block, calculate the specific heat capacity of the metal as found from the experiment. (2 marks)\n(ii) Would your result be the same, higher, or lower than the actual value of the specific heat capacity of the metal ? Explain. (2 marks)\n(d) This method is not suitable for measuring the specific heat capacity of a glass block. Explain. (1 mark)",
+      "images": [
+        "images/q58.png"
+      ],
+      "marking_scheme": "(a) Time = 5 minutes <accept 300 s> [1]\n(b) When the heater is switched off, its temperature is still higher than the metal. [1]\n(c) (i) P = VI = (12)(4.0) = 48 W [1]\nBy Pt = mcΔT => (48)(5 × 60) = (0.80) c (45 - 20) => c = 720 J kg^-1 °C^-1 [1]\n(ii) The calculated value is higher than the actual value. [1]\nSince energy is lost to the surroundings. OR Some energy is absorbed by the heater and the thermometer. OR Not all the energy supplied by the heater goes to the metal. [1]\n(d) Glass is not a good conductor of heat. OR The heat conductivity of glass is poor. [1]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 1",
+      "question": "A metallic resistance thermometer is calibrated at standard atmospheric pressure for the melting point of ice and the steam point of boiling water. The dotted calibration line in the figure below represents how the resistance of the thermometer varies with temperature if a linear resistance-temperature relationship is assumed. The solid curve shows how the resistance of the thermometer actually varies with temperature. The deviation of the curve from linearity has been exaggerated in the figure.\n(a) (i) Using the resistances at the calibration points tabulated below, calculate the expected resistance at 60°C if the resistance varies linearly with temperature. (2 marks)\n(ii) Now if the resistance of the resistance thermometer is the value found in (a)(i), is the actual temperature higher than, lower than or equal to 60°C ? (1 mark)\n(b) In an experiment to determine the specific heat capacity of water cW, Peter used this calibrated resistance thermometer to measure the temperature of water being heated from 0°C to 60°C. Heating was stopped when this thermometer's resistance reached the value found in (a)(i). Assuming negligible heat exchange with the surroundings, no error in measuring the energy supplied and the mass of water, explain whether the experimental value of cW found is higher than, lower than or the same as the actual value. (2 marks)",
+      "images": [
+        "images/q59_1.png",
+        "images/q59_2.png"
+      ],
+      "marking_scheme": "(a) (i) (R - R0)/(R100 - R0) = (θ - 0)/(100 - 0) [1]\n(R - 102.00)/(140.51 - 102.00) = 60/100 => R = 125.106 Ω <accept 125.11 Ω OR 125 Ω> [1]\n(ii) Actual temperature is lower than 60°C. [1]\n(b) Since the actual temperature is lower than 60°C when heating stops, OR The energy supplied is actually lower than it should be, [1]\nthus, the experimental value of cW is lower than the actual value (cW = E / (m ΔT)). [1]"
+    },
+    {
+      "id": 60,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 1",
+      "question": "The following experimental items are provided for estimating the specific heat capacity of bronze cB.\na bronze sphere of mass 0.80 kg hung with a thread at room temperature T0\na polystyrene cup containing 0.50 kg of water at room temperature T0\na water bath maintained at 80°C\na thermometer\na stirrer\na towel\n(a) Describe the procedures of the experiment and state TWO experimental precautions to be taken. Write down an equation for finding cB. Given: specific heat capacity of water = 4200 J kg^-1 °C^-1 (6 marks)\n(b) The value of cB found in the experiment in (a) is lower than the actual value. Explain. (2 marks)",
+      "marking_scheme": "(a) Put the sphere into the water bath for a few minutes. [1]\nTransfer the sphere into the polystyrene cup of water. [1]\nMeasure the final temperature Tf of the water with a thermometer. [1]\nBy (0.80) × cB × (80 - Tf) = (0.50) × (4200) × (Tf - T0) [1] => cB = 2625 × (Tf - T0)/(80 - Tf)\nPrecautions: Dry the sphere with the towel quickly before putting it into the cup. [1]\nStir the water to ensure uniform temperature of water. [1]\n(b) Any ONE of: Some heat is lost during the transfer / Some heat is lost during the drying of the sphere / Some heat is lost to the apparatus (thermometer, stirrer or cup) / The temperature of the sphere is still higher than Tf when this final temperature is measured. [1]\nThus, the temperature rise of water in the cup is lower than it should be. [1]"
+    },
+    {
+      "id": 61,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 1",
+      "question": "Read the following passage about soil thermometer and answer the questions that follow.\nThe temperature of soil changes with depth, and this information is important to farmers and scientists. To measure soil temperatures at depths close to the ground surface, the bulb of a thermometer is buried in the soil. The stem of the thermometer is bent 90° for easy reading. Figure 1a is a schematic diagram and Figure 1b shows a photo of a soil thermometer.\nFor depths greater than 30 cm, a steel pipe is driven into the soil (Figure 2a), and a liquid-in-glass thermometer with a protective glass case is lowered into the steel pipe (Figure 2b). The bulb of the thermometer is embedded in paraffin wax (Figure 2c). To read the temperature, the thermometer is lifted out of the steel pipe by pulling the chain.\n(a) As shown in Figure 1b, the bulb of the soil thermometer is very large compared to those of common thermometers. Suggest a reason for this design. (1 mark)\n(b) On a certain morning, the air temperature is 15°C. An observer takes a measurement of the soil temperature at 1 m deep. The thermometer reading is 20°C. It is given that the mass of the paraffin wax enclosing the thermometer bulb is 0.015 kg, and the specific heat capacity of paraffin wax is 2.9 x 10^3 J kg^-1 °C^-1.\n(i) Calculate the energy loss of the paraffin wax as it cools down to the air temperature. (2 marks)\n(ii) It is known that the paraffin wax enclosing the bulb of the thermometer gains or loses energy at a constant rate of 0.5 J s^-1, estimate the time taken for the paraffin wax to reach the air temperature after the thermometer is lifted out of the soil. (2 marks)\n(iii) If there is no paraffin wax enclosing the bulb of the thermometer, explain how the thermometer reading as recorded by the observer is affected. (2 marks)",
+      "images": [
+        "images/q61_1.png",
+        "images/q61_2.png"
+      ],
+      "marking_scheme": "(a) A large bulb increases the sensitivity of the thermometer. [1]\n(b) (i) E = mcΔT = (0.015) × (2.9 × 10^3) × (20 - 15) [1] = 217.5 J <accept 218 J> [1]\n(ii) By E = Pt => (217.5) = (0.5) t [1] => t = 435 s <accept 436 s> [1]\n(iii) The thermometer would cool down quickly when it is in direct contact with the cooler air. [1]\nThe temperature reading would be less than the actual soil temperature. [1]"
+    },
+    {
+      "id": 62,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 1",
+      "question": "(a) An insulated container of negligible heat capacity contains 1.5 kg of tea at a temperature of 60 °C.\n(i) What mass of ice at 0 °C should be added to the tea so that the final temperature of the mixture is lowered to 10 °C ? Assume that the specific heat capacity of tea is the same as that of water. (3 marks)\nGiven: specific latent heat of fusion of ice = 3.34 x 10^5 J kg^-1, specific heat capacity of water = 4200 J kg^-1 °C^-1\n(ii) Suggest ONE modification to this bag that would enhance its ability to keep things stored inside at a low temperature. (1 mark)",
+      "marking_scheme": "Not provided in the PDF."
+    },
+    {
+      "id": 63,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 1",
+      "question": "In a restaurant, 'wontons in soup' is prepared by putting 5 pieces of cooked wonton at 4 °C into a bowl with 0.60 kg of soup at temperature 96 °C.\nGiven: average mass of each piece of wonton = 0.02 kg\nspecific heat capacity of wonton = 3300 J kg^-1 °C^-1\nspecific heat capacity of soup = 4200 J kg^-1 °C^-1\n(a) Find the final temperature of the mixture. Assume that the heat capacity of the bowl and the heat loss to the surroundings are negligible. (2 marks)\n(b) The soup in (a) is taken from a metallic container of heat capacity 2000 J °C^-1 containing 16 kg of soup maintained at 96 °C by an immersion heater.\n(i) Why does that energy have to be supplied by the heater to keep the soup at 96 °C ? (1 mark)\n(ii) A student used the following method to find the heater's operating power P: remove the heater from the container and record the temperature of the 16 kg of soup after 10 minutes. It is found that the temperature has dropped 9 °C. Estimate P. (3 marks)\n(iii) If the student repeats the measurement after another 10 minutes, would the corresponding temperature drop be larger than, equal to or smaller than 9 °C ? Explain. (2 marks)",
+      "marking_scheme": "Not provided in the PDF."
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "topic": "Mechanics - Moment of Force",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 9",
+      "question": "If a mass of 2 kg is placed at a distance of 2 cm from the fulcrum F as shown in the diagram, which of the following cases could keep the light rod in equilibrium?\n(1) a mass of 4 kg placed at P\n(2) a mass of 2 kg placed at Q\n(3) a mass of 1 kg placed at R",
+      "image": "images/q1.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Moment of 2 kg mass about F = 2 × 2 = 4. (1) 4 × 1 = 4; (2) 2 × 2 = 4; (3) 1 × 4 = 4. All three balance the rod."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 9",
+      "question": "In the figure shown, the uniform metre rule of weight 1 N is balanced horizontally. Find the tension T in the string.",
+      "image": "images/q2.png",
+      "options": [
+        "A. 2.4 N",
+        "B. 3.4 N",
+        "C. 8.4 N",
+        "D. 9.4 N"
+      ],
+      "answer": "D",
+      "explanation": "Take moment about the right end (where W acts): (6)(20 + 50) + (1)(50) = T(50) ⇒ 420 + 50 = 50T ⇒ T = 9.4 N."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 11",
+      "question": "The diagram shows a light rod under the action of three vertical forces. The points P, Q, R, S and T are equally spaced along the rod. At which point must an upward vertical force of 2 N be applied to hold the rod in equilibrium?",
+      "image": "images/q3.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "The 1 N forces at Q (up) and S (down) form a clockwise couple of moment 1 × 2 = 2. To balance it, the 2 N upward force must form an anticlockwise couple with the 2 N downward force at R: 2 × d = 2 ⇒ d = 1 unit to the right of R, i.e., at S."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 7",
+      "question": "The above diagram shows a light rod under the action of two vertical forces. Under which of the following conditions will the rod be in equilibrium?",
+      "image": "images/q4.png",
+      "options": [
+        "A. Applying an upward force of 2 N at P.",
+        "B. Applying a downward force of 2 N at P.",
+        "C. Applying an upward force of 4 N at R and a downward force of 4 N at Q.",
+        "D. Applying an upward force of 4 N at Q and a downward force of 4 N at R."
+      ],
+      "answer": "D",
+      "explanation": "The given forces form an anticlockwise couple of moment 2 × 20 = 40 N cm. We need a clockwise couple of 40 N cm: 4 × d = 40 ⇒ d = 10 cm. An upward 4 N force at Q and downward 4 N force at R gives a clockwise couple of 40 N cm (D)."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 9",
+      "question": "A uniform plank AB of weight 200 N rests on two trestles as shown above. A boy stands at the end B of the plank. What can the maximum weight of the boy be without tilting the plank? (Assume the weight of the plank acts through its centre.)",
+      "image": "images/q5.png",
+      "options": [
+        "A. 75 N",
+        "B. 100 N",
+        "C. 200 N",
+        "D. 300 N"
+      ],
+      "answer": "D",
+      "explanation": "Take moment about the right trestle: 200 × 1.5 = W × 1 ⇒ W = 300 N."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 10",
+      "question": "A light plank of length 2 m rests on two trestles S₁ and S₂ as shown in the figure. A boy of weight 500 N stands at the mid-point of the plank. Find the forces acting on the two trestles by the plank.",
+      "image": "images/q6.png",
+      "options": [
+        "A. Force acting on S₁: 166⅔ N | Force acting on S₂: 333⅓ N",
+        "B. Force acting on S₁: 200 N | Force acting on S₂: 300 N",
+        "C. Force acting on S₁: 250 N | Force acting on S₂: 250 N",
+        "D. Force acting on S₁: 300 N | Force acting on S₂: 200 N"
+      ],
+      "answer": "B",
+      "explanation": "Take moment about S₂: F₁ × 1.25 = 500 × (1 - 0.5) ⇒ F₁ = 200 N. Balance of forces: 200 + F₂ = 500 ⇒ F₂ = 300 N."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 11",
+      "question": "A uniform beam of length 3 m and weight 300 N lies on a horizontal ground. What minimum vertical force must be applied to one end of the beam to just lift that end off the ground? (Assume the weight of the beam acts through its mid-point.)",
+      "options": [
+        "A. 100 N",
+        "B. 150 N",
+        "C. 300 N",
+        "D. 450 N"
+      ],
+      "answer": "B",
+      "explanation": "Take moment about the other end: F × 3 = 300 × 1.5 ⇒ F = 150 N."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 9",
+      "question": "A uniform rod of length L is pivoted at a point ¼L from one of its ends. Two forces 14 N and 3 N act on its two ends as shown above. If the rod is in equilibrium, find the weight of the rod.\n(Assume the weight of the rod acts through its midpoint.)",
+      "image": "images/q8.png",
+      "options": [
+        "A. 2.5 N",
+        "B. 5 N",
+        "C. 8 N",
+        "D. 11 N"
+      ],
+      "answer": "B",
+      "explanation": "Take moment about the pivot: 14 × (L/4) = W × (L/4) + 3 × (3L/4) ⇒ 14 = W + 9 ⇒ W = 5 N."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 12",
+      "question": "A company intends to produce a kind of weighing device as shown. The device is held at point X. The position of the counter-weight is adjusted until the rod AB becomes horizontal. The weight of the object can be read from the scale calibrated on AB. Which of the following changes can increase the maximum weight that can be measured by the device?\n(1) moving the string at X towards A\n(2) increasing the mass of the counter-weight\n(3) increasing the length of the string from which the counter-weight hangs",
+      "image": "images/q9.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Take moment about X: W_o d_o = W_w d_w. (1) Moving X towards A decreases d_o and increases max d_w, increasing max W_o. (2) Increasing W_w increases max W_o. (3) String length has no effect on perpendicular distance."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 6",
+      "question": "A uniform plank of weight 450 N rests on two trestles X and Y and a worker of weight 675 N stands at one end of the plank as shown above. The worker holds a light basket which contains several packets of goods each of weight 6 N. What is the maximum number of packets he can hold without tilting the plank?",
+      "image": "images/q10.png",
+      "options": [
+        "A. 11",
+        "B. 12",
+        "C. 13",
+        "D. 18"
+      ],
+      "answer": "B",
+      "explanation": "Take moment about Y when X just loses contact: 450 × 2.5 = (675 + 6n) × 1.5 ⇒ 1125 = 1012.5 + 9n ⇒ n = 12.5, so maximum 12 packets."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 11",
+      "question": "A block is initially at rest on smooth horizontal ground. Two forces of equal magnitude F act on the block. In which of the below cases will the block remain at rest?",
+      "image": "images/q11.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Forms a couple causing rotation. (2) Equal, opposite, and collinear ⇒ zero net force and zero net moment ⇒ remains at rest. (3) Resultant force to the right causes acceleration."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 10",
+      "question": "A uniform rod of weight 50 N is supported by two spring balances P and Q and remains at rest as shown above. Assume the weight of the rod acts through its mid-point. Find the readings of P and Q.",
+      "image": "images/q12.png",
+      "options": [
+        "A. Reading of P: 17 N | Reading of Q: 33 N",
+        "B. Reading of P: 20 N | Reading of Q: 30 N",
+        "C. Reading of P: 30 N | Reading of Q: 20 N",
+        "D. Reading of P: 33 N | Reading of Q: 17 N"
+      ],
+      "answer": "B",
+      "explanation": "Take moment about P: 50 × 0.3 = Q × 0.5 ⇒ Q = 30 N. Balance of forces: P + 30 = 50 ⇒ P = 20 N."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 11",
+      "question": "Figure (a) shows a uniform plank supported by two spring balances P and Q. The readings of the two balances are both 150 N. P is now moved 0.25 m towards Q (see Figure (b)). Find the new readings of P and Q.",
+      "image": "images/q13.png",
+      "options": [
+        "A. Reading of P: 100 N | Reading of Q: 200 N",
+        "B. Reading of P: 150 N | Reading of Q: 150 N",
+        "C. Reading of P: 200 N | Reading of Q: 100 N",
+        "D. Reading of P: 200 N | Reading of Q: 150 N"
+      ],
+      "answer": "C",
+      "explanation": "Weight of plank = 150 + 150 = 300 N. In Figure (b), take moment about Q: P × (1 - 0.25) = 300 × 0.5 ⇒ P = 200 N. Balance of forces: 200 + Q = 300 ⇒ Q = 100 N."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 3",
+      "question": "A uniform metre rule AB of mass 0.15 kg is hinged to a wall at B and the other end A is connected by a wire attached to the wall at C as shown in the figure. A block X of mass 0.1 kg is hung from the metre rule at 30 cm from A. The metre rule is horizontal. Find the moment of the tension in the wire about B.",
+      "image": "images/q14.png",
+      "options": [
+        "A. 1.42 N m",
+        "B. 1.05 N m",
+        "C. 0.75 N m",
+        "D. 0.70 N m"
+      ],
+      "answer": "A",
+      "explanation": "Take moment about B: Moment of tension about B = moment of weight of X + moment of weight of rule = (0.1 × 9.81)(1 - 0.3) + (0.15 × 9.81)(0.5) = 0.6867 + 0.73575 = 1.42 N m."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 8",
+      "question": "The figure shows a uniform rod AB being held in horizontal position by a wire attached to a wall at point C with the other end pivoted at A. The rod carries a load W. If W is shifted gradually from A towards B, which of the following quantities will increase?\n(1) moment of the weight of the rod about A\n(2) moment of the load W about A\n(3) tension of the wire",
+      "image": "images/q15.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: C.G. of rod is unchanged, so its moment about A is unchanged. (2) True: Distance of W from A increases ⇒ moment of W increases. (3) True: Tension must increase to balance the larger moment."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 3",
+      "question": "A light rigid rod AB is hinged to the wall at one end while the other end is connected by an inextensible string to a point C vertically above B. A weight W is suspended from a point on the rod. If the rod remains horizontal, which of the following change(s) would increase the tension in the string?\n(1) Shifting the weight towards A.\n(2) Replacing the string with a shorter one and connecting it to the mid-points of AB and BC.\n(3) Replacing the string with a longer one and connecting it to a point higher than C.",
+      "image": "images/q16.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Take moment about B: T sin θ · L = W · d. (1) Shifting W towards A increases d ⇒ T increases. (2) Connecting to midpoints keeps θ unchanged but halves L ⇒ T increases. (3) Connecting higher than C increases θ ⇒ T decreases."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 10",
+      "question": "Figure (a) shows a uniform plank supported by two spring balances P and Q. The readings of the two balances are both 150 N. P is now moved 0.25 m towards Q as shown in Figure (b). Find the new readings of P and Q.",
+      "images": [
+        "images/q17a.png",
+        "images/q17b.png"
+      ],
+      "options": [
+        "A. Reading of P: 100 N | Reading of Q: 200 N",
+        "B. Reading of P: 150 N | Reading of Q: 150 N",
+        "C. Reading of P: 200 N | Reading of Q: 100 N",
+        "D. Reading of P: 200 N | Reading of Q: 150 N"
+      ],
+      "answer": "C",
+      "explanation": "Weight = 300 N. Take moment about Q in Figure (b): P × (1 - 0.25) = 300 × 0.5 ⇒ P = 200 N. Q = 300 - 200 = 100 N."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 12",
+      "question": "A rod XY hinged at X is kept horizontal by a light string. M is the midpoint of XY. In which of the following arrangements will the tension T in the string be the smallest?",
+      "image": "images/q18.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "Take moment about X: (A) T sin 45° · L = mg(L/2) ⇒ T = 0.707 mg; (B) T sin 30° · L = mg(L/2) ⇒ T = mg; (C) T(L/2) = mg(L/2) ⇒ T = mg; (D) T sin 45° · (L/2) = mg(L/2) ⇒ T = 1.41 mg. Thus A is smallest."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 6",
+      "question": "A uniform gangplank PQ of a ferry smoothly hinged at end P initially rests horizontally on the pier. The gangplank has mass M and length 2 m. It is raised by a man on the ferry using a light rope passing a smooth fixed light pulley and connecting to R on the gangplank as shown. R is 1.5 m from end P. Which of the following correctly describes the force required to raise the gangplank steadily?",
+      "image": "images/q19.png",
+      "options": [
+        "A. initial force: 0.67 Mg | subsequent force: greater than 0.67 Mg",
+        "B. initial force: 0.67 Mg | subsequent force: smaller than 0.67 Mg",
+        "C. initial force: 0.94 Mg | subsequent force: greater than 0.94 Mg",
+        "D. initial force: 0.94 Mg | subsequent force: smaller than 0.94 Mg"
+      ],
+      "answer": "D",
+      "explanation": "Initially, take moment about P: T sin 45° × 1.5 = Mg × 1 ⇒ T = 0.94 Mg. As PQ is raised, the C.G. moves horizontally closer to P (smaller moment of weight) and θ increases, so the required tension decreases (< 0.94 Mg)."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 9",
+      "question": "The figure shows a supermarket trolley resting on the ground. The separation between cylindrical wheels X and Y is 0.7 m. When the trolley is loaded to a total weight of 154 N, its centre of gravity G is at a horizontal distance of 0.5 m from the wheel Y. What is the reaction acting on the wheel X from the ground?",
+      "image": "images/q20.png",
+      "options": [
+        "A. 44 N",
+        "B. 62 N",
+        "C. 92 N",
+        "D. 110 N"
+      ],
+      "answer": "D",
+      "explanation": "Take moment about Y: R_X × 0.7 = 154 × 0.5 ⇒ R_X = 110 N."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 14",
+      "question": "A semi-circular cardboard hangs from a spring balance from point O as shown. The reading of the spring balance is 5 N. Which statements are correct?\n(1) The weight of the cardboard is 5 N.\n(2) The centre of gravity of the cardboard is directly under O.\n(3) The reading of the balance becomes zero if the set-up is brought to the Moon's surface.",
+      "image": "images/q21.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Spring balance reading = weight = 5 N. (2) True: At equilibrium, C.G. lies vertically below the suspension point O. (3) False: On the Moon, g is smaller (1/6) but not zero."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 3",
+      "question": "PQR is a composite rod having a uniform cross-section but with portions PQ and QR made of different materials, each of uniform density. The ratio of the length of PQ to that of QR is 2 : 3. When the rod is suspended at Q, it remains horizontal as shown. What is the ratio of the mass of PQ to that of QR?",
+      "image": "images/q22.png",
+      "options": [
+        "A. 2 : 3",
+        "B. 1 : 1",
+        "C. 3 : 2",
+        "D. Answer cannot be found as the ratio of their densities is not given."
+      ],
+      "answer": "C",
+      "explanation": "C.G. of each uniform portion is at its midpoint (distances 1 and 1.5 from Q). Take moment about Q: m₁g × 1 = m₂g × 1.5 ⇒ m₁ : m₂ = 3 : 2."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 11",
+      "question": "A uniform metre rule is supported by vertical wires P and Q and remains at rest horizontally as shown in Figure (a). The tension in each wire is 1 N. When a weight of 4 N is hung from the metre rule at a certain position as shown in Figure (b), the tension in Q becomes 2.3 N while the metre rule remains horizontal. Find the distance x shown.",
+      "image": "images/q23.png",
+      "options": [
+        "A. 32.5 cm",
+        "B. 57.5 cm",
+        "C. 67.5 cm",
+        "D. Answer cannot be found as the tension in P is not known."
+      ],
+      "answer": "A",
+      "explanation": "From Figure (a), weight of rule = 1 + 1 = 2 N (acts at 50 cm). In Figure (b), take moment about P: 2.3 × 100 = 4(x) + 2(50) ⇒ 230 = 4x + 100 ⇒ x = 32.5 cm."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 8",
+      "question": "Selfie sticks are popular nowadays. A uniform selfie stick of length 0.7 m is held horizontally as shown. Assume that the forces required to hold the selfie stick by the hand are represented by F₁ and F₂, and F₁ and F₂ are perpendicular to the stick.\nIt is given that the weight of the selfie stick and the mobile phone are 1.5 N and 2.0 N respectively. Taking the mobile phone as a point mass, estimate the magnitude of F₂.",
+      "image": "images/q24.png",
+      "options": [
+        "A. 3.5 N",
+        "B. 19.3 N",
+        "C. 35 N",
+        "D. Cannot be determined as F₁ is unknown."
+      ],
+      "answer": "B",
+      "explanation": "Take moment about the point where F₁ acts: F₂ × 0.1 = 1.5 × 0.35 + 2.0 × 0.7 = 0.525 + 1.4 = 1.925 ⇒ F₂ = 19.25 N ≈ 19.3 N."
+    },
+    {
+      "id": 25,
+      "type": "long",
+      "year": "HKCE 1986 Paper I - 1",
+      "question": "A concrete block of total mass 4000 kg is slowly lowered into the sea by a machine as shown in the figure below. The heavy arm AB of the machine is 15 m long and is kept in a horizontal position by a cable CD.\n(a) What is the moment of the weight of the concrete block acting about B? (State whether the moment is clockwise or anticlockwise.) (3 marks)\n(b) What other forces acting on the heavy arm AB can also produce moments about B? (2 marks)\n(c) Find the tension in the cable AE if the block is lowered with\n(i) uniform velocity of 2 m s⁻¹, \n(ii) downward uniform acceleration of 2 m s⁻². (5 marks)",
+      "images": [
+        "images/q25.png"
+      ],
+      "marking_scheme": "(a) Moment = (4000 × 9.81) × 15 [1] = 588 600 N m [1]\nThe moment is anticlockwise [1]\n(b) Tension in wire CD [1]\nWeight of AB [1]\n(c) (i) Tension = mg = 4000 × 9.81 [1] = 39240 N [1]\n(ii) mg - T = ma [1] ⇒ (4000)(9.81) - T = (4000)(2) [1] ⇒ T = 31240 N [1]"
+    },
+    {
+      "id": 26,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 1",
+      "question": "A uniform metre rule with a small hole bored in the middle is pivoted by a pin inserted into the hole, as shown in the figure below. The weight of the metre rule is 1 N. An object P of weight 12 N is suspended on the left-hand side of the metre rule at a distance of 0.12 m from the pin. Another object Q is also suspended on the right-hand side at a distance of 0.48 m from the pin to balance the metre rule.\n(a) (i) What is the moment of the weight of P about the pin? (1 mark)\n(ii) Find the weight of Q. (2 marks)\n(iii) Find the force acting on the metre rule by the pin. (2 marks)\n(b) If the metre rule fails to balance before the objects are suspended on it, suggest a simple method to make it balance. (2 marks)",
+      "images": [
+        "images/q26.png"
+      ],
+      "marking_scheme": "(a) (i) Moment = 12 × 0.12 = 1.44 N m [1]\n(ii) Take moment about the mid point: 1.44 = Q × 0.48 [1] ⇒ Q = 3 N [1]\n(iii) Force acting on the pin is upward. Since forces are balanced in vertical direction, F = 12 + 3 + 1 [1] = 16 N [1]\n(b) Add some plasticine to the lighter side of the rule [1] until it balances. [1]"
+    },
+    {
+      "id": 27,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 3",
+      "question": "A man holds a ball of weight 60 N with his hand. The weight of the forearm and hand of the man is 20 N, and the biceps muscle in the upper arm exerts an upward force F on the forearm. The horizontal distances of these forces from the elbow joint are shown in the above figure.\n(a) Find the moment of the weight of the ball about the elbow joint. (1 mark)\n(b) Find the magnitude of F. (2 marks)\n(c) Some weight-lifting champions are known to have their biceps muscles a few millimeters further away from the elbow joint than usual. Explain how this feature can help such athletes in lifting heavy weights. (2 marks)",
+      "images": [
+        "images/q27.png"
+      ],
+      "marking_scheme": "(a) Moment = 60 × 0.35 = 21 N m [1]\n(b) Take moment about the elbow joint: 0.05 F = 0.15 × 20 + 21 [1] ⇒ F = 480 N [1]\n(c) If the bicep muscle is further away from the elbow joint, the moment produced by the force F is larger. [1]\nSo a heavier load can be lifted by the athlete. [1]"
+    },
+    {
+      "id": 28,
+      "type": "long",
+      "year": "HKAL 2009 Paper I - 2",
+      "question": "A skier bends his back to lift his pair of skis as shown in Figure 1.\nFigure 2 shows the skier's spine as represented by a horizontal light rigid rod OP of length 0.54 m pivoted at the base O. At equilibrium, there are four forces acting on the spine:\n• W : the weight of the skier's upper body, which equals 520 N, acting through point G of the spine\n• L : the load of the pair of skis, which equals 40 N, acting through the front end of the spine P\n• T : the tension of the back muscle exerting at a point 0.33 m from O, making a angle of 12° with spine\n• R : the reaction force in the spine acting through the base of the spine O\n(a) Calculate the tension T. (2 marks)\n(b) Hence explain why it is unhealthy to lift the load in the way shown in Figure 1. (1 mark)",
+      "images": [
+        "images/q28a.png",
+        "images/q28b.png"
+      ],
+      "marking_scheme": "(a) Take moment about O:\n(520) × (0.30) + (40) × (0.54) = (T sin 12°) × (0.33) [1]\n∴ T = 2589 N < accept 2580 N to 2600 N > [1]\n(b) The tension is very large, about 5 times the weight of the body, thus easy to cause injury to the muscle. [1]"
+    }
+  ]
+}

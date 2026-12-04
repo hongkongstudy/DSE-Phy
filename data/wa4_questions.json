@@ -1,0 +1,1609 @@
+{
+  "topic": "WA4 : Lenses",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 26",
+      "question": "A convex lens is used to form an image of a bright object on a screen. The effect of covering the top half of the lens with a card is to",
+      "options": [
+        "A. remove the top half of the image.",
+        "B. remove the bottom half of the image.",
+        "C. make the image smaller.",
+        "D. make the image dimmer."
+      ],
+      "answer": "D",
+      "explanation": "Covering top half of the lens means that only half of the lens can refract light to form the image. Less light passes through the lens, thus the image becomes dimmer, while the whole image can still be seen."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 16",
+      "question": "A ray of light falls on a convex lens as shown in the figure. F is the principal focus of the lens. Which of the following represents the path of the emergent ray?",
+      "image": "images/q2.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "Since convex lens is a converging lens, the ray after refraction must bend towards the principal axis."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 25",
+      "question": "A convex lens L is placed between a screen and a lamp. A sharp image is formed on the screen as shown in the above figure. Which of the following statements concerning the image are correct?\n(1) The image is larger than the object.\n(2) The image is real.\n(3) The image is inverted.",
+      "image": "images/q3.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: image distance > object distance => magnified. (2) True: formed on screen => real. (3) True: real image => inverted."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 24",
+      "question": "A real image of an object is formed at I by a lens placed at L. If the focus of the lens is at F, the object must have been placed near to",
+      "image": "images/q4.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "Since the position of image is beyond 2F, the position of object should be between F and 2F, so the object is placed near to Q."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 19",
+      "question": "A ray of light is incident at a concave lens. F is the focus of the lens. Which of the following diagrams correctly shows the path of the emergent ray?",
+      "images": [
+        "images/q5.png",
+        "images/q5_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "C",
+      "explanation": "Since concave lens is a diverging lens, the ray after refraction must bend away from the principal axis."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 17",
+      "question": "A lens gives a sharp image of the lamp at P as shown in the figure above. Which of the following methods could give a sharp image of the filament on the screen?\n(1) Move the screen towards the lens.\n(2) Move the lamp closer to the lens.\n(3) Replacing the lens by another lens of longer focal length.",
+      "image": "images/q6.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Moving screen to P captures the sharp image. (2) Moving lamp closer shifts image further right onto screen. (3) Longer focal length converges light less, shifting image onto screen."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 19",
+      "question": "Which of the following statements concerning the properties of virtual images formed by a lens is/are correct?\n(1) Virtual images can be seen by the naked eye.\n(2) Virtual images can be formed on a screen.\n(3) Virtual images can be photographed with a camera.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: naked eye can see virtual images directly. (2) False: virtual images cannot be captured by a screen. (3) True: camera can photograph virtual images directly."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 20",
+      "question": "An object is placed 20 cm in front of a converging lens of focal length 30 cm. Which of the following statements about its image is/are correct?\n(1) The image is real.\n(2) The image is magnified.\n(3) The image is erect.",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "Object placed between convex lens and focus (u < f) => image is virtual, magnified, and erect."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 18",
+      "question": "Which of the following will produce a diminished image of an object O? (f is the focal length)",
+      "image": "images/q9_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Object placed beyond 2F (u > 2f) will give a diminished and real image."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 14",
+      "question": "As shown in the diagram, a narrow parallel beam of light is converted to a wider parallel beam by placing two lenses X and Y in the positions shown. Which of the combinations below when correctly chosen and installed could produce the effect required?\n(1) X: convex, Y: concave\n(2) X: concave, Y: concave\n(3) X: concave, Y: convex",
+      "image": "images/q10.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Lens X should be concave to give a divergent beam of rays. Lens Y must be convex so that the divergent beam bends towards the principal axis to give a wider parallel beam."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 17",
+      "question": "In the above figure, the image I of an object placed at O is produced by a single lens. If the magnification is 2, what kind of lens has been used and where must it have been placed?",
+      "image": "images/q11.png",
+      "options": [
+        "A. a concave lens placed at A",
+        "B. a concave lens placed at B",
+        "C. a convex lens placed at C",
+        "D. a convex lens placed at D"
+      ],
+      "answer": "C",
+      "explanation": "Draw a line joining the head of the object and the image; its intersection with the principal axis is at C. Since the image is magnified, the lens must be convex."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 11",
+      "question": "In the diagram shown, the image I is produced by a lens. The object is placed at O. What is the nature and position of this lens?",
+      "image": "images/q12.png",
+      "options": [
+        "A. concave and placed at A",
+        "B. convex and placed at B",
+        "C. concave and placed at C",
+        "D. convex and placed at D"
+      ],
+      "answer": "D",
+      "explanation": "Draw a line joining the head of the object and the image; its intersection with the principal axis is at D. Since the image is inverted, the lens must be convex."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 12",
+      "question": "Which of the following ray diagrams correctly show(s) the paths of light rays through the lens?",
+      "image": "images/q13.png",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: parallel beam converges to F, not 2F. (2) True: object between F and 2F gives image beyond 2F. (3) True: rays bend towards principal axis."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 14",
+      "question": "If points F and F' represent the focal points of a concave lens, which of the following ray diagrams correctly shows the path of a light ray through the lens?",
+      "image": "images/q14_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "B",
+      "explanation": "In B, incident light directed towards the focus on the other side of the concave lens emerges parallel to the principal axis."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 21",
+      "question": "A concave lens is placed above the letter 'd' which has the size shown in the above figure. The image of the letter 'd' appears as",
+      "image": "images/q15_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "The image formed by a concave lens must be erect and diminished."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 19",
+      "question": "An object is placed in front of a convex lens L in the region D'C', as shown in the diagram. If F is the focus of the lens, where should the image lie?",
+      "image": "images/q16.png",
+      "options": [
+        "A. between C' and F'",
+        "B. between F' and L",
+        "C. between L and F",
+        "D. between F and C"
+      ],
+      "answer": "D",
+      "explanation": "For a convex lens, if the object is placed beyond 2F (region D'C'), the image must form between F and 2F (between F and C) on the other side."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 22",
+      "question": "Which of the following ray diagrams is/are correct?",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: parallel incident rays converge to a point on the focal plane. (2) False: rays should converge, not diverge. (3) False: upper ray does not come from focus so should not emerge parallel."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 19",
+      "question": "The figure shows an object OP placed in front of a convex lens. Which of the following should be its most probable image?",
+      "image": "images/q18.png",
+      "options": [
+        "A. IQ",
+        "B. IR",
+        "C. IS",
+        "D. IT"
+      ],
+      "answer": "C",
+      "explanation": "Real image must be inverted (IS or IT). When P is closer to the lens than O, its image is further away from the lens => IS."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 21",
+      "question": "The figure shows an object O placed in front of a concave lens to give an image I. What is the most probable position of the focus?",
+      "image": "images/q19.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "A",
+      "explanation": "Drawing a ray parallel to the principal axis from the top of O and extending back from the top of I meets the principal axis at P."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 22",
+      "question": "The above figure shows a beam of light passing through devices X and Y. What could X and Y be?",
+      "image": "images/q20.png",
+      "options": [
+        "A. X: concave lens, Y: concave lens",
+        "B. X: concave lens, Y: convex lens",
+        "C. X: convex lens, Y: concave lens",
+        "D. X: convex lens, Y: convex lens"
+      ],
+      "answer": "B",
+      "explanation": "Light rays diverge after X (concave lens) and converge after Y (convex lens)."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 18",
+      "question": "Two light rays P and Q pass through an optical system S as shown in the figure above. S probably is",
+      "images": [
+        "images/q21.png",
+        "images/q21_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "C",
+      "explanation": "Treating right-side parallel rays as incident rays, they diverge after passing the lens, so S must be a concave lens (C)."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 19",
+      "question": "Which of the 4 light rays P, Q, R and S drawn above is NOT possible?",
+      "image": "images/q22.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "All light rays emitted from the same point must meet at the same image point after passing through the lens. P, Q, R meet at one point, but S does not."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 20",
+      "question": "A slide illuminated by a light source is placed in front of a convex lens of focal length f as shown in the figure above. The image seen on the translucent screen is probably",
+      "images": [
+        "images/q23.png",
+        "images/q23_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "C",
+      "explanation": "As the object is placed between F and 2F, the image is real, inverted (both vertically and horizontally), and magnified (C)."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 22",
+      "question": "An object AB is placed at a distance of one focal length f in front of a concave lens as shown in the figure above. What is the position and the nature of the image?",
+      "image": "images/q24.png",
+      "options": [
+        "A. at P | virtual and erect",
+        "B. at Q | virtual and erect",
+        "C. at R | real and inverted",
+        "D. at infinity | ---"
+      ],
+      "answer": "B",
+      "explanation": "Concave lens forms a virtual, erect, diminished image on the same side as the object with v < u => at Q."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 23",
+      "question": "If C, C' are both at a distance of 2 times the focal length from a convex lens, which of the following ray diagrams is correct?",
+      "image": "images/q25_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "Light ray emitted from C (2F) should converge to C' (2F')."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 15",
+      "question": "A convex lens is used as a magnifying glass to read small printing in a book. Which of the following statements is/are true?\n(1) The image distance is greater than the object distance.\n(2) The image of the printing is real.\n(3) The image of the printing is erect.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: v > u since image is magnified. (2) False: image is virtual. (3) True: virtual image is erect."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 14",
+      "question": "If F, F' are foci and C, C' are both at a distance of two times the focal length from the lens, which of the following ray diagrams is/are correct?",
+      "image": "images/q27.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: parallel rays diverge from F. (2) False: concave lens cannot converge rays. (3) False: parallel rays diverge from F, not C'."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 15",
+      "question": "In the figure above, F is the focus of the converging lens. Which of the refracted rays is INCORRECTLY drawn?",
+      "image": "images/q28.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. S",
+        "D. T"
+      ],
+      "answer": "C",
+      "explanation": "The incident ray S comes from the bottom of the object, so it must refract towards the bottom of the image, not the head."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 13",
+      "question": "In the diagram, the image I of an object O is produced by a lens. What is the nature and position of this lens?",
+      "image": "images/q29.png",
+      "options": [
+        "A. concave and placed at A",
+        "B. concave and placed at B",
+        "C. convex and placed at C",
+        "D. convex and placed at D"
+      ],
+      "answer": "D",
+      "explanation": "Since the image is magnified, the lens is convex. Joining the heads of O and I intersects the principal axis at D."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 12",
+      "question": "A lens is used to look at some print on a paper. The image of the word 'PHYSICS' is shown above. Which of the following statements is/are true?\n(1) The lens is a converging lens.\n(2) The image lies between the paper and the lens.\n(3) The image is real.",
+      "image": "images/q30.png",
+      "options": [
+        "A. (2) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) False: erect and diminished => concave (diverging) lens. (2) True: v < u, so image is closer to lens than paper. (3) False: erect => virtual."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 11",
+      "question": "Which of the following statements concerning real images formed by a lens is/are correct?\n(1) Real images are always diminished.\n(2) Real images can be photographed with a camera.\n(3) Without a screen, real images cannot be seen by the eye.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: real images may be magnified or diminished. (2) True. (3) False: human eye can see real images directly."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 13",
+      "question": "A convex lens is used as a magnifying glass to read some small print in a book. The glass is placed 3 cm from the book and the magnification is 3. What is the distance between the book and the image of the print?",
+      "options": [
+        "A. 3 cm",
+        "B. 6 cm",
+        "C. 9 cm",
+        "D. 12 cm"
+      ],
+      "answer": "B",
+      "explanation": "v = m * u = 3 * 3 = 9 cm. Distance between book and image = v - u = 9 - 3 = 6 cm."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 16",
+      "question": "In the above diagram, F, F' are the foci of the convex lens and AB is an incident ray. Which of the following paths best represents the emergent ray?",
+      "image": "images/q33.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "The convex lens is a converging lens, so the ray bends towards the principal axis (Q)."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 15",
+      "question": "When an object O is placed in front of a convex lens and a plane mirror as shown above, an image I is formed at the same positions as the object. Which of the following statements is/are correct?\n(1) The image I is real.\n(2) The focal length of the lens is 10 cm.\n(3) If the distance between the lens and the plane mirror is changed to 2 cm, the position of the image I would remain unchanged.",
+      "image": "images/q34.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: light rays actually pass through I. (2) True: parallel rays between lens and mirror => f = 10 cm. (3) True: rays between lens and mirror are parallel regardless of separation."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 12",
+      "question": "In the above diagram, A'B' is the image of an object AB formed by an optical device PQ. What is PQ?",
+      "image": "images/q35.png",
+      "options": [
+        "A. a plane mirror",
+        "B. a glass block",
+        "C. a concave lens",
+        "D. a convex lens"
+      ],
+      "answer": "C",
+      "explanation": "As the image is virtual, erect and diminished, the lens must be a concave lens."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 15",
+      "question": "If F and F' are the foci of the concave lens, which of the following ray diagrams is incorrect?",
+      "image": "images/q36_opts.png",
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "In A, the light ray parallel to the principal axis should diverge from focus F on the left, not F'."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 11",
+      "question": "An illuminated letter 'R' is placed in front of a lens as shown below and an image is formed on a translucent screen. The object distance is 30 cm and the image distance is 20 cm. Which of the following statements is/are correct?\n(1) The lens is a converging lens.\n(2) The image is diminished.\n(3) The shape of the image seen by the observer is 'Я'.",
+      "image": "images/q37.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: real image => converging lens. (2) True: u > v => m < 1 => diminished. (3) False: real image is inverted vertically and laterally."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 12",
+      "question": "If a piece of paper is used to cover one-half of the lens, which of the following describes the change in the image as seen by the observer?",
+      "options": [
+        "A. The whole image can still be seen but the image becomes dimmer.",
+        "B. The whole image can still be seen and its brightness remains unchanged.",
+        "C. Only half of the image can be seen and the image becomes dimmer.",
+        "D. Only half of the image can be seen but its brightness remains unchanged."
+      ],
+      "answer": "A",
+      "explanation": "Only half of the lens can refract light to form the image, so the whole image is still formed but becomes dimmer."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 15",
+      "question": "In the above figure, F and F' are the foci of the above lens and AB is an incident ray. Which of the following paths best represents the emergent ray?",
+      "image": "images/q39.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "For a concave (diverging) lens, the refracted ray must bend away from the principal axis => S."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 15",
+      "question": "Which of the following ray diagrams concerning the refraction of light ray by a converging lens is/are incorrect? F denotes the focus of the lens.",
+      "image": "images/q40.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Correct: parallel rays converge to focal plane. (2) Incorrect: light rays diverge after passing through convex lens. (3) Correct: rays converge."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 16",
+      "question": "The photograph shows a student using a convex lens of focal length 20 cm to view a distant object. Which of the following statements about the image formed is/are correct?\n(1) The image will be erect.\n(2) The image will be diminished.\n(3) The student must use a screen in order to see the image.",
+      "image": "images/q41.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "For a distant object, image is real, inverted, diminished, and can be seen directly without a screen."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 17",
+      "question": "The photograph shows a watch with a lens positioned over the date-display. Which of the following statements are correct?\n(1) The lens is a convex lens.\n(2) The image of the date-display formed by the lens is virtual.\n(3) The date-display and its image lie on the same side of the lens.",
+      "image": "images/q42.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Magnified, erect image => convex lens forming a virtual image on the same side as the object."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 16",
+      "question": "An object O is placed in front of a concave lens. F and F' are the foci of the lens. Which of the following diagrams shows the refracted rays of the three incident rays and the image I formed?",
+      "images": [
+        "images/q43.png",
+        "images/q43_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "B",
+      "explanation": "Parallel ray diverges from F; ray through optical centre goes straight; ray from bottom diverges from bottom of image.",
+      "explanation_image": "images/q43_ms.png"
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 15",
+      "question": "An object is placed in front of a concave lens. Which of the following statements about the properties of the image formed in the lens must be correct?\n(1) The image is diminished.\n(2) The image is virtual.\n(3) The image distance is smaller than the focal length of the lens.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Images formed by a concave lens are always virtual, erect, diminished, and formed between F and the lens (v < f)."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 11",
+      "question": "Cecilia uses a magnifying glass to read some small print. Which of the following diagrams shows how the image of the print is formed?",
+      "images": [
+        "images/q45.png",
+        "images/q45_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "A magnifying glass is a convex lens forming a virtual, erect and magnified image (A)."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 12",
+      "question": "An object is placed near a lens and an image is formed as shown. Which of the following statements are correct?\n(1) The height of the image is half that of the object.\n(2) The lens is a concave lens.\n(3) The focal length of the lens is 20 cm.",
+      "image": "images/q46.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: m = 0.5. (2) True: diminished virtual image => concave lens. (3) True: extending parallel ray backwards through top of image meets axis at f = 20 cm.",
+      "explanation_image": "images/q46_ms.png"
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 13",
+      "question": "As shown above, an illuminated object is placed at a distance 20 cm in front of a convex lens and a sharp image is formed on a screen at a distance of 16 cm from the lens. The focal length of the convex lens is",
+      "image": "images/q47.png",
+      "options": [
+        "A. less than 8 cm.",
+        "B. between 8 cm and 10 cm.",
+        "C. between 10 cm and 16 cm.",
+        "D. between 16 cm and 20 cm."
+      ],
+      "answer": "B",
+      "explanation": "From ray diagram (or 1/f = 1/20 + 1/16 => f = 8.9 cm), the focal length is between 8 cm and 10 cm.",
+      "explanation_image": "images/q47_ms.png"
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 14",
+      "question": "Which of the following examples illustrate(s) a real image?\n(1) a fish in a pond being observed from above the water\n(2) a fingerprint left at a crime scene being observed through a magnifying glass\n(3) a motion picture on the screen being watched in a cinema",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) Virtual image. (2) Virtual image. (3) Real image formed on the cinema screen."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 12",
+      "question": "F and F' are the foci of the above lens and AB is an incident ray. Which light ray best represents the emergent ray?",
+      "image": "images/q49.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "D",
+      "explanation": "The lens is a convex (converging) lens. Only ray S bends towards the principal axis."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 15",
+      "question": "The figure shows a web cam. A web cam typically includes a lens and an image sensor. The function of the image sensor is similar to that of a film in a conventional camera. The image is formed on the sensor and is then digitised. Which of the following statements is/are correct?\n(1) The lens is a convex lens.\n(2) The lens is a concave lens.\n(3) Image formed on the image sensor is real.",
+      "image": "images/q50.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: only convex lens can form a real image on the sensor. (2) False. (3) True: sensor receives light to record information."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 12",
+      "question": "A light bulb O is placed in front of a lens L as shown above. A sharp and diminished image is formed on the screen S. With the position of L fixed, which of the following methods can form a sharp and magnified image on the screen?",
+      "image": "images/q51.png",
+      "options": [
+        "A. Move O and S towards L.",
+        "B. Move O and S away from L.",
+        "C. Move O towards L and move S away from L.",
+        "D. Move O away from L and move S towards L."
+      ],
+      "answer": "C",
+      "explanation": "To give a magnified image, v > u, so LS should be increased (move S away from L) and OL should be decreased (move O towards L)."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 15",
+      "question": "Which of the following ray diagrams concerning the refraction of two light rays by a converging lens is/are possible?",
+      "image": "images/q52.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: parallel rays should converge at the focal plane. (2) False: ray (1) bends away from principal axis. (3) True: both rays bend towards principal axis.",
+      "explanation_image": "images/q52_ms.png"
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 13",
+      "question": "A student puts a lens at a certain distance above a paper with the word 'TEST' written on it as shown in the figure. What is the lens? If the student moves the lens further away from the paper, what will be the change in the size of the image?",
+      "image": "images/q53.png",
+      "options": [
+        "A. convex | increases",
+        "B. convex | decreases",
+        "C. concave | increases",
+        "D. concave | decreases"
+      ],
+      "answer": "D",
+      "explanation": "Image is erect and diminished => concave lens. Moving lens further away decreases the image size."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 17",
+      "question": "In the above figure, X is a light bulb and L is a convex lens. Which of the following ways can be used to produce a parallel beam of light rays?\n(1) Moving L closer to X.\n(2) Replacing L with another convex lens of longer focal length\n(3) Replacing L with another concave lens of shorter focal length",
+      "image": "images/q54.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: X is beyond F, so moving L closer puts X at F. (2) True: longer focal length puts X at F. (3) False: concave lens cannot produce parallel beam from diverging rays.",
+      "explanation_image": "images/q54_ms.png"
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 14",
+      "question": "Two parallel rays X and Y meet at P after passing through lens L as shown. Another ray Z parallel to the principal axis is directed to lens L. Which point in the figure will ray Z pass through?",
+      "image": "images/q55.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "C",
+      "explanation": "P lies on the focal plane, so R is the principal focus. Ray Z parallel to principal axis passes through R."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 16",
+      "question": "An object is placed in front of a concave lens. Which of the following descriptions about the image formed by the lens is incorrect?",
+      "options": [
+        "A. It is always virtual.",
+        "B. It is always diminished.",
+        "C. It is always between the object and the lens.",
+        "D. It will be formed at infinity if the object is placed at the focus of the lens."
+      ],
+      "answer": "D",
+      "explanation": "Even if the object is placed at the focus of a concave lens, the image is still formed between the lens and the focus (at v = f/2)."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 17",
+      "question": "The figure above shows an object O and its image I formed by a lens. Which of the following about the lens used and its position is correct?",
+      "image": "images/q57.png",
+      "options": [
+        "A. concave | X",
+        "B. concave | Y",
+        "C. convex | X",
+        "D. convex | Y"
+      ],
+      "answer": "D",
+      "explanation": "Magnified virtual image => convex lens. Virtual image is on the same side as object => lens is at Y."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 15",
+      "question": "An object is placed in front of a converging lens of focal length 30 cm. For which of the following object distances would the image be real and magnified?",
+      "options": [
+        "A. 10 cm",
+        "B. 20 cm",
+        "C. 40 cm",
+        "D. 80 cm"
+      ],
+      "answer": "C",
+      "explanation": "For a converging lens, f < u < 2f (30 cm < u < 60 cm) gives a real and magnified image => 40 cm."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 15",
+      "question": "An object with two arrows drawn on a screen is placed at a distance 2f from a convex lens of focal length f. Which of the following diagrams correctly represents the image seen by the eye when the object is viewed through the lens?",
+      "images": [
+        "images/q59.png",
+        "images/q59_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "A real image formed by the convex lens must be inverted both vertically and horizontally (D)."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 13",
+      "question": "Two parallel light rays P and Q are incident onto a convex lens. After refraction, the two light rays meet at the point c. The ray XY parallel to the principal axis after passing through the lens will pass through the point",
+      "image": "images/q60.png",
+      "options": [
+        "A. a.",
+        "B. b.",
+        "C. c.",
+        "D. d."
+      ],
+      "answer": "B",
+      "explanation": "Vertical plane containing b and c is the focal plane, and b is the principal focus. Ray XY passes through b."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 12",
+      "question": "An object is placed at the focus of a diverging lens of focal length 10 cm. What is the magnification of the image formed?",
+      "options": [
+        "A. 0.5",
+        "B. 1.0",
+        "C. 2.0",
+        "D. infinite"
+      ],
+      "answer": "A",
+      "explanation": "1/(-10) = 1/10 + 1/v => v = -5 cm. m = |v|/u = 5/10 = 0.5."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 20",
+      "question": "An object is placed at different distances in front of a converging lens. The image is formed on the other side of the lens. The graph shows the variation of the linear magnification m of the image with the image distance v. Find the focal length of the converging lens.",
+      "image": "images/q62.png",
+      "options": [
+        "A. 10 cm",
+        "B. 15 cm",
+        "C. 20 cm",
+        "D. 30 cm"
+      ],
+      "answer": "A",
+      "explanation": "m = v/f - 1. Slope = 1/f = (1.5 - 0.5)/(25 - 15) = 0.1 => f = 10 cm (or when m = 1, v = 2f = 20 cm => f = 10 cm)."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 17",
+      "question": "An object is placed at 15 cm from a lens. A virtual image magnified 2 times is produced. The lens is a",
+      "options": [
+        "A. concave lens of focal length 10 cm.",
+        "B. convex lens of focal length 10 cm.",
+        "C. concave lens of focal length 30 cm.",
+        "D. convex lens of focal length 30 cm."
+      ],
+      "answer": "D",
+      "explanation": "v = -m*u = -30 cm. 1/f = 1/15 + 1/(-30) = 1/30 => f = +30 cm (convex lens)."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 18",
+      "question": "An object is placed 12 cm in front of a converging lens. An image is formed 24 cm from the lens. Find the focal length of the converging lens if the image is (1) real; (2) virtual?",
+      "options": [
+        "A. 24 cm | 8 cm",
+        "B. 12 cm | 8 cm",
+        "C. 8 cm | 12 cm",
+        "D. 8 cm | 24 cm"
+      ],
+      "answer": "D",
+      "explanation": "Real: 1/f = 1/12 + 1/24 => f = 8 cm. Virtual: 1/f = 1/12 + 1/(-24) => f = 24 cm."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "An object is placed at 15 cm from a lens. A real image magnified 2 times is produced. The lens is a",
+      "options": [
+        "A. concave lens of focal length 10 cm.",
+        "B. convex lens of focal length 10 cm.",
+        "C. concave lens of focal length 30 cm.",
+        "D. convex lens of focal length 30 cm."
+      ],
+      "answer": "B",
+      "explanation": "v = m*u = 30 cm. 1/f = 1/15 + 1/30 => f = +10 cm (convex lens)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "An object is placed in front of a convex lens of focal length 20 cm. For which of the following object distances would the image be erect?",
+      "options": [
+        "A. 10 cm",
+        "B. 30 cm",
+        "C. 40 cm",
+        "D. 60 cm"
+      ],
+      "answer": "A",
+      "explanation": "For a convex lens, u < f (u < 20 cm) gives a virtual, erect and magnified image => 10 cm."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "An object is moving at constant speed away from a convex lens of focal length 20 cm. At the moment when it is at 30 cm from the lens, which of the following descriptions of the image is correct?",
+      "options": [
+        "A. away from the lens | faster than that of the object",
+        "B. towards the lens | faster than that of the object",
+        "C. away from the lens | slower than that of the object",
+        "D. towards the lens | slower than that of the object"
+      ],
+      "answer": "B",
+      "explanation": "Since f < u < 2f, the image is real and magnified. Moving object away moves real image towards the lens, and since m > 1, image speed is faster than object speed."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 21",
+      "question": "An object is placed at the focus of a concave lens of focal length 10 cm. What is the magnification of the image formed?",
+      "options": [
+        "A. 0.5",
+        "B. 1.0",
+        "C. 2.0",
+        "D. infinite"
+      ],
+      "answer": "A",
+      "explanation": "1/(-10) = 1/10 + 1/v => v = -5 cm. m = 5/10 = 0.5."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 16",
+      "question": "Cecilia uses a magnifying glass to read some small print. Which of the following diagrams shows how the image of the print is formed?",
+      "images": [
+        "images/q69.png",
+        "images/q69_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "A",
+      "explanation": "A magnifying glass is a convex lens forming a virtual, erect and magnified image (A)."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 21",
+      "question": "A student uses the set-up in Figure (a) to study the relationship between the object distance u and the image distance v of a convex lens. A graph of 1/v against 1/u is plotted in Figure (b). If the lens is replaced by another convex lens of shorter focal length, which of the following graphs (in dotted lines) would be obtained?",
+      "images": [
+        "images/q70.png",
+        "images/q70_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "1/v = -1/u + 1/f. Slope is -1, y-intercept is 1/f. Shorter focal length f => larger 1/f => parallel line shifted up (D)."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 21",
+      "question": "In each of the following diagrams, L is a concave lens and its two principal foci are denoted by F and F'. Which of the ray diagrams is/are possible?",
+      "image": "images/q71.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: concave lens bends ray away from principal axis. (2) False: ray towards F' emerges parallel. (3) False: ray diverging from F should come from parallel incident ray."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 22",
+      "question": "A point light source at X on the principal axis of a thin convex lens emits a ray of light. The ray passes through the lens and reaches the principal axis at point Y as shown. O is the optical centre of the lens such that OX = 20 cm and OY > OX. Which of the following statements is/are correct?\n(1) The focal length of the lens is shorter than 20 cm.\n(2) If the point light source is shifted away from the lens, separation OY would increase.\n(3) An object placed at Y would give a diminished image at X.",
+      "image": "images/q72.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: real image => u > f => f < 20 cm. (2) False: shifting X away shifts Y closer to lens. (3) True: by reversibility of light, v = OX < u = OY => diminished."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 15",
+      "question": "An object O placed in front of a concave lens forms an image I as shown. F and F' are the foci of the lens. Which ray diagram is correct?",
+      "images": [
+        "images/q73.png",
+        "images/q73_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "B",
+      "explanation": "The incident ray emitted from the bottom of the object correctly diverges from the bottom of the image (B).",
+      "explanation_image": "images/q73_ms.png"
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 16",
+      "question": "A student uses a convex lens to investigate the variation of image distance v with object distance u for real image. The graph of 1/v plotted against 1/u is shown above. If a convex lens of longer focal length is used, what would be the expected result (in dotted lines)?",
+      "images": [
+        "images/q74.png",
+        "images/q74_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "1/v = -1/u + 1/f. Longer f => smaller 1/f => parallel line shifted down (D)."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 22",
+      "question": "An object is moving at constant speed towards a convex lens of focal length 10 cm. At the moment when it is at 100 cm from the lens, which of the following descriptions of the image is correct?",
+      "options": [
+        "A. away from the lens | faster than that of the object",
+        "B. towards the lens | faster than that of the object",
+        "C. away from the lens | slower than that of the object",
+        "D. towards the lens | slower than that of the object"
+      ],
+      "answer": "C",
+      "explanation": "Since u > 2f, the image is real and diminished. Moving object towards lens moves image away from lens, and since m < 1, image speed is slower than object speed."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 19",
+      "question": "When an object is placed 30 cm in front of a concave lens, an image is formed 20 cm away from the lens. If the concave lens is replaced by a convex lens of the same focal length and the object distance remains unchanged, which of the following descriptions about the image formed is correct?",
+      "options": [
+        "A. real | 20 cm",
+        "B. real | 60 cm",
+        "C. virtual | 20 cm",
+        "D. virtual | 60 cm"
+      ],
+      "answer": "D",
+      "explanation": "Concave: 1/f = 1/30 + 1/(-20) => f = -60 cm. Convex of same f (+60 cm): 1/60 = 1/30 + 1/v => v = -60 cm (virtual, 60 cm)."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 19",
+      "question": "An object placed 25.0 cm in front of a lens forms a virtual image at a distance 11.1 cm from the lens. The lens is a",
+      "options": [
+        "A. concave lens of focal length 7.7 cm.",
+        "B. concave lens of focal length 20 cm.",
+        "C. convex lens of focal length 7.7 cm.",
+        "D. convex lens of focal length 20 cm."
+      ],
+      "answer": "B",
+      "explanation": "1/f = 1/25 + 1/(-11.1) => f = -20 cm => concave lens of focal length 20 cm."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2019 Paper IA - 17",
+      "question": "The figure shows a periscope designed by a student. An object is observed via the periscope. Which image will the observer see?",
+      "images": [
+        "images/q78.png",
+        "images/q78_opts.png"
+      ],
+      "options": [
+        "A. (see diagram A)",
+        "B. (see diagram B)",
+        "C. (see diagram C)",
+        "D. (see diagram D)"
+      ],
+      "answer": "D",
+      "explanation": "Two reflections in the periscope keep the image upright, or with the two 45° mirrors arranged as shown, tracing top and bottom rays shows the image is inverted vertically (D)."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 18",
+      "question": "Referring to the above ray diagram, what kind of lens is represented by L? Which point, P or Q, can be its focus?",
+      "image": "images/q79.png",
+      "options": [
+        "A. concave | P",
+        "B. convex | P",
+        "C. concave | Q",
+        "D. convex | Q"
+      ],
+      "answer": "A",
+      "explanation": "The rays diverge after passing through L, so L is a concave lens. Extending the refracted ray backwards meets the principal axis at P, which is the focus (or focal plane intersection)."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 20",
+      "question": "The figure shows an enlarged sharp image of an object O formed on a screen S by a convex lens L. Which of the following can give a diminished sharp image on the screen?\n(1) Keeping the positions of O and L unchanged, move S suitably closer to L.\n(2) Keeping the positions of L and S unchanged, move O suitably farther away from L.\n(3) Keeping the positions of O and S unchanged, move L suitably closer to S.",
+      "image": "images/q80.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "B",
+      "explanation": "By reversibility of light, keeping O and S fixed and moving L closer to S (so new u equals old v and new v equals old u) gives a diminished sharp image on S."
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKCE 1979 Paper I - 5",
+      "question": "The box A in the Figure below represents an optical device capable of forming an image I of a given object O as shown.\n(a) What is the optical device as represented by A? (1 mark)\n(b) State whether the image formed is real or virtual. (1 mark)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(a) A is a convex lens (OR converging lens) [1].\n(b) The image is virtual [1]."
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 6",
+      "question": "(a) Describe briefly with the aid of a ray diagram, a simple laboratory method that can be used to determine the focal length of a convex lens. (4 marks)\n(b) The figure shown above is a simple experimental set-up to study the image formed by a convex lens. The translucent ruler is an illuminated object, the position of which remains unchanged throughout the experiment. The position of the lens is adjusted so that a sharp image of the ruler is formed on the screen.\n(i) Suppose that the distance between the lens and the ruler is 25 cm and that the focal length of the lens is 20 cm. What must be the distance between the lens and the screen? Draw a scaled diagram in the figure below to find the answer. What is the magnification of the image? (4 marks)\n(ii) If the screen is now moved a few centimetres towards the object, how would you adjust the position of the lens to give a sharp image on the screen again? (2 marks)\n(iii) Keeping its position unchanged, the lens is now replaced by another convex lens of shorter focal length, and the screen is adjusted to give a sharp image. How would the magnification of the image be affected? Explain briefly. (2 marks)\n(iv) Explain, with the aid of a ray diagram, why an image cannot be formed on the screen when the distance between the lens and the ruler is smaller than the focal length of the lens. (3 marks)",
+      "images": [
+        "images/q82_1.png",
+        "images/q82_2.png"
+      ],
+      "marking_scheme": "(a) The convex lens is used to face a distant object [1] and the image is captured by a screen [1]. The distance between the lens and the screen is equal to the focal length of the lens [1]. Ray diagram [1].\n(b)(i) Light ray parallel to principal axis refracts to F [1], ray through optical centre without bending [1]. Distance = 100 cm (accept 90 to 110 cm) [1]. Magnification = 4 (accept 3.5 to 4.5) [1].\n(ii) The lens should be moved away from the ruler [2].\n(iii) Magnification decreases (with ray diagram) [2].\n(iv) The image becomes virtual (with ray diagram) [3].",
+      "marking_scheme_images": [
+        "images/q82_ms1.png",
+        "images/q82_ms2.png",
+        "images/q82_ms3.png",
+        "images/q82_ms4.png"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 5",
+      "question": "The figure below shows an object AB in front of a concave lens with foci F and F'. p, q, r and s are incident rays.\n(a) Draw the refracted rays of p, q, r and s and the image of AB on the above figure. (5 marks)\n(b) State the nature (real or virtual, erect or inverted) of the image. (2 marks)\n(c) Find the magnification. (2 marks)",
+      "images": [
+        "images/q83.png"
+      ],
+      "marking_scheme": "(a) Each correct ray 1 mark x 4 [4], correct position of image [1].\n(b) The image is virtual and erect [2].\n(c) Magnification m = 0.33 (±0.03) [2].",
+      "marking_scheme_images": [
+        "images/q83_ms.png"
+      ]
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 6",
+      "question": "An object of height 4 cm placed in front of a lens produces an image of height 8 cm on a screen. The object and the image are 60 cm apart.\n(a) (i) Draw a ray diagram on a graph paper, using a scale of 1 cm representing 5 cm for the object and image distances and a scale of 1 cm representing 1 cm for the object and image heights to show TWO rays between the object and the image. (3 marks)\n(ii) From the ray diagram, measure (1) the object distance, (2) the image distance, and (3) the focal length of the lens. (3 marks)\n(iii) What is the (1) magnification and (2) nature of the image? (3 marks)\n(b) Describe the change in the magnification and nature of the image when the object is moving from nearly touching the lens to far away from the lens. (6 marks)",
+      "images": [
+        "images/q84.png"
+      ],
+      "marking_scheme": "(a)(i) Correct scale [1], ray through optical centre [1], ray through focus F [1].\n(ii) (1) object distance = 20 cm [1], (2) image distance = 40 cm [1], (3) focal length = 13.3 cm (accept 13.0 to 14.0 cm) [1].\n(iii) (1) magnification = 2 [1], (2) real [1] and inverted [1].\n(b) Magnification increases first [1] and then decreases finally [1]. Nature is virtual [1] and erect at first [1], and then becomes real [1] and inverted finally [1].",
+      "marking_scheme_images": [
+        "images/q84_ms.png"
+      ]
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 6",
+      "question": "The figure below shows an experimental set-up to study image formation by convex lens A of focal length 40 cm. The object is an illuminated letter 'J' placed a few metres away. The tracing paper is moved to catch a sharp image.\n(a) (i) What is the approximate distance between lens A and the image? Explain briefly. (2 marks)\n(ii) Sketch the shape of the image seen by the observer. (2 marks)\n(b) If the experiment is repeated with a convex lens of longer focal length, what will be the change in the size of the image? Illustrate your answer with a ray diagram. (4 marks)",
+      "images": [
+        "images/q85.png"
+      ],
+      "marking_scheme": "(a)(i) 40 cm [1]. For a distant object, image is formed at the focal plane [1].\n(ii) Inverted J (rotated 180°) [2].\n(b) Image size increases [1] with ray diagram [3].",
+      "marking_scheme_images": [
+        "images/q85_ms.png"
+      ]
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 1992 Paper I - 3",
+      "question": "A student holds a lens close to his eye to look at some small print on a paper. The image of the letters 'EX' is shown in the Figure below. The magnification is 3.\n(a) What kind of lens is used in the above figure? Explain briefly. (2 marks)\n(b) State the nature (real or virtual, erect or inverted) of the image. (2 marks)\n(c) The paper is placed at a distance of 8 cm from the lens. In the figure below, AB represents the object, and p, q are two incident rays. A scale of 1 cm representing 4 cm for the object distance is used.\n(i) Draw the refracted rays of p and q and the image of AB in the above figure. (4 marks)\n(ii) From the ray diagram, measure (1) the image distance, (2) the focal length of the lens. (2 marks)\n(d) If the paper is placed closer to the lens, how would the size of the image and the image distance be affected? Illustrate your answer with a ray diagram. (4 marks)\n(e) If the paper is moved away from the lens to a position beyond the focus, the student finds that a clear image cannot be observed. Explain briefly. (2 marks)",
+      "images": [
+        "images/q86_1.png",
+        "images/q86_2.png"
+      ],
+      "marking_scheme": "(a) Convex lens (converging lens) [1], since only a convex lens can give a magnified image [1].\n(b) Virtual [1] and erect [1].\n(c)(i) Image behind object [1], magnification = 3 [1], 2 correct rays [2]. (ii) Image distance = 24 cm [1], focal length = 12 cm [1].\n(d) Size of image decreases [1], image distance decreases [1], ray diagram [2].\n(e) When u > f, image becomes real [1] and forms behind the observer's eye [1].",
+      "marking_scheme_images": [
+        "images/q86_ms1.png",
+        "images/q86_ms2.png"
+      ]
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 3",
+      "question": "A student uses the set-up shown below to study the image formation of a lens. An illuminated object is placed a distance of 20 cm from the lens. A screen is placed on the other side of the lens. When the screen is moved to a point 60 cm from the lens, a sharp image is formed on the screen.\n(a) What kind of lens is used in the experiment? (1 mark)\n(b) Is the image real or virtual? (1 mark)\n(c) In the Figure shown below, AB represents the illuminated object and p, q and r represents the incident rays.\n(i) Draw the refracted rays of p, q and r and the image of AB in the figure above. (4 marks)\n(ii) Find the magnification of the image. (2 marks)\n(iii) Find the focal length of the lens. (1 mark)\n(d) How would the image formed on the screen be affected when the upper half of the lens is covered by opaque paper? (2 marks)\n(e) Describe briefly a simple laboratory method to measure directly the focal length of the lens. Illustrate your answer with a ray diagram. (4 marks)",
+      "images": [
+        "images/q87_1.png",
+        "images/q87_2.png"
+      ],
+      "marking_scheme": "(a) Convex lens [1]. (b) Real [1].\n(c)(i) 1 mark per ray [3], image at right position [1]. (ii) m = v/u = 3 [2]. (iii) Focal length = 15 cm (14-16 cm acceptable) [1].\n(d) Brightness of the image decreases / image becomes dimmer [2].\n(e) Face lens towards a distant object [1], capture image on screen [1], distance from lens to screen = f [1], ray diagram [1].",
+      "marking_scheme_images": [
+        "images/q87_ms1.png",
+        "images/q87_ms2.png"
+      ]
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 1",
+      "question": "In Figure 1, the image of an illuminated letter 'J' formed by a lens is caught by a translucent screen.\n(a) (i) What kind of lens is being used? Explain your answer. (2 marks)\n(ii) Sketch the shape of the image seen by the observer. (2 marks)\n(b) Figure 2 shows the relation between the image distance v and the object distance u.\n(i) Find the magnification of the image when u = 18 cm. (2 marks)\n(ii) Find the value of u when u = v. Hence find the focal length of the lens. (3 marks)\n(c) The illuminated letter is now placed closer to the lens. In the Figure below, AB represents the letter and the path of a ray from A through the lens is shown.\n(i) In the above Figure, draw the path of ray from A which passes through the optical centre of the lens and construct the image of AB. (3 marks)\n(ii) State an application of the lens in which an image like that shown in the above Figure is formed. (1 mark)\n(iii) Comment on the following statement: After adjusting the position of the screen, the image formed in the above Figure can still be caught. (2 marks)",
+      "images": [
+        "images/q88_1.png",
+        "images/q88_2.png",
+        "images/q88_3.png"
+      ],
+      "marking_scheme": "(a)(i) Convex lens [1], only convex lens can form real image [1]. (ii) Inverted J rotated 180° [2].\n(b)(i) When u = 18 cm, v = 36 cm [1], m = 36/18 = 2 [1]. (ii) u = 24 cm [1], f = 24/2 = 12 cm [2].\n(c)(i) Ray through optical centre and virtual image constructed [3]. (ii) Magnifying glass [1]. (iii) False [1], image is virtual and cannot be formed on a screen [1].",
+      "marking_scheme_images": [
+        "images/q88_ms.png"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 8",
+      "question": "An object is placed 40 cm in front of a convex lens of focal length 50 mm. In the following figure, AB represents the object and p, q and r are incident rays. A scale of 1 cm representing 50 mm is used.\n(a) Draw the refracted rays of p, q and r and the image of AB in the below figure. (4 marks)\n(b) If the convex lens is replaced by another convex lens of focal length 100 mm and the object remains at 40 cm from the lens, how would the size of the image be affected? Illustrate your answer with a ray diagram. (4 marks)",
+      "images": [
+        "images/q89_1.png",
+        "images/q89_2.png"
+      ],
+      "marking_scheme": "(a) Ray p [1], ray q [1], ray r [1], image [1].\n(b) Size of the image is increased [1], ray diagram [3].",
+      "marking_scheme_images": [
+        "images/q89_ms1.png",
+        "images/q89_ms2.png"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 1",
+      "question": "An illuminated object is placed 30 cm in front of a convex lens and a sharp image is formed on a screen on the other side of the lens. The image is of the same size as the object.\n(a) Is the image real or virtual? Explain your answer. (2 marks)\n(b) In the below figure, draw a ray diagram to show how the image of the illuminated object is formed. Hence, or otherwise, determine the focal length of the lens. (4 marks)",
+      "images": [
+        "images/q90.png"
+      ],
+      "marking_scheme": "(a) Real [1] because it can be formed on the screen [1].\n(b) Image correctly drawn [1], ray through optical centre [1], ray parallel to principal axis [1]. Focal length = 15 cm [1].",
+      "marking_scheme_images": [
+        "images/q90_ms.png"
+      ]
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 3",
+      "question": "A student holds a lens above a picture and the image observed is shown in the above figure.\n(a) What kind of lens is used by the student? Explain your answer. (2 marks)\n(b) Sketch a ray diagram to show how the image in the above figure is formed. (3 marks)",
+      "images": [
+        "images/q91.png"
+      ],
+      "marking_scheme": "(a) Concave lens [1]. The image is erect and diminished [1].\n(b) Ray through optical centre [1], ray parallel to principal axis [1], image shown [1].",
+      "marking_scheme_images": [
+        "images/q91_ms.png"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 11",
+      "question": "Kitty designs a simple peephole as shown in the above figure which is installed at an entrance door to identify visitors. The peephole consists of a metal tube with a concave lens of focal length 10 cm fixed inside.\n(a) A visitor stands at a distance 30 cm in front of the peephole (see Figure 1).\n(i) In Figure 1, draw the refracted rays of the three incident rays and the image formed. (4 marks)\n(ii) Find the magnification of the image formed. (2 marks)\n(b) Suggest one reason to explain why the concave lens inside peephole cannot be replaced by a convex lens. (2 marks)\n(c) The Figure above shows the top-view of the peephole. The metal tube will only allow Kitty to see those images formed in the shaded region. Now a visitor stands at a point P and Kitty cannot see him through the peephole.\n(i) Explain, by drawing a ray diagram in Figure 2, why Kitty cannot see the visitor. (3 marks)\n(ii) The lens is now replaced by another concave lens of a shorter focal length and Kitty can just see the visitor at P. In Figure 2, locate the image observed and find the focal length of this lens. (4 marks)",
+      "images": [
+        "images/q92_1.png",
+        "images/q92_2.png",
+        "images/q92_3.png",
+        "images/q92_4.png"
+      ],
+      "marking_scheme": "(a)(i) 3 correct rays [3], image correct [1]. (ii) m = 7.5/30 = 0.25 (0.2 to 0.3 acceptable) [2].\n(b) Image formed by convex lens may be inverted / magnified / real behind Kitty / narrower field of view [2].\n(c)(i) Image I1 is outside shaded region [1], two correct rays [2]. (ii) Focal length = 6 cm (5 to 7 cm acceptable) [2], I2 at boundary [1], ray to locate F' [1].",
+      "marking_scheme_images": [
+        "images/q92_ms1.png",
+        "images/q92_ms2.png"
+      ]
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 11",
+      "question": "Peter designs a simple slide projector (see Figure 1). A slide is placed in front of a bright light source. A sharp image of the slide formed by a lens is projected onto a screen. The focal length of the lens is 40 mm and the distance between the slide and the lens can be adjusted within the range of 41 to 55 mm.\n(a) What kind of lens is used in the projector? Explain your answer. (2 marks)\n(b) The projector is placed on a trolley in front of a screen (see Figure 1). The lens is placed at 50 mm from the slide.\n(i) In Figure 2, draw a ray diagram to show how the image of the slide is formed by the lens. (4 marks)\n(ii) Find the magnification of the image formed. (2 marks)\n(iii) Peter finds that the size of the image formed on the screen is too small. (1) Without replacing the lens, describe a method to increase the size of the image formed on the screen. (2 marks) (2) Karen suggests that the size of the image can also be increased by replacing the lens with one that has a focal length of 60 mm. Explain whether Karen's suggestion will work or not. (2 marks)\n(c) The projector is designed so that the lens can be moved up and down by adjusting the rollers. The screen is now hung at a higher position. In order to project the image onto the screen again, Karen suggests that the lens should be moved up (see Figure 3). Is Karen correct? Sketch a ray diagram to illustrate your answer. (3 marks)",
+      "images": [
+        "images/q93_1.png",
+        "images/q93_2.png",
+        "images/q93_3.png"
+      ],
+      "marking_scheme": "(a) Convex lens [1], only convex lens gives real image on screen [1].\n(b)(i) Lens position [1], 2 refracted rays [1], arrows [1], image [1]. (ii) m = 4 (3.2 to 4.5) [2]. (iii)(1) Move projector away from screen [1], decrease lens-to-slide distance [1]. (2) Does not work: focal length > object distance (41-55 mm), image becomes virtual [2].\n(c) Karen is correct [1], ray diagram [2].",
+      "marking_scheme_images": [
+        "images/q93_ms1.png",
+        "images/q93_ms2.png"
+      ]
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 4",
+      "question": "Figure 1 shows a paper with some letters 'J' printed on it. The paper is placed behind a glass filled with water. Figure 2 shows the image of the letters formed by the glass of water.\n(a) State the nature of the image formed (erect or inverted, magnified or diminished, real or virtual). (2 marks)\n(b) Jason holds a lens in front of the paper in Figure 1 and finds that the image formed is of the same nature as that formed by the glass of water.\n(i) What kind of lens is held by Jason? (1 mark)\n(ii) Sketch a ray diagram to show how the image of the letters is formed by the lens. (3 marks)",
+      "images": [
+        "images/q94.png"
+      ],
+      "marking_scheme": "(a) Inverted, diminished [1] and real [1].\n(b)(i) convex lens (converging lens) [1]. (ii) Ray diagram [3].",
+      "marking_scheme_images": [
+        "images/q94_ms.png"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 5",
+      "question": "Figure 1 below shows a plastic lens L mounted on the rear window of a car. The driver can view his friend David, and the surroundings at the back of the car through either the rear window or lens L as shown in Figure 2.\n(a) What kind of lens is L? Explain your answer. (2 marks)\n(b) Suppose that David in Figure 2 stands at 60 cm from lens L of focal length 30 cm. In Figure 3, David is plotted as AB. Draw a ray diagram to show how the image of David is formed by lens L. Use a horizontal scale of 1 cm to 10 cm. (4 marks)\n(c) State one advantage of using lens L. (1 mark)",
+      "images": [
+        "images/q95_1.png",
+        "images/q95_2.png"
+      ],
+      "marking_scheme": "(a) L is a concave lens [1], since the image is erect and diminished [1].\n(b) Lens position and symbol [1], ray through optical centre [1], parallel ray [1], image at about 20 cm (dotted) [1].\n(c) It can increase the field of view of the driver [1].",
+      "marking_scheme_images": [
+        "images/q95_ms.png"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 6",
+      "question": "Using the apparatus in the following figures, describe the procedures of an experiment to find the focal length of a cylindrical convex lens. (4 marks)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "Direct a light ray to the lens [1] which is parallel to XY [1]. Mark on the blank paper the point of intersection of the emerged light ray and the principal axis [1]. Measure the distance between the point of intersection and the optical centre by the ruler to give the focal length [1]."
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 5",
+      "question": "An object HK is placed in front of a lens L. A light ray x from H passes through the lens as shown in the Figure below.\n(a) Explain whether the lens is convex or concave. (2 marks)\n(b) (i) Construct the image of HK in the above Figure. (3 marks)\n(ii) Hence, find the linear magnification of the image. (1 mark)\n(c) Mark the position of the principal focus F in the above Figure. (1 mark)\n(d) Draw the refracted ray of ray y in the above Figure. (1 mark)",
+      "images": [
+        "images/q97.png"
+      ],
+      "marking_scheme": "(a) Ray x diverges from the principal axis [1], so it is a concave lens [1].\n(b)(i) Refracted ray of x extended backwards [1], ray through optical centre [1], correct image marked [1]. (ii) m = 0.58 (accept 0.50 to 0.62) [1].\n(c) F marked at left side of lens at around 13 to 15 cm [1].\n(d) Refracted ray of y correctly drawn [1].",
+      "marking_scheme_images": [
+        "images/q97_ms.png"
+      ]
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 5",
+      "question": "Identical letters are printed on a paper. One of the letters is observed under a lens as shown in Figure 1.\n(a) What kind of lens is used? Explain your answer. (2 marks)\n(b) The height of the printed letter 'A' is 2 cm. The lens is placed 4 cm above the paper. The linear magnification of the image is found to be 1.5. In Figure 2, O and L show the positions of the printed letter 'A' and the lens respectively.\nIn Figure 2, (i) draw an arrow to show the image of O. (2 marks) (ii) add one suitable light ray to find the focal length of the lens. (2 marks) Focal length = ___ cm.\n(c) The lens is then placed at a distance twice the focal length above the paper. State the nature of the image. (2 marks)",
+      "images": [
+        "images/q98_1.png",
+        "images/q98_2.png"
+      ],
+      "marking_scheme": "(a) Convex lens [1], only convex lens can produce magnified image [1].\n(b)(i) Correct image distance and size [1], erect, same side as object [1]. (ii) Correct light ray [1], focal length = 12 cm (accept 10.8-13.2 cm) [1].\n(c) Real, inverted [1], same size [1].",
+      "marking_scheme_images": [
+        "images/q98_ms.png"
+      ]
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 4",
+      "question": "It is known that the refractive index of glass is different for light of different wavelengths. Figure (a) shows a blue light ray passing through a glass prism. Some angles are measured as shown.\n(a) Determine the refractive index of glass for blue light. (2 marks)\nIt is known that the refractive index of glass for red light is smaller than that for blue light.\n(b) Now, the blue light ray is replaced by a red light ray as shown in Figure (b). The dotted line (- - - - -) shows the original path of the blue light ray. Sketch the path of the red light ray in Figure (b). (2 marks)\n(c) An object emitting red light is placed in front of a convex lens as shown in Figure (c). The lens is made of glass. A sharp image is formed on the screen. The positions of the object and the lens remain unchanged.\n(i) Complete the paths of rays x and y in Figure (c). (1 mark)\n(ii) When the object is replaced by one emitting blue light, the image on the screen becomes blurred. Explain in which direction should the screen be moved in order to form a sharp image. (2 marks)\n(iii) Now the object is replaced by one emitting white light. Theoretically, it is impossible to form a sharp image on the screen. Explain why. (2 marks)",
+      "images": [
+        "images/q99_1.png",
+        "images/q99_2.png",
+        "images/q99_3.png"
+      ],
+      "marking_scheme": "(a) n = sin i / sin r = sin 60° / sin 36° = 1.47 [2].\n(b) Red light ray sketched with smaller deviation [2].\n(c)(i) Rays x and y meet at principal axis on screen [1]. (ii) Blue light bends more in glass, focal length is shorter [1], move screen towards lens [1]. (iii) White light consists of different colours [1], image positions for different colours are different [1].",
+      "marking_scheme_images": [
+        "images/q99_ms1.png",
+        "images/q99_ms2.png"
+      ]
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKAL 2007 Paper IA - 5",
+      "question": "A student performs an experiment on an optical bench to measure the focal length of a convex lens. He places a lamp behind a sheet of cardboard with a circular hole covered by a piece of translucent paper and tries to locate a sharp image of the edge of the hole on a screen. The object distance and image distance are denoted by u and v respectively.\n(a) Suggest ONE way to make it easier to focus the image on the screen. (1 mark)\n(b) For a certain object distance, the student cannot obtain an image on the screen no matter how he adjusts the screen's position. What would most likely be the reason? Explain briefly. (2 marks)\n(c) If the centre of the lens is covered by a small coin, what would be the effect on the image formed on the screen? Explain briefly. (2 marks)\n(d) Suppose the object distance is exactly equal to the image distance and the separation between the object and the real image is 40 cm.\n(i) Draw a ray diagram to show the formation of the image by the object. (2 marks)\n(ii) From the ray diagram, write down the focal length of the lens. (1 mark)",
+      "images": [
+        "images/q100_1.png",
+        "images/q100_2.png"
+      ],
+      "marking_scheme": "(a) Add a mark, e.g. a cross, on the translucent paper [1].\n(b) u < f (virtual image) OR u = f (image at infinity) [2].\n(c) Whole image can be seen but dimmer [1], since less light is refracted [1].\n(d)(i) Object and image drawn [1], two rays drawn [1]. (ii) f = 10 cm [1].",
+      "marking_scheme_images": [
+        "images/q100_ms.png"
+      ]
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 7",
+      "question": "A drop of liquid is placed on a thin glass slide above a plastic ruler. The side view of the set-up is shown in Figure (a). Looking through the liquid drop, a magnified image of the number '9' on the ruler is seen as shown in Figure (b).\n(a) A lens can be used to produce an image with the same nature as that produced by the liquid drop. State the type of lens and explain your answer. (2 marks)\n(b) The linear magnification of the number '9' is 1.4. Take the number '9' as the object, use the graph paper below to (i) draw the image of the object, and (ii) draw one light ray to find the focal length of the liquid drop. You may neglect the effect due to the thin glass slide. (3 marks)\n(c) If the refractive index of the liquid becomes smaller, explain the change, if any, in the focal length of the liquid drop. (2 marks)",
+      "images": [
+        "images/q101_1.png",
+        "images/q101_2.png"
+      ],
+      "marking_scheme": "(a) Convex lens (converging lens) [1]. Only a convex lens can produce magnified image [1].\n(b)(i) Image position and height correct [1], (ii) construction ray drawn [1], focal length = 17.5 mm (accept 17-18 mm) [1].\n(c) Focal length will increase [1], since parallel ray bends towards principal axis less [1].",
+      "marking_scheme_images": [
+        "images/q101_ms1.png",
+        "images/q101_ms2.png"
+      ]
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 7",
+      "question": "A luminous object PQ is placed 15 cm in front of a convex lens AB as shown in the Figure below.\n(a) The focal length of the lens is 5 cm.\n(i) Use a graphical method to find the location of the image of the object. Clearly draw all the construction lines on the Figure and state the nature of the image. (4 marks)\n(ii) Complete the path of ray r on the Figure to show how it travels after passing through the convex lens. (1 mark)\n(b) Suppose that a lens of focal length 10 cm is used instead while the size of the lens and the object distance of PQ from the lens remain unchanged.\n(i) Use the lens formula to find the image distance. Find also the linear magnification of the image. (3 marks)\n(ii) Compare the brightness of this image with that in (a). Explain. (2 marks)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "(a)(i) Nature: real [1], inverted, diminished [1]. Ray through optical centre [1], parallel ray to focus [1]. (ii) Ray r completed [1].\n(b)(i) 1/10 = 1/15 + 1/v => v = 30 cm [2], m = 30/15 = 2 [1]. (ii) Image is dimmer [1] because same amount of light is distributed over a larger image (or greater image distance) [1].",
+      "marking_scheme_images": [
+        "images/q102_ms.png"
+      ]
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 8",
+      "question": "In the Figure below, A'B' represents the image of an object AB formed by a lens L (not shown) where XY is the principal axis of the lens.\n(a) (i) Is the image real or virtual? (1 mark)\n(ii) What kind of lens is used? Explain your answer. (2 marks)\n(b) (i) Locate the optical centre O of lens L and draw on the above Figure the position of lens L. (1 mark)\n(ii) By drawing an additional light ray, mark the principal focus F of the lens and find its focal length. The horizontal scale is 1 cm to 5 cm. (2 marks)\n(c) Draw a light ray to show how the eye E shown can see the image of head A through lens L. (2 marks)\n(d) State an application of lens L in the situation as shown above. (1 mark)",
+      "images": [
+        "images/q103.png"
+      ],
+      "marking_scheme": "(a)(i) Virtual [1]. (ii) Convex lens [1], only convex lens can give a magnified image [1].\n(b)(i) O and lens drawn [1]. (ii) Ray drawn to locate F, focal length = 17 cm (accept 16.0 to 17.5 cm) [2].\n(c) Light ray from A through lens to E (with dotted extension from A') [2].\n(d) Magnifying glass / glasses for long-sighted eye / simple microscope [1].",
+      "marking_scheme_images": [
+        "images/q103_ms.png"
+      ]
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 6",
+      "question": "In the below Figure, XY is the principal axis of a thin spherical lens L while A, B are two parallel rays coming from a point P of a distant object (NOT shown).\n(a) What kind of lens is L? Explain. (2 marks)\n(b) (i) Locate the image of P (denoted it as point P'). (2 marks)\n(ii) Hence, determine the focal length of the lens. (1 mark)\n(c) R is a ray coming from the same point P; complete its path after passing through the lens. (1 mark)\n(d) Based on the situation shown in the ray diagram above, describe a simple experimental method to determine the focal length of lens L. (2 marks)",
+      "images": [
+        "images/q104.png"
+      ],
+      "marking_scheme": "(a) L is a convex lens [1], since ray A bent towards principal axis [1].\n(b)(i) Ray A passes unbent, P' marked [2]. (ii) Focal length = 20 cm [1].\n(c) Refracted ray of R travels to P' [1].\n(d) Face lens towards distant object, capture sharp image on screen [1]; distance between lens and screen is focal length [1].",
+      "marking_scheme_images": [
+        "images/q104_ms.png"
+      ]
+    },
+    {
+      "id": 105,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 5",
+      "question": "Kitty uses the set-up in the above Figure to study the image formation of a lens. The lens is placed at a distance u from an illuminated object (letter 'P'). An opaque screen is placed at a distance D from the object so as to capture the image.\n(a) (i) State the kind of lens used. Explain your answer. (2 marks)\n(ii) Sketch the image on the screen seen by the observer. (1 mark)\n(b) The separation D is varied while the position of the lens is adjusted to form an image once again on the screen. The corresponding object distance u is obtained for plotting a graph of D against u as shown below.\n(i) When the lens is placed at 18 cm from the object, use the graph to find the corresponding separation between the lens and the screen. Hence calculate the magnification of the image. (2 marks)\nIn the Figure below, AB represents the illuminated object which is at 18 cm from the lens L. p, q and r are light rays from AB.\n(ii) Indicate the image formed by AB (denote it as I) and draw the refracted rays of p, q and r. (3 marks)\n(iii) Hence find the focal length of the lens. The horizontal scale is 1 cm to 5 cm. (1 mark)\n(iv) Keeping the object and screen fixed in position, suggest where Kitty should move the lens to such that an image can be formed again on the screen. State the ratio (height of this new image) / (height of the original image). (2 marks)",
+      "images": [
+        "images/q105_1.png",
+        "images/q105_2.png",
+        "images/q105_3.png"
+      ],
+      "marking_scheme": "(a)(i) Convex lens [1], only convex lens forms real image on screen [1]. (ii) Inverted and laterally inverted P ('b') [1].\n(b)(i) v = 54 - 18 = 36 cm [1], m = 36/18 = 2 [1]. (ii) Image I and rays p, q, r drawn [3]. (iii) f = 12 cm (11.5-12.5 cm) [1]. (iv) Move lens 18 cm farther away from object (towards screen) [1], height ratio = 1 : 4 [1].",
+      "marking_scheme_images": [
+        "images/q105_ms.png"
+      ]
+    },
+    {
+      "id": 106,
+      "type": "long",
+      "year": "HKDSE 2018 Paper IB - 6",
+      "question": "(a) You are given a ray box with a single slit (producing a fine light beam), a cylindrical concave lens, a plastic ruler, a pencil and a piece of paper as shown in the Figure. Describe how you would use the above apparatus to find the focal length of the lens and state ONE possible source of error in the experiment. (5 marks)\n(b) In the figure below, L represents another cylindrical lens. A vertical pin used as the object is placed at O, the image is formed at I by the lens. The horizontal scale is 1 cm to 5 cm.\n(i) What kind of lens is used? Explain. (2 marks)\n(ii) Draw a suitable light ray to locate the principal focus F of lens L. Find its focal length. (2 marks)\n(iii) Complete the path for the ray p from point A. (1 mark)",
+      "images": [
+        "images/q106_1.png",
+        "images/q106_2.png"
+      ],
+      "marking_scheme": "(a) Draw principal axis and mark O; place lens perpendicular to axis at O [1]; direct parallel light ray and trace emergent ray [1]; extend emergent ray backwards to locate F [1]; measure OF = f [1]. Source of error (e.g., ray not parallel / beam thickness / ruler uncertainty) [1].\n(b)(i) Concave lens [1] since image is erect and diminished [1]. (ii) Focal length = 30 cm (29-31 cm) [2]. (iii) Refracted ray of p drawn and extended backwards [1].",
+      "marking_scheme_images": [
+        "images/q106_ms.png"
+      ]
+    },
+    {
+      "id": 107,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 6",
+      "question": "In Figure 6.1, AB represents the virtual image of an object formed by lens L. The magnification of the image is 0.4. The horizontal scale is 1 cm to 5 cm.\n(a) What kind of lens is used? Explain. (2 marks)\n(b) Indicate on Figure 6.1 the position and height of the object. (2 marks)\n(c) By drawing a suitable light ray, locate and mark the position of the focus, F, of the lens. Find the focal length of the lens. (3 marks)\n(d) Draw a light ray emerging from the object to illustrate how the observer in the figure can see the tip A of the image. (2 marks)",
+      "images": [
+        "images/q107.png"
+      ],
+      "marking_scheme": "(a) L is diverging / concave [1]; only diverging / concave lens forms diminished, virtual image [1].\n(b) Correct position and height of object [2].\n(c) Correct ray to locate F and F marked; focal length = 16.5 cm (accept 15.5-17.5 cm) [3].\n(d) Correct ray from tip of object to observer [2].",
+      "marking_scheme_images": [
+        "images/q107_ms.png"
+      ]
+    },
+    {
+      "id": 108,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 7",
+      "question": "Figure 7.1 shows an optical fibre which consists of a cylindrical glass core of refractive index n_g enclosed by a transparent cladding of refractive index n_c. As shown in Figure 7.1, a point light source at O emits monochromatic light in all directions. Inside the fibre, light can reach the right end of the fibre through many different paths making angles θ with the axis OD. Two of these paths, OD and OABC, have been drawn for reference. Light ray OA makes an angle of 30° with the axis OD and is incident at the core-cladding boundary at A with an angle of incidence i_A.\n(a) (i) Find i_A. (1 mark)\n(ii) If i_A is just greater than the critical angle of that boundary, estimate n_g / n_c. (2 marks)\n(iii) What phenomenon occurs at point A? State the condition needs to be satisfied by θ such that this phenomenon fails to occur. (2 marks)\n(b) A narrow monochromatic light pulse (i.e. of a short duration) emitted at point O propagates with its energy within θ = ±30° towards a light sensor located at the right end of the optical fibre. The respective emitted and detected light pulses are represented below using the same scales.\n(i) Explain why the light pulse detected is broader (i.e. of a longer duration) and with lower intensity. Assume that the loss of energy of the light pulse due to absorption by glass is negligible. (2 marks)",
+      "images": [
+        "images/q108_1.png",
+        "images/q108_2.png"
+      ],
+      "marking_scheme": "(Marking scheme not included in PDF)"
+    }
+  ]
+}

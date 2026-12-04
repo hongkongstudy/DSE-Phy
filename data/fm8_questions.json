@@ -1,0 +1,545 @@
+{
+  "topic": "FM8 : Gravitation",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 2",
+      "question": "Two identical spheres, each of mass M and radius r are in contact. One sphere is displaced by a distance 4r, along the line of centres, away from the first sphere. What is the ratio of the final gravitational force between the spheres to the initial gravitational force between them?",
+      "options": [
+        "A. 1 : 3",
+        "B. 1 : 9",
+        "C. 1 : 16",
+        "D. 1 : 25"
+      ],
+      "answer": "B",
+      "explanation": "Initial separation = 2r; final separation = 2r + 4r = 6r. Since F ∝ 1/r², F₂ / F₁ = (2r / 6r)² = 1 : 9."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 40",
+      "question": "Taking the Earth to be a perfect sphere with uniform density, which of the following statements concerning the gravitational field g of the Earth is/are correct?\n(1) The gravitational field at the surface of the Earth is greater than that at the top of a high mountain.\n(2) If the density of the Earth increases with its radius remaining unchanged, g at the surface increases.\n(3) If the radius of the Earth increases with its density remaining unchanged, g at the surface decreases.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: g ∝ 1/r², so g is smaller at higher altitude.\n(2) True: g = (4/3)πGρR ∝ ρR, so if R is fixed and ρ increases, g increases.\n(3) False: If ρ is fixed and R increases, g increases."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKAL 1991 Paper I - 1",
+      "question": "In which of the following situations is the magnitude of the normal reaction R of the supporting surface equal to the weight mg of the body?\n(1) A body is resting on a rough inclined plane.\n(2) A body placed on the floor inside a spacecraft in circular orbit around the Earth.\n(3) A body placed on the floor of a lift moving upwards with uniform velocity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) R = mg cos θ ≠ mg.\n(2) Weight provides centripetal force, so R = 0.\n(3) Uniform velocity means zero acceleration, so R = mg."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 12",
+      "question": "A parking satellite appears stationary vertically above an observer at the equator of the Earth. The radius of the satellite from the Earth is 4.24 × 10⁷ m. Calculate the mass of the Earth.",
+      "options": [
+        "A. 4.5 × 10²⁴ kg",
+        "B. 5.0 × 10²⁴ kg",
+        "C. 5.5 × 10²⁴ kg",
+        "D. 6.0 × 10²⁴ kg"
+      ],
+      "answer": "D",
+      "explanation": "GM/r² = r(2π/T)² with T = 86400 s and r = 4.24 × 10⁷ m ⇒ M = 6.0 × 10²⁴ kg."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 2",
+      "question": "In which of the following cases would the resultant force on the object become zero?\n(1) a satellite moving round the Earth\n(2) a feather falling freely in a vacuum cylinder in a laboratory\n(3) a parachutist falling with terminal velocity in air",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Has centripetal force.\n(2) Has gravitational force.\n(3) Terminal velocity means zero acceleration ⇒ zero resultant force."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 10",
+      "question": "A close-orbit satellite near the Earth's surface has a speed of 7900 m s⁻¹. The radius of the Earth is 4 times that of the Moon and the ratio of the average density of the Earth to that of the Moon is 5 : 4. What would be the speed of a close-orbit satellite near the Moon's surface?",
+      "options": [
+        "A. 1770 m s⁻¹",
+        "B. 2210 m s⁻¹",
+        "C. 2470 m s⁻¹",
+        "D. 3570 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "v = √(GM/R) ∝ √(ρR²). Thus v_m / 7900 = √(4/5) × (1/4) ⇒ v_m = 1770 m s⁻¹."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 9",
+      "question": "There are two planets X and Y. Each of them has a close-orbit satellite revolving close to the planet. If the two satellites are observed to have the same period, then X and Y must have nearly the same",
+      "options": [
+        "A. mass.",
+        "B. average density.",
+        "C. radius.",
+        "D. acceleration due to gravity at the planet's surface."
+      ],
+      "answer": "B",
+      "explanation": "GM/R³ = (2π/T)². Same T ⇒ same M/R³ ⇒ same average density ρ."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 2",
+      "question": "In the following situations, which of the cases would the normal reaction acting on a body and the weight of the body have the same magnitude?\n(1) A ball bouncing vertically on a horizontal ground is in contact with the ground.\n(2) An astronaut in a spacecraft which performs circular motion around the Earth.\n(3) A boy standing in a lift which is moving vertically upward with a uniform velocity.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) R > mg during upward acceleration.\n(2) R = 0.\n(3) Uniform velocity ⇒ zero acceleration ⇒ R = mg."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 11",
+      "question": "Assume that the Earth is a perfect sphere. If the radius of the Earth is 6.4 × 10⁶ m, what is its average density?",
+      "options": [
+        "A. 5.5 × 10³ kg m⁻³",
+        "B. 7.3 × 10³ kg m⁻³",
+        "C. 2.3 × 10⁴ kg m⁻³",
+        "D. 6.0 × 10²⁴ kg m⁻³"
+      ],
+      "answer": "A",
+      "explanation": "g = GM/R² ⇒ M = 6.024 × 10²⁴ kg. ρ = M / [(4/3)πR³] = 5500 kg m⁻³ = 5.5 × 10³ kg m⁻³."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 8",
+      "question": "There are many satellites revolving around the Saturn. Different satellites have different speed v and radius r. Which of the following correctly express the relation between these two values?",
+      "options": [
+        "A. v ∝ r",
+        "B. v ∝ √r",
+        "C. v ∝ 1/r",
+        "D. v ∝ 1/√r"
+      ],
+      "answer": "D",
+      "explanation": "GMm/r² = mv²/r ⇒ v = √(GM/r) ⇒ v ∝ 1/√r."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 7",
+      "question": "A planet has a mass 3 times that of the Earth and a diameter 2 times that of the Earth. What is the gravitational field strength on the planet's surface?",
+      "options": [
+        "A. 7.36",
+        "B. 9.81",
+        "C. 14.7",
+        "D. 19.6"
+      ],
+      "answer": "A",
+      "explanation": "g = GM/R² ∝ M/d². g_p / g_E = 3 × (1/2)² = 3/4 ⇒ g_p = (3/4)(9.81) = 7.36 N kg⁻¹."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 28",
+      "question": "An object of mass 25 kg has a weight of 41 N on the surface of the moon. The radius of the moon is R. What is the gravitational field strength in N kg⁻¹, at a point distance 2R from the centre of the moon?",
+      "options": [
+        "A. 1.64",
+        "B. 0.82",
+        "C. 0.41",
+        "D. 0.21"
+      ],
+      "answer": "C",
+      "explanation": "At surface, g = 41 / 25 = 1.64 N kg⁻¹. At distance 2R, g' = 1.64 × (1/2)² = 0.41 N kg⁻¹."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 28",
+      "question": "The Earth is at a distance r from the centre of the Sun. It takes 365 days for the Earth to revolve once around the sun in a circular path. Find the mass of the Sun in terms of r.",
+      "options": [
+        "A. 2.45 × 10⁻⁴ r³",
+        "B. 5.95 × 10⁻⁴ r³",
+        "C. 3.85 × 10⁴ r³",
+        "D. 1.75 × 10⁶ r³"
+      ],
+      "answer": "B",
+      "explanation": "GM/r³ = (2π/T)² ⇒ M = 4π²r³ / (GT²) = 5.95 × 10⁻⁴ r³."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 5",
+      "question": "In which of the following situations does the person concerned experience 'weightlessness'?\n(1) an astronaut in a spacecraft which is decelerating to make a soft landing on the moon\n(2) a parachutist descending with a constant velocity in the air\n(3) an astronaut in a spacecraft which is orbiting around the Earth with its rocket engines shut off",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Only in (3) does the astronaut have zero normal reaction and experience apparent weightlessness."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 27",
+      "question": "Which of the following statements about parking orbits around the Earth are correct?\n(1) All satellites in a parking orbit must have the same speed.\n(2) No satellite in a parking orbit can pass vertically above Hong Kong.\n(3) There is only one parking orbit around the Earth.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "A geostationary (parking) orbit has a unique radius above the equator (not above Hong Kong) and therefore a fixed orbital speed."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 28",
+      "question": "The above figure shows a binary star system in which X and Y are two stars revolving about O with uniform circular motion under their mutual gravitational attraction. If the radius of the orbit of X is twice that of Y, which of the following deductions are correct?\n(1) The acceleration of X is twice that of Y.\n(2) The orbital speed of X is equal to that of Y.\n(3) The mass of X is half that of Y.",
+      "image": "images/q16.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "Both have the same angular speed ω. Since r_X = 2r_Y: a = rω² ⇒ a_X = 2a_Y; v = rω ⇒ v_X = 2v_Y; F = mrω² is equal ⇒ m_X = ½ m_Y."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 12",
+      "question": "Ganymede is one of the satellites of Jupiter. The radius of Ganymede's orbit around Jupiter is about 3 times that of the Moon around the Earth. The mass of Jupiter is 318 times that of the Earth. If the period of the Moon around the Earth is 27.3 days, what is the period of Ganymede revolving around Jupiter?",
+      "options": [
+        "A. 2.7 days",
+        "B. 8.0 days",
+        "C. 91 days",
+        "D. 273 days"
+      ],
+      "answer": "B",
+      "explanation": "T² ∝ r³/M ⇒ (T₁/27.3)² = (3)³ / 318 ⇒ T₁ = 8.0 days."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Two identical satellites X and Y are moving in two circular orbits around the Earth as shown. Which statement is/are correct?\n(1) The period of X is greater than that of Y.\n(2) The speed of X is smaller than that of Y.\n(3) The gravitational force on X is smaller than that on Y.",
+      "image": "images/q18.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Since r_X > r_Y: T² ∝ r³ ⇒ T_X > T_Y; v ∝ 1/√r ⇒ v_X < v_Y; F ∝ 1/r² ⇒ F_X < F_Y."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Given that the radius of the Earth is 6380 km. Find the acceleration due to gravity at a height of 3200 km.",
+      "options": [
+        "A. 3.65 N kg⁻¹",
+        "B. 4.35 N kg⁻¹",
+        "C. 5.85 N kg⁻¹",
+        "D. 6.75 N kg⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "g = 9.81 × [6380 / (6380 + 3200)]² = 4.35 N kg⁻¹."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "The radius of the Earth is R. Satellite X orbits around the Earth at a height of R, while satellite Y orbits around the Earth at a height of 2R. Find the ratio of the speed of X to that of Y.",
+      "options": [
+        "A. √(1/2)",
+        "B. √(2/1)",
+        "C. √(2/3)",
+        "D. √(3/2)"
+      ],
+      "answer": "D",
+      "explanation": "v ∝ 1/√r. v_X / v_Y = √[(R + 2R) / (R + R)] = √(3/2)."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "On a certain planet, an object is thrown vertically upwards with an initial velocity of v₁ and it returns to the ground after time t. If v₂ is the orbital speed of a satellite circling close to the planet, what is the radius of the planet?",
+      "options": [
+        "A. 2v₁²t / v₂",
+        "B. 4v₁²t / v₂",
+        "C. 2v₂²t / v₁",
+        "D. v₂²t / (2v₁)"
+      ],
+      "answer": "D",
+      "explanation": "0 = v₁t + ½(−g)t² ⇒ g = 2v₁/t. Also mg = mv₂²/R ⇒ R = v₂²/g = v₂²t / (2v₁)."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "If the gravitational constant G becomes larger while the orbital radius of the Moon around the Earth and the masses of the Moon and the Earth remain unchanged, which physical quantity of the Moon would change?\n(1) orbital speed\n(2) period revolving around the Earth\n(3) acceleration",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "v = √(GM/r), T = √(4π²r³/GM), and a = GM/r² all depend on G."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A small sphere X of mass M is placed at a distance d from a point mass. The gravitational force on the sphere X is 120 N. The sphere X is removed and another sphere Y of mass 3M is placed at a distance 2d from the same point mass. What would then be the gravitational force on the sphere Y?",
+      "options": [
+        "A. 80 N",
+        "B. 90 N",
+        "C. 160 N",
+        "D. 180 N"
+      ],
+      "answer": "B",
+      "explanation": "F = G(3M)m / (2d)² = (3/4) × 120 = 90 N."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A parking satellite is moving at a constant speed in a circular orbit around the Earth. At any instant, the resultant force acting on the satellite is",
+      "options": [
+        "A. zero.",
+        "B. equal to the gravitational force on the satellite.",
+        "C. equal to the resultant force of the gravitational force on the satellite and the centripetal force.",
+        "D. equal to the force exerted by the rockets of the satellite."
+      ],
+      "answer": "B",
+      "explanation": "The gravitational force is the only force acting on the satellite and provides the centripetal force."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 14",
+      "question": "Two satellites move in circular orbits of the same radius R around the Earth (mass M). The orbits are in two different planes P and Q as shown. Plane P coincides with the Earth's equator while plane Q is inclined to the equator at θ. Which of the following statement is INCORRECT?",
+      "image": "images/q25.png",
+      "options": [
+        "A. The speed of satellite P is √(GM/R).",
+        "B. The centripetal force acting on satellite Q is pointing along the plane Q.",
+        "C. The acceleration of both satellites is the same in magnitude.",
+        "D. The period of satellite Q is longer than that of satellite P."
+      ],
+      "answer": "D",
+      "explanation": "Both orbits have the same radius R around the same mass M, so they have the same period. D is incorrect."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 15",
+      "question": "It is known that the mass of Mars is about 1/10 of that of the Earth while its radius is about 1/2 of the Earth's radius. In terms of the gravitational acceleration g on the Earth's surface, the approximate gravitational acceleration on the surface of Mars is",
+      "options": [
+        "A. 0.2 g",
+        "B. 0.4 g",
+        "C. 2.5 g",
+        "D. 4 g"
+      ],
+      "answer": "B",
+      "explanation": "g_M / g_E = (1/10) / (1/2)² = 4/10 = 0.4 ⇒ g_M = 0.4 g."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 11",
+      "question": "An astronaut inside a spacecraft moving in a circular orbit around the Earth is apparently weightless because",
+      "options": [
+        "A. the astronaut is too far from the Earth to feel the Earth's gravitational force.",
+        "B. the astronaut and the spacecraft are both moving with the same acceleration due to gravity towards the Earth.",
+        "C. the Earth's gravitational force on the astronaut is balanced by the reaction force of the spacecraft's floor.",
+        "D. the Earth's gravitational force on the astronaut is balanced by the centripetal force."
+      ],
+      "answer": "B",
+      "explanation": "Both astronaut and spacecraft have the same centripetal acceleration g towards the Earth, so there is no normal reaction between them."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 12",
+      "question": "An artificial satellite revolves in a circular orbit above the Earth's surface at a height equal to the radius of the Earth. Find the acceleration of the satellite in terms of the acceleration due to gravity g on the Earth's surface.",
+      "options": [
+        "A. (1/8) g",
+        "B. (1/4) g",
+        "C. (1/2) g",
+        "D. g"
+      ],
+      "answer": "B",
+      "explanation": "r = R + R = 2R. Since g' ∝ 1/r², g' = g / 2² = ¼ g."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 11",
+      "question": "The gravitational force exerted on the Earth by the Sun is F₀. The gravitational force exerted on the Sun by the Earth is",
+      "options": [
+        "A. equal to F₀ and in the same direction.",
+        "B. equal to F₀ and in the opposite direction.",
+        "C. much smaller than F₀ and in the same direction.",
+        "D. much smaller than F₀ and in the opposite direction."
+      ],
+      "answer": "B",
+      "explanation": "By Newton's third law, the two gravitational forces form an action-reaction pair: equal in magnitude and opposite in direction."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 14",
+      "question": "A satellite orbits the Earth in a circular path of radius 7.2 × 10⁶ m. What is the period of the satellite? Given: mass of the Earth = 6.0 × 10²⁴ kg",
+      "options": [
+        "A. 1.4 hours",
+        "B. 1.7 hours",
+        "C. 1 day",
+        "D. Answer cannot be found as the mass of the satellite is not known."
+      ],
+      "answer": "B",
+      "explanation": "(6.67 × 10⁻¹¹)(6.0 × 10²⁴) / (7.2 × 10⁶)³ = (2π/T)² ⇒ T = 6067 s ≈ 1.7 hours."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 13",
+      "question": "A small object is released from rest at a point very far away from a planet X. The object then starts moving towards X. X does not have an atmosphere. Neglect the effect of other celestial bodies. Which of the following graphs best shows the variation of the velocity v of the object with time t before it hits X?",
+      "images": [
+        "images/q31a.png",
+        "images/q31b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "As the object approaches X, r decreases so gravitational acceleration g = GM/r² increases; thus the slope of the v–t graph gradually increases."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 13",
+      "question": "A satellite of mass m moves around a planet of mass M in circular orbit of radius r. What does the angular velocity of the satellite depend on?\n(1) r\n(2) m\n(3) M",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "GMm/r² = mrω² ⇒ ω² = GM/r³, which depends on r and M only."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 10",
+      "question": "The diameter of Neptune is about 4 times that of the Earth and its mass is about 17 times that of the Earth. Estimate the acceleration due to gravity on Neptune's surface. Given: acceleration due to gravity on Earth's surface g = 9.81 m s⁻²",
+      "options": [
+        "A. 2.3 m s⁻²",
+        "B. 9.2 m s⁻²",
+        "C. 10.4 m s⁻²",
+        "D. 41.7 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "g_N / g_E = (M_N / M_E) × (R_E / R_N)² = 17 × (1/4)² = 17/16 ⇒ g_N = 9.81 × (17/16) = 10.4 m s⁻²."
+    },
+    {
+      "id": 34,
+      "type": "long",
+      "year": "HKAL 1985 Paper IIB - 2",
+      "question": "(a) Billy and Lily have heard about the possibility of placing a communications satellite in an orbit such that it remains vertically above the same place on the surface of the Earth. Comment on each of the following statements.\n  (1) Billy said, \"The satellite must be so far away that it is not affected by the Earth's gravity.\"\n  (2) Lily said, \"There is a communication satellite directly above Hong Kong.\" (4 marks)\n(b) Newton once argued that if a cannon-ball were fired horizontally at high enough speed from any point on the Earth surface, it would eventually return and strike the cannon from behind, by considering the Earth to be a non-rotating sphere.\n  (i) Take the radius of the Earth to be 6400 km, and assume that the cannon-ball moves close to the Earth's surface, what would be the least time for it to arrive at the cannon again? (3 marks)\n  (ii) Give any three reasons with brief explanations that in reality, why the cannon-ball would not arrive at the cannon again. (3 marks)",
+      "marking_scheme": "(a)(1) Billy is wrong: the satellite needs Earth's gravitational force to provide the centripetal force for circular orbit [2].\n(a)(2) Lily is wrong: a geostationary orbit must lie on the equatorial plane, and Hong Kong is not at the equator [2].\n\n(b)(i) mg = mv²/R ⇒ v = √(9.81 × 6.4 × 10⁶) = 7924 m s⁻¹ [1]. T = 2πR/v = 2π(6.4 × 10⁶)/7924 [1] = 5070 s [1].\n(b)(ii) Any 3: Earth is not a perfect sphere (g varies); Earth rotates so the cannon moves; air resistance slows the cannon-ball; obstacles like mountains/buildings block its path [3]."
+    },
+    {
+      "id": 35,
+      "type": "long",
+      "year": "HKAL 1990 Paper IIB - 7",
+      "question": "(a) Explain the meaning of the 'parking orbit' for satellites moving around the Earth. (2 marks)\n(b) Assume the Earth to be a sphere of uniform density. Calculate the height of a satellite which is in a 'parking orbit', given that the radius of the Earth is 6400 km. (4 marks)",
+      "marking_scheme": "(a) Satellites in a parking orbit appear stationary relative to observers on Earth [2].\n(b) GM = gR² = 9.81(6.4 × 10⁶)² = 4.018 × 10¹⁴ [1]. GM/(R + h)³ = (2π/T)² ⇒ (4.018 × 10¹⁴)/(6.4 × 10⁶ + h)³ = (2π/86400)² [2] ⇒ h = 3.60 × 10⁷ m (accept 3.58–3.62 × 10⁷ m) [1]."
+    },
+    {
+      "id": 36,
+      "type": "long",
+      "year": "HKAL 1991 Paper IIB - 7",
+      "question": "A spacecraft has just finished its mission and is returning to the earth. As the spacecraft is moving at a very high speed, air resistance acting on the spacecraft by the atmosphere would cause its surface to reach a very high temperature. State and explain one property of the surface material of the spacecraft for protecting the astronauts inside the spacecraft. (2 marks)",
+      "marking_scheme": "Poor thermal conductivity (so heat is hardly conducted into spacecraft) OR high specific heat capacity (smaller temperature rise) OR high melting point (surface does not melt easily) [2]."
+    },
+    {
+      "id": 37,
+      "type": "long",
+      "year": "HKAL 1998 Paper I - 1",
+      "question": "A space shuttle S is sent to service the Hubble Space Telescope H which is in a circular orbit 6.0 × 10⁵ m above the Earth's surface. The space shuttle finally reaches the same orbit as H and its thrust rockets are shut down. Given that the radius of the Earth is 6.4 × 10⁶ m,\n(a) What is the apparent weight (feeling of weight) of an astronaut of mass 70 kg inside the shuttle? (1 mark)\n(b) (i) Calculate the value of the gravitational field strength in the orbit. (3 marks)\n  (ii) Calculate the speed of the space-shuttle S in the orbit. (2 marks)\n  (iii) Calculate the time take for the space-shuttle S to revolve one revolution in the orbit. (2 marks)",
+      "images": [
+        "images/q37.png"
+      ],
+      "marking_scheme": "(a) 0 N (or feels weightless) [1]\n(b)(i) g' = 9.81 × [6.4 × 10⁶ / (6.4 × 10⁶ + 6 × 10⁵)]² [2] = 8.20 N kg⁻¹ [1]\n(b)(ii) v² = g'r = 8.20 × (7.0 × 10⁶) [1] ⇒ v = 7580 m s⁻¹ [1]\n(b)(iii) T = 2πr / v = 2π(7.0 × 10⁶) / 7580 [1] = 5800 s [1]"
+    },
+    {
+      "id": 38,
+      "type": "long",
+      "year": "HKALE 2002 Paper I - 6",
+      "question": "A space shuttle is launched into a circular orbit around the Earth at an altitude of 2.4 × 10⁵ m. Given that the radius of the Earth is 6.4 × 10⁶ m.\n(a) Calculate the orbital speed of the shuttle in the orbit. (3 marks)\n(b) Calculate the gravitational force acting on an astronaut of mass 80 kg in the shuttle. (2 marks)",
+      "marking_scheme": "(a) GM = gR² = 4.018 × 10¹⁴ [1]. v = √(GM/r) = √[4.018 × 10¹⁴ / (6.4 × 10⁶ + 2.4 × 10⁵)] [1] = 7780 m s⁻¹ [1].\n(b) F = mv²/r = (80)(7780)² / (6.64 × 10⁶) [1] = 729 N [1]."
+    },
+    {
+      "id": 39,
+      "type": "long",
+      "year": "HKAL 2005 Paper I - 6",
+      "question": "(a) A spacecraft is launched with a total initial mass of 4.80 × 10⁵ kg at take-off. The rocket engine propels hot exhaust gas at a constant speed of 2600 m s⁻¹ relative to the rocket in a downward direction. Assume that 2300 kg of gas is expelled in the first second. Neglect air resistance.\n  (i) Calculate the average upward force acting on the rocket due to the exhaust gas during the first second. (2 marks)\n  (ii) Calculate the acceleration of the rocket during the first second, if the change of mass of the rocket is assumed to be negligible in the first second. (2 marks)\n  (iii) If the rocket keeps expelling exhaust gas at the same rate for the first 20 s, explain how the acceleration of the rocket will change. (2 marks)\n(b) The spacecraft of mass 7800 kg then enters a circular orbit around the Earth at a height of 3.43 × 10⁵ m above the surface of the Earth. The radius of the Earth is 6.37 × 10⁶ m.\n  (i) Calculate the speed of the spacecraft in the orbit. (4 marks)\n  (ii) Calculate the time taken for the spacecraft to orbit around the Earth for 24 times. (2 marks)\n(c) Give TWO reasons why an aircraft is unable to fly in space where there is no air. (2 marks)",
+      "images": [
+        "images/q39.png"
+      ],
+      "marking_scheme": "(a)(i) F = (2300)(2600) / 1 = 5.98 × 10⁶ N [2]\n(a)(ii) 5.98 × 10⁶ − (4.80 × 10⁵)(9.81) = (4.80 × 10⁵)a [1] ⇒ a = 2.65 m s⁻² [1]\n(a)(iii) Average thrust is unchanged while mass of rocket decreases, so acceleration gradually increases [2].\n\n(b)(i) v = √[gR² / (R + h)] = √[9.81 × (6.37 × 10⁶)² / (6.713 × 10⁶)] = 7700 m s⁻¹ [4]\n(b)(ii) t = (2πr / v) × 24 = 1.31 × 10⁵ s (accept 36.5 h) [2]\n\n(c) Aircraft needs air to provide lift force on its wings [1], and draws air into the engine for combustion of fuel [1]."
+    },
+    {
+      "id": 40,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 11",
+      "question": "A spacecraft of mass 7.80 × 10³ kg enters a circular orbit of radius r around the Earth.\n(a) Show that the speed of the spacecraft in the orbit is given by √(g/r) R_E where g is the acceleration due to gravity at the Earth's surface and R_E is the radius of the Earth. (2 marks)\n(b) How long does it take for the spacecraft to orbit the Earth 14 times? Given: radius of the orbit r = 6.71 × 10⁶ m; radius of the Earth R_E = 6.37 × 10⁶ m (3 marks)",
+      "images": [
+        "images/q40.png"
+      ],
+      "marking_scheme": "(a) g = GM / R_E² ⇒ GM = g R_E² [1]. GMm/r² = mv²/r ⇒ v = √(GM/r) = √(g/r) R_E [1].\n(b) v = √(9.81 / 6.71 × 10⁶) × (6.37 × 10⁶) = 7702 m s⁻¹ [1]. t = (2πr / v) × 14 = 7.66 × 10⁴ s (21.3 hr) [2]."
+    },
+    {
+      "id": 41,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 4",
+      "question": "A communication satellite moves in a circular orbit around the Earth with a period of 24 hours and remains above a certain place on the equator. Given: radius of the Earth r_E = 6400 km\n(a) (i) Find the orbital radius of the communication satellite. (3 marks)\n  (ii) Determine the orbital speed of the communication satellite. (2 marks)\n(b) In the Figure below, X is a point in space and O is the centre of the Earth.\n  (i) A satellite is at X. In the above Figure, draw the gravitational force acting on the satellite due to the Earth. (1 mark)\n  (ii) Briefly explain why the satellites cannot move in a circular orbit A as shown in the Figure under the influence of the Earth's gravitational force only. (1 mark)",
+      "images": [
+        "images/q41.png"
+      ],
+      "marking_scheme": "(a)(i) GM = g r_E² = 4.018 × 10¹⁴ [1]. GM / r³ = (2π / T)² ⇒ r = 4.24 × 10⁷ m (accept 4.26 × 10⁷ m) [2].\n(a)(ii) v = 2πr / T = 2π(4.24 × 10⁷) / 86400 = 3080 m s⁻¹ [2].\n(b)(i) Arrow from X pointing directly towards the centre O of the Earth [1].\n(b)(ii) The centre of orbit A is not at the centre of the Earth (or centripetal force direction differs from gravitational force) [1].",
+      "marking_scheme_images": [
+        "images/q41_ms.png"
+      ]
+    }
+  ]
+}

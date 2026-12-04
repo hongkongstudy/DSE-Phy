@@ -1,0 +1,1638 @@
+{
+  "topic": "EM5 : Electromagnetic Induction",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 34",
+      "question": "Which of the following statements concerning the generator shown in the figure is/are correct?\n(1) The direction of the current through the load reverses periodically.\n(2) The maximum magnitude of the current depends on the speed of rotation of the coil.\n(3) The maximum magnitude of the current depends on the resistance of the load.",
+      "image": "images/q1.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Since a commutator is used, it is a d.c. generator, so current always flows in the same direction. (2) Maximum current depends on induced voltage, which depends on rotational speed. (3) By I = V/R, maximum current depends on load resistance."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 33",
+      "question": "The figure shows a bar magnet moving along the diameter of a metal ring. Which of the following will happen?",
+      "image": "images/q2.png",
+      "options": [
+        "A. An induced current will flow in a clockwise direction in the ring.",
+        "B. An induced current will flow in an anticlockwise direction in the ring.",
+        "C. An alternating current will be produced in the ring.",
+        "D. No induced current will be produced."
+      ],
+      "answer": "D",
+      "explanation": "There is no magnetic flux passing through the ring (the field lines are parallel to the plane of the ring), so no induced current is produced."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 25",
+      "question": "Which of the following devices is designed to convert mechanical energy into electrical energy?",
+      "options": [
+        "A. dynamo",
+        "B. transformer",
+        "C. motor",
+        "D. electric cell"
+      ],
+      "answer": "A",
+      "explanation": "A dynamo (generator) converts mechanical energy of a rotating coil into electrical energy."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 42",
+      "question": "A copper rod AB is free to move on two parallel conducting wires. It is pulled by a force F and moves in the direction shown in the figure. The direction of the magnetic field points into the paper. Which of the following statements is/are true?\n(1) A current will flow from C to D through P.\n(2) A current will flow from B to A through Q.\n(3) An induced voltage will be set up across AB.",
+      "image": "images/q4.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) By Fleming's right-hand rule, current flows from D to C through P. (2) Induced current flows from B to A through Q. (3) By Faraday's law, induced e.m.f. ε = B v l is set up across AB."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 34",
+      "question": "A light coil of wire XY is suspended by insulating string such that it can swing freely. A solenoid connected to a cell with a switch S is placed near to the end Y of the coil as shown. What would happen to the coil XY just when the switch S is closed?",
+      "image": "images/q5.png",
+      "options": [
+        "A. The coil moves towards the solenoid.",
+        "B. The coil moves away from the solenoid.",
+        "C. The coil would move down.",
+        "D. The coil would move up."
+      ],
+      "answer": "B",
+      "explanation": "When S is closed, the solenoid produces a N-pole on its left side. By Lenz's law, coil XY induces a N-pole at Y to oppose the change, so they repel and XY moves away."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 42",
+      "question": "The figure shows the display on a CRO with the time base set at 1 ms cm^-1 and Y-gain at 0.5 V cm^-1. The peak voltage and frequency of the a.c. voltage applied across the Y-plates are",
+      "image": "images/q6.png",
+      "options": [
+        "A. peak voltage: 1.5 V | frequency: 500 Hz",
+        "B. peak voltage: 1.5 V | frequency: 250 Hz",
+        "C. peak voltage: 3.0 V | frequency: 50 Hz",
+        "D. peak voltage: 3.0 V | frequency: 250 Hz"
+      ],
+      "answer": "B",
+      "explanation": "Peak voltage V_0 = 0.5 V/cm * 3 cm = 1.5 V. Period T = 1 ms/cm * 4 cm = 4 ms => f = 1 / 0.004 = 250 Hz."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 35",
+      "question": "A magnet is allowed to fall through a copper ring. What is the direction of the induced current (if any) on the ring observed by the eye when the magnet is in the position as shown in Figure (1), (2) and (3)?",
+      "image": "images/q7.png",
+      "options": [
+        "A. Figure (1): Clockwise | Figure (2): No current | Figure (3): Anticlockwise",
+        "B. Figure (1): Anticlockwise | Figure (2): No current | Figure (3): Clockwise",
+        "C. Figure (1): Anticlockwise | Figure (2): No current | Figure (3): Anticlockwise",
+        "D. Figure (1): Anticlockwise | Figure (2): Anticlockwise | Figure (3): Clockwise"
+      ],
+      "answer": "B",
+      "explanation": "Fig (1): N-pole approaches from above -> upper side induces N-pole -> anticlockwise. Fig (2): Magnet inside ring -> no flux change -> no current. Fig (3): S-pole leaves below -> lower side induces N-pole -> clockwise."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 36",
+      "question": "In Figure 1, the galvanometer deflects to the left with a reading of 10 μA. The north pole of the same magnet is now pushed towards the coil from the other side at a faster rate as shown in Figure 2. The deflection on the galvanometer will be",
+      "image": "images/q8.png",
+      "options": [
+        "A. more than 10 μA to the right.",
+        "B. less than 10 μA to the left.",
+        "C. more than 10 μA to the left.",
+        "D. less than 10 μA to the right."
+      ],
+      "answer": "C",
+      "explanation": "In Fig 1, S-pole approaches from left -> left side is S-pole. In Fig 2, N-pole approaches from right -> right side is N-pole (left side is S-pole), so current flows in the same direction (to the left) and is larger (> 10 μA) due to faster motion."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 39",
+      "question": "In the figure above, the peak current through the resistor is",
+      "image": "images/q9.png",
+      "options": [
+        "A. 2 mA",
+        "B. 4 mA",
+        "C. 8 mA",
+        "D. 4 A"
+      ],
+      "answer": "B",
+      "explanation": "Peak voltage V_0 = 2 cm * 10 V/cm = 20 V. Peak current I_0 = V_0 / R = 20 / (5 x 10^3) = 4 mA."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 34",
+      "question": "Two coils of conducting wires are wrapped on a soft-iron core as shown in the above figure. Switch S is closed and after a while re-opened. Which of the following statements is/are true?\n(1) At the moment when S is closed, a current flows through R from P to Q.\n(2) When S remains closed, there is no current flowing through R.\n(3) At the moment when S is re-opened, a current flows through R from P to Q.",
+      "image": "images/q10.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) When S closes, primary field points right; secondary opposes by inducing field left -> current P to Q through R. (2) Steady current -> no flux change -> no induced current. (3) When S opens, current flows Q to P."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 37",
+      "question": "The above diagram shows a simple generator. Which of the following graphs below shows the time variation of the voltage produced by the generator?",
+      "images": [
+        "images/q11.png",
+        "images/q11_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "Because a commutator is used, it is a d.c. generator, which produces a unidirectional (unsteady) d.c. voltage as in B."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 31",
+      "question": "Which of the following statements about direct current (d.c.) and alternating current (a.c.) is/are correct?\n(1) All d.c. sources produce constant voltages.\n(2) The direction of current in an a.c. circuit changes with time.\n(3) Both d.c. and a.c. produce a heating effect in a resistor.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) A d.c. generator produces varying d.c. voltage. (2) and (3) are correct."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 36",
+      "question": "A magnet is initially placed between the ends of a soft iron core as shown above. The magnet is then quickly rotated clockwise through one complete revolution. Which of the following statements correctly describes the induced current flowing through the resistor R?",
+      "image": "images/q13.png",
+      "options": [
+        "A. The current flows through R from P to Q, and then reverses its direction.",
+        "B. The current flows through R from Q to P, and then reverses its direction.",
+        "C. The current flows through R from P to Q.",
+        "D. The current flows through R from Q to P."
+      ],
+      "answer": "A",
+      "explanation": "As N-pole moves away from the right end, S-pole is induced there, so current flows P to Q through R. After half a cycle, it reverses to Q to P."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 32",
+      "question": "Which of the following correctly shows the major energy change in the device when it is working?",
+      "options": [
+        "A. A microphone: electrical -> sound",
+        "B. A loudspeaker: sound -> electrical",
+        "C. A dynamo: electrical -> electrical",
+        "D. A motor: electrical -> mechanical"
+      ],
+      "answer": "D",
+      "explanation": "A motor converts electrical energy to mechanical energy."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 37",
+      "question": "The diagram shows the trace of a signal on a CRO with the time base switched off. The Y-gain is set at 1 V cm^-1. Which of the following statements correctly describes the input signal?",
+      "image": "images/q15.png",
+      "options": [
+        "A. It is an a.c. of peak voltage 1 V.",
+        "B. It is an a.c. of peak voltage 2 V.",
+        "C. It is a d.c. of constant voltage 1 V.",
+        "D. It is a d.c. of constant voltage 2 V."
+      ],
+      "answer": "A",
+      "explanation": "With time base off, a vertical line trace indicates an a.c. signal. Amplitude is 1 cm -> peak voltage = 1 cm * 1 V/cm = 1 V."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 37",
+      "question": "The diagram shows the display on a CRO with the time base at 10 ms cm^-1 and Y-gain at 0.5 V cm^-1. Find the peak voltage and frequency of the signal applied across the Y-plates.",
+      "image": "images/q16.png",
+      "options": [
+        "A. Peak voltage: 1 V | Frequency: 16.7 Hz",
+        "B. Peak voltage: 1 V | Frequency: 25 Hz",
+        "C. Peak voltage: 1 V | Frequency: 50 Hz",
+        "D. Peak voltage: 2 V | Frequency: 25 Hz"
+      ],
+      "answer": "B",
+      "explanation": "Peak voltage = 2 cm * 0.5 V/cm = 1 V. Period T = 4 cm * 10 ms/cm = 40 ms => f = 1 / 0.04 = 25 Hz."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 31",
+      "question": "Which of the following devices is not an application of electromagnetic induction?",
+      "options": [
+        "A. a bicycle dynamo",
+        "B. a magnetic tape playback head",
+        "C. a moving coil microphone",
+        "D. a moving coil loudspeaker"
+      ],
+      "answer": "D",
+      "explanation": "A moving-coil loudspeaker works by magnetic force on a current-carrying coil, not electromagnetic induction."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 36",
+      "question": "In the above circuit, the terminal Q and the sliding contact R of the variable resistor are connected to the Y-input of a CRO. If R is moved towards P, how would the amplitude and period of the trace displayed on the CRO be affected?",
+      "image": "images/q18.png",
+      "options": [
+        "A. Amplitude: increases | Period: remains unchanged",
+        "B. Amplitude: increases | Period: increases",
+        "C. Amplitude: decreases | Period: remains unchanged",
+        "D. Amplitude: decreases | Period: decreases"
+      ],
+      "answer": "A",
+      "explanation": "Moving R towards P increases the resistance RQ and thus the voltage across RQ (amplitude increases). Period depends only on the a.c. source."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 34",
+      "question": "A metal ring is released and falls vertically around a magnet as shown in the above diagram. Which of the following diagrams correctly describes the directions of the induced current, if any, in the ring at positions X and Y?",
+      "images": [
+        "images/q19.png",
+        "images/q19_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "B",
+      "explanation": "At X, ring approaches N-pole -> lower side becomes N-pole. At Y, ring leaves S-pole -> upper side becomes N-pole. By right-hand grip rule, this matches B."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 37",
+      "question": "The diagram shows an electricity generator connected to a load. Which of the following can increase the voltage produced by the generator?\n(1) Rotating the coil at a greater speed\n(2) Reducing the resistance of the load\n(3) Replacing the coil with one of larger area",
+      "image": "images/q20.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Greater speed increases rate of flux change. (2) Load resistance affects current, not induced e.m.f. (3) Larger area increases magnetic flux."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 34",
+      "question": "In the above diagram, a metal rod is placed inside a magnetic field pointing into the paper. In which direction should the rod be moved in order to produce an induced current as shown in the diagram?",
+      "image": "images/q21.png",
+      "options": [
+        "A. into the paper",
+        "B. out of the paper",
+        "C. upwards",
+        "D. downwards"
+      ],
+      "answer": "D",
+      "explanation": "Induced current in the metal rod flows from left to right. By Fleming's right-hand rule with B into the paper, the rod should move downwards.",
+      "marking_scheme_images": [
+        "images/q21_ms.png"
+      ]
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 38",
+      "question": "A bar magnet is placed near a solenoid. Which of the following correctly shows the direction of the induced current in the solenoid? (Note: The arrow '->' indicates the direction of motion of the magnet or solenoid.)",
+      "image": "images/q22_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "C",
+      "explanation": "In C, the solenoid moves towards the S-pole of the magnet, so the left side induces S-pole to oppose the motion; by right-hand grip rule, current flows right to left through G."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 35",
+      "question": "A long solenoid is placed in a vertical position and its two ends are connected to the Y-input of a CRO (with the time base switched on). A bar magnet is released above the solenoid so that it falls through the solenoid. Which of the following figures best represents the trace shown on the CRO?",
+      "images": [
+        "images/q23.png",
+        "images/q23_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "As the magnet approaches, a voltage pulse is induced; inside the solenoid, no flux change (0 V); when leaving, an opposite (and larger/shorter since faster) pulse is induced, as in A."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 37",
+      "question": "Two coils P and Q are wound on a soft-iron core as shown above. Switch S is closed and then opened again. Which of the following shows the directions of the induced current flowing through the resistor R?",
+      "images": [
+        "images/q24.png",
+        "images/q24_opts.png"
+      ],
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "answer": "C",
+      "explanation": "When S closes, P produces field downward in P / upward in Q; Q opposes by producing field downward -> current through R is upward. When S opens, it reverses (downward through R).",
+      "marking_scheme_images": [
+        "images/q24_ms.png"
+      ]
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 35",
+      "question": "A rectangular coil is moved with a uniform speed from position A to position B as shown above. Which of the following graphs represents the variation of the current induced in the coil with time?",
+      "images": [
+        "images/q25.png",
+        "images/q25_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "Constant anticlockwise (+) current while entering, zero while fully inside, constant clockwise (-) current while leaving, matching C."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 36",
+      "question": "The diagram shows a generator connected to a load. Which of the following statements is/are correct?\n(1) The generator produces an alternating current through the load.\n(2) At the instant shown, a current is flowing through the load from P to Q.\n(3) The current produced reaches a maximum when the coil is vertical.",
+      "image": "images/q26.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Slip rings produce a.c. (2) By right-hand rule, current flows Q to P through the load. (3) Current is zero when the coil is vertical."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 38",
+      "question": "The photographs show the trace of a signal on a CRO and some settings of the CRO. The voltage gain is set at 0.5 V per cm and the time-base is set at 10 ms per cm. Find the frequency and peak voltage of the input signal.",
+      "image": "images/q27.png",
+      "options": [
+        "A. Frequency: 10 Hz | Peak Voltage: 2 V",
+        "B. Frequency: 10 Hz | Peak Voltage: 4 V",
+        "C. Frequency: 20 Hz | Peak Voltage: 2 V",
+        "D. Frequency: 20 Hz | Peak Voltage: 4 V"
+      ],
+      "answer": "A",
+      "explanation": "Period T = 10 cm * 10 ms/cm = 100 ms => f = 10 Hz. Amplitude = 4 cm * 0.5 V/cm = 2 V."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 42",
+      "question": "A conducting rectangular coil ABCD is moved across a uniform magnetic field pointing into the paper as shown above. Which of the following statements is/are correct?\n(1) The induced current flows from A to C through B when the coil is at P.\n(2) The magnitude of the induced current is the largest when the coil is at Q.\n(3) The direction of the induced current when the coil is at R is the same as that when it is at P.",
+      "image": "images/q28.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) At P, by right-hand rule current flows A->B->C->D (anticlockwise). (2) At Q, no induced current. (3) At R, current flows clockwise."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 43",
+      "question": "An electronic balance reads X when a closed-loop copper coil is placed on it as shown above. A bar magnet drops from certain height vertically above. Just before the magnet reaches the coil, the reading of the electronic balance is",
+      "image": "images/q29.png",
+      "options": [
+        "A. the same as X.",
+        "B. first smaller than X and then greater than X.",
+        "C. smaller than X.",
+        "D. greater than X."
+      ],
+      "answer": "D",
+      "explanation": "By Lenz's law, the coil induces a S-pole at the top to oppose the approaching S-pole, exerting an upward force on the magnet and a downward reaction force on the coil, increasing the balance reading."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 40",
+      "question": "Under an external force, a metal rod PQ is moving with a uniform speed v on a metal rail placed in a uniform magnetic field as shown above. Which of the following descriptions is/are correct?\n(1) Current flows through the galvanometer from Q to R.\n(2) The metal rod will accelerate to right if the direction of the magnetic field is reversed.\n(3) The pointer of the galvanometer will deflect to opposite direction if the direction of the magnetic field is reversed.",
+      "image": "images/q30.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Current flows from R to Q through G. (2) Opposing force still acts left, so rod still moves at uniform speed. (3) Reversing B reverses induced current and galvanometer deflection."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 42",
+      "question": "The above figure shows a simple structure of a d.c. generator. Which of the following statements is/are correct?\n(1) The current delivered to the load is constant.\n(2) The current generated in the coil is alternating, but the current delivered to the load is unidirectional.\n(3) The current flows through the load from X to Y.",
+      "image": "images/q31.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Unsteady d.c., not constant. (2) Commutator makes load current unidirectional. (3) By right-hand rule, current flows X to Y through the load."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 40",
+      "question": "In the figure, a rectangular coil is pulled to the right with uniform speed in a uniform magnetic field pointing into the paper. Which of the following descriptions about the current induced in the coil and the magnetic force acting on the coil is correct?",
+      "image": "images/q32.png",
+      "options": [
+        "A. No current is induced in the coil and no magnetic force is acting on the coil.",
+        "B. A current is induced in the coil but the resultant magnetic force acting on the coil is zero.",
+        "C. A current is induced in the coil and a resultant magnetic force is acting on the coil to the left.",
+        "D. A current is induced in the coil and a resultant magnetic force is acting on the coil to the right."
+      ],
+      "answer": "C",
+      "explanation": "As the coil leaves the field, an induced current flows clockwise, and by Lenz's law / left-hand rule, the magnetic force opposes motion (to the left).",
+      "marking_scheme_images": [
+        "images/q32_ms.png"
+      ]
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 39",
+      "question": "An experiment about electromagnetism is designed as shown above. Coil B has a greater number of turns than coil A. Coil B is connected to a sensitive ammeter. Which of the following statements is/are correct?\n(1) When the switch is closed, a steady current flows through the ammeter.\n(2) At the moment the switch is opened, a current flows through the ammeter momentarily.\n(3) If the soft iron rod is replaced by a glass rod, the ammeter will have a greater deflection at the moment the switch is opened.",
+      "image": "images/q33.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Only a momentary pulse flows when closed. (2) Momentary current flows when opened. (3) Glass rod is non-magnetic, giving weaker field and smaller deflection."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 40",
+      "question": "The figure above shows the position of the coil in a generator at time t = 0. The current is taken to be positive when it flows from P to Q through the load. Which of the following graphs best represents the variation of current I with time t as the coil rotates?",
+      "images": [
+        "images/q34.png",
+        "images/q34_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "At t = 0, the coil is horizontal (parallel to B), so induced current is maximum. By right-hand rule, current flows P to Q (+), giving a cosine curve (D)."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 39",
+      "question": "When a magnet is moving towards end Q for a solenoid, it is found that a north pole is induced at end Q. As shown in the figure above, the magnet passes through and moves away from the solenoid, what are the polarities of end P of the solenoid and end X of the magnet?",
+      "image": "images/q35.png",
+      "options": [
+        "A. polarity of end P: S | polarity of end X: S",
+        "B. polarity of end P: S | polarity of end X: N",
+        "C. polarity of end P: N | polarity of end X: S",
+        "D. polarity of end P: N | polarity of end X: N"
+      ],
+      "answer": "D",
+      "explanation": "Approaching Q induced N-pole at Q -> X is N-pole. Leaving P (Y is S-pole) -> P induces N-pole to attract Y and oppose motion."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 42",
+      "question": "A copper ring R is falling through a solenoid along the axis as shown. The plane of the ring is kept horizontal throughout. The solenoid is carrying a steady current I. Y is the centre of the solenoid. Which of the following combinations about the directions of the induced current in the ring (if any) at X and at Y as observed from O is correct?",
+      "image": "images/q36.png",
+      "options": [
+        "A. at X: clockwise | at Y: clockwise",
+        "B. at X: clockwise | at Y: no current",
+        "C. at X: anticlockwise | at Y: anticlockwise",
+        "D. at X: anticlockwise | at Y: no current"
+      ],
+      "answer": "D",
+      "explanation": "Top of solenoid is S-pole. Approaching at X -> bottom of ring induces S-pole -> anticlockwise as viewed from O. At Y (centre), no flux change -> no current."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 44",
+      "question": "A metal rod PQ is moving with a uniform speed v on a metal rail placed in a uniform magnetic field as shown in the figure above. A resistor is connected across RS. Which of the following descriptions is/are correct?\n(1) Kinetic energy of the rod is converted into electrical energy.\n(2) Current flows through the resistor from S to R.\n(3) The induced current will be reversed if the rod moves in the opposite direction.",
+      "image": "images/q37.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Rod moves at uniform speed, so KE is unchanged (work done by external force converts to electrical energy). (2) By right-hand rule, current flows S to R. (3) Reversing motion reverses induced current."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 23",
+      "question": "The magnetic flux through a coil of N turns increases at a uniform rate from zero to Φ in time t. What is the magnitude of the e.m.f. induced in the coil?",
+      "options": [
+        "A. N Φ t",
+        "B. Φ t / N",
+        "C. N Φ / t",
+        "D. N t / Φ"
+      ],
+      "answer": "C",
+      "explanation": "ε = N ΔΦ / Δt = N Φ / t."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 25",
+      "question": "S is a long solenoid, L1 is a wire loop just inside the solenoid, and L2 is a wire loop just outside the solenoid. The current in the solenoid is increased at a steady rate, such that the e.m.f. induced in L1 is 1.2 V. Find the e.m.f. induced in L2.",
+      "image": "images/q39.png",
+      "options": [
+        "A. 0 V.",
+        "B. 0.6 V.",
+        "C. 1.2 V.",
+        "D. 2.4 V."
+      ],
+      "answer": "C",
+      "explanation": "Magnetic flux through L2 equals that through L1 (field outside a long solenoid is negligible), so induced e.m.f. in L2 is also 1.2 V."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 21",
+      "question": "Rectangular coil PQRS is driven with constant velocity towards the right in a uniform magnetic field directed perpendicular into paper as shown in the figure. Which of the following statements is correct at the instant shown in the figure?",
+      "image": "images/q40.png",
+      "options": [
+        "A. The magnitude of the magnetic flux through the coil changes with time.",
+        "B. An induced current is flowing in the coil in the anticlockwise direction.",
+        "C. An electromagnetic force acts on the side PQ in a direction opposing its motion.",
+        "D. There is no induced current flowing in the coil."
+      ],
+      "answer": "D",
+      "explanation": "The entire coil is inside the uniform magnetic field, so magnetic flux does not change and there is no induced current."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 27",
+      "question": "A large copper disc mounted on a horizontal axle is spun in the clockwise direction between the poles of a horseshoe magnet. Which of the following diagrams correctly shows the eddy currents flowing in the disc?",
+      "images": [
+        "images/q41.png",
+        "images/q41_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "On the right of the magnet (entering field into paper), eddy current is anticlockwise; on the left (leaving field), eddy current is clockwise, matching D."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 22",
+      "question": "A solenoid has a length of 0.30 m and cross-sectional area of 3.2 x 10^-4 m^2. There are 1000 turns of wire wound on it. When the solenoid carries a current of 1.5 A, the magnetic flux through the solenoid is",
+      "options": [
+        "A. 6.0 x 10^-7 Wb.",
+        "B. 2.0 x 10^-6 Wb.",
+        "C. 5.7 x 10^-4 Wb.",
+        "D. 2.0 x 10^-3 Wb."
+      ],
+      "answer": "B",
+      "explanation": "Φ = B A = (μ_0 N I / l) A = (4π x 10^-7 * 1000 * 1.5 / 0.3) * 3.2 x 10^-4 = 2.0 x 10^-6 Wb."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 23",
+      "question": "A sinusoidal voltage is generated by an a.c. generator. If the speed of rotation of the coil is increased, what will happen to the frequency and the peak voltage generated?",
+      "options": [
+        "A. frequency: increase | peak voltage: no change",
+        "B. frequency: no change | peak voltage: increase",
+        "C. frequency: increase | peak voltage: decrease",
+        "D. frequency: increase | peak voltage: increase"
+      ],
+      "answer": "D",
+      "explanation": "Both frequency and peak induced voltage are proportional to the rotational speed of the coil."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKAL 1986 Paper I - 37",
+      "question": "A short bar magnet moving with uniform velocity passes through an air-cored solenoid of connected to a galvanometer as shown. Which of the following graphs best represents the variation of the current I in the solenoid with time t?",
+      "images": [
+        "images/q44.png",
+        "images/q44_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "Entering induces current in one direction, inside induces zero, leaving induces current in the opposite direction (A)."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 38",
+      "question": "A uniform magnetic field acting perpendicular into paper is inside a circular region of radius 8 cm. A circular loop of radius 10 cm is placed outside the field region as shown in the figure. If the magnetic field is now decreasing at a constant rate of 0.01 T s^-1, what will be the magnitude and direction of the induced e.m.f. in the loop?",
+      "image": "images/q45.png",
+      "options": [
+        "A. Magnitude: 2.0 x 10^-4 V | Direction: from A to B via the loop",
+        "B. Magnitude: 2.0 x 10^-4 V | Direction: from B to A via the loop",
+        "C. Magnitude: 3.1 x 10^-4 V | Direction: from A to B via the loop",
+        "D. Magnitude: 3.1 x 10^-4 V | Direction: from B to A via the loop"
+      ],
+      "answer": "A",
+      "explanation": "ε = A_field * (ΔB / Δt) = π (0.08)^2 * 0.01 = 2.0 x 10^-4 V. As B into paper decreases, induced current is clockwise (from A to B via the loop)."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 42",
+      "question": "A rectangular wire frame is placed outside a uniform magnetic field which is confined to a square region as shown in the figure. The direction of the magnetic field is perpendicular into paper. If the wire frame moves to the right with a uniform velocity, which of the graphs below best represents the variation of the induced current I with time t? (The anti-clockwise direction of the current is taken as positive.)",
+      "images": [
+        "images/q46.png",
+        "images/q46_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Initially zero; while the left wire cuts the field, induced current is constant and clockwise (negative); then zero again (D)."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 36",
+      "question": "Two rectangular wire loops P and Q are placed in the same plane side by side. Loop P includes a battery and a switch S, which is initially open. If S is suddenly closed, what is the direction of the induced current in loop Q? Are the magnetic forces between the two loops attractive or repulsive?",
+      "image": "images/q47.png",
+      "options": [
+        "A. Direction: clockwise | Nature of force: attractive",
+        "B. Direction: clockwise | Nature of force: repulsive",
+        "C. Direction: anticlockwise | Nature of force: attractive",
+        "D. Direction: anticlockwise | Nature of force: repulsive"
+      ],
+      "answer": "D",
+      "explanation": "Closing S sends anticlockwise current in P, creating B into paper at Q. Q opposes this by inducing anticlockwise current. Adjacent wires carry opposite currents -> repulsive."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 35",
+      "question": "A certain length of a copper wire is bent to form a circular coil of one turn. The coil is then placed in a uniform magnetic field with its plane normal to the direction of the magnetic field. The flux linkage through the coil is Φ. The same length of wire is now bent to form a double loop of smaller radius. The flux linkage through the coil would become",
+      "options": [
+        "A. Φ / 4.",
+        "B. Φ / 2.",
+        "C. Φ.",
+        "D. 2 Φ."
+      ],
+      "answer": "B",
+      "explanation": "For 2 turns of same wire length, r' = r/2 => A' = A/4. Flux linkage = N B A => 2 * (1/4) Φ = Φ / 2."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 38",
+      "question": "A metal rod PQ moves with constant velocity across a uniform magnetic field directed perpendicularly into paper as shown in the above figure. A voltage is induced across the rod. Which of the following statements is/are correct?\n(1) The magnitude of the voltage depends on the length of the rod.\n(2) Point P is at a lower potential than Q.\n(3) A magnetic force is acting on the rod to oppose its motion.",
+      "image": "images/q49.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) ε = B v L depends on L. (2) By right-hand rule, P is at higher potential. (3) Open circuit -> no current -> no magnetic force."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 40",
+      "question": "An aluminium ring floats above a coil carrying alternating current. Which of the following will affect the height of the ring?\n(1) the resistivity of the ring\n(2) the density of the ring\n(3) the frequency of the alternating current",
+      "image": "images/q50.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three affect the induced eddy current or weight of the ring, and hence the floating height."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 37",
+      "question": "The magnetic flux linkage for a coil placed in a uniform magnetic field depends on\n(1) the resistance of the coil\n(2) the number of turns of the coil\n(3) the angle between the normal of the coil and the direction of the magnetic field",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Flux linkage NΦ = N B A cos θ depends on N and θ, independent of resistance."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 35",
+      "question": "A bar magnet is moved perpendicularly towards a copper disc. Which of the following statements are correct?\n(1) Eddy current is induced in the copper disc.\n(2) Temperature of the copper disc increases.\n(3) A repulsive force is experienced by the magnet.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three are correct: changing flux induces eddy current, heating the disc and opposing the approaching magnet with a repulsive force."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 23",
+      "question": "The above figure shows a small coil, connected to a light beam galvanometer, placed in a region of uniform magnetic field between the poles of a magnet. The plane of the coil is parallel to the pole faces. Which of the following actions would produce a deflection of the galvanometer?\n(1) Moving the coil to and fro between the poles.\n(2) Moving the coil away from the region between the pole faces.\n(3) Rotating the coil about a diameter through an angle of 180°.",
+      "image": "images/q53.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Uniform field -> no flux change. (2) and (3) change the magnetic flux through the coil, inducing an e.m.f. and deflection."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 31",
+      "question": "A rectangular metal wire frame ABCD moves to the left with a uniform speed across a region of uniform magnetic field acting perpendicularly into paper. Which of the following is/are true at the instant shown in the figure?\n(1) A current is flowing in the clockwise direction.\n(2) The electric potential at B is higher than that at C.\n(3) The side AD experiences a magnetic force acting to the right.",
+      "image": "images/q54.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) By right-hand rule, current flows B->C->D->A (clockwise). (2) C is at higher potential than B. (3) AD is outside the field, so no magnetic force acts on AD."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 36",
+      "question": "A coil of metal wire is placed on a plane perpendicular to a uniform magnetic field. The coil is rotated through 180° about a diameter as shown. The induced e.m.f. in the coil is independent of",
+      "image": "images/q55.png",
+      "options": [
+        "A. the area of the coil.",
+        "B. the flux density of the magnetic field.",
+        "C. the number of turns of the coil.",
+        "D. the resistance of the coil."
+      ],
+      "answer": "D",
+      "explanation": "ε = N ΔΦ / Δt = 2 N B A / t, which is independent of the coil's resistance."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 30",
+      "question": "A long straight wire carrying an a.c. current lies on the plane of the paper as shown. A search coil connected to a CRO with the time-base off is used to measure the peak value of the magnetic field produced by the a.c. current. When the search coil is placed at B, the length of the trace on the CRO is 2 cm. If the search coil is placed at A, the length of the trace would be",
+      "image": "images/q56.png",
+      "options": [
+        "A. 0.5 cm.",
+        "B. 1 cm.",
+        "C. 2 cm.",
+        "D. 4 cm."
+      ],
+      "answer": "D",
+      "explanation": "B ∝ 1/r. Distance at A (6 cm) is half that at B (12 cm), so B and trace length are doubled: 2 * 2 = 4 cm."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 27",
+      "question": "A metal wire of length L is inclined at angle 60° to rail PQ as shown. It is moved rightwards with a uniform velocity v across a uniform magnetic field directed into paper along the two horizontal rails PQ and RS. The strength of the magnetic field is B. What is the e.m.f. induced in the rod?",
+      "image": "images/q57.png",
+      "options": [
+        "A. B v L / 2",
+        "B. B v L",
+        "C. 2 B v L / √3",
+        "D. √3 B v L / 2"
+      ],
+      "answer": "D",
+      "explanation": "The component of velocity perpendicular to the rod is v sin 60°, so ε = B (v sin 60°) L = (√3 / 2) B v L."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 28",
+      "question": "A circular frame and a square frame, made from the same type of metal wires, are placed in a uniform magnetic field as shown. The length of each side of the square is equal to the diameter of the circle. When the flux density of the magnetic field is increased at a steady rate, find the ratio of the induced current in the circular frame to that in square frame.",
+      "image": "images/q58.png",
+      "options": [
+        "A. 1 : 1",
+        "B. 1 : π",
+        "C. π : 4",
+        "D. 2 : π"
+      ],
+      "answer": "A",
+      "explanation": "I = ε / R ∝ A / l. For circle: π r^2 / (2 π r) = r/2. For square: (2r)^2 / (4 * 2r) = r/2. Ratio = 1 : 1."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 34",
+      "question": "The figure shows a rectangular metal coil PQRS moving from left to right with a uniform speed across an insulated metal wire carrying a steady current I. Which of the following gives the correct sequence for the direction of the current induced in the coil PQRS?",
+      "image": "images/q59.png",
+      "options": [
+        "A. Clockwise and then anticlockwise",
+        "B. Anticlockwise and then clockwise",
+        "C. Clockwise, then anticlockwise and finally clockwise again",
+        "D. Anticlockwise, then clockwise and finally anticlockwise again"
+      ],
+      "answer": "C",
+      "explanation": "Left of wire: increasing flux out of paper -> clockwise. Crossing wire: flux changes from out to into paper -> anticlockwise. Right of wire: decreasing flux into paper -> clockwise."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 28",
+      "question": "A search coil is placed at one end of a solenoid as shown in the figure. The solenoid is connected to an a.c. source so that an a.c. current is flowing in the solenoid. The induced voltage on the search coil is shown on the CRO connected to the search coil. Which of the following changes will NOT affect the amplitude of the induced voltage in the search coil?",
+      "image": "images/q60.png",
+      "options": [
+        "A. Increase the frequency of the a.c. current in the solenoid.",
+        "B. Increase the number of turns on the search coil.",
+        "C. Place the search coil in the middle of solenoid, without changing its orientation.",
+        "D. Replace the solenoid with one of greater cross-sectional area while keeping the same magnitude of a.c. current."
+      ],
+      "answer": "D",
+      "explanation": "V_0 = 2π f N B A_search_coil, and B = μ_0 n I is independent of the solenoid's cross-sectional area."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 19",
+      "question": "A rectangular coil is placed adjacent to a straight wire MN carrying a current I which varies with time t as shown in the graph. The wire MN is in the plane of the coil and the current I is positive (+) when it is in the direction from M to N. Starting from t = 0, how does the direction of the current induced in the coil vary in one period?",
+      "image": "images/q61.png",
+      "options": [
+        "A. Clockwise first and then anticlockwise",
+        "B. Anticlockwise first and then clockwise",
+        "C. Clockwise -> anticlockwise -> clockwise -> anticlockwise",
+        "D. Anticlockwise -> clockwise -> anticlockwise -> clockwise"
+      ],
+      "answer": "A",
+      "explanation": "From 0 to T/2, flux into paper decreases then out of paper increases -> clockwise. From T/2 to T, flux out decreases then into increases -> anticlockwise."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 16",
+      "question": "Two conducting rods PQ and RS are placed on two smooth, parallel, horizontal conducting rails. A uniform magnetic field is directed into the plane of the paper as shown. If now rod PQ is given an initial velocity to the right, which of the following statements is NOT correct?",
+      "image": "images/q62.png",
+      "options": [
+        "A. The induced current is in the direction of PQRS.",
+        "B. The magnetic force acting on the rod PQ is towards the left.",
+        "C. Rod RS starts moving towards the right.",
+        "D. Rod PQ would keep on moving with a uniform speed."
+      ],
+      "answer": "D",
+      "explanation": "Because of the opposing magnetic force to the left on PQ, rod PQ decelerates rather than moving at uniform speed."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 17",
+      "question": "Two '12 V, 6 W' lamps are operating at their rated values. The internal resistance of the generator is 2 Ω. What is the percentage of the electrical power generated by the generator dissipated by the two lamps?",
+      "image": "images/q63.png",
+      "options": [
+        "A. 75%",
+        "B. 86%",
+        "C. 92%",
+        "D. 100%"
+      ],
+      "answer": "B",
+      "explanation": "Power of lamps = 12 W. Total current I = 0.5 + 0.5 = 1 A. Power in internal resistance = 1^2 * 2 = 2 W. Percentage = 12 / (12 + 2) = 85.7% ≈ 86%."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 19",
+      "question": "In the figure, a thin metal rod PQ is placed along the x-direction and it is at right angles to a uniform magnetic field pointing into the plane of the paper. In which of the following cases will there be an e.m.f. induced along the length of the metal rod?\n(1) Rotating the rod about an axis through its centre along the y-direction\n(2) Moving the rod in the x-direction\n(3) Moving the rod in the y-direction",
+      "image": "images/q64.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Only moving the rod in the y-direction (perpendicular to both length and B) induces an e.m.f. along the length of the rod."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 18",
+      "question": "In the figure, PQRS is a metal plate placed perpendicularly to a uniform magnetic field directed into the paper. At the instant shown, the magnetic field is moving to the right and eddy current is induced in the metal plate. Which of the following diagrams best represents a possible path of the eddy current induced in the plate?",
+      "images": [
+        "images/q65.png",
+        "images/q65_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "As the field moves right, the left edge of the field inside the plate loses flux into the paper, so eddy current flows clockwise around that edge (D)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 32",
+      "question": "A metal wire in shape of a square with each side 15.7 cm is placed in a uniform magnetic field of 0.6 T directed into the paper as shown. Suppose its shape is now changed into a circle within a time of 0.5 s. Find the average induced e.m.f. and the direction of the induced current in the frame during this period.",
+      "image": "images/q66.png",
+      "options": [
+        "A. average induced e.m.f.: 8.1 mV | direction: clockwise",
+        "B. average induced e.m.f.: 8.1 mV | direction: anticlockwise",
+        "C. average induced e.m.f.: 4.0 mV | direction: clockwise",
+        "D. average induced e.m.f.: 4.0 mV | direction: anticlockwise"
+      ],
+      "answer": "B",
+      "explanation": "r = 4 * 15.7 / (2π) = 10 cm. ΔA = 314 - 246.5 = 67.5 cm^2. ε = 0.6 * 67.5x10^-4 / 0.5 = 8.1 mV. Increasing flux into paper induces anticlockwise current."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 26",
+      "question": "In the figure, PQ and RS are two parallel metal rails with separation L. A metal rod XY resting on the rails moves with velocity v perpendicular to its length across a uniform magnetic field B pointing into the paper. If the rod makes an angle of 30° with the rails, what is the potential difference across Q and S?",
+      "image": "images/q67.png",
+      "options": [
+        "A. B L v / cos 30°",
+        "B. B L v cos 30°",
+        "C. B L v / sin 30°",
+        "D. B L v sin 30°"
+      ],
+      "answer": "C",
+      "explanation": "Length of rod between rails is l = L / sin 30°. Since v is perpendicular to the rod, ε = B v l = B v L / sin 30°."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 12",
+      "question": "A bar magnet is suspended by a spring from a rigid support. It is oscillating above a hollow aluminium cylinder placed below its lower end. Which of the following statements is/are correct? (Neglect air resistance.)\n(1) The amplitude of oscillation of the magnet remains unchanged.\n(2) The force between the bar magnet and the aluminium cylinder is always attractive.\n(3) Eddy currents are induced in the aluminium cylinder.",
+      "image": "images/q68.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Amplitude decreases due to electromagnetic damping. (2) Force always opposes motion (repulsive when approaching, attractive when leaving). (3) Eddy currents are induced."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 30",
+      "question": "In the above figure, PQRS is a small rectangular metal frame suspended from a fixed point O by a plastic string. The frame is released from the position shown and it swings across a uniform magnetic field pointing into the paper within the dotted rectangle. Neglect air resistance and friction. Which of the following is/are correct?\n(1) A current is induced in the frame in the direction PQRSP when it is entering the field.\n(2) The current induced in the frame is at a maximum when it passes OO'.\n(3) The direction of the magnetic force experienced by the frame is opposite to its motion when it passes OO'.",
+      "image": "images/q69.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Entering field into paper induces anticlockwise current PQRSP. (2) and (3) At OO', frame is fully inside uniform field -> no flux change -> no current and no magnetic force."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 27",
+      "question": "A long straight wire XY carrying a steady current lies in the plane of the coil. A rectangular coil PQRS is moving to the right with constant speed. Which of the following gives the correct direction of the induced current in the coil and the resultant magnetic force acting on the coil at the instant shown in the above figure?",
+      "image": "images/q70.png",
+      "options": [
+        "A. direction: anti-clockwise | force: to left",
+        "B. direction: anti-clockwise | force: zero",
+        "C. direction: clockwise | force: to left",
+        "D. direction: clockwise | force: zero"
+      ],
+      "answer": "C",
+      "explanation": "As coil moves away from XY, flux into paper decreases -> clockwise current induced; by Lenz's law, magnetic force opposes motion (to left)."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 31",
+      "question": "A rigid rectangular conducting loop PQRS is connected to a cell as shown. It is held at rest horizontally within a uniform magnetic field which is parallel to the plane of the loop and perpendicular to its side RS. Which of the following statements is/are correct?\n(1) The side RS of the loop experiences an upward magnetic force.\n(2) The loop experiences a turning moment due to the magnetic field.\n(3) The magnetic flux linkage through the loop is zero.",
+      "image": "images/q71.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Force on RS is downward. (2) Forces on RS and PQ form a turning couple. (3) Field is parallel to the loop, so magnetic flux linkage is zero."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 24",
+      "question": "In the above figures, a metal rod PQ making an angle θ with the horizontal moves with speed v across a uniform magnetic field pointing into the paper in two different directions shown. What is the ratio of the e.m.f. induced across the rod in Figure (1) to that in Figure (2)?",
+      "image": "images/q72.png",
+      "options": [
+        "A. 1 : sin θ",
+        "B. 1 : sin^2 θ",
+        "C. sin θ : 1",
+        "D. sin^2 θ : 1"
+      ],
+      "answer": "A",
+      "explanation": "Fig (1): ε_1 = B v L. Fig (2): ε_2 = B (v sin θ) L. Ratio = 1 : sin θ."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A solenoid has a length of 0.30 m and cross-sectional area of 3.2 x 10^-4 m^2. There are 1000 turns of wire wound on it. When the solenoid carries a current of 1.5 A, the magnetic flux linkage through the solenoid is",
+      "options": [
+        "A. 6.0 x 10^-7 Wb.",
+        "B. 2.0 x 10^-6 Wb.",
+        "C. 5.7 x 10^-4 Wb.",
+        "D. 2.0 x 10^-3 Wb."
+      ],
+      "answer": "D",
+      "explanation": "NΦ = N B A = 1000 * (4π x 10^-7 * 1000 * 1.5 / 0.3) * 3.2 x 10^-4 = 2.0 x 10^-3 Wb."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A rectangular coil ABCD is placed in a uniform magnetic field directed perpendicular into paper. When the coil is set into motion, an induced current flows from A to B as shown. Which of the following statements are correct?\n(1) The coil is moving towards the left.\n(2) The electric potential at A is higher than that at B.\n(3) There is a magnetic force acting on AB towards the right.",
+      "image": "images/q74.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) By right-hand rule, motion is leftwards. (2) Potential at B is higher than at A. (3) Magnetic force opposes motion, so it acts rightwards."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 31",
+      "question": "The figure shows conducting rods PQ and RS are placed on two smooth, parallel, horizontal conducting rails. A uniform magnetic field is directed into the plane of the paper as shown. PQ is given an initial velocity to the right and left to roll. Which statement is INCORRECT?",
+      "image": "images/q75.png",
+      "options": [
+        "A. The induced current is in the direction PQRS.",
+        "B. The magnetic force acting on the rod PQ is towards the left.",
+        "C. Rod RS starts moving towards the right.",
+        "D. Rod PQ moves with a uniform speed."
+      ],
+      "answer": "D",
+      "explanation": "Due to the opposing magnetic force on PQ, rod PQ decelerates rather than moving at a uniform speed."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 33",
+      "question": "A square metal frame of side length L is placed inside a uniform magnetic field B as shown. What is the change in magnetic flux through the frame when it is rotated about the axis XY by 90° and 180° respectively?",
+      "image": "images/q76.png",
+      "options": [
+        "A. 90°: 0 | 180°: 0",
+        "B. 90°: 0 | 180°: 2 B L^2",
+        "C. 90°: B L^2 | 180°: 0",
+        "D. 90°: B L^2 | 180°: 2 B L^2"
+      ],
+      "answer": "D",
+      "explanation": "Initial flux Φ = B L^2. At 90°, Φ = 0 (change B L^2). At 180°, Φ = -B L^2 (change 2 B L^2)."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 31",
+      "question": "A square metal frame of length of side L moving with constant velocity v passes through a region of uniform magnetic field of width 5L as shown. What is the total time period during which a current is induced in the frame?",
+      "image": "images/q77.png",
+      "options": [
+        "A. L / v",
+        "B. 2L / v",
+        "C. 3L / v",
+        "D. 4L / v"
+      ],
+      "answer": "B",
+      "explanation": "Current is induced only while entering (distance L) and leaving (distance L), so total time = 2L / v."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 32",
+      "question": "A copper rod PQ is placed horizontally as shown below. It is released and then falls vertically, cutting across the magnetic field of the Earth pointing out of the paper. Neglect air resistance. Which of the following statements is/are correct?\n(1) A voltage is induced across PQ.\n(2) A steady induced current is generated in the rod.\n(3) Due to the effect of the Earth's magnetic field, the copper rod falls with an acceleration less than the acceleration due to gravity.",
+      "image": "images/q78.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) An e.m.f. is induced across PQ. (2) Open circuit -> no current. (3) No current -> no opposing magnetic force -> acceleration equals g."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 29",
+      "question": "A metal rod OP is rotated about O in a clockwise direction in the plane of the paper with a uniform magnetic field pointing into the paper. Which statement is correct?",
+      "image": "images/q79.png",
+      "options": [
+        "A. An induced current flows in the rod from O to P.",
+        "B. An induced current flows in the rod from P to O.",
+        "C. E.m.f. is induced in the rod with end O at a higher electric potential.",
+        "D. E.m.f. is induced in the rod with end P at a higher electric potential."
+      ],
+      "answer": "D",
+      "explanation": "Open circuit -> no current. By right-hand rule, induced e.m.f. points from O to P, so P is at a higher potential."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 27",
+      "question": "A long straight current-carrying wire MN and a rectangular coil PQRS are fixed in the same plane as shown in Figure (a). The current I is taken as positive when it flows from M to N and it varies with time t as shown in Figure (b). The direction of the induced current in the coil during the time interval 0 - T is",
+      "image": "images/q80.png",
+      "options": [
+        "A. first anti-clockwise and then clockwise.",
+        "B. first clockwise and then anti-clockwise.",
+        "C. anti-clockwise throughout.",
+        "D. clockwise throughout."
+      ],
+      "answer": "D",
+      "explanation": "From 0 to T/2, flux into paper decreases -> clockwise. From T/2 to T, flux out of paper increases -> clockwise. Thus clockwise throughout.",
+      "marking_scheme_images": [
+        "images/q80_ms1.png",
+        "images/q80_ms2.png"
+      ]
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 24",
+      "question": "A rectangular metal frame is made to rotate steadily about its axis XY in a uniform magnetic field. At the instant shown, the frame is in the plane of the paper and side P is moving out of the paper while side Q is moving into the paper. Which statement is INCORRECT at this instant?",
+      "image": "images/q81.png",
+      "options": [
+        "A. The induced e.m.f. in the frame is at a maximum.",
+        "B. The induced current produced in the frame is flowing in anti-clockwise direction.",
+        "C. The magnetic force acting on side P is in a direction pointing into the paper.",
+        "D. The magnetic forces acting on the frame produce a moment opposing the frame's rotation."
+      ],
+      "answer": "B",
+      "explanation": "By Fleming's right-hand rule, induced current flows upward in P and downward in Q, which is clockwise (not anti-clockwise)."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 29",
+      "question": "A student uses a search coil to study the strength of the magnetic field inside a long solenoid which is connected to an a.c. signal generator set at a certain frequency. The search coil is connected to a CRO with time-base switched off. When the magnetic field is detected, a vertical trace on the CRO is displayed. Which of the following can improve the accuracy of this experiment?\n(1) Rotate the plane of the search coil until the length of the vertical trace on the CRO is the maximum.\n(2) Increase the signal generator's frequency and use the same current as before.\n(3) Set the axis of the solenoid along an east-west direction to avoid the effects of the Earth's magnetic field.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Ensures plane is perpendicular to B. (2) Higher frequency gives longer trace and smaller percentage error. (3) Steady Earth's field does not affect search coil."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 28",
+      "question": "A metal rod PQ of length l is moving along smooth horizontal metal rails X and Y with constant speed v in a uniform magnetic field of magnetic field strength B pointing into the paper. The metal rails X and Y are separated by a distance of d and are connected to a resistor of resistance R as shown. Which of the following descriptions about the induced current is correct?",
+      "image": "images/q83.png",
+      "options": [
+        "A. magnitude: B l v / R | direction: from X to Y through R",
+        "B. magnitude: B l v / R | direction: from Y to X through R",
+        "C. magnitude: B d v / R | direction: from X to Y through R",
+        "D. magnitude: B d v / R | direction: from Y to X through R"
+      ],
+      "answer": "C",
+      "explanation": "Effective length in the circuit is d, so I = B d v / R. By right-hand rule, current flows from X to Y through R."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 27",
+      "question": "A metal disc is rotating about its centre C with constant speed. Part of the metal disc is inside a uniform magnetic field pointing into the paper as shown. An eddy current flows in the metal disc. After which of the following changes will the eddy current increase?",
+      "images": [
+        "images/q84.png",
+        "images/q84_opts.png"
+      ],
+      "options": [
+        "A. Reverse the direction of the magnetic field",
+        "B. Increase the strength of the magnetic field",
+        "C. Apply the magnetic field over the whole metal disc",
+        "D. Cut several slits from the metal disc"
+      ],
+      "answer": "B",
+      "explanation": "Increasing B increases the rate of change of magnetic flux and thus increases the induced eddy current."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 29",
+      "question": "A stone and a strong magnet of the same size and shape are released from rest into a hollow aluminium tubing respectively. Which of the following is correct? Neglect air resistance.",
+      "image": "images/q85.png",
+      "options": [
+        "A. drops slower: stone | reason: the stone is more massive",
+        "B. drops slower: magnet | reason: the stone is more massive",
+        "C. drops slower: stone | reason: the magnet induces eddy current in the aluminium tubing",
+        "D. drops slower: magnet | reason: the magnet induces eddy current in the aluminium tubing"
+      ],
+      "answer": "D",
+      "explanation": "The falling magnet induces eddy currents in the aluminium tubing, which exert an upward opposing magnetic force on the magnet."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 28",
+      "question": "When a small strong magnet falls through a hollow aluminium tube as shown, eddy currents are induced. Which of the following correctly describes the direction of current induced in the tube when viewed by an observer from above?",
+      "image": "images/q86.png",
+      "options": [
+        "A. clockwise both above and below the magnet",
+        "B. anti-clockwise both above and below the magnet",
+        "C. clockwise above the magnet and anti-clockwise below the magnet",
+        "D. anti-clockwise above the magnet and clockwise below the magnet"
+      ],
+      "answer": "D",
+      "explanation": "As the magnet (N-pole at top, S-pole at bottom) falls, the region above the magnet experiences a receding N-pole -> induces S-pole at its bottom (anti-clockwise from above). The region below experiences an approaching S-pole -> induces S-pole at its top (clockwise from above)."
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 1980 Paper I - 9",
+      "question": "The figure below shows a simple current generator.\n(a) In the figure shown below, sketch a graph to show how the induced voltage varies with time when the coil is turned through one revolution, starting with the plane of the coil lying parallel to the field. (2 marks)\n(b) The generator is used to deliver a d.c. current. What modification to the generator is necessary to enable this to be done? (2 marks)",
+      "images": [
+        "images/q87_1.png",
+        "images/q87_2.png"
+      ],
+      "marking_scheme": "(a) <the induced voltage is maximum at t = 0> [1] <a complete cycle shown above is drawn> [1]\n(b) Change the slip rings [1] to a commutator. [1] (<accept the use of diagram to show the commutator>)",
+      "marking_scheme_images": [
+        "images/q87_ms.png",
+        "images/q87_ms2.png"
+      ]
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 1981 Paper I - 7",
+      "question": "A light rectangular conducting loop EFGH moves from left to right with uniform velocity across a uniform magnetic field pointing into paper. Figure 1, 2 and 3 show three subsequent positions of the loop during its motion.\n(a) What can you say about the induced current in each of the three cases shown in Figure 1, 2 and 3? (3 marks)\n(b) State whether an external force is required to maintain the motion of the loop with uniform velocity in each of the above three cases. Explain briefly. (6 marks)",
+      "images": [
+        "images/q88.png"
+      ],
+      "marking_scheme": "(a) In Figure 1, induced current flows in direction of GFEH (anticlockwise). [1] In Figure 2, no induced current flows. [1] In Figure 3, induced current flows in direction of HEFG (clockwise). [1]\n(b) In Figure 1, an applied force along the direction of motion is required to maintain uniform velocity [1] since an opposing magnetic force acts on wire GF when current flows in magnetic field. [1]\nIn Figure 2, no force is required [1] since there is no current flowing in the loop. [1]\nIn Figure 3, an applied force along the direction of motion is required [1] since an opposing magnetic force acts on wire HE. [1]"
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 7",
+      "question": "If an a.c. signal is inputted to the CRO with the time-base set at 1 ms cm^-1 and the voltage sensitivity set at 2.5 V cm^-1, the wave pattern displayed is shown in the below figure.\n(a) From the wave pattern obtained, estimate the peak voltage of the input signal. (1 mark)\n(b) Estimate the time taken for the spot on the screen to produce a complete cycle. (1 mark)\n(c) What is the frequency of the input signal? (2 marks)",
+      "images": [
+        "images/q89.png"
+      ],
+      "marking_scheme": "(a) Peak voltage = 3 cm x 2.5 V cm^-1 = 7.5 V [1]\n(b) Time taken = 4 cm x 1 ms cm^-1 = 4 ms [1]\n(c) Frequency = 1 / (4 x 10^-3) [1] = 250 Hz [1]"
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 9",
+      "question": "The diagram below shows a solenoid with an iron core, a bar magnet and compasses A and B with needles pointing in the directions indicated. Neglect the effect of the Earth's magnetic field.\n(a) Sketch on the diagram above, the magnetic field pattern near end X and end Y. Indicate (i) the polarities of X and Y, (ii) the neutral point, and (iii) the direction of the current in the solenoid. (8 marks)\n(b) What happens to the neutral point in each of the following cases: (i) the iron core is taken out of the solenoid at the left hand, and (1 mark) (ii) the battery is replaced by a centre-zero galvanometer? (2 marks)\n(c) After the two changes described in (b) have been made, the bar magnet is moved towards the solenoid and passes through it. Indicate on the given diagrams above the positions of the galvanometer pointer when (i) the magnet is just entering the solenoid, (ii) the magnet is inside the solenoid, and (iii) the magnet is just leaving the solenoid. (3 marks)",
+      "images": [
+        "images/q90_1.png",
+        "images/q90_2.png"
+      ],
+      "marking_scheme": "(a) <Correct pattern> [2] <Indication of direction of magnetic field> [2] <Both of the poles are South> [2] <Neutral point between two compasses> [1] <Correct direction of current> [1]\n(b)(i) The neutral point moves towards X. [1] (ii) The neutral point disappears. [2]\n(c) (i) Deflects to one side (right) [1], (ii) Zero deflection [1], (iii) Deflects to the opposite side (left) [1].",
+      "marking_scheme_images": [
+        "images/q90_ms1.png",
+        "images/q90_ms2.png"
+      ]
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 8",
+      "question": "The below figure shows an alternating current generator.\n(a) Describe briefly with the aid of a diagram how the alternating current generator can be converted into a direct current generator. (4 marks)\n(b) Sketch a graph of the output voltage of the a.c. generator against time. Indicate on the time axis of your graph the times at which (i) the plane of the coil is parallel to the magnetic field (using the letter H), and (ii) the plane of the coil is perpendicular to the magnetic field (using the letter V). (5 marks)\n(c) Describe what happens to the output voltage if (i) the generator rotates at double its original speed, (ii) the generator rotates in the opposite direction, (iii) the number of turns of the coil is doubled. (6 marks)",
+      "images": [
+        "images/q91_1.png",
+        "images/q91_2.png"
+      ],
+      "marking_scheme": "(a) Replace the slip rings by a commutator. [2] Connect the coil to the commutator via 2 carbon brushes. [1] (Diagram [1])\n(b) <Voltage is maximum at t = 0> [1] <Both positive and negative voltage shown> [1] <Shape correct> [1] <Correct H> [1] <Correct V> [1]\n(c)(i) The output voltage increases (doubles) and the frequency also increases (doubles). [2]\n(ii) The amplitude of the voltage is unchanged but the phase is reversed. [2]\n(iii) The output voltage increases (doubles). [2]",
+      "marking_scheme_images": [
+        "images/q91_ms1.png",
+        "images/q91_ms2.png"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 1985 Paper I - 7",
+      "question": "The below figure shows a simple experimental set-up to study the induced current in a wire moving in a magnetic field. The wire is connected to a galvanometer. If current flows through the galvanometer from A to B, the pointer will deflect to the right.\n(a) Draw a diagram to indicate the directions of motion of the wire, of the magnetic field and of the induced current (if any) (i) if the wire is moving quickly upwards. (ii) if the wire is moving quickly sideways towards the north pole. Describe briefly what happens to the galvanometer pointer in each case. (6 marks)\n(b) State THREE methods of increasing the induced current in the experiment. (3 marks)",
+      "images": [
+        "images/q92.png"
+      ],
+      "marking_scheme": "(a)(i) Motion upwards, field N->S, current B to A [2]. The pointer deflects to the left. [1]\n(ii) Motion parallel to field -> no induced current [2]. The pointer does not have any deflection. [1]\n(b) Any THREE of: Move the wire with a greater speed / Use a stronger magnet / Replace the wire with a coil of more turns / Replace the wire with one of lower resistance. [3]",
+      "marking_scheme_images": [
+        "images/q92_ms1.png",
+        "images/q92_ms2.png"
+      ]
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 9",
+      "question": "A student sets up an apparatus as shown in the above figure and claims that it can be used to measure a current flowing from terminal A to B through the solenoid.\n(a) (i) Explain why this set-up can be used to measure current. (3 marks)\n(ii) Suggest TWO methods to increase the sensitivity of the set-up. (2 marks)\n(iii) Can this set-up still measure current if the magnet is replaced by a soft iron bar? Explain briefly. (3 marks)\n(b) A and B are now connected to a centre-zero galvanometer. The magnet is set to vibrate up and down. It is kept out of the solenoid. Is there any current passing through the solenoid when the magnet (i) moves towards the solenoid? (ii) is at its lowest point? If there is a current, state its direction. Explain briefly in each case. (5 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a)(i) Current flowing through the solenoid will give a magnetic field to attract the magnet. [1] The magnet will be pulled down [1] and the spring will extend. [1]\n(ii) Any TWO of: Increase the number of turns in the solenoid / Use a stronger magnet / Use a weaker spring. [2]\n(iii) The set-up can still work. [1] Since the soft iron will be magnetized by the magnetic field of the solenoid, [1] attraction always exists. [1]\n(b)(i) Yes! [1] From B to A [1]. There is a change of magnetic field and thus an induced current. [1]\n(ii) No! [1] There is no change in magnetic field at the lowest point as the magnet is momentarily at rest. [1]"
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 7",
+      "question": "A student uses the set-up as shown in the figure to investigate the generation of electrical energy from wind. The blades are turning in the direction shown.\n(a) What is the name of the parts labelled (i) A, (ii) B, and (iii) C? (3 marks)\n(b) Sketch the variation of the output current against time and determine the direction of the current passing through the resistor R at the moment shown in the figure. (3 marks)\n(c) You are given a voltmeter and an ammeter. Draw a circuit diagram to show how they can be used to measure the power output by the generator. (3 marks)\n(d) The current output is 0.7 A when the voltage between XY is 12 V. Determine the power output by the generator at that moment. (2 marks)\n(e) State TWO advantages and TWO disadvantages of using wind to generate electrical energy. (4 marks)",
+      "images": [
+        "images/q94.png"
+      ],
+      "marking_scheme": "(a)(i) A is coils. [1] (ii) B is carbon brush. [1] (iii) C is commutator (OR two split rings / two half-rings). [1]\n(b) Unsteady d.c. graph [2]. Current flows from X to Y. [1]\n(c) Ammeter in series with R, voltmeter in parallel with R. [3]\n(d) Power = VI = (12)(0.7) [1] = 8.4 W [1]\n(e) Advantages (any TWO): Wind is cheaper / unlimited supply / no pollution. [2] Disadvantages (any TWO): Unsteady output / Low power output / Suitable only for windy places / Wind direction always changes. [2]",
+      "marking_scheme_images": [
+        "images/q94_ms1.png",
+        "images/q94_ms2.png"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 7",
+      "question": "(a) A bar magnet is pushed with constant speed from left to right through a solenoid as shown in Figure 1. Describe the change in the direction of the current passing through the galvanometer during the motion of the magnet. (3 marks)\n(b) Figure 2 shows the structure of a simple a.c. generator. A voltage is induced when the coil is set into rotation. The output of the generator is displayed on a CRO as shown in Figure 3. The time base of the CRO is set at 20 ms cm^-1 and Y-gain at 50 mV cm^-1.\n(i) Which points (P, Q, R and S) shown in Figure 3 correspond to instants at which the plane of the coil is parallel to the magnetic field? (2 marks)\n(ii) Find the peak voltage and frequency of the output of the generator. (3 marks)\n(iii) Describe what happens to the peak voltage and frequency of the output of the generator in each of the following cases: (1) Increasing the speed of rotation of the coil. (2) Winding the coil on a soft-iron core. (4 marks)\n(iv) Steam is commonly used to drive generators in power stations to generate electricity. Suggest two other practical means of driving generators. (2 marks)",
+      "images": [
+        "images/q95_1.png",
+        "images/q95_2.png"
+      ],
+      "marking_scheme": "(a) When the magnet moves towards the solenoid, a current passes through G from X to Y. [1] When inside the solenoid, there is no current. [1] When moving away, current passes through G from Y to X. [1]\n(b)(i) Points Q and S. [2]\n(ii) Peak voltage = 1 x 50 = 50 mV (OR 0.05 V) [1]; Period T = 4 x 20 x 10^-3 = 0.08 s [1]; Frequency f = 1 / 0.08 = 12.5 Hz [1].\n(iii)(1) Peak voltage increases [1], Frequency increases [1]. (2) Peak voltage increases [1], Frequency remains unchanged [1].\n(iv) Any TWO of: Wind / Running water / Sea wave. [2]"
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 1998 Paper II - 5",
+      "question": "The Figure above shows a type of motor. PQ and RS are solenoids. The solenoids and the coil ABCD are connected in parallel to a battery.\n(a) State (i) the polarity at end Q of the solenoid PQ, (ii) the direction of rotation of the coil as seen by the observer. (2 marks)\n(b) Name the component E and explain its function. (3 marks)\n(c) Suggest two ways of increasing the rotating speed of the coil. (2 marks)\n(d) A student says 'If the battery in the above Figure is replaced by a 50 Hz a.c. supply, the coil will only oscillate to and fro. Hence the motor will not function properly.' Explain why the student is incorrect. (4 marks)\n(e) Describe, with the help of a diagram, how the motor in the above Figure can be converted to a direct current generator. (3 marks)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a)(i) End Q is a south pole. [1] (ii) Clockwise direction. [1]\n(b) E is a commutator (2 half-rings / 2 split-rings). [1] It reverses the direction of current flowing through the coil every half cycle [1] so the coil continues to rotate in the same direction. [1]\n(c) Any TWO of: Increase battery voltage / Increase turns of coil / Increase area of coil / Increase turns of solenoid / Insert soft iron core inside paper cone / Wind coil on soft-iron core. [2]\n(d) If current direction reverses, the polarities of the solenoids [1] and current through the coil reverse at the same time. [1] Thus the direction of rotation remains unchanged [1] and the motor still functions properly. [1]\n(e) Disconnect the wires from the battery (replace with load/resistor) [1]; keep other arrangements unchanged [1] (Diagram [1]).",
+      "marking_scheme_images": [
+        "images/q96_ms.png"
+      ]
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2002 Paper I - 6",
+      "question": "A soft-iron rod is inserted into a solenoid AB, which is connected to a battery and a switch S as shown in the above figure. Initially S is open. An aluminium ring is also inserted into the rod and placed beside the solenoid. S is now closed.\n(a) State the polarity at end B of the solenoid. (1 mark)\n(b) Explain why the aluminium ring will move away from the solenoid. (3 marks)",
+      "images": [
+        "images/q97_1.png"
+      ],
+      "marking_scheme": "(a) B is South pole. [1]\n(b) When S is closed, a magnetic field builds up in the solenoid and induces a current in the aluminium ring. [1] By Lenz's Law, the induced current opposes the change, so the end of the ring near the solenoid becomes a south pole. [1] The ring moves away under the repulsive magnetic force. [1]"
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2003 Paper II - 6",
+      "question": "Figure 1 shows a battery-powered electric fan. Mary wants to construct a simple generator from the fan. She removes the motor of the fan and connects it to a light bulb (see Figure 2). When the blades of the fan are turned rapidly, the bulb lights up.\n(a) Name two essential components of a motor. (2 marks)\n(b) Explain why the bulb lights up when the blades are turning. (3 marks)",
+      "images": [
+        "images/q98.png"
+      ],
+      "marking_scheme": "(a) Any TWO of: coil / magnet / commutator / soft iron core. [2]\n(b) When the blades turn, the coil inside the motor rotates [1] in the magnetic field of the magnet. [1] A voltage is induced in the coil [1] and current passes through the light bulb to light it up."
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 11",
+      "question": "A student uses the setup in Figure 1 to study the current induced in a solenoid when a magnet is falling through it. When a current is passing through the current sensor from A to B, a positive reading is obtained. Figure 2 shows the result after the magnet is released at a certain height.\n(a) State the polarity of end Y of the magnet. (1 mark)\n(b) Explain why the reading of the induced current is negative when the magnet leaves the solenoid. (3 marks)\n(c) Explain why the magnitude of 'negative peak' is greater than that of 'positive peak'. (2 marks)",
+      "images": [
+        "images/q99.png"
+      ],
+      "marking_scheme": "(a) North (OR N-pole) [1]\n(b) By Lenz's law, induced current opposes the change of magnetic field. [1] When the south pole leaves, current is induced so that the lower end of the solenoid becomes north. [1] By right-hand grip rule, induced current flows in the opposite direction through the sensor. [1]\n(c) The magnet is accelerating (speed increasing) [1], thus the rate of change of magnetic field is greater. [1]"
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 13",
+      "question": "A hand-shaken torch does not require any battery. Shaking it for a short while will produce a current and give out bright light. Figure 1 shows the structure of the torch.\n(a) Describe how current is produced in the fixed coil when the torch is shaken. (2 marks)\n(b) State one method to increase the current without modifying the torch. (1 mark)\n(c) Describe the energy conversion when this torch is in operation. (2 marks)\n(d) In another design as shown in Figure 2, the fixed coil covers the whole length of the path of the movable magnet. It is found that the torch becomes dimmer than the original design when operating it in the same way. Explain briefly. (The resistance of the fixed coil can be neglected.) (2 marks)",
+      "images": [
+        "images/q100_1.png",
+        "images/q100_2.png"
+      ],
+      "marking_scheme": "(a) When shaken, the movable magnet moves across the fixed coil. [1] The magnetic field through the fixed coil changes (or coil cuts field lines) and a current is induced. [1]\n(b) Shake the torch with a greater speed (OR Shake more times). [1]\n(c) Kinetic energy changes to electrical energy [1], and then changes to light (and heat). [1]\n(d) Because the magnet cannot leave the coil (always inside the coil) [1], the coil experiences weaker/no change of magnetic field [1] (flux change only occurs when entering or leaving)."
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKAL 1996 Paper I - 7",
+      "question": "A centre-zero galvanometer A is connected in series with a resistor, R, and a 1.5 V cell as shown in Figure 1. The pointer of A deflects to the left. The galvanometer is now connected to a coil as shown in Figure 2. When a bar magnet is moved with uniform speed by a student towards the coil, the pointer of A deflects to the right.\n(a) On Figure 2, indicate the direction of the induced current in the coil and also the poles of the bar magnet. (2 marks)\n(b) Where does the electrical energy in the circuit come from? (1 mark)\n(c) Suggest THREE ways to increase the deflection of A. (2 marks)",
+      "images": [
+        "images/q101.png"
+      ],
+      "marking_scheme": "(a) <Correct direction of current> [1] <Correct poles of magnet (S on left, N on right)> [1]\n(b) Work done by the student in pushing the magnet. [1]\n(c) Move the magnet more quickly / Use a stronger magnet / Use a coil with more turns / Insert a soft iron in the coil. [2]",
+      "marking_scheme_images": [
+        "images/q101_ms.png"
+      ]
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKAL 1996 Paper I - 7 (Ring)",
+      "question": "A coil and a retort stand made of iron are arranged as shown. The coil is connected to a d.c. supply via a switch S. When the switch is pressed on, the aluminium ring placed on top of the coil jumps up momentarily and then falls back to the top of the coil.\n(a) Briefly explain this observation. (3 marks)\n(b) If now the d.c. supply is replaced by an a.c. supply:\n(i) What would be observed if the switch is closed? (1 mark)\n(ii) Suggest a practical use of this experimental result. (1 mark)\n(iii) The heat capacity of the ring is 7.8 J K^-1 and its temperature is found to rise from 25°C to 40°C during the first 50 s when the a.c. supply is on. Find the average rate of increase in internal energy of the ring. (2 marks)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "(a) When S is closed, an increasing magnetic field occurs through the ring. [1] By Lenz's law, eddy current is induced to oppose the change, giving an upward opposing magnetic force to make it jump up momentarily. [1] When current becomes steady, no flux change occurs and the ring falls back. [1]\n(b)(i) The ring will float steadily above the coil in air. [1]\n(ii) magnetic levitation of a train [1]\n(iii) Rate = C ΔT / t = 7.8 x (40 - 25) / 50 [1] = 2.3 J s^-1 [1]"
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKAL 2000 Paper I - 7",
+      "question": "(a) In the figure below, there are two parallel wires carrying currents in opposite directions. The current in the left wire is perpendicularly out of paper while the current in the right wire is perpendicularly into paper. Sketch in the space below the magnetic field pattern around the two wires. (2 marks)\n(b) In the figure below, if the current flowing through both wires is 5 A and the separation between them is 0.05 m, find the magnitude of the resultant magnetic field due to these two wires at point X, which is 0.02 m from wire Q. (2 marks)\n(c) Two long parallel current-carrying wires are now connected to a signal generator giving out a.c. current. A search coil connected to a CRO is used to investigate the magnetic field around the two wires. With the time base of the CRO switched off, a vertical trace is observed on the screen of the CRO.\n(i) Explain what is represented by the length of the trace observed on the CRO. (2 marks)\n(ii) Explain whether the measurement of the magnetic field by the search coil would be affected by the Earth's magnetic field. (2 marks)",
+      "images": [
+        "images/q103_1.png",
+        "images/q103_2.png",
+        "images/q103_3.png"
+      ],
+      "marking_scheme": "(a) <direction correct> [1] <pattern correct> [1]\n(b) B = (4π x 10^-7 x 5 / (2π)) (1/0.02 - 1/0.07) [1] = 3.6 x 10^-5 T [1]\n(c)(i) The length of the trace represents the peak-to-peak induced voltage in the search coil [1], which is proportional to the peak value of the magnetic field produced by the a.c. currents. [1]\n(ii) No. [1] Since the Earth's magnetic field is steady, no e.m.f. can be induced in the search coil. [1]",
+      "marking_scheme_images": [
+        "images/q103_ms.png"
+      ]
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKAL 2000 Paper I - 8",
+      "question": "In the figure below, a space shuttle carries a satellite attached to it by a 20 km long conducting cable. The two move together around the Earth above the equator in orbital motion. In the orbital motion, the cable sweeps through the magnetic field of the Earth. Given: Magnetic field strength in the orbital region = 30 x 10^-6 T; Orbital position of the shuttle = 6.8 x 10^6 m from the centre of the Earth; Mean radius of the Earth = 6.4 x 10^6 m.\n(a) Calculate the orbital speed of the shuttle at this position. (3 marks)\n(b) Find the e.m.f. induced across the cable. State one assumption that you have made in the calculation. (3 marks)",
+      "images": [
+        "images/q104.png"
+      ],
+      "marking_scheme": "(a) g = G M / R_E^2 => G M = 9.81 x (6.4 x 10^6)^2. By G M m / r^2 = m v^2 / r => v = sqrt(G M / r) = sqrt(9.81 x (6.4 x 10^6)^2 / (6.8 x 10^6)) [2] = 7690 m s^-1 [1].\n(b) ε = B v L = (30 x 10^-6)(7690)(20 x 10^3) [1] = 4610 V [1]. Assumption (any ONE): The cable is always perpendicular to the B-field / B-field is uniform over the 20 km cable / Satellite and shuttle move with the same speed. [1]"
+    },
+    {
+      "id": 105,
+      "type": "long",
+      "year": "HKAL 2001 Paper I - 4",
+      "question": "The figure below shows a solenoid of diameter 5.0 cm and length 50 cm. The solenoid has 1000 turns and it carries a steady current of 60 mA.\n(a) Calculate the magnetic field strength at the centre O of the solenoid. (2 marks)\n(b) Calculate the magnetic flux linkage through the solenoid. (2 marks)",
+      "images": [
+        "images/q105.png"
+      ],
+      "marking_scheme": "(a) B = μ_0 N I / l = (4π x 10^-7)(1000)(60 x 10^-3) / 0.5 [1] = 1.51 x 10^-4 T [1]\n(b) NΦ = N B A [1] = (1000)(1.51 x 10^-4)(π x 0.025^2) = 2.96 x 10^-4 Wb [1]"
+    },
+    {
+      "id": 106,
+      "type": "long",
+      "year": "HKAL 2003 Paper I - 4",
+      "question": "The figure below shows a circular coil of 100 turns and radius 5 cm pivoted by two smooth vertical supports. It is placed in a region with a uniform magnetic field of 0.1 T towards the right. The ends of the coil are joined together and the resistance of the coil is 10 Ω. The coil is turned through 90° by an external force until its plane is perpendicular to the magnetic field.\n(a) Would the coil resist being turned? Explain briefly. (2 marks)\n(b) If the coil is released from rest at the new position described above, would it move back to its original position? Explain briefly. (2 marks)\n(c) The coil is now fixed with its plane perpendicular to the magnetic field. The flux density of the field is increased at a uniform rate of 0.3 T s^-1. Find the magnitude of the current induced in the coil. (3 marks)",
+      "images": [
+        "images/q106.png"
+      ],
+      "marking_scheme": "(a) Yes, the coil would resist being turned. [1] When turned, a current is induced; by Lenz's law, magnetic forces give a moment to oppose its rotation. [1]\n(b) No. [1] Since there is no induced current through the coil at rest, no magnetic forces act to rotate the coil. [1]\n(c) ε = N ΔΦ / Δt = N A (ΔB / Δt) = (100)(π x 0.05^2)(0.3) = 0.236 V [1]; I = ε / R = 0.236 / 10 [1] = 0.0236 A [1]."
+    },
+    {
+      "id": 107,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 7",
+      "question": "Amy uses the motor of a toy fan as a simple generator. She connects a bulb to the two terminals of the motor. This is shown in the Figure below. The bulb lights up when the blades are turned rapidly. Explain why and state the energy conversion taking place in this process. (4 marks)",
+      "images": [
+        "images/q107.png"
+      ],
+      "marking_scheme": "When the blades are turned, the coil inside the motor rotates in the magnetic field of the magnet. [1] An induced e.m.f. is set up in the coil. [1] The induced current flows through the bulb and lights it up. [1] Kinetic energy is converted to electrical energy and then to heat and light energy. [1]"
+    },
+    {
+      "id": 108,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 10",
+      "question": "You are given a long conducting wire, a pair of slab-shaped magnets on steel yoke and a light-beam galvanometer for detecting small currents. With the aid of a diagram, describe an experiment to investigate TWO factors affecting the e.m.f. induced in a conductor when it moves in a magnetic field. (7 marks)",
+      "images": [
+        "images/q108.png"
+      ],
+      "marking_scheme": "<Wire connected to galvanometer> [1] <Wire placed between magnets> [1] <Two hands holding wire> [1]. Connect the wire to the galvanometer and move it across the magnetic field. Investigate any TWO of: (1) Rate of movement: move slowly vs quickly -> greater deflection for faster rate [2]; (2) Number of turns: wind into several turns -> greater deflection [2]; (3) Relative movement: move down vs up -> opposite deflection [2]; (4) Polarities of magnet: reverse poles -> opposite deflection [2].",
+      "marking_scheme_images": [
+        "images/q108_ms.png"
+      ]
+    },
+    {
+      "id": 109,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 9",
+      "question": "(a) You are given a low voltage d.c. supply, an aluminium ring, a switch, a coil of 1100 turns and a retort stand arranged as shown. Use three connecting leads to complete the connections among the apparatus in the figure and describe how to demonstrate Lenz's law in electromagnetic induction. State and explain the observation. (6 marks)\n(b) Describe what would be observed if the experiment in part (a) is repeated with (i) a low voltage a.c. supply; (1 mark) (ii) a low voltage a.c. supply and an aluminium ring with a slit cut through it. (1 mark)",
+      "images": [
+        "images/q109.png"
+      ],
+      "marking_scheme": "(a) <3 wires connected in series> [1]. Place the aluminium ring on top of the coil through the retort stand rod. [1] When switch is closed, the ring jumps up momentarily and falls down. [1] Sudden increase of magnetic field induces eddy currents in the ring (Lenz's law) to oppose the change [1], producing an upward repelling force [1]. When current becomes steady, eddy current stops and ring falls back [1].\n(b)(i) The aluminium ring floats above the coil in the air. [1]\n(ii) The ring remains at rest on the coil without moving up. [1]",
+      "marking_scheme_images": [
+        "images/q109_ms.png"
+      ]
+    },
+    {
+      "id": 110,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 8",
+      "question": "Read the following passage about lightning and answer the questions that follow.\nLightning occurs when charges accumulate in the clouds to such an extent that the electric field in the atmosphere is strong enough to cause the air to lose its insulating properties. The threshold electric field for 'breakdown' to occur is about 3 x 10^5 V m^-1 above which electrons or ions in the atmosphere can pass through the air between clouds and the ground or between clouds and clouds. The peak current of a typical lightning bolt can reach about 30 000 A.\n(a) (i) What is the meaning of 'breakdown' in the passage? (1 mark)\n(ii) The thundercloud's base and the ground can be modeled as two parallel plates with opposite charges. If the negative charges distributed at the cloud's base are about d = 2 km from the ground, find the potential difference between the cloud and the ground when the electric field in the atmosphere just reaches the threshold of 'breakdown'. (2 marks)\n(b) A lightning detector having a small square coil inside is placed at point O which is 1.5 km from the lightning bolt. The coil and the lightning's direction are in the same vertical plane as shown. Assume that the lightning current flows vertically upwards to the thundercloud from the ground.\n(i) State the direction of the magnetic field (to the left / to the right / into paper / out of paper) produced at point O by the lightning current. Estimate the magnetic field strength's peak value at O. (3 marks)\n(ii) Explain why within the very short duration of lightning, an induced current first flows in the coil in a certain direction and then reverses. Your answer should include the directions of the induced current in the coil. (3 marks)\n(iii) Among the physical quantities related to lightning, electric field in the atmosphere, lightning current and magnetic field due to lightning, suggest which one can be monitored so as to give fore-warning of lightning. Explain your choice. (2 marks)",
+      "images": [
+        "images/q110_1.png",
+        "images/q110_2.png"
+      ],
+      "marking_scheme": "(a)(i) The air loses its insulating properties / becomes conducting / charges can pass through the air. [1]\n(ii) E = V / d [1] => V = E d = (3 x 10^5)(2000) = 6 x 10^8 V [1].\n(b)(i) Magnetic field into paper [1]; B = μ_0 I / (2π r) [1] = (4π x 10^-7 x 30000) / (2π x 1500) = 4 x 10^-6 T [1].\n(ii) When lightning current is increasing, induced current flows in the anticlockwise direction [1] to oppose the increase of magnetic field [1]. After reaching maximum, lightning current decreases and induced current flows in the clockwise direction. [1]\n(iii) Electric field [1], because E-field builds up before lightning occurs (whereas lightning current and magnetic field only exist during lightning). [1]"
+    },
+    {
+      "id": 111,
+      "type": "long",
+      "year": "HKDSE 2018 Paper IB - 9",
+      "question": "(a) The Figure above shows a metal rod PQ of length L moving with constant velocity v across a uniform magnetic field B pointing out of the paper. An e.m.f. ε is induced across rod PQ as it cuts the field lines. When the rod is connected to a resistor outside the field, a current I flows in the circuit.\n(i) Indicate the direction of I in the above Figure. (1 mark)\n(ii) Explain why an external force F is required to maintain the uniform motion of rod PQ. Find F in terms of the physical quantities given. (3 marks)\n(iii) This set-up works as a generator. By considering the mechanical power input by external force F to the set-up, show that ε = B L v. (2 marks)\n(b) At a certain place the Earth's magnetic field runs along the S-N direction such that the field lines make an angle θ with the horizontal as shown in Figure (a). A ship with a vertical aluminium mast sails at sea along a straight course to the west as shown in Figure (b). As a result, an e.m.f. is induced across the mast XY.\n(i) Explain why it is only the horizontal component of the Earth's magnetic field that is cut by the mast which gives rise to this induced e.m.f. (1 mark)\n(ii) Given: length of mast XY = 20 m, speed of the ship = 6 m s^-1, Earth's magnetic field = 50 μT, θ = 30°. Referring to (a)(iii), calculate the e.m.f. induced across XY and state whether the distribution of free electrons along the mast is more at end X, more at end Y or uniform along XY. (3 marks)\n(iii) Suppose X and Y are connected by a cable running side-by-side with the mast so that they form a complete circuit. Explain whether there will be a current passing through it. (2 marks)",
+      "images": [
+        "images/q111_1.png",
+        "images/q111_2.png"
+      ],
+      "marking_scheme": "(a)(i) Current flows downward in PQ (clockwise in the circuit). [1]\n(ii) By Lenz's law, a magnetic force F_B acts on the rod to oppose its motion. [1] An applied force F is needed to balance F_B to maintain uniform motion. [1] F = B I L [1]\n(iii) Mechanical power input P = F v = (B I L) v [1]; Power input = electrical power output => B I L v = ε I [1] => ε = B L v.\n(b)(i) The horizontal component is perpendicular to the mast (OR vertical component is parallel to the mast). [1]\n(ii) ε = (B cos 30°) L v [1] = (50 x 10^-6 cos 30°)(20)(6) = 5.20 x 10^-3 V (accept 5.19 mV / 5.2 mV) [1]. More electrons at end X [1].\n(iii) No current [1]. Both the cable and the mast cut the field lines and have the same induced e.m.f. opposing each other (OR no change of magnetic flux through the loop). [1]",
+      "marking_scheme_images": [
+        "images/q111_ms.png"
+      ]
+    },
+    {
+      "id": 112,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 9",
+      "question": "A rectangular coil PQRS of 20 turns, each having an area of 0.005 m^2, is placed in a uniform magnetic field B of strength 0.3 T pointing into the paper as shown in Figure 9.1.\n(a) The strength of the magnetic field decreases uniformly to zero within 0.5 s.\n(i) Explain why a current would be induced in the coil. (2 marks)\n(ii) Calculate the change in total magnetic flux linkage through the coil and the value of the induced e.m.f. ε in the coil. (3 marks)\n(b) Now the coil is rotated uniformly about an axis through 180° as shown in Figures 9.2(a) and 9.2(b) within 0.5 s.\n(i) State the value of the change in total magnetic flux linkage through the coil in this case. (1 mark)\n(ii) At the moment when the coil rotated through 90°, would the induced current flow in the direction PQRS, PSRQ or is there no induced current in the coil? (1 mark)\n(c) Figure 9.3 shows a thin rectangular aluminium plate suspended by a long string. The plate is partly inside a uniform magnetic field provided by a strong magnet. The magnet, which is not in contact with the plate, is suddenly shifted to the right.\n(i) On Figure 9.3, draw a small circle at the location where eddy currents are induced on the aluminium plate. Use an arrow to indicate the direction of current. (2 marks)\n(ii) Describe the subsequent motion of the aluminium plate, if any. (1 mark)",
+      "images": [
+        "images/q112_1.png",
+        "images/q112_2.png",
+        "images/q112_3.png"
+      ],
+      "marking_scheme": "(a)(i) Magnetic flux through the coil changes (decreases) [1]; by Faraday's law, an e.m.f. and hence current is induced in the closed coil. [1]\n(ii) Change in total flux linkage = N B A = 20 x 0.3 x 0.005 = 0.03 Wb [2]; ε = 0.03 / 0.5 = 0.06 V [1].\n(b)(i) 2 N B A = 0.06 Wb [1]\n(ii) PQRS (clockwise) [1]\n(c)(i) Small circle at the right edge of the plate inside the field boundary, with clockwise arrow (to produce B into paper opposing the loss of flux). [2]\n(ii) The aluminium plate swings/moves to the right (following the magnet). [1]"
+    }
+  ]
+}

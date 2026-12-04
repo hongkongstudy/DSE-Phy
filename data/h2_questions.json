@@ -1,0 +1,633 @@
+{
+  "topic": "HG2 : Transfer Processes",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 7",
+      "question": "The photograph shows a hot potato wrapped by shiny aluminium foil. By what means can the foil help reducing the rate of energy lost from the potato to the surroundings ?\n(1) conduction\n(2) convection\n(3) radiation",
+      "image": "images/q1.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Aluminium is a good conductor; heat lost by conduction cannot be reduced.\n(2) Convection outside the wrapped potato can still take place after wrapping with aluminium foil.\n(3) Shiny surface of the aluminium foil is poor emitter of radiation, thus heat lost is reduced."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 9",
+      "question": "The figure shows a vacuum flask with two glass walls. Which of the following statements are correct ?\n(1) The surfaces P and Q are painted silvery to reduce heat loss.\n(2) The cork stopper reduces heat loss by conduction and convection.\n(3) The vacuum between the double glass walls reduces heat loss by radiation.",
+      "image": "images/q2.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Silvery can reduce heat loss by radiation since silvery surface is a poor emitter of radiation.\n(2) Cork is a poor conductor and reduces heat loss by conduction. The stopper prevents hot air rising up and reduces heat loss by convection.\n(3) Vacuum can reduce heat loss by conduction and convection but not radiation, as heat radiation can transfer through vacuum."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 9",
+      "question": "The diagram below shows the structure of a cake. The ice-cream inside the cake does not melt when it is baked in an oven. Which of the following statements are possible reasons for this phenomenon ?\n(1) The whipped egg white is a poor conductor of heat.\n(2) The whipped egg white is a good radiator of heat.\n(3) The sponge cake is a poor conductor of heat.",
+      "image": "images/q3.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Since the whipped egg white is a poor conductor, heat can hardly transfer from the top to the ice-cream.\n(2) The egg white is white in colour, it should be a poor radiator, and radiation is not a factor here.\n(3) Since the sponge cake is a poor conductor, heat can hardly transfer from the bottom to the ice-cream."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 9",
+      "question": "The above figure shows the aluminium heat sink of an audio amplifier which is used to transfer heat away from the components inside the amplifier. Which of the following statements about the heat sink is/are correct ?\n(1) The heat sink is made of aluminium so that it can transfer heat away faster by conduction.\n(2) The heat sink is silver in colour so that it can transfer heat away faster by radiation.\n(3) The heat sink has a fin-like design to increase the surface area so that it can transfer heat away faster by conduction to air.",
+      "image": "images/q4.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Aluminium is a good conductor, it can conduct heat away faster.\n(2) Silver in colour transfers heat away by radiation slower, not faster.\n(3) Fin-like design can increase the surface area for faster conduction of heat."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 12",
+      "question": "The figure below shows a solar cooker. Which of the following statements about its design is incorrect ?",
+      "image": "images/q5.png",
+      "options": [
+        "A. Board P should be shiny to reflect sunlight into the cooker.",
+        "B. Pot Q should be painted in black to increase the heat absorption.",
+        "C. Case R should be made of metal to enhance heat transfer.",
+        "D. The glass cover can reduce heat loss by convection."
+      ],
+      "answer": "C",
+      "explanation": "A. Board P should be shiny to reflect sunlight into the cooker, so that more solar energy can enter the case.\nB. Pot Q should be painted in black to increase the heat absorption, since black surface is good absorber.\nC. Case R should be made of insulator to reduce heat lost to the surroundings.\nD. The glass cover can reduce heat loss by convection, as hot air cannot escape from the case."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "",
+      "question": "The diagram shows an experiment that demonstrates convection taking place in water. What happens to the water to cause the convection ?",
+      "image": "images/q6.png",
+      "options": [
+        "A. The water expands and its density decreases.",
+        "B. The water expands and its density increases.",
+        "C. The water contracts and its density decreases.",
+        "D. The water contracts and its density increases."
+      ],
+      "answer": "A",
+      "explanation": "When water is heated, it expands and density decreases. Thus it rises to the top to form the convection current."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "",
+      "question": "A metal spoon is put into a bowl of hot soup. When it is taken out of the soup, it cools by emitting",
+      "options": [
+        "A. electrons.",
+        "B. infra-red radiation.",
+        "C. visible light.",
+        "D. ultra-violet radiation."
+      ],
+      "answer": "B",
+      "explanation": "All hot or warm objects would emit heat by radiation which is infra-red radiation."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "",
+      "question": "In winter, when we sit on a metal chair, we feel cold continuously. What is the reason behind ?",
+      "options": [
+        "A. Metal has a small specific heat capacity.",
+        "B. Metal is a good reflector of heat.",
+        "C. Metal is a good radiator of heat.",
+        "D. Metal is a good conductor of heat."
+      ],
+      "answer": "D",
+      "explanation": "Since metal is a good conductor of heat, it conducts heat continuously from our body to make us feel cold."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the followings are related to the process of convection ?\n(1) Some birds use hot air currents to gain height.\n(2) At day time, breezes move from sea to land.\n(3) At night time, breezes move from land to sea.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Some birds make use of the rise of hot air currents to gain height and reach the upper sky. The air currents are due to convection in air.\n(2) At day time, the land is hotter than the sea. Air above the land rises and breezes move from the sea to the land to form convection current.\n(3) At night time, the sea is hotter than the land. Air above the sea rises and breezes move from the land to the sea to form convection current."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following processes does not involve the movement of molecules ?",
+      "options": [
+        "A. conduction",
+        "B. convection",
+        "C. radiation",
+        "D. diffusion"
+      ],
+      "answer": "C",
+      "explanation": "Radiation is the transfer of energy by infra-red radiation which can travel in vacuum, thus it does not involve any molecular motion."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following animals is the best emitter of infra-red radiation from their bodies ?",
+      "options": [
+        "A. a white cat",
+        "B. a black dog",
+        "C. a brown horse",
+        "D. a red fox"
+      ],
+      "answer": "B",
+      "explanation": "Black colour surface is the best emitter of radiation."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "",
+      "question": "Arrange the following materials from the poorest conductor to the best conductor in order.\n(1) air\n(2) copper\n(3) vacuum\n(4) water",
+      "options": [
+        "A. (1), (3), (2), (4)",
+        "B. (1), (3), (4), (2)",
+        "C. (3), (1), (2), (4)",
+        "D. (3), (1), (4), (2)"
+      ],
+      "answer": "D",
+      "explanation": "Vacuum does not conduct heat, therefore it is the poorest. Air is a gas which is poor conductor. Water is a liquid which does not conduct heat well, but the conduction is better than air. Copper is a solid which is the best conductor."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "",
+      "question": "The radiators on motor cars are painted black. What is the reason behind ?",
+      "options": [
+        "A. It will not get dirty easily.",
+        "B. Black surface is a good emitter of heat.",
+        "C. Black surface is a good conductor of heat.",
+        "D. Black surface is more beautiful."
+      ],
+      "answer": "B",
+      "explanation": "Black surface is a good emitter of radiation, thus heat can be emitted quickly."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following is NOT an application of the poor conductor of heat ?",
+      "options": [
+        "A. wooden handles of frying pans",
+        "B. fur of the animals",
+        "C. cooling fins of the engine radiators",
+        "D. double glazing of windows"
+      ],
+      "answer": "C",
+      "explanation": "A. Wood is a poor conductor. It is used so that heat cannot conduct well to the handles from the hot pans.\nB. The fur of the animals traps air and is poor conductor of heat. They prevent heat lost from the bodies of animals to the surrounding air.\nC. Cooling fins of the engine radiators are made of good conductors to conduct away heat quickly.\nD. Double glazing window contains air between two sheets of glass. It can reduce heat flow across the window by conduction."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following correctly describes shiny surfaces concerning infra-red radiation ?",
+      "options": [
+        "A. They are good absorbers and good emitters.",
+        "B. They are good absorbers but poor emitters.",
+        "C. They are poor absorbers and poor emitters.",
+        "D. They are poor absorbers but good emitters."
+      ],
+      "answer": "C",
+      "explanation": "Shiny surfaces are both poor absorber and poor emitter of infra-red radiation."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "",
+      "question": "A metal rod and a rubber rod are at the same temperature. When they are held in the hand, the metal rod \"feels\" colder than the rubber rod. The best explanation for this observation should be",
+      "options": [
+        "A. metal has a higher melting point than rubber.",
+        "B. metal has a lower specific heat capacity than rubber.",
+        "C. metal is a better conductor of heat than rubber.",
+        "D. metal is a better absorber of heat than rubber."
+      ],
+      "answer": "C",
+      "explanation": "Since metal is a better conductor of heat, it conducts heat quickly away from the hand, thus the hand feels cold."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following correctly describes dull surfaces concerning infra-red radiation ?",
+      "options": [
+        "A. They are good absorbers and good emitters.",
+        "B. They are good absorbers but poor emitters.",
+        "C. They are poor absorbers and poor emitters.",
+        "D. They are poor absorbers but good emitters."
+      ],
+      "answer": "A",
+      "explanation": "Dull surfaces are both good absorber and good emitter of infra-red radiation."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "",
+      "question": "A bowl of hot soup is placed in air. Which of the following transfer processes would carry away the energy from the soup to cool it down ?\n(1) conduction\n(2) convection\n(3) radiation",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Heat is conducted away from the bowl to the surrounding air.\n(2) Above the soup, convection currents form to carry away the energy from the soup.\n(3) The soup emits infra-red radiation to lose energy."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following substances is the best conductor of heat ?",
+      "options": [
+        "A. vacuum",
+        "B. air",
+        "C. water",
+        "D. iron"
+      ],
+      "answer": "D",
+      "explanation": "Iron is metal, all metals are good conductors, thus iron is the best conductor of heat among the given substances."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following process can heat be transferred in a vacuum ?\n(1) conduction\n(2) convection\n(3) radiation",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Conduction requires a medium (solid, liquid or gas) to transfer heat.\n(2) Convection requires a fluid (liquid or gas) to form a convection current.\n(3) Radiation transfers heat by infra-red radiation which can travel through vacuum."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "",
+      "question": "The above figure shows a simple solar heater. What type of material should be used for the pipe to give the hottest water from the heater ?",
+      "image": "images/q21.png",
+      "options": [
+        "A. Plastic painted white",
+        "B. Plastic painted black",
+        "C. Copper painted white",
+        "D. Copper painted black"
+      ],
+      "answer": "D",
+      "explanation": "Copper is a good conductor. It should be used so that heat can conduct well from the pipe into the water. Black surface is a good absorber of radiation. The surface should be painted black to absorb more heat by radiation."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "",
+      "question": "Normally, the conduction of heat through a substance depends on its state. Which of the following correctly arranges the three states from the poorest conductor to the best conductor ?",
+      "options": [
+        "A. gas  liquid  solid",
+        "B. solid  gas  liquid",
+        "C. gas  solid  liquid",
+        "D. liquid  gas  solid"
+      ],
+      "answer": "A",
+      "explanation": "Gas is the poorest conductor. Solid is the best conductor among the three states of substances."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "",
+      "question": "When a match is placed near the flame of a Bunsen burner as shown, it is found that the match does not ignite. Which of the following is the best reason ?",
+      "image": "images/q23.png",
+      "options": [
+        "A. The temperature of the flame is not high enough.",
+        "B. Air is not a good conductor of heat.",
+        "C. There is no convection current near the flame.",
+        "D. There is no radiation from the flame."
+      ],
+      "answer": "B",
+      "explanation": "Since air is not a good conductor, heat cannot be conducted well to the match. Thus the temperature of the match is not high enough to be ignited."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "",
+      "question": "In a hot summer day, Peter wears white shirt and black trousers. When he stands under the sun, he feels that his feet are hotter than his back. Which of the following is the possible reason ?",
+      "options": [
+        "A. The white shirt emits less infra-red radiation than the black trousers.",
+        "B. The white shirt emits more infra-red radiation than the black trousers.",
+        "C. The white shirt absorbs less infra-red radiation than the black trousers.",
+        "D. The white shirt absorbs more infra-red radiation than the black trousers."
+      ],
+      "answer": "C",
+      "explanation": "Since the white shirt is a poor absorber of radiation, it absorbs less heat than the black trousers which is a good absorber of radiation."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "",
+      "question": "In the diagram shown, a piece of metal gauze is used to keep the ice at the bottom of the test tube. The upper part of the test tube is then heated until the water boils. However, the ice still exists at the bottom. Which of the followings are the possible reasons ?\n(1) Water is not a good conductor of heat.\n(2) Convection can hardly be set up between boiling water and ice.\n(3) The metal gauze prevents heat from conducting to the ice.",
+      "image": "images/q25.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) As water is not a good conductor of heat, heat is not easy to conduct from the top to bottom of tube.\n(2) Since the hot water is at the top and ice at bottom, convection current can hardly be set up between them.\n(3) Metal gauze is a good conductor. It does not prevent heat to be conducted."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "",
+      "question": "A vacuum can prevent heat transfer by\n(1) conduction\n(2) convection\n(3) radiation",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Conduction requires a medium to transfer heat. Thus, there is no conduction in vacuum.\n(2) Convection requires a fluid to transfer heat. Thus, there is no convection in vacuum.\n(3) Radiation can take place in vacuum."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "",
+      "question": "In a vacuum flask, the inside walls have silvery surface. The main purpose of this design is to reduce heat transfer by",
+      "image": "images/q27.png",
+      "options": [
+        "A. conduction only.",
+        "B. radiation only.",
+        "C. conduction and convection only.",
+        "D. convection and radiation only."
+      ],
+      "answer": "B",
+      "explanation": "Silvery surfaces are poor emitter of radiation."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "",
+      "question": "Billy wants to set up a convection current inside the water in a metal tank. Which of the following methods can achieve this ?\n(1) Heat the water at A.\n(2) Cool the water at A.\n(3) Cool the water at B.",
+      "image": "images/q28.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) If the water at A is heated, the hot water has no place to rise to form convection currents.\n(2) If the water at A is cooled, the cold water sinks to form convection currents.\n(3) If the water at B is cooled, the cold water has no place to sink to form convection currents."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "",
+      "question": "A beaker of water is heated by a flame placed at the bottom. Which diagram below best shows the convection currents ?",
+      "image": "images/q29_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "The hot water rises to the top and then flows to the sides of the beaker to form convection currents."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "",
+      "question": "In a water heating system, the hot water from the heater flows to the tap through water pipes. However, heat is lost during the flowing process. Which of the following statements are correct concerning the flowing process ?\n(1) Heat is lost through the walls of the pipes by conduction.\n(2) Heat is lost through the surrounding air by convection.\n(3) Heat is lost to the surrounding by radiation.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Some heat is lost by conduction through the walls of the pipes.\n(2) Since the temperature of the pipe should be higher than the room temperature, air around the pipe is heated and rises to form convection currents.\n(3) All warm objects would emit heat by radiation."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "",
+      "question": "The following figure shows the design of the top of a house. What material should be used to cover the roof of the house in order to keep the house cooler in a hot day under the Sun ?",
+      "image": "images/q31.png",
+      "options": [
+        "A. a layer of red brick",
+        "B. a layer of dark soil",
+        "C. a layer of black paint",
+        "D. a layer of white paint"
+      ],
+      "answer": "D",
+      "explanation": "White colour surfaces are poor absorbers of radiation."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "",
+      "question": "The following figure shows the design of the top of a house. Fibre is used to separate the roof and the ceiling. How may fibre help to prevent heat from passing through the ceiling ?",
+      "image": "images/q31.png",
+      "options": [
+        "A. Fibre allows air to pass through easily.",
+        "B. Fibre traps air.",
+        "C. Fibre is cold.",
+        "D. Fibre is light in colour."
+      ],
+      "answer": "B",
+      "explanation": "Fibre traps air to become a poor conductor of heat."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "",
+      "question": "Which of the following correctly explains the main reason for the heat to be transferred in the process of convection ?",
+      "options": [
+        "A. The heat is carried away by infra-red radiation.",
+        "B. The process is achieved due to the temperature difference in a solid.",
+        "C. The process is achieved due to the density difference in a fluid.",
+        "D. The process is achieved due to the vibration of molecules."
+      ],
+      "answer": "C",
+      "explanation": "For convection current to be formed, the fluid must have different densities at different temperatures so that hot fluid rises and cold fluid sinks."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "",
+      "question": "In the design of a solar heater, the panels are painted black in colour. What is the reason behind ?",
+      "options": [
+        "A. To make the panel become good conductor.",
+        "B. To allow convection to take place.",
+        "C. To improve the absorption of infra-red radiation.",
+        "D. To improve the emission of infra-red radiation."
+      ],
+      "answer": "C",
+      "explanation": "The panels of a solar heater is painted black since black surface is good absorber, it can absorb more heat by radiation."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "",
+      "question": "Two identical metal plates, one painted with white colour and the other painted with black colour, are placed at equal distances from a radiant heater as shown. After some time, which metal plate absorbs more energy and which metal plate emits more energy ?",
+      "image": "images/q35.png",
+      "options": [
+        "A. Metal plate that absorbs more energy: white | Metal plate that emits more energy: white",
+        "B. Metal plate that absorbs more energy: white | Metal plate that emits more energy: black",
+        "C. Metal plate that absorbs more energy: black | Metal plate that emits more energy: white",
+        "D. Metal plate that absorbs more energy: black | Metal plate that emits more energy: black"
+      ],
+      "answer": "D",
+      "explanation": "Black surfaces are both good absorber and good emitter of radiation."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 1",
+      "question": "Cynthia places a carpet on a tile floor. After a while, she stands in bare feet with one foot on the tile floor and the other on the carpet as shown. She feels that the tile floor is colder than the carpet. Which of the following best explains this phenomenon ?",
+      "image": "images/q36.png",
+      "options": [
+        "A. The tile is a better insulator of heat than the carpet.",
+        "B. The tile is at a lower temperature than the carpet.",
+        "C. The specific heat capacity of the tile is smaller than that of the carpet.",
+        "D. Energy transfers from Cynthia's foot to the tile at a greater rate than that to the carpet."
+      ],
+      "answer": "D",
+      "explanation": "A. The tile is a better conductor of heat than the carpet, not better insulator.\nB. Both the tile and the carpet are at the same temperature of the surroundings.\nC. For a fixed amount of energy transfer and same mass, smaller value of specific heat capacity would cause greater rise of temperature. But in this case, the energy is transferred from the foot continuously with different rate.\nD. Since the tile is a better conductor than the carpet, heat is transferred from the foot to the tile at a greater rate than that to the carpet; thus the tile floor is felt colder."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 1",
+      "question": "Two identical scoops of ice-cream are transferred from a refrigerator into paper cup X and vacuum flask Y shown above. Under room temperature, the time required for the ice-cream in the containers to melt completely is tX and tY respectively. What is the expected result and explanation ?",
+      "image": "images/q37.png",
+      "options": [
+        "A. tX > tY as the vacuum flask reduces heat loss to the surroundings.",
+        "B. tX > tY as the vacuum flask retains the heat.",
+        "C. tY > tX as the vacuum flask keeps things cold by releasing heat into the surroundings.",
+        "D. tY > tX as the vacuum flask reduces the rate of heat gain from the surroundings."
+      ],
+      "answer": "D",
+      "explanation": "The vacuum flask Y takes longer time for the ice-cream to melt completely since the vacuum flask can reduce the heat transfer with the surroundings, thus reduce the rate of heat gain from the surroundings."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 1",
+      "question": "A driver parks his car outdoor under the sun. After parking, he switches off the engine of the car. Two hours later when he gets back into the car, he feels that the inside of the car is far hotter than outside. The best explanation is",
+      "options": [
+        "A. the car's engine is still generating heat after the engine has been switched off.",
+        "B. the car's metal parts absorb infra-red radiation at a faster rate than the surroundings.",
+        "C. the glass windows of the car trap infra-red radiation and a greenhouse effect results.",
+        "D. the surrounding air is a good insulator of heat which reduces heat loss by conduction."
+      ],
+      "answer": "C",
+      "explanation": "A. The car's engine would stop giving out heat when the engine has been cooled down after some time when the engine has been switched off.\nB. The car's metal parts absorb infra-red radiation would only cause the metal body of the car hot, but not the temperature inside the car.\nC. Infra-red radiation from the Sun can pass through the window to heat up the air inside the car, but the infra-red radiation inside the car cannot pass through the window and is trapped inside. This is the greenhouse effect.\nD. Heat is trapped inside the car by greenhouse effect. Heat loss by conduction is not the main reason."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 1",
+      "question": "Some icy cold liquid is kept cold inside a vacuum flask. Which statements are correct ?\n(1) The flask's cork stopper reduces heat gain from the surroundings.\n(2) The silver coating on the inner surface of the glass wall is a good reflector of infra-red.\n(3) The vacuum between the double glass walls reduces heat gain by radiation.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) The cork stopper is a poor conductor, it can reduce heat gain from the surrounding air by conduction. The stopper can reduce heat gain from the surroundings by convection.\n(2) The silver coating is a good reflector of infra-red and thus reduce heat gain by radiation.\n(3) Vacuum cannot reduce heat gain by radiation, it can only reduce heat gain by conduction and convection."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 1",
+      "question": "A heater is installed at the centre of a fully filled cubic water tank. Temperature sensors P, Q, R and S are fixed at the respective centres of the top, left, right and bottom surfaces of the tank. After the heater is switched on for a short duration, which pair of sensors below would indicate the largest temperature difference ?",
+      "image": "images/q40.png",
+      "options": [
+        "A. Q and R",
+        "B. R and S",
+        "C. Q and S",
+        "D. P and R"
+      ],
+      "answer": "D",
+      "explanation": "Hot water heated by the heater rises to the top by convection, so sensor P at the top has the highest temperature, while the sides and bottom remain cooler."
+    },
+    {
+      "id": 41,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 3",
+      "question": "Read the following passage about thermal flasks and answer the questions that follow.\n\nWorking principles of thermal flasks\nThermal flasks are used to store hot liquids and can keep them warm for a period of time. Insulating by foam and insulating by vacuum are two common ways of making thermal flasks.\nFor a thermal flask applying insulation by foam, a layer of foam is used to wrap the container (see Figure 1). Both the foam and the air trapped inside the foam are poor conductors of heat. Also, the air inside the foam is broken into many tiny bubbles, which reduce convection of air inside the foam. Heat transfer through foam is therefore pretty slow.\nFor a thermal flask applying insulation by vacuum, there is a vacuum between the double glass walls of the container (see Figure 2). The heat insulation of vacuum is better than that of foam. Furthermore, the inner surface of walls of the glass container is painted silvery to reduce heat transfer. As glass is fragile, the glass container is protected by an outer case with an insulated support.\n\n(a) Explain how the foam reduces heat transfer by conduction and convection. (2 marks)\n(b) Explain why the heat insulation of vacuum between the double glass walls is better than that of foam. (2 marks)\n(c) State ONE design in the vacuum flask shown in Figure 2 that helps to reduce heat loss by radiation. (1 mark)\n(d) Can a thermal flask also store cold liquids and keep them cold for a period of time ? Explain your answer. (2 marks)",
+      "images": [
+        "images/q41.png"
+      ],
+      "marking_scheme": "(a) Foam is a poor conductor of heat. [1]\nThe small air bubbles inside the foam reduce the air convection. [1]\n(b) Vacuum does not have air, thus no conduction of heat. [1]\nVacuum does not have air, thus no air convection. [1]\n(c) The vacuum flask has silvery surface to reduce radiation. [1]\n(d) Yes ! [1]\nSince the thermal flask can reduce heat transfer, the liquid can be kept cold for a period of time. [1]"
+    },
+    {
+      "id": 42,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 3",
+      "question": "Describe how to use the apparatus as shown in the Figure below to conduct an experiment to demonstrate the convection of air current. (4 marks)",
+      "images": [
+        "images/q42.png"
+      ],
+      "marking_scheme": "Put the candle in the glass and light up the candle with the lighter. [1]\nPut the lighted joss stick inside the other side of the glass. [1]\nObserve the movement of the smoke. [1]\nThe smoke from the joss stick moves through the bottom of the separator and rises on the side of the candle. [1]"
+    },
+    {
+      "id": 43,
+      "type": "long",
+      "year": "",
+      "question": "The above figure shows a vacuum flask used for keeping hot liquids warm.\n(a) What is the use of the stopper placed at the top of the flask ? (2 marks)\n(b) Why do the inside walls of the flask have silvery surfaces ? (2 marks)\n(c) Why is the space between the inner wall and outer wall vacuum ? (2 marks)",
+      "images": [
+        "images/q43.png"
+      ],
+      "marking_scheme": "(a) To reduce heat lost by convection [1] and conduction. [1]\n(b) To reduce heat lost by radiation, [1] since silvery surface is a poor emitter of radiation. [1]\n(c) To reduce heat lost by conduction [1] and convection. [1]"
+    },
+    {
+      "id": 44,
+      "type": "long",
+      "year": "",
+      "question": "The figure above shows a simple solar heater.\n(a) (i) Why should the inner wall of the heater and surface of the pipe be blackened ? (2 marks)\n(ii) The heater is covered by a sheet of glass. Give one reason for this. (1 mark)\n(iii) Suggest one material suitable for the lagging. (1 mark)\n(b) When water flows through the pipe in the solar heater at a rate of 0.01 kg s^-1, its temperature rises by 7°C. (Specific heat capacity of water = 4200 J kg^-1 °C^-1)\n(i) Find the power supplied by the heater. (3 marks)\n(ii) If the rate of flow of water were reduced to 0.04 kg min^-1, find the increase in temperature. Briefly comment on your answer. (4 marks)",
+      "images": [
+        "images/q44.png"
+      ],
+      "marking_scheme": "(a) (i) To ensure maximum amount of heat absorbed [1] since blackened surface is a good absorber of infra-red radiation. [1]\n(ii) To prevent cooling by convection. [1] OR To trap heat by greenhouse effect. [1]\n(iii) Any ONE of the followings : <OR any other suitable insulator> [1]\n* cotton wool\n* foam\n* polystyrene\n(b) (i) By Pt = mcΔT [1]\nP (1) = (0.01) × (4200) × (7) [1]\nP = 294 W [1]\n(ii) In 1 minute, heat supplied by the heater = Pt = (294) (1 × 60) = 17640 J [1]\nBy E = mcΔT\n(17640) = (0.04) (4200) ΔT' [1]\nΔT' = 105°C [1]\nThis is impossible because water would boil at 100°C. [1]"
+    },
+    {
+      "id": 45,
+      "type": "long",
+      "year": "",
+      "question": "The above figure shows a solar panel used to heat water.\n(a) State the process by which energy is transferred\n(i) from the sun to the outside of the pipe in the solar panel ; (1 mark)\n(ii) from the outside of the pipe to the water inside it. (1 mark)\n(b) The following is a list of materials which are proposed to be used as the pipe material that contains the water.\n\"polished copper, glass, white plastic, black plastic, black-painted copper\"\nSuggest the most suitable material for the pipe. Give two reasons to support your choice. (3 marks)",
+      "images": [
+        "images/q45.png"
+      ],
+      "marking_scheme": "(a) (i) radiation [1]\n(ii) conduction [1]\n(b) The most suitable material is black-painted copper. [1]\nBlack surface is a good absorber of radiation, thus more solar energy can be absorbed. [1]\nCopper is a good conductor, thus heat can be conducted well from the pipe to the water. [1]"
+    }
+  ]
+}

@@ -1,0 +1,2742 @@
+{
+  "topic": "Mechanics - Newton's Laws",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 10",
+      "question": "A spring balance suspended from the ceiling of a lift registers the weight of a 20 kg body as 150 N. The lift is probably",
+      "options": [
+        "A. ascending with uniform velocity.",
+        "B. ascending with uniform acceleration.",
+        "C. descending with uniform velocity.",
+        "D. descending with uniform acceleration."
+      ],
+      "answer": "D",
+      "explanation": "Actual weight = mg = 20 × 9.81 = 196 N. Since the apparent weight R = 150 N < mg, the net force and acceleration are downwards, so the lift is descending with uniform acceleration."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 7",
+      "question": "A horizontal force F is applied to a block of mass M on a rough horizontal surface. The acceleration of the block is a. If the force is changed to 2F and the frictional force remains unchanged, then the acceleration of the block will be",
+      "image": "images/q2.png",
+      "options": [
+        "A. greater than 2a.",
+        "B. equal to 2a.",
+        "C. between a and 2a.",
+        "D. less than a."
+      ],
+      "answer": "A",
+      "explanation": "F - f = Ma ⇒ 2F = 2f + 2Ma. With 2F applied: 2F - f = Ma' ⇒ f + 2Ma = Ma' ⇒ a' = 2a + f/M > 2a."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 8",
+      "question": "In the figure shown, X and Y are blocks of mass 1 kg and 2 kg respectively. S is a spring balance of negligible mass and P is a smooth pulley fixed at the top of two smooth inclined planes. What is the reading of S when X is held stationary by an external force?",
+      "image": "images/q3.png",
+      "options": [
+        "A. 4.9 N",
+        "B. 9.8 N",
+        "C. 14.7 N",
+        "D. 19.6 N"
+      ],
+      "answer": "B",
+      "explanation": "Since Y is stationary, tension T = mg sin 30° = 2 × 9.81 × 0.5 = 9.81 N ≈ 9.8 N. Reading of S = T = 9.8 N."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 3",
+      "question": "Two blocks A and B of masses m₁ and m₂ respectively are connected by a light spring on a horizontal frictionless table. The spring is stretched by moving the blocks apart. What is the ratio of the acceleration of A to that of B at the moment when they are released?",
+      "image": "images/q4.png",
+      "options": [
+        "A. m₁ : m₂",
+        "B. m₂ : m₁",
+        "C. m₁² : m₂²",
+        "D. m₂² : m₁²"
+      ],
+      "answer": "B",
+      "explanation": "The spring exerts equal and opposite forces F on A and B. Since F = ma is constant in magnitude, a ∝ 1/m ⇒ a_A / a_B = m₂ / m₁."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 4",
+      "question": "An object is resting on a rough plane inclined at an angle θ to the horizontal. As θ gradually increases, the frictional force acting on the object before sliding occurs is directly proportional to",
+      "image": "images/q5.png",
+      "options": [
+        "A. 1",
+        "B. θ",
+        "C. sin θ",
+        "D. cos θ"
+      ],
+      "answer": "C",
+      "explanation": "At rest on the inclined plane, forces along the plane are balanced: f = mg sin θ ⇒ f ∝ sin θ."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 9",
+      "question": "An object is projected up a smooth inclined plane with an initial velocity u. Which of the following graphs best represents the variation of the displacement s of the object along the plane with time t?",
+      "images": [
+        "images/q6a.png",
+        "images/q6b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "Slope of s-t graph = velocity. Moving up, it decelerates (positive decreasing slope to 0 at highest point); then it accelerates downwards (slope becomes increasingly negative)."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 6",
+      "question": "Five blocks of equal mass A, B, C, D and E are connected by four identical strings, S₁, S₂, S₃ and S₄ as shown in the figure above. They are made to slide on a smooth horizontal surface by a steadily increasing force F applied to block A. Which of the strings is most likely to break first?",
+      "image": "images/q7.png",
+      "options": [
+        "A. S₁",
+        "B. S₂",
+        "C. S₃",
+        "D. S₄"
+      ],
+      "answer": "A",
+      "explanation": "T₄ = ma, T₃ = 2ma, T₂ = 3ma, T₁ = 4ma. String S₁ has the greatest tension, so it breaks first."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 3",
+      "question": "A body of mass M rests in equilibrium on a plane inclined at an angle θ to the horizontal. What is the frictional force acting on the body?",
+      "image": "images/q8.png",
+      "options": [
+        "A. zero",
+        "B. Mg",
+        "C. Mg sin θ",
+        "D. Mg cos θ"
+      ],
+      "answer": "C",
+      "explanation": "In equilibrium along the inclined plane, f = Mg sin θ."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 4",
+      "question": "A trolley of mass 1 kg placed on a smooth horizontal table is connected by two light strings to blocks A and B of masses 0.75 kg and 0.25 kg respectively, as shown in the figure. X and Y are frictionless pulleys. When the system is released, what will be its acceleration?",
+      "image": "images/q9.png",
+      "options": [
+        "A. 0 m s⁻²",
+        "B. 1.0 m s⁻²",
+        "C. 2.5 m s⁻²",
+        "D. 5.0 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "By F_net = ma: (0.75 × 9.81) - (0.25 × 9.81) = (0.75 + 1 + 0.25)a ⇒ a = 2.45 m s⁻² ≈ 2.5 m s⁻²."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 5",
+      "question": "A constant force directed to the left is acting on a body which is initially travelling to the right. Which of the graphs below best represents the velocity-time graph of the body?",
+      "image": "images/q10.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "Constant leftward force gives constant negative acceleration (constant negative slope). Velocity decreases from positive, passes 0, and becomes negative."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 7",
+      "question": "A trolley on a smooth horizontal surface is pulled by two forces P and Q in the direction as shown in the figure. The magnitude of P and Q are 2 N and 1 N respectively. If the mass of the trolley is 1 kg, the acceleration of the trolley is",
+      "image": "images/q11.png",
+      "options": [
+        "A. 0.15 m s⁻² towards the left",
+        "B. 2.24 m s⁻² towards the left",
+        "C. 0.73 m s⁻² towards the right",
+        "D. 0.15 m s⁻² towards the right"
+      ],
+      "answer": "C",
+      "explanation": "P cos 30° - Q = ma ⇒ 2 cos 30° - 1 = 1 × a ⇒ a = 0.73 m s⁻² towards the right."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 8",
+      "question": "The net force acting on a particle is zero. Which of the statements below concerning the motion of the particle may be true?",
+      "options": [
+        "A. The particle is swinging to and fro.",
+        "B. The particle is decelerating in a straight line.",
+        "C. The particle is moving in a circle with constant speed.",
+        "D. The particle is moving with constant velocity."
+      ],
+      "answer": "D",
+      "explanation": "Zero net force means zero acceleration, so the particle is either at rest or moving with constant velocity."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 1",
+      "question": "A person in a lift, which is ascending at a velocity of 10 m s⁻¹, releases a ball. What is the velocity of the ball with respect to the earth at the moment when the ball is released?",
+      "options": [
+        "A. 10 m s⁻¹ upwards",
+        "B. 10 m s⁻¹ downwards",
+        "C. 20 m s⁻¹ upwards",
+        "D. 20 m s⁻¹ downwards"
+      ],
+      "answer": "A",
+      "explanation": "Due to inertia, at the moment of release the ball has the same velocity as the lift: 10 m s⁻¹ upwards."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 9",
+      "question": "The graph shows the variation of velocity v with time t when a metal ball is released from rest and allowed to fall vertically under gravity through oil. Which of the following statements concerning the motion of the ball is/are correct?\n(1) The velocity of the ball decreases with time.\n(2) The acceleration of the ball decreases with time.\n(3) The ball stops falling after 4 s.",
+      "image": "images/q14.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Velocity increases up to 10 m s⁻¹.\n(2) True: Slope (acceleration) decreases with time.\n(3) False: After 4 s it moves at terminal velocity 10 m s⁻¹, not zero."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 1",
+      "question": "If the engine of a rocket travelling in space is turned off, the rocket will",
+      "options": [
+        "A. stop moving.",
+        "B. continue to move with uniform velocity.",
+        "C. continue to move with decreasing velocity.",
+        "D. continue to move with uniform acceleration."
+      ],
+      "answer": "B",
+      "explanation": "With engine turned off in space, there is no net force (zero acceleration), so by inertia it continues to move with uniform velocity."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 7",
+      "question": "Two blocks A and B of masses 1 kg and 1.5 kg respectively are resting on a smooth horizontal surface and are linked by a string. They are pulled by a force of 10 N as shown in the diagram. What are the tensions T₁ and T₂?",
+      "image": "images/q16.png",
+      "options": [
+        "A. Tension T₁: 10 N | Tension T₂: 10 N",
+        "B. Tension T₁: 10 N | Tension T₂: 6 N",
+        "C. Tension T₁: 10 N | Tension T₂: 4 N",
+        "D. Tension T₁: 6 N | Tension T₂: 4 N"
+      ],
+      "answer": "B",
+      "explanation": "Spring balance reads T₁ = 10 N. For system (A + B): 10 = (1 + 1.5)a ⇒ a = 4 m s⁻². For block B: T₂ = m_B a = 1.5 × 4 = 6 N."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 10",
+      "question": "A block is given an initial velocity up a smooth inclined plane. Which graph below shows the acceleration of the block against time? (The upward direction of motion along the plane is taken as positive.)",
+      "images": [
+        "images/q17a.png",
+        "images/q17b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "Resultant force along smooth plane is mg sin θ downwards, so acceleration is -g sin θ (constant negative value) throughout."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 5",
+      "question": "The system of pulleys and blocks is at rest. What is the tension in string S? (Neglect all friction and the masses of the strings and pulleys.)",
+      "image": "images/q18.png",
+      "options": [
+        "A. 9.8 N",
+        "B. 19.6 N",
+        "C. 29.4 N",
+        "D. 39.2 N"
+      ],
+      "answer": "C",
+      "explanation": "For the pulley attached to the 6 kg block: 2T = mg = 6 × 9.81 ⇒ T = 29.4 N. Since the 2 kg block is at rest, tension in S = T = 29.4 N."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 3",
+      "question": "Which of the following motions of a given mass requires the greatest force P? (Assume that the surface is smooth.)",
+      "image": "images/q19.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "P - mg sin θ = ma ⇒ P = mg sin θ + ma. Largest θ (60°) and largest a (1 m s⁻²) gives the greatest P (D)."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 3",
+      "question": "Which of the following statements is/are true? A man in a lift feels heavier when the lift is moving\n(1) upwards with acceleration.\n(2) upwards with retardation.\n(3) downwards with retardation.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "The man feels heavier when R > mg, i.e., acceleration is upwards. Moving upwards with acceleration (1) and downwards with retardation (3) both have upward acceleration."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 8",
+      "question": "An object is subject to a resultant force (F) which varies with time (t) as shown in the diagram above. Which of the following graphs correctly shows the variation of its speed (v) with time (t)?",
+      "images": [
+        "images/q21a.png",
+        "images/q21b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "Slope of v-t graph = a ∝ F. Before t = T, F is positive constant ⇒ v increases linearly; after t = T, F = 0 ⇒ v remains constant (horizontal line)."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 1",
+      "question": "Three blocks of equal mass are placed on a smooth horizontal surface as shown above. A constant force F is applied to block A so that the three blocks move towards the right with the same acceleration. The resultant force acting on block B is",
+      "image": "images/q22.png",
+      "options": [
+        "A. 0",
+        "B. 1/3 F",
+        "C. 1/2 F",
+        "D. 2/3 F"
+      ],
+      "answer": "B",
+      "explanation": "Since the three blocks have equal mass and same acceleration, they experience the same net force: F_B = F / 3."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 4",
+      "question": "Y has a linear relationship with time as shown. Y may represent\n(1) the speed of a body starting from rest under a constant force.\n(2) the distance travelled by a body at constant speed.\n(3) the acceleration of a body falling from rest.",
+      "image": "images/q23.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: Constant force ⇒ constant acceleration ⇒ v = at (linear through origin).\n(2) True: Constant speed ⇒ s = vt (linear through origin).\n(3) False: Acceleration under gravity is constant (horizontal line)."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 9",
+      "question": "A force F is applied to a block of mass 1 kg as shown below. The greatest value of F for the block to remain at rest is 11 N. What would be the motion of the block if F is not applied?\n(Take the acceleration due to gravity to be 10 m s⁻².)",
+      "image": "images/q24.png",
+      "options": [
+        "A. remaining at rest",
+        "B. sliding down with constant velocity",
+        "C. sliding down with an acceleration of 1 m s⁻²",
+        "D. sliding down with an acceleration of 5 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "With F = 11 N: F = f_max + mg sin 30° ⇒ 11 = f_max + 1(10)(0.5) ⇒ f_max = 6 N. Without F, downward component = mg sin 30° = 5 N < 6 N, so the block remains at rest."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 10",
+      "question": "A man of weight W stands inside a lift which is moving upwards with a constant speed. If the force exerted by the floor on the man is R, which of the below statements is/are correct?\n(1) R is greater than W in magnitude.\n(2) R and W are in opposite directions.\n(3) R and W form an action and reaction pair according to Newton's third law.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Constant speed ⇒ R = W.\n(2) True: R is upwards, W is downwards.\n(3) False: Both act on the same body (the man), so they are not an action-reaction pair."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 2",
+      "question": "Two blocks of equal mass are placed on a smooth horizontal surface as shown above. A constant force of 12 N is applied to block A so that the two blocks move towards the right together. The force acting on A by B is",
+      "image": "images/q26.png",
+      "options": [
+        "A. 6 N to the left.",
+        "B. 6 N to the right.",
+        "C. 12 N to the left.",
+        "D. 12 N to the right."
+      ],
+      "answer": "A",
+      "explanation": "Whole system: 12 = (2M)a ⇒ a = 6/M. Force on B by A = Ma = 6 N to the right, so force on A by B = 6 N to the left."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 7",
+      "question": "The diagram above shows the variation of the net force acting on an object which is initially at rest. Which of the following velocity-time graphs correctly describes the motion of the object?",
+      "images": [
+        "images/q27a.png",
+        "images/q27b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "Before t = t₁, F = 0 ⇒ v = 0 (horizontal line at 0). After t = t₁, F is positive constant ⇒ v increases linearly (B)."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 8",
+      "question": "Two identical blocks X and Y are connected by a light string passing over a smooth pulley as shown above. The two blocks are released from rest. After a while, the string breaks. Which of the following correctly describes the motion of the blocks immediately after the string breaks? (Take the acceleration due to gravity to be 10 m s⁻²)",
+      "image": "images/q28.png",
+      "options": [
+        "A. X: stops moving | Y: accelerates at 5 m s⁻²",
+        "B. X: moves with constant velocity | Y: accelerates at 5 m s⁻²",
+        "C. X: moves with constant velocity | Y: accelerates at 10 m s⁻²",
+        "D. X: decelerates at 5 m s⁻² | Y: accelerates at 10 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "After the string breaks, no net horizontal force acts on X on the smooth table, so X moves with constant velocity; Y falls freely with g = 10 m s⁻²."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 9",
+      "question": "In the diagram above, blocks A and B are connected by a light inextensible string and rest on a smooth horizontal table. The masses of A and B are 2 kg and 3 kg respectively. Block A is pulled by a force of 2 N. Find the tension in the string S.",
+      "image": "images/q29.png",
+      "options": [
+        "A. 0.4 N",
+        "B. 0.8 N",
+        "C. 1.0 N",
+        "D. 1.2 N"
+      ],
+      "answer": "D",
+      "explanation": "Whole system: 2 = (3 + 2)a ⇒ a = 0.4 m s⁻². For block B: T = m_B a = 3 × 0.4 = 1.2 N."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 10",
+      "question": "Which of the following pairs of forces F₁ and F₂ is/are action and reaction pair(s) according to the Newton's third law of motion?\n(1) F₁ = Weight of the block, F₂ = Reaction from the floor\n(2) F₁ = Weight of the ball, F₂ = Tension of the string\n(3) F₁ = Electric force acting on the negative charge, F₂ = Electric force acting on the positive charge",
+      "image": "images/q30.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) & (2) False: Both forces act on the same object. (3) True: F₁ acts on the negative charge and F₂ acts on the positive charge (two different bodies)."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 6",
+      "question": "A man of mass 50 kg is standing in a lift. If the lift is falling freely, which of the following statements is/are true?\n(1) The weight of the man is 0 N.\n(2) The force acting on the floor of the lift by the man is 491 N.\n(3) The force acting on the man by the floor of the lift is 0 N.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Weight W = mg = 50 × 9.81 = 490.5 N is constant.\n(2) False & (3) True: During free fall, normal reaction R = 0 N."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 2",
+      "question": "A trolley is given a push and runs down a friction-compensated runway. The motion of the trolley is recorded on the paper tape as shown above. Which of the following changes can enable the trolley to produce a paper tape as shown below:\n(1) Giving the trolley a harder initial push.\n(2) Increasing the angle of inclination of the runway.\n(3) Increasing the frequency of the ticker-tape timer.",
+      "images": [
+        "images/q32a.png",
+        "images/q32b.png"
+      ],
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Harder push gives greater uniform velocity (larger even spacing).\n(2) False: Would accelerate (spacing increases).\n(3) False: Higher frequency makes dots closer together."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 4",
+      "question": "Two blocks X and Y of weights 2 N and 8 N respectively are suspended by two light strings as shown in the diagram. A downward force of 4 N is applied to X. Find the tension T₁ and T₂ in the two strings.",
+      "image": "images/q33.png",
+      "options": [
+        "A. T₁: 4 N | T₂: 10 N",
+        "B. T₁: 4 N | T₂: 14 N",
+        "C. T₁: 6 N | T₂: 12 N",
+        "D. T₁: 6 N | T₂: 14 N"
+      ],
+      "answer": "D",
+      "explanation": "T₁ = 4 + W_X = 4 + 2 = 6 N. T₂ = T₁ + W_Y = 6 + 8 = 14 N."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 7",
+      "question": "A car moves with a speed 30 km h⁻¹. The driver applies the brake and the car is stopped in a distance of 12 m. If the car is moving at 60 km h⁻¹, what is the stopping distance? Assume that the same constant braking force is applied in both cases.",
+      "options": [
+        "A. 12 m",
+        "B. 24 m",
+        "C. 48 m",
+        "D. 72 m"
+      ],
+      "answer": "C",
+      "explanation": "Constant braking force ⇒ constant deceleration ⇒ s ∝ u². Thus 12 / s₂ = (30/60)² ⇒ s₂ = 48 m."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 6",
+      "question": "A trolley is placed on a horizontal ground. A force F inclined at an angle θ to the horizontal acts on the trolley. What is the horizontal component of F that pulls the trolley towards the right?",
+      "image": "images/q35.png",
+      "options": [
+        "A. F θ",
+        "B. F sin θ",
+        "C. F cos θ",
+        "D. F / sin θ"
+      ],
+      "answer": "C",
+      "explanation": "Horizontal component = F cos θ."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 2",
+      "question": "Two blocks are connected together by a light string S placed on a smooth horizontal surface. They move with uniform acceleration of 2 m s⁻² under the action of force F. What will the accelerations of the blocks become if S suddenly breaks?",
+      "image": "images/q36.png",
+      "options": [
+        "A. 2 kg block: 6 m s⁻² | 4 kg block: 0 m s⁻²",
+        "B. 2 kg block: 6 m s⁻² | 4 kg block: 2 m s⁻²",
+        "C. 2 kg block: 2 m s⁻² | 4 kg block: 0 m s⁻²",
+        "D. 2 kg block: 0 m s⁻² | 4 kg block: 3 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "Before breaking: F = (4 + 2)(2) = 12 N. After S breaks, 4-kg block has no horizontal force (a = 0 m s⁻²); 2-kg block has F = 12 N ⇒ 12 = 2a ⇒ a = 6 m s⁻²."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 11",
+      "question": "The above diagram shows a block resting on the ground. Which of the following pairs of forces is/are action and reaction pair(s) according to Newton's third law of motion?\n(1) R and W\n(2) W and F\n(3) F and R",
+      "image": "images/q37.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: R and W act on the same block. (2) True: W (Earth on block) and F (block on Earth) are equal, opposite, and act on two different bodies. (3) False: F and R are in the same direction."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 5",
+      "question": "Two objects of different masses are released from rest at the same height. Assume air resistance is negligible. Which of the following statements is/are correct?\n(1) A greater gravitational force is acting on the object with greater mass.\n(2) They take the same time to reach the ground.\n(3) They have equal velocities when they reach the ground.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: W = mg. (2) & (3) True: Both fall with the same acceleration g, so they reach the ground at the same time with the same velocity."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 8",
+      "question": "A block remains at rest on an inclined plane as shown above. Which of the following statements is/are true?\n(1) The frictional force acting by the plane on the block is zero.\n(2) The normal reaction acting by the plane on the block is zero.\n(3) The resultant force acting on the block is zero.",
+      "image": "images/q39.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Friction is needed to prevent sliding. (2) False: Normal reaction exists due to contact. (3) True: At rest ⇒ resultant force is zero."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 6",
+      "question": "A coin and a feather are released from rest in a cylinder which is vacuum as shown. Which of the following is/are correct deductions from this experiment?\n(1) The masses of the coin and the feather are identical in vacuum.\n(2) The coin and the feather fall with the same acceleration in vacuum.\n(3) The forces acting on the coin and the feather in vacuum are identical.",
+      "image": "images/q40.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Coin has larger mass. (2) True: In vacuum, both fall with g. (3) False: Different masses ⇒ different weights W = mg."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 10",
+      "question": "The below diagram shows a man lifting a ball vertically upwards with uniform acceleration.\nLet F₁ be the force acting on the ball by the man,\nF₂ be the force acting on the man by the ball,\nF₃ be the gravitational force acting on the ball.\nWhich of the following correctly describes the relation between the magnitudes of the forces?",
+      "image": "images/q41.png",
+      "options": [
+        "A. F₁ = F₂ > F₃",
+        "B. F₁ = F₃ > F₂",
+        "C. F₁ > F₂ = F₃",
+        "D. F₁ > F₂ > F₃"
+      ],
+      "answer": "A",
+      "explanation": "F₁ and F₂ are an action-reaction pair, so F₁ = F₂. Since the ball accelerates upwards, F₁ > F₃. Thus F₁ = F₂ > F₃."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 5",
+      "question": "Which of the following statements concerning the motion of an object is/are correct?\n(1) A constant unbalanced force is needed to keep an object moving with uniform velocity.\n(2) An increasing unbalanced force is needed to keep an object moving with uniform acceleration.\n(3) An object may remain at rest if there is no unbalanced force acting on it.",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Uniform velocity requires zero net force. (2) False: Uniform acceleration requires a constant net force. (3) True: Zero net force allows rest or uniform velocity."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 3",
+      "question": "Which of the following statements about mass and weight is incorrect?",
+      "options": [
+        "A. Mass is measured in kilograms and weight in newtons.",
+        "B. Mass is a measure of the inertia of an object and weight is a measure of the gravitational pull on it.",
+        "C. The weight of an object at a particular place is proportional to its mass.",
+        "D. Both the mass and weight of an object vary slightly at different places on the earth."
+      ],
+      "answer": "D",
+      "explanation": "Mass is always constant regardless of location; only weight varies slightly with local g."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 9",
+      "question": "Which of the following pairs of forces is/are action and reaction pair(s) according to Newton's third law of motion?\n(1) The weight of a man standing on a chair. and The force acting on the man by the chair.\n(2) The gravitational force acting on the earth by the moon. and The gravitational force acting on the moon by the earth.\n(3) The force exerted by a swimmer on the water to push the water backward. and The force exerted by the water to push the swimmer forward.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Both act on the man. (2) & (3) True: Act on two different interacting bodies in opposite directions."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 4",
+      "question": "A block is placed on a smooth inclined plane. A force P parallel to the inclined plane is applied to the block so that the block moves up the plane. Which of the following diagrams correctly shows all the forces acting on the block?",
+      "images": [
+        "images/q45a.png",
+        "images/q45b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "The block experiences vertical weight downwards, normal reaction perpendicular to the smooth plane, and applied force P. There is no friction on a smooth plane."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 6",
+      "question": "A broken-down car of mass 1000 kg is pulled by a tow-truck and moves at a constant velocity 8 m s⁻¹ along a horizontal road. It is known that the frictional force acting on the car is 500 N. Find the tension in the cable connecting the truck and the car.",
+      "image": "images/q46.png",
+      "options": [
+        "A. 0 N",
+        "B. 500 N",
+        "C. 8000 N",
+        "D. 8500 N"
+      ],
+      "answer": "B",
+      "explanation": "Moving at constant velocity ⇒ zero acceleration ⇒ horizontal forces are balanced: T = f = 500 N."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 8",
+      "question": "A girl in a lift uses a spring balance to measure the weight of an object. The reading of the spring balance is 10 N when the lift is at rest. When the lift is moving, the reading of the spring balance becomes 8 N. Which of the following describes the motion of the lift?",
+      "options": [
+        "A. moving downwards with a uniform velocity",
+        "B. moving upwards with an acceleration",
+        "C. moving downwards with an acceleration",
+        "D. moving downwards with a deceleration"
+      ],
+      "answer": "C",
+      "explanation": "Since R = 8 N < W = 10 N, the net force and acceleration are downwards, so the lift is moving downwards with an acceleration (or upwards with deceleration)."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 7",
+      "question": "Two forces F₁ and F₂ act on a particle P as shown. If a third force F₃ acts on P to keep it in equilibrium, what should be the magnitude of F₃?",
+      "image": "images/q48.png",
+      "options": [
+        "A. 1.4 N",
+        "B. 4.0 N",
+        "C. 4.2 N",
+        "D. 4.5 N"
+      ],
+      "answer": "D",
+      "explanation": "Resultant of F₁ and F₂ has components 2 N right and 4 N up. Thus F₃ = √(2² + 4²) = 4.47 N ≈ 4.5 N."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 9",
+      "question": "Which of the following phenomena can be explained by Newton's first law of motion?\n(1) A passenger in a car tends to move forward when the car suddenly stops.\n(2) A coin and a feather fall with the same acceleration in a vacuum.\n(3) The maximum mass an astronaut can lift on the moon is greater than on earth.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Explained by inertia (Newton's 1st law). (2) False: Explained by Newton's 2nd law (mg = ma ⇒ a = g). (3) False: Explained by smaller gravity on the Moon."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 5",
+      "question": "A light rope is fixed at two poles with the ends A and B at the same level. A T-shirt of weight 2 N is hung at the midpoint C of the rope. The rope depresses such that ∠ACB = 150°. Find the tension in the rope.",
+      "image": "images/q50.png",
+      "options": [
+        "A. 1.0 N",
+        "B. 2.0 N",
+        "C. 3.9 N",
+        "D. 7.7 N"
+      ],
+      "answer": "C",
+      "explanation": "At equilibrium, 2T cos(150°/2) = 2 ⇒ 2T cos 75° = 2 ⇒ T = 3.86 N ≈ 3.9 N."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 4",
+      "question": "A block is sliding down a friction compensated runway as shown. Which of the following statements is/are correct?\n(1) The speed of the block is increasing.\n(2) The normal reaction acting by the runway on the block is increasing.\n(3) The net force acting on the block is zero.",
+      "image": "images/q51.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: On a friction-compensated runway, it moves at constant velocity. (2) False: Normal reaction mg cos θ is constant. (3) True: Friction balances mg sin θ, so net force is zero."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 2",
+      "question": "A 2 kg steel sphere and a 1 kg wooden sphere are initially held at the same level above the ground and then released from rest simultaneously. Assume air resistance is negligible. Which of the following statements about the two spheres at any instant before they reach the ground is/are correct?\n(1) The speeds of the two spheres are equal.\n(2) The accelerations of the two spheres are equal.\n(3) The gravitational forces acting on the two spheres are equal.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) & (2) True: Both accelerate at g (independent of mass), so speeds and accelerations are equal. (3) False: Different masses ⇒ different weights W = mg."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 2",
+      "question": "It is said that Galileo Galilei (1564 - 1642), an Italian scientist, dropped a small iron ball and a large cannon ball from the top of the Leaning Tower of Pisa. He found that the two balls reached the ground at almost the same time. Which of the following is/are correct deduction(s) from this experiment?\n(1) The two balls fell with the same acceleration.\n(2) A body will maintain uniform motion if there is no external force acting on it.\n(3) The gravitational forces acting on the two balls were identical.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Reaching the ground at the same time from rest implies the same acceleration. (2) False: Cannot be deduced from falling balls. (3) False: Different masses ⇒ different gravitational forces."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 8",
+      "question": "A uniform steel ball lies at rest on a horizontal ground and just touches a vertical wall as shown in the diagram. Which of the following diagrams shows all the forces acting on the ball?\n(Note : W = gravitational force acting on the ball, F = friction acting by the ground on the ball, R = normal reaction from the ground, N = normal reaction from the wall.)",
+      "images": [
+        "images/q54a.png",
+        "images/q54b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "Only weight W and ground normal reaction R act on the ball. Since it has no tendency to slide and does not press against the wall, F = 0 and N = 0."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 7",
+      "question": "A block is placed on a rough inclined plane and then projected upwards along the plane. After reaching the highest point, the block slides down along the plane. Which of the following graphs shows the time variation of the velocity v of the block?",
+      "images": [
+        "images/q55a.png",
+        "images/q55b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "Going up: a₁ = g sin θ + f/m (steeper negative slope). Going down: a₂ = g sin θ - f/m (gentler negative slope). Thus upward line is steeper than downward line (A)."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 6",
+      "question": "Three forces of magnitudes F₁, F₂ and 10 N act on an object as shown. If the object is in equilibrium, find the force F₂.",
+      "image": "images/q56.png",
+      "options": [
+        "A. 5.0 N",
+        "B. 8.7 N",
+        "C. 11.5 N",
+        "D. 17.3 N"
+      ],
+      "answer": "C",
+      "explanation": "Vertical equilibrium: F₂ cos 30° = 10 ⇒ F₂ = 10 / cos 30° = 11.5 N."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 9",
+      "question": "A block is placed on a rough horizontal ground and a horizontal force acts on the block. If the magnitude of the force, F, is increased gradually, which of the following graphs shows the relation between F and the acceleration a of the block?",
+      "images": [
+        "images/q57a.png",
+        "images/q57b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "B",
+      "explanation": "Before F exceeds maximum static friction f, a = 0. Once F > f, F - f = ma ⇒ a = (1/m)F - f/m, a straight line with positive x-intercept (B)."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 5",
+      "question": "An astronaut lands on the moon and finds that his weight is about one-sixth of that on the earth. Which of the following deductions is/are correct?\n(1) If he throws an object upwards on the moon, it will reach a higher level than throwing the object with the same speed on earth.\n(2) If he releases an object on the moon, it will take a shorter time to reach the ground than releasing the object from the same height on earth.\n(3) The maximum weight he can lift on the moon is greater than on earth.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: s = u²/(2g); smaller g ⇒ larger height s. (2) False: s = ½gt² ⇒ smaller g ⇒ longer time t. (3) False: Max force = max weight he can lift is the same; he can lift a greater mass, not weight."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 5",
+      "question": "A block on a rough horizontal table is acted on by two horizontal forces of magnitudes 10 N and 2 N as shown. It remains at rest on the table. If the force of magnitude 10 N is removed, find the resultant force acting on the block.",
+      "image": "images/q59.png",
+      "options": [
+        "A. zero",
+        "B. 2 N",
+        "C. 6 N",
+        "D. 8 N"
+      ],
+      "answer": "A",
+      "explanation": "Initially at rest ⇒ max friction ≥ 10 - 2 = 8 N. When 10 N is removed, only 2 N acts, so friction reduces to 2 N to keep it at rest. Resultant force = 0."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 4",
+      "question": "A coin is placed on a piece of cardboard resting on a glass as shown above. If the cardboard is flickered with a finger, the coin will drop into the glass. What does this experiment demonstrate?",
+      "image": "images/q60.png",
+      "options": [
+        "A. The coin will fall with uniform acceleration under the action of gravity.",
+        "B. The acceleration of the coin is proportionally to the applied force.",
+        "C. Action and reaction always occur in pairs.",
+        "D. The coin has a tendency to maintain its state of rest."
+      ],
+      "answer": "D",
+      "explanation": "This demonstrates Newton's 1st law (inertia): the coin tends to maintain its state of rest when the cardboard is flicked away."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 9",
+      "question": "A man is pulling a suitcase along the horizontal ground as shown below. Which of the following pairs of forces is/are action and reaction pair(s) according to Newton's third law of motion?\n(1) The gravitational force exerted by the earth on the man and The gravitational force exerted by the man on the earth\n(2) The pulling force exerted by the man on the suitcase and The friction exerted by the ground on the suitcase\n(3) The gravitational force exerted by the earth on the suitcase and The normal reaction exerted by the ground on the suitcase",
+      "image": "images/q61.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Action-reaction pair between the Earth and the man. (2) & (3) False: Both forces act on the same body (the suitcase)."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 7",
+      "question": "A student uses a friction-compensated runway to study Newton's second law of motion. The variation of the acceleration a of the trolley with the force F applied parallel to the runway is shown above. If the experiment is repeated with the runway making a larger angle of inclination with the horizontal, which of the graphs (in dotted lines) represents the expected result?",
+      "images": [
+        "images/q62a.png",
+        "images/q62b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "Slope = 1/m remains the same since mass is unchanged. At a larger angle, the runway is over-compensated, so a > 0 even when F = 0 (positive y-intercept, parallel line)."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 7",
+      "question": "John, of mass 80 kg, is standing on a weighing scale in a lift. At a certain instant, the reading of the weighing scale is 600 N. Which of the following statements about John at this instant is/are correct?\n(Take the acceleration due to gravity to be 10 m s⁻².)\n(1) The gravitational force acting on John is 600 N.\n(2) The force exerted by the weighing scale on John is 200 N.\n(3) John is accelerating downward at a rate of 2.5 m s⁻².",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Weight = 80 × 10 = 800 N. (2) False: Normal reaction = 600 N. (3) True: mg - R = ma ⇒ 800 - 600 = 80a ⇒ a = 2.5 m s⁻² downwards."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 6",
+      "question": "A block of mass 0.5 kg slides down a rough inclined plane with an acceleration of 3 m s⁻². If the plane is inclined at 30° to the horizontal, find the friction between the block and the plane.",
+      "image": "images/q64.png",
+      "options": [
+        "A. 0.95 N",
+        "B. 1.47 N",
+        "C. 2.75 N",
+        "D. 3.92 N"
+      ],
+      "answer": "A",
+      "explanation": "mg sin 30° - f = ma ⇒ (0.5)(9.81) sin 30° - f = (0.5)(3) ⇒ f = 0.9525 N ≈ 0.95 N."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 9",
+      "question": "A block of weight 100 N is placed on a smooth horizontal table. A vertical force of 60 N and a horizontal force of 30 N are applied to the block as shown. Find the magnitude of the resultant force acting on the block.",
+      "image": "images/q65.png",
+      "options": [
+        "A. 30 N",
+        "B. 40 N",
+        "C. 50 N",
+        "D. 67 N"
+      ],
+      "answer": "A",
+      "explanation": "Vertically, 100 N weight is balanced by 60 N upward force + 40 N normal reaction. The only unbalanced force is the 30 N horizontal force."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 4",
+      "question": "The following are statements written by three students about Newton's first law of motion.\n(1) A stationary object will remain in a state of rest unless acted on by an unbalanced force.\n(2) An object undergoing uniform motion will maintain its motion unless acted on by an unbalanced force.\n(3) An unbalanced force is required to maintain the motion of an object at uniform velocity.\nWhich of the above statements is/are correct?",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) & (2) are correct statements of Newton's first law. (3) is false because uniform velocity requires zero unbalanced force."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 5",
+      "question": "Which of the following objects are under the action of an unbalanced force at the instant shown in the diagrams?\n(1) a football being kicked by a player\n(2) a parachutist falling with uniform velocity\n(3) a swinging pendulum bob",
+      "images": [
+        "images/q67a.png",
+        "images/q67b.png",
+        "images/q67c.png"
+      ],
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: Football accelerates when kicked. (2) False: Uniform velocity ⇒ zero net force. (3) True: Swinging pendulum bob changes speed and direction (accelerating)."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 5",
+      "question": "A block of mass m slides down an inclined plane with uniform velocity. What is the net force acting on the block?",
+      "image": "images/q68.png",
+      "options": [
+        "A. mg",
+        "B. mg sin θ",
+        "C. mg cos θ",
+        "D. zero"
+      ],
+      "answer": "D",
+      "explanation": "Uniform velocity ⇒ a = 0 ⇒ net force = 0."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 7",
+      "question": "A uniform cube of weight 600 N is held in equilibrium in the air by four identical cables as shown above. If each cable makes an equal angle of 20° with the vertical, find the tension in each cable.",
+      "image": "images/q69.png",
+      "options": [
+        "A. 150 N",
+        "B. 160 N",
+        "C. 412 N",
+        "D. 439 N"
+      ],
+      "answer": "B",
+      "explanation": "Vertical equilibrium: 4T cos 20° = 600 ⇒ T = 159.6 N ≈ 160 N."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 6",
+      "question": "The figure shows a ride in an amusement park. A passenger is fastened to a seat which is then raised to the top of a vertical pole. At time t = 0, the seat is released from rest and falls freely. After 3 s, the seat is brought to rest at a point P near the ground. Which of the below graphs best shows the relation between the gravitational force acting on the passenger W and t?",
+      "images": [
+        "images/q70a.png",
+        "images/q70b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "The gravitational force (weight W = mg) acting on the passenger by the Earth is constant throughout, so the graph is a horizontal line (A)."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 8",
+      "question": "A car accelerates at 3 m s⁻² along a straight horizontal road. A child of mass 10 kg is sitting on a safety seat inside a car. Find the magnitude of the resultant force exerted by the safety seat on the child.\n(Take the acceleration due to gravity to be 10 m s⁻².)",
+      "image": "images/q71.png",
+      "options": [
+        "A. 30 N",
+        "B. 100 N",
+        "C. 104 N",
+        "D. 130 N"
+      ],
+      "answer": "C",
+      "explanation": "Horizontal force R₁ = ma = 10 × 3 = 30 N; vertical force R₂ = mg = 10 × 10 = 100 N. Resultant force = √(30² + 100²) = 104.4 N ≈ 104 N."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 12",
+      "question": "A child is sitting on a chair as shown above. Which of the following pairs of forces is/are (an) action and reaction pair(s)?\n(1) The gravitational force exerted by the earth on the child. and The normal reaction exerted by the chair on the child.\n(2) The force exerted by the child on the chair. and The normal reaction exerted by the chair on the child.\n(3) The force exerted by the chair on the ground. and The gravitational force exerted by the earth on the chair.",
+      "image": "images/q72.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Both act on the child. (2) True: Action-reaction pair between the child and the chair. (3) False: Both point downwards."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 2",
+      "question": "An object weighs 60 N on the Earth and 10 N on the moon. Which of the following statements are correct?\n(Take the acceleration due to gravity to be 10 m s⁻².)\n(1) The mass of the object on the Earth is 6 kg.\n(2) The mass of the object on the moon is 1 kg.\n(3) The acceleration due to gravity on the moon is one-sixth that on the Earth.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) True: m = W/g = 60/10 = 6 kg. (2) False: Mass is constant (6 kg on the Moon too). (3) True: Weight is 1/6, so g_moon = 1/6 g_earth."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 5",
+      "question": "Two blocks, of masses m₁ and m₂ (m₁ > m₂), are connected by a light inextensible string and placed on a smooth horizontal surface. Let T₁ and T₂ be the tensions in the string when a horizontal force of magnitude F is applied to the blocks as shown in Figures (a) and (b) respectively. Which of the following relationships are correct?\n(1) T₁ > T₂\n(2) T₁/m₁ = T₂/m₂\n(3) T₁ + T₂ = F",
+      "image": "images/q74.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Acceleration a = F/(m₁ + m₂) is the same in both figures. T₁ = m₁a and T₂ = m₂a. (1) True since m₁ > m₂; (2) True since T₁/m₁ = a = T₂/m₂; (3) True since T₁ + T₂ = (m₁ + m₂)a = F."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 7",
+      "question": "A block is initially at rest on a smooth horizontal table and is pulled by a constant horizontal force. The figure shows the relationship between the physical quantities y and x. Which of the following combinations of y and x is impossible?",
+      "image": "images/q75.png",
+      "options": [
+        "A. y: displacement of the block | x: square of time",
+        "B. y: velocity of the block | x: time",
+        "C. y: square of velocity of the block | x: displacement of the block",
+        "D. y: acceleration of the block | x: time"
+      ],
+      "answer": "D",
+      "explanation": "Since acceleration is constant, a graph of acceleration against time is a horizontal line, not a straight line through the origin."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 8",
+      "question": "The photograph shows a sucker sticking a hook to a vertical wall. Which of the following forces balances the gravitational force acting on the sucker and hook by the Earth?",
+      "image": "images/q76.png",
+      "options": [
+        "A. the friction between the sucker and the wall",
+        "B. the force exerted by the air molecules on the sucker",
+        "C. the normal reaction exerted by the wall on the sucker",
+        "D. the gravitational force acting on the Earth by the sucker and hook"
+      ],
+      "answer": "A",
+      "explanation": "To balance the downward weight, an upward force along the vertical wall is required, which is the friction between the sucker and the wall."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 4",
+      "question": "An object is acted on by three forces F₁, F₂ and F₃ in suitable directions such that it remains at rest. Which of the following combinations of the magnitude of the forces is/are possible?\n(1) F₁ = 3 N, F₂ = 4 N, F₃ = 5 N\n(2) F₁ = 3 N, F₂ = 4 N, F₃ = 7 N\n(3) F₁ = 3 N, F₂ = 5 N, F₃ = 9 N",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "For equilibrium, |F₁ - F₂| ≤ F₃ ≤ F₁ + F₂. (1) 1 ≤ 5 ≤ 7 (possible); (2) 1 ≤ 7 ≤ 7 (possible); (3) 9 > 3 + 5 = 8 (impossible)."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 3",
+      "question": "A block remains at rest on a rough inclined plane. Which of the following diagrams shows all the forces acting on the block?\nNote : W = gravitational force acting on the block,\nR = normal reaction exerted by the inclined plane on the block, and\nF = friction acting on the block.",
+      "images": [
+        "images/q78a.png",
+        "images/q78b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "Weight W is vertically downwards, normal reaction R is perpendicular to the plane, and friction F acts upwards along the plane to prevent sliding."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 32",
+      "question": "A fish is hung on a light string as shown above. If the tension in the string is 10 N, find the total weight of the fish and the hook.",
+      "image": "images/q79.png",
+      "options": [
+        "A. 10 sin 70° N",
+        "B. 10 cos 70° N",
+        "C. 20 sin 70° N",
+        "D. 20 cos 70° N"
+      ],
+      "answer": "D",
+      "explanation": "The two vertical components T cos 70° balance the weight: W = 2T cos 70° = 20 cos 70° N."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 4",
+      "question": "A 1 kg block is pulled by a horizontal force of 5 N and moves with an acceleration of 2 m s⁻² on a rough horizontal plane. Find the frictional force acting on the block.",
+      "image": "images/q80.png",
+      "options": [
+        "A. zero",
+        "B. 2 N",
+        "C. 3 N",
+        "D. 7 N"
+      ],
+      "answer": "C",
+      "explanation": "By F - f = ma: 5 - f = 1 × 2 ⇒ f = 3 N."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 30",
+      "question": "Kelvin is standing on a balance inside a lift. The table shows the readings of the balance in three situations.\n• moving upwards with a uniform speed: R₁\n• moving downwards with a uniform speed: R₂\n• moving upwards with an acceleration: R₃\nWhich of the following relationships is correct?",
+      "options": [
+        "A. R₁ = R₂ > R₃",
+        "B. R₃ > R₁ = R₂",
+        "C. R₁ > R₂ > R₃",
+        "D. R₃ > R₁ > R₂"
+      ],
+      "answer": "B",
+      "explanation": "Uniform speed (up or down) ⇒ R₁ = R₂ = mg. Accelerating upwards ⇒ R₃ > mg. Thus R₃ > R₁ = R₂."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 28",
+      "question": "Two blocks X and Y are connected by a light string passing over a smooth pulley as shown below. The mass of X is greater than that of Y. The blocks are released from rest. Which of the following pairs of physical quantities are not equal while the blocks are in motion?",
+      "image": "images/q82.png",
+      "options": [
+        "A. the speeds of the blocks",
+        "B. the magnitude of the accelerations of the blocks",
+        "C. the magnitude of the resultant forces acting on the blocks",
+        "D. the magnitude of the forces exerted by the string on the blocks"
+      ],
+      "answer": "C",
+      "explanation": "Both blocks have the same speed, acceleration magnitude, and string tension. Since m_X > m_Y, their resultant forces F = ma have different magnitudes."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 29",
+      "question": "Two blocks X and Y are connected by a light string passing over a smooth pulley as shown below. The mass of X is greater than that of Y. The blocks are released from rest. Which of the following pairs of forces is an action and reaction pair?",
+      "image": "images/q82.png",
+      "options": [
+        "A. The force exerted by the string on X and The force exerted by the string on Y",
+        "B. The force exerted by the string on Y and The force exerted by Y on the string",
+        "C. The gravitational force exerted on X and The force exerted by X on the horizontal surface",
+        "D. The gravitational force exerted on Y and The force exerted by the string on Y"
+      ],
+      "answer": "B",
+      "explanation": "Force exerted by string on Y and force exerted by Y on string act on two different bodies, are equal in magnitude, and opposite in direction."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 30",
+      "question": "A bow is pulled horizontally to create a tension of 50 N on its string as shown in the figure. What is the net horizontal force acting on the arrow when it is released?",
+      "image": "images/q84.png",
+      "options": [
+        "A. 32.1 N",
+        "B. 38.3 N",
+        "C. 64.3 N",
+        "D. 76.6 N"
+      ],
+      "answer": "D",
+      "explanation": "Net horizontal force = 2 × 50 cos 40° = 76.6 N."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 8",
+      "question": "If Peter stands with his feet on a weighing scale placed on level ground, his weight measured by the scale is W. What would be the reading on the scale if he exerts a downward force F on a table top with his hands while he is still standing on the same scale as shown above?",
+      "image": "images/q85.png",
+      "options": [
+        "A. W",
+        "B. W + F",
+        "C. W - F",
+        "D. F"
+      ],
+      "answer": "C",
+      "explanation": "Forces on Peter: downward W, upward reaction F from table, upward normal reaction R from scale. Equilibrium: F + R = W ⇒ R = W - F."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 29",
+      "question": "An acrobat is standing in the middle of a cable as shown. The angle θ is less than 60°. Which of the following relations between the tension T of the cable and the weight W of the acrobat is correct? (Neglect the weight of the cable.)",
+      "image": "images/q86.png",
+      "options": [
+        "A. T > W",
+        "B. W > T > W/2",
+        "C. T = W/2",
+        "D. T < W/2"
+      ],
+      "answer": "B",
+      "explanation": "W = 2T cos θ ⇒ cos θ = W/(2T). Since 0° < θ < 60°, 1 > cos θ > 0.5 ⇒ 1 > W/(2T) > 0.5 ⇒ W > T > W/2."
+    },
+    {
+      "id": 87,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 31",
+      "question": "A student performed an experiment to investigate the factors affecting the acceleration of a trolley carrying different loads. The table below shows the data recorded:\n(i) Net Force = 2 N, Mass = 2 kg, a = 1 m s⁻²\n(ii) Net Force = 2 N, Mass = 1 kg, a = 2 m s⁻²\n(iii) Net Force = 2 N, Mass = 0.5 kg, a = 4 m s⁻²\n(iv) Net Force = 4 N, Mass = 2 kg, a = 2 m s⁻²\n(v) Net Force = 4 N, Mass = 4 kg, a = 1 m s⁻²\n(vi) Net Force = 8 N, Mass = 2 kg, a = 4 m s⁻²\nWhich trials can the student use to deduce the relationship between the acceleration and the net force acting on the trolley?",
+      "options": [
+        "A. (i), (ii) and (iii)",
+        "B. (i), (iv) and (vi)",
+        "C. (ii), (iv) and (v)",
+        "D. (iii), (v) and (vi)"
+      ],
+      "answer": "B",
+      "explanation": "To investigate acceleration vs net force, mass must be kept constant. Trials (i), (iv), and (vi) all have mass = 2 kg."
+    },
+    {
+      "id": 88,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 2",
+      "question": "Many traffic accidents on highways are associated with inertia. Which of the following traffic regulations can reduce the risk of traffic accidents due to inertia?\n(1) Passengers should wear seat belts.\n(2) Vehicles should not be overloaded.\n(3) People should not drive over the speed limit.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Seat belts prevent passengers from being thrown forward due to inertia. (2) Overloading increases mass/inertia, making braking harder. (3) Speeding increases stopping distance."
+    },
+    {
+      "id": 89,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 3",
+      "question": "Two blocks, A and B, of masses 1 kg and 3 kg respectively, are placed on a horizontal smooth surface as shown. A horizontal constant force of 12 N is applied to block A so that the two blocks move to the right with uniform acceleration. What is the magnitude of the contact force between A and B?",
+      "image": "images/q89.png",
+      "options": [
+        "A. 3 N",
+        "B. 4 N",
+        "C. 8 N",
+        "D. 9 N"
+      ],
+      "answer": "D",
+      "explanation": "Whole system: 12 = (1 + 3)a ⇒ a = 3 m s⁻². For block B: contact force = m_B a = 3 × 3 = 9 N."
+    },
+    {
+      "id": 90,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 5",
+      "question": "A horse pulls a block along a rough horizontal road and moves with a uniform velocity. Which of the following correctly describes the directions of the friction from the ground acting on the horse and the block?",
+      "options": [
+        "A. Horse: backward | Block: forward",
+        "B. Horse: backward | Block: backward",
+        "C. Horse: forward | Block: forward",
+        "D. Horse: forward | Block: backward"
+      ],
+      "answer": "D",
+      "explanation": "The horse pushes the ground backward, so friction on the horse is forward; the block is pulled forward, so friction on the block is backward."
+    },
+    {
+      "id": 91,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 6",
+      "question": "A child is standing on a weighing scale as shown above. Which of the following pairs of forces is/are (an) action and reaction pair(s)?\n(1) The force exerted by the child on the scale and The force exerted by the scale on the child\n(2) The gravitational force exerted by the Earth on the child and The force exerted by the scale on the child\n(3) The gravitational force exerted by the Earth on the scale and The gravitational force exerted by Earth on the child",
+      "image": "images/q91.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Action-reaction pair between child and scale. (2) & (3) False: Not acting mutually between two bodies."
+    },
+    {
+      "id": 92,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 30",
+      "question": "In the above figure, a 1 kg block is suspended by a string under the ceiling. The block is pulled by a 3 N horizontal force such that it makes angle θ to the vertical. Which of the following descriptions is correct? (Note: The tension of the string is denoted as T.)",
+      "image": "images/q92.png",
+      "options": [
+        "A. θ < 30° | 13 N > T > 10 N",
+        "B. θ < 30° | T > 13 N",
+        "C. θ > 30° | 13 N > T > 10 N",
+        "D. θ > 30° | T > 13 N"
+      ],
+      "answer": "A",
+      "explanation": "T sin θ = 3, T cos θ = 10 ⇒ tan θ = 0.3 ⇒ θ = 16.7° < 30°. T = √(10² + 3²) = 10.4 N, so 13 N > T > 10 N."
+    },
+    {
+      "id": 93,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 30",
+      "question": "A bob is hung by a string from the ceiling of a train. At a certain instant, the bob is inclined to the east as shown in the figure. Which of the following descriptions about the motion of the train at this instant is/are possible?\n(1) It is moving to the east and decelerating.\n(2) It is moving to the west and accelerating.\n(3) It starts to move to the east from rest.",
+      "image": "images/q93.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Horizontal component of tension T points west, so acceleration is towards the west. Both (1) moving east & decelerating and (2) moving west & accelerating have westward acceleration."
+    },
+    {
+      "id": 94,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 7",
+      "question": "A block is placed on a table resting on the ground as shown in Figure (a) above. Figure (b) shows the forces acting on the block and the table respectively.\nLet F₁ = weight of the block\nF₂ = force exerted by the block on the table\nF₃ = force exerted by the table on the block\nWhich of the following statements are correct?\n(1) F₁ and F₂ represent the same force.\n(2) F₁ and F₃ balance each other.\n(3) F₂ and F₃ form an action-reaction pair.",
+      "image": "images/q94.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: F₁ is gravitational force on block; F₂ is normal force on table (different nature and acting on different bodies). (2) True: F₁ and F₃ balance on the block. (3) True: F₂ and F₃ are action-reaction pair."
+    },
+    {
+      "id": 95,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 33",
+      "question": "A block of mass m slides down along a rough inclined plane with constant acceleration a as shown above. What are the friction and the normal reaction acting on the block?",
+      "image": "images/q95.png",
+      "options": [
+        "A. Friction: mg sin θ + ma | Normal Reaction: mg sin θ",
+        "B. Friction: mg sin θ - ma | Normal Reaction: mg cos θ",
+        "C. Friction: mg cos θ + ma | Normal Reaction: mg sin θ",
+        "D. Friction: mg cos θ - ma | Normal Reaction: mg cos θ"
+      ],
+      "answer": "B",
+      "explanation": "Along the plane: mg sin θ - f = ma ⇒ f = mg sin θ - ma. Perpendicular to the plane: R = mg cos θ."
+    },
+    {
+      "id": 96,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 5",
+      "question": "Two blocks A and B of the same mass on a horizontal surface are connected by a string as shown above. Two horizontal forces of 10 N and 4 N are acting on A and B respectively. Assume all contact surfaces are smooth. What is the magnitude of the tension in the string?",
+      "image": "images/q96.png",
+      "options": [
+        "A. 3 N",
+        "B. 6 N",
+        "C. 7 N",
+        "D. 14 N"
+      ],
+      "answer": "C",
+      "explanation": "For A: 10 - T = ma; for B: T - 4 = ma. Thus 10 - T = T - 4 ⇒ T = 7 N."
+    },
+    {
+      "id": 97,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 4",
+      "question": "A block of mass 1 kg rests on a rough horizontal plane. When it is pulled by a horizontal force of 5 N, it moves with an acceleration of 2 m s⁻². Now, the block is at rest and is pulled by a horizontal force of 2 N, what is the resultant force acting on the block?",
+      "options": [
+        "A. zero",
+        "B. 1 N",
+        "C. 2 N",
+        "D. 3 N"
+      ],
+      "answer": "A",
+      "explanation": "From 5 - f = 1 × 2 ⇒ f = 3 N. When pulled by 2 N (< 3 N), static friction = 2 N opposes motion, so resultant force is zero."
+    },
+    {
+      "id": 98,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 29",
+      "question": "A 50 N block is suspended by two threads as shown in the figure above. Thread S₁ makes an angle 30° with the horizontal and thread S₂ is horizontal. What is the tension in S₂?",
+      "image": "images/q98.png",
+      "options": [
+        "A. 28.9 N",
+        "B. 57.7 N",
+        "C. 86.6 N",
+        "D. 100 N"
+      ],
+      "answer": "C",
+      "explanation": "Vertical equilibrium: T₁ sin 30° = 50 ⇒ T₁ = 100 N. Horizontal equilibrium: T₂ = T₁ cos 30° = 100 cos 30° = 86.6 N."
+    },
+    {
+      "id": 99,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 7",
+      "question": "Force F is the resultant of two forces F₁ and F₂ on a horizontal plane. Which of the following diagrams best represents the missing force F₂?",
+      "images": [
+        "images/q99a.png",
+        "images/q99b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "F₁ = (2, 3), F = (3, 1), so F₂ = F - F₁ = (1, -2), which is 1 unit right and 2 units down (A)."
+    },
+    {
+      "id": 100,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 8",
+      "question": "An object of weight 120 N on the Earth's surface is taken to the Moon's surface where the acceleration due to gravity is 1/6 of that at the Earth's surface. What are the mass and the weight of the object at the Moon's surface?\n(Take the acceleration due to gravity on the Earth's surface to be 10 m s⁻².)",
+      "options": [
+        "A. mass: 2 kg | weight: 20 N",
+        "B. mass: 2 kg | weight: 120 N",
+        "C. mass: 12 kg | weight: 20 N",
+        "D. mass: 12 kg | weight: 120 N"
+      ],
+      "answer": "C",
+      "explanation": "Mass = 120/10 = 12 kg (constant). Weight on Moon = 120 × 1/6 = 20 N."
+    },
+    {
+      "id": 101,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 2",
+      "question": "A man pushes a supermarket trolley with a constant horizontal force for t₁ seconds, and then releases the trolley. The velocity-time graph of the trolley is shown above. Assume that the friction between the trolley and the ground is constant, which of the following graphs (in dotted lines) best represents the variation of the velocity of the trolley with time if the man repeats the action with a stronger force?",
+      "images": [
+        "images/q101a.png",
+        "images/q101b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "From 0 to t₁, stronger force ⇒ greater acceleration (steeper positive slope). After t₁, only friction acts ⇒ same deceleration (parallel downward slope, D)."
+    },
+    {
+      "id": 102,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 3",
+      "question": "A spring balance is connected to the wall by a light string. A horizontal force F is acting on the spring balance as shown below. The spring balance shows a reading of 5 N. Assume that the mass of the balance can be neglected, what is the magnitude of the tension in the string?",
+      "image": "images/q102.png",
+      "options": [
+        "A. zero",
+        "B. 2.5 N",
+        "C. 5 N",
+        "D. 10 N"
+      ],
+      "answer": "C",
+      "explanation": "The spring balance reads the tension in the string, so tension = 5 N."
+    },
+    {
+      "id": 103,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 28",
+      "question": "A block of mass 4 kg remains at rest on a horizontal rough surface when strings S₁ and S₂ of tensions 100 N and 30 N respectively are pulling it. If S₁ is broken, what is the magnitude of the net force acting on the block?",
+      "image": "images/q103.png",
+      "options": [
+        "A. zero",
+        "B. 30 N",
+        "C. 50 N",
+        "D. 70 N"
+      ],
+      "answer": "A",
+      "explanation": "Initially max static friction ≥ 100 - 30 = 70 N. After S₁ breaks, only 30 N pulls right, so friction adjusts to 30 N left and net force remains zero."
+    },
+    {
+      "id": 104,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 31",
+      "question": "In the figure above, a ball is hanging inside a car by a string. When the car accelerates on a horizontal road, the string makes an angle of 10° with the vertical. Find the magnitude of the acceleration of the car. (Take g to be 10 m s⁻².)",
+      "image": "images/q104.png",
+      "options": [
+        "A. 1.74 m s⁻²",
+        "B. 1.76 m s⁻²",
+        "C. 5.67 m s⁻²",
+        "D. 9.85 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "T sin θ = ma and T cos θ = mg ⇒ a = g tan 10° = 10 × tan 10° = 1.76 m s⁻²."
+    },
+    {
+      "id": 105,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 30",
+      "question": "An object is projected vertically upwards. F denotes the magnitude of the net force acting on the object and W denotes the magnitude of the weight of the object. If air resistance is not negligible, which of the following descriptions are correct?\n(1) When the object is moving up, F is greater than W.\n(2) When the object is at the highest point, F is equal to W.\n(3) When the object is moving down, F is smaller than W.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Moving up: air resistance R is downwards ⇒ F = W + R > W. (2) Highest point: v = 0 ⇒ R = 0 ⇒ F = W. (3) Moving down: R is upwards ⇒ F = W - R < W."
+    },
+    {
+      "id": 106,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 4",
+      "question": "A man is standing in a lift. The lift is initially at rest. When the lift starts to move upward, the man feels heavier. Which of the following statements is/are correct?\n(1) The gravitational force acting on the man increases.\n(2) The gravitational force acting on the lift increases.\n(3) The force acting on the man by the floor of the lift increases.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) & (2) False: Gravitational forces (weights) are unchanged. (3) True: Normal reaction R = mg + ma increases."
+    },
+    {
+      "id": 107,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 3",
+      "question": "A man of mass 50 kg stands still on a balance in a lift which is initially moving downwards. Between t = 0 and 6 s, the reading R of the balance varies with time as shown in the graph below. Take g to be 10 m s⁻². Which of the following statements is/are correct?\n(1) Between t = 0 and 3 s, the net force acting on the man is 400 N.\n(2) At t = 3 s, the lift starts to move upwards.\n(3) Between t = 3 s and 6 s, the lift is moving at a constant velocity.",
+      "image": "images/q107.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Net force = 500 - 400 = 100 N. (2) False: At t = 3 s, R = 500 N ⇒ zero net force, so it continues moving downwards at constant velocity. (3) True."
+    },
+    {
+      "id": 108,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 4",
+      "question": "A man of mass 50 kg stands still on a balance in a lift which is initially moving downwards. Between t = 0 and 6 s, the reading R of the balance varies with time as shown in the graph below. Take g to be 10 m s⁻². What is the acceleration of the lift between t = 0 and 3 s?",
+      "image": "images/q107.png",
+      "options": [
+        "A. 2 m s⁻²",
+        "B. 6 m s⁻²",
+        "C. 8 m s⁻²",
+        "D. 10 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "mg - R = ma ⇒ 500 - 400 = 50a ⇒ a = 2 m s⁻²."
+    },
+    {
+      "id": 109,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 30",
+      "question": "In the figure shown, horizontal force F is applied to a block which is hung by a string under the ceiling. At equilibrium, the string makes an angle θ with the vertical and the tension in the string is T. The weight of the block is",
+      "image": "images/q109.png",
+      "options": [
+        "A. F sin θ",
+        "B. F cos θ",
+        "C. T sin θ",
+        "D. T cos θ"
+      ],
+      "answer": "D",
+      "explanation": "Vertical equilibrium: W = T cos θ."
+    },
+    {
+      "id": 110,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 5",
+      "question": "On a horizontal surface, horizontal force F is exerted on a block as shown in the figure above. When F = 25 N, the block remains at rest. Which of the following statements must be correct?",
+      "image": "images/q110.png",
+      "options": [
+        "A. If F > 25 N, the block will start to move.",
+        "B. If F = 25 N, the friction acting on the block will be greater than 25 N.",
+        "C. If F = 20 N, the friction acting on the block will be 20 N.",
+        "D. If F = 0, the friction acting on the block will be 25 N."
+      ],
+      "answer": "C",
+      "explanation": "Since max static friction ≥ 25 N, if F = 20 N, the block remains at rest and friction equals 20 N."
+    },
+    {
+      "id": 111,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 6",
+      "question": "The photo above shows an ant hanging upside down from the ceiling. The ant is holding a 500 mg block using its jaws. The ceiling, the ant and the block are at rest. Which of the following statements is/are correct?\n(1) The force acting on the ant by the ceiling points upwards.\n(2) The force acting on the block by the ant and the weight of the block are an action and reaction pair.\n(3) The net force acting on the ant is zero.",
+      "image": "images/q111.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: Ceiling pulls ant upwards to support ant + block. (2) False: Both act on the block. (3) True: Ant is at rest ⇒ net force = 0."
+    },
+    {
+      "id": 112,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 29",
+      "question": "Three forces are acting on particle P. In which of the following diagrams is the net force on P not zero?",
+      "image": "images/q112.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "In C, the three vectors (6 N, 8 N, 10 N) do not form a closed triangle (e.g., horizontal/vertical components do not cancel), so net force ≠ 0."
+    },
+    {
+      "id": 113,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 1",
+      "question": "A block on a rough horizontal plane is subjected to an applied force F. Which one of the graphs below best represents the variation of the acceleration a of the block with the applied force F?",
+      "image": "images/q113.png",
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "F - f = ma ⇒ a = (1/m)F - f/m, a straight line with positive slope 1/m and negative y-intercept -f/m (positive F-intercept)."
+    },
+    {
+      "id": 114,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 2",
+      "question": "A lift of mass M carries a passenger of mass m. When the lift rises with a uniform acceleration a, the normal reaction between the passenger and the floor of the lift is",
+      "options": [
+        "A. mg.",
+        "B. m(g - a).",
+        "C. m(g + a).",
+        "D. m(g + a) - Ma."
+      ],
+      "answer": "C",
+      "explanation": "R - mg = ma ⇒ R = m(g + a)."
+    },
+    {
+      "id": 115,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 1",
+      "question": "Two bodies A and B are connected by a light string P as shown in the figure. The weights of A and B are 10 N and 4 N respectively. B is connected to the roof by another light string Q. If string Q is cut and the two bodies allowed to fall, the net force acting on B during free fall is",
+      "image": "images/q115.png",
+      "options": [
+        "A. 0 N.",
+        "B. 4 N.",
+        "C. 6 N.",
+        "D. 10 N."
+      ],
+      "answer": "B",
+      "explanation": "During free fall, string P becomes slack (tension = 0), so the only force on B is its weight: 4 N."
+    },
+    {
+      "id": 116,
+      "type": "mc",
+      "year": "HKAL 1986 Paper I - 1",
+      "question": "An object of mass 4 kg is placed on a smooth plane inclined at 30° to the horizontal. It is connected by a light string passing over a frictionless pulley to another object of mass 1 kg, as shown above. Take g to be 10 m s⁻². If the system is released, the tension in the string will be",
+      "image": "images/q116.png",
+      "options": [
+        "A. 12 N.",
+        "B. 15 N.",
+        "C. 18 N.",
+        "D. 25 N."
+      ],
+      "answer": "A",
+      "explanation": "(4 × 10 sin 30°) - T = 4a and T - (1 × 10) = 1a ⇒ 20 - 10 = 5a ⇒ a = 2 m s⁻² ⇒ T = 12 N."
+    },
+    {
+      "id": 117,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 4",
+      "question": "A block of mass 3 kg is tied to another block of mass 5 kg with a string passing over a fixed smooth pulley. The weight of the pulley is negligible. Take g to be 10 m s⁻². When the two blocks are released to move under the action of gravity, the vertical upward force acting on the axle of the pulley is",
+      "image": "images/q117.png",
+      "options": [
+        "A. 60 N.",
+        "B. 72 N.",
+        "C. 75 N.",
+        "D. 80 N."
+      ],
+      "answer": "C",
+      "explanation": "50 - T = 5a and T - 30 = 3a ⇒ a = 2.5 m s⁻², T = 37.5 N. Force on axle = 2T = 75 N."
+    },
+    {
+      "id": 118,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 7",
+      "question": "David weighs a load with a spring balance inside a lift. Before the lift moves, the scale reads 50 N. The lift goes down and then stops. The reading on the scale is",
+      "options": [
+        "A. more than 50 N when the lift starts, and remains steady until it comes to rest.",
+        "B. less than 50 N when the lift starts, and remains steady until it comes to rest.",
+        "C. more than 50 N as the lift starts, and less than 50 N as it comes to rest.",
+        "D. less than 50 N as the lift starts, and more than 50 N as it comes to rest."
+      ],
+      "answer": "D",
+      "explanation": "Starting downwards: downward acceleration ⇒ T < mg (< 50 N). Stopping downwards: upward acceleration ⇒ T > mg (> 50 N)."
+    },
+    {
+      "id": 119,
+      "type": "mc",
+      "year": "HKAL 1991 Paper I - 2",
+      "question": "A block of mass m moves with constant acceleration a down an inclined plane making an angle θ with the horizontal. The friction acting on the block is",
+      "options": [
+        "A. mg - ma.",
+        "B. mg - ma sin θ.",
+        "C. mg sin θ - ma.",
+        "D. (mg - ma) sin θ."
+      ],
+      "answer": "C",
+      "explanation": "mg sin θ - f = ma ⇒ f = mg sin θ - ma."
+    },
+    {
+      "id": 120,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 2",
+      "question": "Peter has a mass of 40 kg. When he measures his weight with a compression balance inside a lift, he discovers that his weight indicated by the balance is 360 N. Take g to be 10 m s⁻², the lift is probably\n(1) moving upwards and accelerating at 1 m s⁻².\n(2) moving upwards and decelerating at 1 m s⁻².\n(3) moving downwards and accelerating at 1 m s⁻².\n(4) moving downwards and decelerating at 1 m s⁻².",
+      "options": [
+        "A. (1) & (3) only",
+        "B. (1) & (4) only",
+        "C. (2) & (3) only",
+        "D. (2) & (4) only"
+      ],
+      "answer": "C",
+      "explanation": "mg - R = ma ⇒ 400 - 360 = 40a ⇒ a = 1 m s⁻² downwards, which means moving upwards and decelerating (2) or moving downwards and accelerating (3)."
+    },
+    {
+      "id": 121,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 1",
+      "question": "Three blocks A, B and C of masses m, 2m and 2m respectively are placed on a smooth horizontal ground as shown in the figure. A constant horizontal force F of 20 N is applied to block A so that the three blocks move with the same acceleration towards the right. What is the resultant force acting on block B?",
+      "image": "images/q121.png",
+      "options": [
+        "A. 4 N",
+        "B. 6 N",
+        "C. 8 N",
+        "D. 12 N"
+      ],
+      "answer": "C",
+      "explanation": "a = F/(m + 2m + 2m) = 20/(5m). Net force on B = (2m)a = 2m × 20/(5m) = 8 N."
+    },
+    {
+      "id": 122,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 3",
+      "question": "A bob is connected to a light string attached to the ceiling. The string then swings in a vertical plane. When it is at the position shown, which of the following diagrams best represents the forces acting on the bob? Neglect air resistance.",
+      "images": [
+        "images/q122a.png",
+        "images/q122b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "Only two forces act on the swinging bob in air: tension along the string and vertical weight downwards (A)."
+    },
+    {
+      "id": 123,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 1",
+      "question": "The resultant of two forces F₁ and F₂ acting at a point has a minimum value of 7 N and a maximum value of 17 N. When the two forces act at right angles to each other, the magnitude of their resultant is",
+      "image": "images/q123.png",
+      "options": [
+        "A. 10 N",
+        "B. 13 N",
+        "C. 18 N",
+        "D. 22 N"
+      ],
+      "answer": "B",
+      "explanation": "F₁ - F₂ = 7 and F₁ + F₂ = 17 ⇒ F₁ = 12 N, F₂ = 5 N. At right angles: F = √(12² + 5²) = 13 N."
+    },
+    {
+      "id": 124,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 1",
+      "question": "The above figure shows a toy with a propeller driven by a motor inside the toy connected by a light string to a fixed point on the ceiling. The toy remains stationary when the motor is on. Which of the following diagrams correctly represents the forces acting on the toy?",
+      "images": [
+        "images/q124a.png",
+        "images/q124b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "Three forces act on the toy: vertical weight downwards, tension upward along the string, and propelling force upward-left along the toy axis (D)."
+    },
+    {
+      "id": 125,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 1",
+      "question": "When given a slight push, a block moves freely with constant velocity down a plane inclined at 20° to the horizontal. If the mass of the block is 0.5 kg, find the force parallel to the inclined plane to pull the block up the plane with constant velocity.",
+      "options": [
+        "A. 1.7 N",
+        "B. 3.4 N",
+        "C. 4.7 N",
+        "D. 6.7 N"
+      ],
+      "answer": "B",
+      "explanation": "Moving down at constant velocity: f = mg sin 20° = 0.5 × 9.81 sin 20° = 1.68 N. Pulling up at constant velocity: F = mg sin 20° + f = 3.36 N ≈ 3.4 N."
+    },
+    {
+      "id": 126,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IIA - 1",
+      "question": "Two blocks A and B are connected by a light string which passes over a smooth, fixed pulley as shown in the above figure. The maximum friction between any two surfaces is 1.5 N. If a horizontal force F is applied to block B, find the minimum value of this applied force for moving B.",
+      "image": "images/q126.png",
+      "options": [
+        "A. 1.5 N",
+        "B. 3.0 N",
+        "C. 4.5 N",
+        "D. 6.0 N"
+      ],
+      "answer": "C",
+      "explanation": "To move B left, A moves right: T = f₁ = 1.5 N. On B: F = f₁ + T + f₂ = 1.5 + 1.5 + 1.5 = 4.5 N."
+    },
+    {
+      "id": 127,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 3",
+      "question": "Two blocks A and B of mass ratio 2 : 1 are placed on a horizontal frictionless surface as shown above. P and Q are horizontal forces acting on A and B respectively (with P > Q) so that the blocks move to the left with constant acceleration. Find the force acting on B by A.",
+      "image": "images/q127.png",
+      "options": [
+        "A. (P - Q)/3",
+        "B. (P + Q)/3",
+        "C. 2(P - Q)/3",
+        "D. (2P + Q)/3"
+      ],
+      "answer": "D",
+      "explanation": "P - Q = (2m + m)a ⇒ a = (P - Q)/(3m). For block B (mass m): P - R = ma ⇒ R = P - (P - Q)/3 = (2P + Q)/3."
+    },
+    {
+      "id": 128,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 4",
+      "question": "Amy holds one end of a string to which a block of mass 8 kg is tied at the other end. She raises the block with a constant acceleration by pulling the string in an upward direction. If the maximum tension that the string can withstand is 100 N, find the maximum acceleration of the block before the string breaks.",
+      "options": [
+        "A. 2.7 m s⁻²",
+        "B. 3.8 m s⁻²",
+        "C. 4.6 m s⁻²",
+        "D. 7.2 m s⁻²"
+      ],
+      "answer": "A",
+      "explanation": "T_max - mg = ma ⇒ 100 - 8(9.81) = 8a ⇒ a = 2.69 m s⁻² ≈ 2.7 m s⁻²."
+    },
+    {
+      "id": 129,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 1",
+      "question": "Two books P and Q are placed on a horizontal table surface as shown. A horizontal force F is applied to P but the system remains stationary. Which of the following statements is/are correct?\n(1) The frictional force acting on Q by the table surface is greater than F.\n(2) The frictional force acting on P by Q is towards the right.\n(3) The system would remain stationary if F is applied to Q instead.",
+      "image": "images/q129.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Friction on Q by table equals F. (2) True: Opposes F (left), so friction on P by Q is right. (3) True: Max friction between Q and table ≥ F, so Q stays at rest."
+    },
+    {
+      "id": 130,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 5",
+      "question": "A trolley of mass 0.4 kg moves with a certain acceleration down a runway which is inclined to the horizontal at 12°. If the angle of inclination is increased to 18°, the acceleration of the trolley would be doubled. Find the average frictional force, assuming the same in both cases, acting on the trolley.",
+      "options": [
+        "A. 0.35 N",
+        "B. 0.39 N",
+        "C. 0.42 N",
+        "D. 0.47 N"
+      ],
+      "answer": "C",
+      "explanation": "0.4(9.81) sin 12° - f = 0.4a and 0.4(9.81) sin 18° - f = 0.4(2a). Eliminating a: f = 2(0.4 × 9.81 sin 12°) - 0.4 × 9.81 sin 18° = 0.42 N."
+    },
+    {
+      "id": 131,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 1",
+      "question": "A weight W is suspended from the ceiling by inextensible strings as shown. String OA makes an angle θ with the vertical while string OB makes the same angle θ with the ceiling. Find the tension in OB.",
+      "image": "images/q131.png",
+      "options": [
+        "A. W sin θ",
+        "B. W / sin θ",
+        "C. W cos θ",
+        "D. W / cos θ"
+      ],
+      "answer": "A",
+      "explanation": "Since ∠AOB = 90°, resolving W along OA and OB gives T_B = W sin θ."
+    },
+    {
+      "id": 132,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IIA - 4",
+      "question": "Three blocks A, B and C, connected by light strings, are placed on a smooth horizontal surface as shown. A constant force F is applied to block A so that the whole system travels to the right with acceleration. If a lump of plasticine is placed on B and it moves together with B while the applied force F remains unchanged, how would the tensions T₁ and T₂ in the two strings change?",
+      "image": "images/q132.png",
+      "options": [
+        "A. Tension T₁: decrease | Tension T₂: increase",
+        "B. Tension T₁: decrease | Tension T₂: decrease",
+        "C. Tension T₁: increase | Tension T₂: increase",
+        "D. Tension T₁: increase | Tension T₂: decrease"
+      ],
+      "answer": "D",
+      "explanation": "Total mass increases ⇒ acceleration a decreases. For A: F - T₁ = m_A a ⇒ T₁ increases. For C: T₂ = m_C a ⇒ T₂ decreases."
+    },
+    {
+      "id": 133,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 4",
+      "question": "A small bob P is suspended by an inextensible string from the ceiling of a vehicle. The vehicle is moving on a straight horizontal road and the string makes an angle θ with the vehicle as shown in the figure. Which of the following description of the acceleration of the vehicle is correct?",
+      "image": "images/q133.png",
+      "options": [
+        "A. g sin θ to the left",
+        "B. g sin θ to the right",
+        "C. g tan θ to the left",
+        "D. g tan θ to the right"
+      ],
+      "answer": "D",
+      "explanation": "T sin θ = ma (to the right) and T cos θ = mg ⇒ a = g tan θ to the right."
+    },
+    {
+      "id": 134,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 3",
+      "question": "A block X is placed on top of another block Y, which rests on a horizontal surface. The blocks have the same mass m. The block Y is pulled by a horizontal force F as shown. Assume that all contact surfaces are smooth. What is the acceleration of each block?",
+      "image": "images/q134.png",
+      "options": [
+        "A. acceleration of X: zero | acceleration of Y: F/m",
+        "B. acceleration of X: zero | acceleration of Y: F/(2m)",
+        "C. acceleration of X: F/(2m) | acceleration of Y: F/m",
+        "D. acceleration of X: F/(2m) | acceleration of Y: F/(2m)"
+      ],
+      "answer": "A",
+      "explanation": "Since surfaces are smooth, no horizontal force acts on X (a_X = 0); only F acts on Y (a_Y = F/m)."
+    },
+    {
+      "id": 135,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 5",
+      "question": "A 2 kg block is placed on top of a 3 kg block on a smooth horizontal surface as shown. A horizontal force of 6 N is applied to the 3 kg block such that the two blocks move together. The friction acting between the two blocks is",
+      "image": "images/q135.png",
+      "options": [
+        "A. 0 N.",
+        "B. 1.2 N.",
+        "C. 2.4 N.",
+        "D. 3.6 N."
+      ],
+      "answer": "C",
+      "explanation": "Whole system: 6 = (2 + 3)a ⇒ a = 1.2 m s⁻². For 2 kg block: f = m₁a = 2 × 1.2 = 2.4 N."
+    },
+    {
+      "id": 136,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 6",
+      "question": "Billy of mass 50 kg stands still on a weighing scale in a lift. The lift starts to ascend at t = 0 and comes to rest at t = 24 s. The graph shows how the reading of the weighing scale varies within this time interval. What is the corresponding height ascended by the lift? (Take the acceleration due to gravity to be 10 m s⁻².)",
+      "image": "images/q136.png",
+      "options": [
+        "A. 192 m",
+        "B. 144 m",
+        "C. 128 m",
+        "D. 96 m"
+      ],
+      "answer": "C",
+      "explanation": "0-8 s: a = (550 - 500)/50 = +1 m s⁻² (v_max = 8 m s⁻¹); 8-16 s: v = 8 m s⁻¹; 16-24 s: a = -1 m s⁻². Height = area under v-t graph = ½(8 + 24)(8) = 128 m."
+    },
+    {
+      "id": 137,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 3",
+      "question": "A body of weight W is suspended by three inextensible light strings OA, OB and OC as shown in the figure. OA makes an angle θ with the horizontal while OB is horizontal. The maximum tension that each string can bear is the same. If the weight W gradually increases, which string will break first?",
+      "image": "images/q137.png",
+      "options": [
+        "A. string OA",
+        "B. string OB",
+        "C. string OC",
+        "D. It depends on the value of θ."
+      ],
+      "answer": "A",
+      "explanation": "T_A sin θ = T_C ⇒ T_A > T_C; T_A cos θ = T_B ⇒ T_A > T_B. Thus OA has the greatest tension and breaks first."
+    },
+    {
+      "id": 138,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 7",
+      "question": "A boy performs a 'bungee jump' from the top of a bridge. He is connected with a light elastic cord to the bridge at O as shown in the figure. When he falls down from rest at O, the cord starts to stretch at point P. He then passes Q where the tension in the cord is just equal to his weight. Finally, the boy reaches point R where he is momentarily at rest. If air resistance is neglected, which of the following descriptions are correct?\n(1) From P to Q, the speed of the boy increases throughout.\n(2) At Q, the speed of the boy is the maximum in the falling motion.\n(3) At R, the net force acting on the boy is zero.",
+      "image": "images/q138.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: From P to Q, mg > T ⇒ downward acceleration ⇒ speed increases. (2) True: After Q, T > mg ⇒ decelerates, so max speed is at Q. (3) False: At R, T > mg ⇒ net upward force ≠ 0."
+    },
+    {
+      "id": 139,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 5",
+      "question": "A fish is hung on a light string as shown. If the tension in the string is 10 N, find the total weight of the fish and the hook.",
+      "image": "images/q139.png",
+      "options": [
+        "A. 20 sin 70° N",
+        "B. 20 cos 70° N",
+        "C. 10 sin 70° N",
+        "D. 10 cos 70° N"
+      ],
+      "answer": "B",
+      "explanation": "W = 2T cos 70° = 20 cos 70° N."
+    },
+    {
+      "id": 140,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 8",
+      "question": "A block remains at rest on a rough inclined plane. Which of the following diagrams shows all the forces acting on the block?\nNote : W = gravitational force acting on the block,\nR = normal reaction exerted by the inclined plane on the block, and\nF = friction acting on the block.",
+      "images": [
+        "images/q140a.png",
+        "images/q140b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "Weight W downwards, normal reaction R perpendicular to the plane, and friction F upwards along the plane (C)."
+    },
+    {
+      "id": 141,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 6",
+      "question": "A 1 kg block is pulled by a horizontal force of 5 N and moves with an acceleration of 2 m s⁻² on a rough horizontal plane. Find the frictional force acting on the block.",
+      "image": "images/q141.png",
+      "options": [
+        "A. zero",
+        "B. 2 N",
+        "C. 3 N",
+        "D. 7 N"
+      ],
+      "answer": "C",
+      "explanation": "By F - f = ma: 5 - f = 1 × 2 ⇒ f = 3 N."
+    },
+    {
+      "id": 142,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 9",
+      "question": "Kelvin is standing on a balance inside a lift. The table shows the readings of the balance in three situations.\n• moving upwards with a uniform speed: R₁\n• moving downwards with a uniform speed: R₂\n• moving upwards with an acceleration: R₃\nWhich of the following relationships is correct?",
+      "options": [
+        "A. R₁ = R₂ > R₃",
+        "B. R₃ > R₁ = R₂",
+        "C. R₁ > R₂ > R₃",
+        "D. R₃ > R₁ > R₂"
+      ],
+      "answer": "B",
+      "explanation": "Uniform speed ⇒ R₁ = R₂ = mg. Accelerating upwards ⇒ R₃ > mg. Thus R₃ > R₁ = R₂."
+    },
+    {
+      "id": 143,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 10",
+      "question": "As shown in Figure (a), a block slides down along a smooth inclined plane from rest. The corresponding speed-time graph of its motion is shown in Figure (b). Which of the following speed-time graphs (in dotted line) best represents the motion of the block if it is released at a higher position on the plane instead? Assume that the friction between the ground and the block remains unchanged.",
+      "images": [
+        "images/q143a.png",
+        "images/q143b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "D",
+      "explanation": "Acceleration on the incline (g sin θ) and deceleration on the rough ground (-f/m) are unchanged, so both slopes stay parallel while peak speed and time increase (D)."
+    },
+    {
+      "id": 144,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 8",
+      "question": "A block of weight 100 N is placed on a horizontal table and a vertical force of 60 N is exerted on the block as shown in the figure above. Which of the following statements is/are correct?\n(1) The weight of the block is balanced by the force exerted on the block by the table.\n(2) The weight of the block and the force exerted on the table by the block are equal in magnitude.\n(3) The force exerted on the table by the block and the force exerted on the block by the table are an action-reaction pair.",
+      "image": "images/q144.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) & (2) False: Normal reaction R = 100 - 60 = 40 N ≠ 100 N. (3) True: Action-reaction pair between block and table."
+    },
+    {
+      "id": 145,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 9",
+      "question": "Blocks, P, Q and R, connected by light inextensible threads, are placed on a smooth horizontal surface as shown. A constant force F is applied to P so that the whole system travels to the right with acceleration. A lump of plasticine is placed on Q and it moves together with Q. If the applied force F remains unchanged, how would the tensions T₁ and T₂ in the two threads change?",
+      "image": "images/q145.png",
+      "options": [
+        "A. Tension T₁: increase | Tension T₂: decrease",
+        "B. Tension T₁: increase | Tension T₂: increase",
+        "C. Tension T₁: decrease | Tension T₂: decrease",
+        "D. Tension T₁: decrease | Tension T₂: increase"
+      ],
+      "answer": "A",
+      "explanation": "Total mass increases ⇒ acceleration a decreases. For R: T₂ = m_R a ⇒ T₂ decreases. For P: F - T₁ = m_P a ⇒ T₁ increases."
+    },
+    {
+      "id": 146,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 8",
+      "question": "Blocks P and Q of mass m and 2m respectively are connected by a light spring balance and placed on a smooth horizontal surface as shown. If horizontal forces F₁ and F₂ (with F₁ > F₂) act on P and Q respectively and the whole system moves to the left with constant acceleration, what is the reading of the spring balance?",
+      "image": "images/q146.png",
+      "options": [
+        "A. (2F₁ - F₂)/3",
+        "B. 2(F₁ - F₂)/3",
+        "C. (2F₁ + F₂)/3",
+        "D. (F₁ + 2F₂)/3"
+      ],
+      "answer": "C",
+      "explanation": "F₁ - F₂ = 3ma ⇒ a = (F₁ - F₂)/(3m). For P: F₁ - T = ma ⇒ T = F₁ - (F₁ - F₂)/3 = (2F₁ + F₂)/3."
+    },
+    {
+      "id": 147,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 5",
+      "question": "Two forces F₁ and F₂ of constant magnitude act at the same point as shown. When the angle θ between F₁ and F₂ increases from 0° to 180°, the magnitude of the resultant force",
+      "image": "images/q147.png",
+      "options": [
+        "A. decreases throughout.",
+        "B. increases throughout.",
+        "C. decreases and then increases.",
+        "D. increases and then decreases."
+      ],
+      "answer": "A",
+      "explanation": "Resultant = √(F₁² + F₂² + 2F₁F₂ cos θ). As θ increases from 0° to 180°, cos θ decreases throughout, so resultant decreases throughout."
+    },
+    {
+      "id": 148,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 10",
+      "question": "A block of mass m resting on a 30° incline is given a slight push and slides down the incline with a uniform speed. Which of the following statements about the block's motion on the incline is/are correct?\n(1) There is no net force acting on the block.\n(2) The frictional force acting on the block is 0.5 mg.\n(3) If the block is given a greater initial speed, it will slide down the incline with acceleration.",
+      "image": "images/q148.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: Uniform speed ⇒ net force = 0. (2) True: f = mg sin 30° = 0.5 mg. (3) False: Acceleration does not depend on initial speed."
+    },
+    {
+      "id": 149,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 11",
+      "question": "A block of mass m initially resting on a rough horizontal surface is pulled along the surface by a horizontal force F increasing from zero. If the frictional force is constant, which graph shows the relation between the acceleration of the block a and force F?",
+      "images": [
+        "images/q149a.png",
+        "images/q149b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "A",
+      "explanation": "F - f = ma ⇒ a = (1/m)F - f/m, a straight line with positive slope 1/m and negative y-intercept -f/m (A)."
+    },
+    {
+      "id": 150,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 5",
+      "question": "A block of weight 20 N is suspended by a light string from the ceiling. A force F is applied such that the block is displaced to one side with the string making an angle of 25° with the vertical as shown. Find the magnitude of F.",
+      "image": "images/q150.png",
+      "options": [
+        "A. 8.5 N",
+        "B. 9.3 N",
+        "C. 18.1 N",
+        "D. 47.3 N"
+      ],
+      "answer": "A",
+      "explanation": "Resolving weight W along and perpendicular to the string: F = W sin 25° = 20 sin 25° = 8.45 N ≈ 8.5 N."
+    },
+    {
+      "id": 151,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 6",
+      "question": "In the figure, O is the centre of a regular hexagon. A particle at O is subject to six forces with magnitudes indicated as shown. The resultant force acting on the particle is",
+      "image": "images/q151.png",
+      "options": [
+        "A. 9 N along direction OE.",
+        "B. 8 N along direction OE.",
+        "C. 8 N along direction OF.",
+        "D. 6 N along direction OE."
+      ],
+      "answer": "D",
+      "explanation": "Pairing opposite forces: (4 N - 1 N) = 3 N along OD; (5 N - 2 N) = 3 N along OE; (6 N - 3 N) = 3 N along OF. Resultant of 3 N along OD and 3 N along OF is 3 N along OE. Total = 3 + 3 = 6 N along OE."
+    },
+    {
+      "id": 152,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 7",
+      "question": "A block on a rough horizontal surface is moving to the left with constant speed under two horizontal forces 2 N and 12 N indicated as shown. If the force of 12 N is suddenly removed, what is the net force acting on the block at that instant?",
+      "image": "images/q152.png",
+      "options": [
+        "A. 12 N",
+        "B. 10 N",
+        "C. 8 N",
+        "D. 2 N"
+      ],
+      "answer": "A",
+      "explanation": "Initially moving left at constant speed ⇒ kinetic friction f = 12 - 2 = 10 N to the right. When 12 N is removed, block still moves left, so f = 10 N right remains, giving net force = 2 + 10 = 12 N to the right."
+    },
+    {
+      "id": 153,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 8",
+      "question": "Two blocks of masses 5 kg and 3 kg respectively are connected by a light string passing through a frictionless fixed light pulley. Find the magnitude of the acceleration of the blocks in terms of the acceleration due to gravity g when they are released. Neglect air resistance.",
+      "image": "images/q153.png",
+      "options": [
+        "A. g",
+        "B. 1/2 g",
+        "C. 1/4 g",
+        "D. 1/8 g"
+      ],
+      "answer": "C",
+      "explanation": "(5g - 3g) = (5 + 3)a ⇒ 2g = 8a ⇒ a = 1/4 g."
+    },
+    {
+      "id": 154,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 4",
+      "question": "The figure shows a weight W attached to two light strings which pass over two smooth pegs at the same height and with weights 30 N and 20 N attached to the respective ends of each string. The system is at equilibrium. Which deduction about W is correct?",
+      "image": "images/q154.png",
+      "options": [
+        "A. W is less than 50 N.",
+        "B. W is equal to 50 N.",
+        "C. W is greater than 50 N.",
+        "D. No information about W can be obtained as angles θ and φ are not known."
+      ],
+      "answer": "A",
+      "explanation": "30 sin θ + 20 sin φ = W. Since sin θ < 1 and sin φ < 1, W < 30 + 20 = 50 N."
+    },
+    {
+      "id": 155,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 5",
+      "question": "A constant net force acting on an object of mass m₁ produces an acceleration a₁ while the same force acting on another object of mass m₂ produces an acceleration a₂. If this net force acts on an object of mass (m₁ + m₂), what would be the acceleration produced?",
+      "options": [
+        "A. a₁ + a₂",
+        "B. (a₁ + a₂)/2",
+        "C. (a₁a₂)/(a₁ + a₂)",
+        "D. (2a₁a₂)/(a₁ + a₂)"
+      ],
+      "answer": "C",
+      "explanation": "F = m₁a₁ = m₂a₂ = (m₁ + m₂)a ⇒ 1/a = 1/a₁ + 1/a₂ ⇒ a = (a₁a₂)/(a₁ + a₂)."
+    },
+    {
+      "id": 156,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 6",
+      "question": "A boy of weight W exerts a downward pulling force F on a rope of weight G hung vertically from the ceiling. He stands still on the ground as shown. Which of the following gives the magnitude of the force exerted by\n(1) the boy on the ground ;\n(2) the rope on the ceiling ?",
+      "image": "images/q156.png",
+      "options": [
+        "A. (1) W | (2) G - F",
+        "B. (1) W | (2) G + F",
+        "C. (1) W - F | (2) G - F",
+        "D. (1) W - F | (2) G + F"
+      ],
+      "answer": "D",
+      "explanation": "On the boy: upward pull F + normal reaction R = W ⇒ R = W - F. On the rope: upward pull from ceiling = G + F."
+    },
+    {
+      "id": 157,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 7",
+      "question": "A block with initial speed 2 m s⁻¹ slides down a rough inclined plane and stops after travelling a distance of 0.5 m. What is the deceleration of the block?",
+      "image": "images/q157.png",
+      "options": [
+        "A. 1 m s⁻²",
+        "B. 2 m s⁻²",
+        "C. 4 m s⁻²",
+        "D. Answer cannot be found as the angle of inclination of the plane is not given."
+      ],
+      "answer": "C",
+      "explanation": "By v² = u² + 2as: 0 = 2² + 2a(0.5) ⇒ a = -4 m s⁻². Deceleration = 4 m s⁻²."
+    },
+    {
+      "id": 158,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 6",
+      "question": "A block is released from rest on an inclined plane as shown. The inclined plane makes an angle of 30° to the horizontal. The block moves with uniform acceleration, and travels a distance of 1 m in the first 3 s. Determine the acceleration of the block.",
+      "image": "images/q158.png",
+      "options": [
+        "A. 0.22 m s⁻²",
+        "B. 0.33 m s⁻²",
+        "C. 4.91 m s⁻²",
+        "D. Cannot be determined as the frictional force acting on the block is unknown."
+      ],
+      "answer": "A",
+      "explanation": "By s = ut + ½at²: 1 = 0 + ½a(3)² ⇒ a = 2/9 = 0.22 m s⁻²."
+    },
+    {
+      "id": 159,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 7",
+      "question": "A block of mass m stays at rest on a rough inclined plane as shown. Which of the following diagrams correctly shows the forces acting on the block?\n(N is the normal reaction from the inclined plane, and f is the frictional force between the block and the plane.)",
+      "images": [
+        "images/q159a.png",
+        "images/q159b.png"
+      ],
+      "options": [
+        "A.",
+        "B.",
+        "C.",
+        "D."
+      ],
+      "answer": "C",
+      "explanation": "Weight mg vertically downwards, normal reaction N perpendicular to the plane, and friction f upwards along the plane (C)."
+    },
+    {
+      "id": 160,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 10",
+      "question": "Blocks X and Y are connected by a light inextensible string passing over a fixed frictionless light pulley as shown. The mass of X and Y are 0.5 kg and 1 kg respectively. Initially, Y is 1 m above the ground and the string is taut. The system is then released from rest. What is the speed of Y just before it reaches the ground?",
+      "image": "images/q160.png",
+      "options": [
+        "A. 3.62 m s⁻¹",
+        "B. 4.43 m s⁻¹",
+        "C. 6.26 m s⁻¹",
+        "D. 9.81 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "1 × 9.81 = (0.5 + 1)a ⇒ a = 6.54 m s⁻². By v² = u² + 2as: v² = 0 + 2(6.54)(1) ⇒ v = 3.62 m s⁻¹."
+    },
+    {
+      "id": 161,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 5",
+      "question": "For a car travelling on a highway, which of the following statements about the safety design of the headrest is/are correct?\n(1) As the headrest is soft, it can reduce the force exerted on the passenger's head during impact.\n(2) It can minimise injury of the passenger when the car is struck by another one from behind.\n(3) It can minimise injury of the passenger when the car brakes suddenly.",
+      "image": "images/q161.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: Soft headrest increases impact time and reduces impact force on the head. (2) True: When struck from behind, inertia keeps the head behind while the body accelerates forward, so the headrest prevents whiplash. (3) False: Sudden braking throws the passenger forward, protected by the seatbelt."
+    },
+    {
+      "id": 162,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 6",
+      "question": "A particle is thrown vertically upward and its path is shown below. H is the highest point that the particle reached. Which of the following statements about the particle is/are correct? Neglect air resistance.\n(1) Its acceleration at M is upward.\n(2) Its acceleration at H is zero.\n(3) Its acceleration at N is downward.",
+      "image": "images/q162.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (2) and (3) only",
+        "D. (1), (2) and (3)"
+      ],
+      "answer": "B",
+      "explanation": "Neglecting air resistance, the particle is always under gravitational acceleration g pointing downwards at M, H, and N. Thus only (3) is correct."
+    },
+    {
+      "id": 163,
+      "type": "long",
+      "year": "HKCE 1985 Paper I - 1",
+      "question": "The figure above shows a block X of mass 0.5 kg sliding down a plane inclined at an angle of 30° with the horizontal. The plane is composed of two portions made of different materials. They join at B. The speed-time graph of the block is shown. PQ denotes the motion of the block in portion AB while QR denotes the motion in portion BC.\n(a) Find\n(i) the resultant force, and\n(ii) the frictional force\nacting on the block X in the portion AB of the inclined plane. (4 marks)\n(b) From the graphs shown above, find\n(i) the acceleration of, and\n(ii) the distance travelled by\nthe block X in the portion BC of the inclined plane. (4 marks)\n(c) If the block X is projected upwards from point C along the inclined plane with a certain initial speed, sketch the speed-time graph of the upward motion. (Assume the block passes through point B.) (4 marks)",
+      "images": [
+        "images/q163a.png",
+        "images/q163b.png",
+        "images/q163c.png"
+      ],
+      "marking_scheme": "(a) (i) Acceleration = slope = 0 [1]\nResultant force = 0 [1]\n(ii) Frictional force = mg sin θ [1] = (0.5) × (9.81) × sin 30° = 2.45 N [1]\n(b) (i) acceleration = slope = (0 - 0.8)/(2.5 - 1) [1] = -0.53 m s⁻² [1]\n(ii) distance travelled = area = ½ × (0.8) × (1.5) [1] = 0.6 m [1]\n(c) < Negative slope drawn at I > [1]; < Turning point drawn when the block passes B > [1]; < Negative slope drawn at II > [1]; < Slope of I is steeper than that of II > [1] (since the friction at BC is greater, the deceleration of the block at I is greater than that at II)",
+      "marking_scheme_images": [
+        "images/q163_ms.png"
+      ]
+    },
+    {
+      "id": 164,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 1",
+      "question": "The figure below shows a trolley of length 0.25 m resting on a horizontal runway. An elastic string of unstretched length 0.15 m is tied to the trolley. The trolley is pulled along the runway by stretching the elastic string. By keeping the length of the stretched string equal to the length of the trolley, a constant force F₁ N is applied to pull the trolley.\n(a) The force-extension characteristic of the elastic string is shown below. What is the value of F₁? (1 mark)\n(b) The experiment is repeated with two, three and four identical strings in parallel. The following results are obtained:\n• Number of elastic strings: 1, 2, 3, 4\n• Force on trolley by strings F / N: F₁, F₂, F₃, F₄\n• Acceleration a / m s⁻²: 0.15, 0.75, 1.35, 1.95\n(i) Find the values of F₂, F₃ and F₄. (1 mark)\n(ii) Using a scale that 4 cm represents 0.5 N and 4 cm represents 0.5 m s⁻², plot a graph of F against a. (4 marks)\n(iii) Find the equation relating F and a from the graph in (ii). (3 marks)\n(iv) Comment on the physical meaning of F₀, the intercept on the F axis, when a equals zero. (2 marks)",
+      "images": [
+        "images/q164a.png",
+        "images/q164b.png",
+        "images/q164c.png"
+      ],
+      "marking_scheme": "(a) F₁ = 0.5 N [1] (observed from the graph when the extension is 0.10 m)\n(b) (i) F₂ = 1.0 N, F₃ = 1.5 N, F₄ = 2.0 N < all three forces are correct > [1]\n(ii) < Correct labelled axes > [1]; < Correct scale > [1]; < Correct points > [1]; < Straight line > [1]\n(iii) Slope = 0.83 [1]; Intercept on F axis = 0.375 [1]; Equation : F = 0.83a + 0.375 [1]\n(iv) F₀ is the friction acting on the trolley by the runway [2]",
+      "marking_scheme_images": [
+        "images/q164_ms.png"
+      ]
+    },
+    {
+      "id": 165,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 1",
+      "question": "A block is placed on a rough plane inclined at an angle θ to the horizontal. A force P parallel to the inclined plane is applied to the block so that it moves up the plane at a constant speed. See the figure above.\n(a) Draw a diagram to show all the forces acting on the block. Name the forces. (3 marks)\n(b) Describe briefly a method to check whether the speed of the block remains constant. (2 marks)\n(c) A student performs an experiment to find the relationship between P and θ. Different values of θ are used and the corresponding values of P are measured. The results are plotted in a graph of P against sin θ as shown below.\n(i) Find the intercept of the graph on the P-axis and the slope of the graph. Hence write down the equation relating P and sin θ. (4 marks)\n(ii) State the physical meanings of the intercept and the slope found in (i). (2 marks)",
+      "images": [
+        "images/q165a.png",
+        "images/q165b.png",
+        "images/q165c.png"
+      ],
+      "marking_scheme": "(a) < normal reaction force > [1]; < friction > [1]; < weight > [1]\n(b) Attach a paper tape which is connected to a ticker tape timer to the block. [1]\nThe dots on the tape should be evenly spaced. [1]\n(c) (i) Intercept = 12 [1]; Slope = (62 - 12)/(0.5 - 0) = 100 [2]; The equation is P = 100 sin θ + 12 [1]\n(ii) The intercept represents the frictional force between the block and the plane. [1]\nThe slope represents the weight of the block. [1]",
+      "marking_scheme_images": [
+        "images/q165_ms.png"
+      ]
+    },
+    {
+      "id": 166,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 7",
+      "question": "A lorry, with a heavy metal framework placed on top, is travelling at a uniform speed of 16 m s⁻¹ along a straight road. (See the above figure.) At time t = 0, the driver observes that a traffic light, which is at a distance of 42 m from the lorry, is turning red. The driver applies the brake at t = 0.5 s. The lorry then decelerates uniformly and comes to a rest at t = 4.5 s.\n(a) Find the deceleration of the lorry from t = 0.5 to 4.5 s. (1 mark)\n(b) The above figure shows the forces acting on the framework when the lorry is decelerating. The mass of the framework is 1000 kg.\n(i) Name the forces F₁ and F₂. (2 marks)\n(ii) Explain whether F₁ and F₂ are a pair of action and reaction according to Newton's third law of motion. (2 marks)\n(iii) Find the magnitude of the friction if the framework decelerates at the same rate as the lorry. (2 marks)\n(iv) The driver is charged by a policeman for not fastening the framework on the lorry. State two daily situations in which the framework will slip from the moving lorry. (2 marks)",
+      "images": [
+        "images/q166a.png",
+        "images/q166b.png"
+      ],
+      "marking_scheme": "(a) By v = u + at: 0 = 16 + a(4.5 - 0.5) ⇒ a = -4 m s⁻² (deceleration = 4 m s⁻²) [1]\n(b) (i) F₁ is the weight of the framework. [1]\nF₂ is the normal reaction force acting on the framework by the lorry. [1]\n(ii) F₁ and F₂ are not action and reaction pair [1] since they act on the same body. [1]\n(iii) Friction = ma [1] = 1000 × 4 = 4000 N [1]\n(iv) Any TWO of the following: [2]\n• The lorry accelerates hardly.\n• The lorry is travelling up along an inclined road.\n• The lorry is turning round a corner."
+    },
+    {
+      "id": 167,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 8",
+      "question": "Figure 1 shows a horizontal straight highway with a speed limit of 100 km h⁻¹ (i.e. 27.8 m s⁻¹). For safety reasons, drivers are advised to maintain a safety distance of 80 m from the cars ahead. Large arrows (chevrons) are painted on the highway (each at 80 m apart) and road signs are set up to remind drivers of this safety distance (see Figure 1 and 2).\n(a) Find the time taken by a car to drive from one arrow to another when it is travelling at 100 km h⁻¹. (1 mark)\n(b) A car is travelling at 100 km h⁻¹ on the highway. At time t = 0, the driver observes that an accident has happened and a lorry stops 80 m ahead. He applies the brakes to stop the car with uniform deceleration. The reaction time of the driver is 0.8 s and the decelerating time of the car is 4 s.\n(i) Sketch the speed-time graph of the car. (3 marks)\n(ii) Explain whether the car will hit the lorry. (3 marks)\n(iii) The total mass of the car and the driver is 1200 kg. Find the average braking force on the car. (3 marks)\n(c) Suppose the highway in Figure 1 is on a slope with traffic running downhill. Do you think that the distance between two arrows should be greater than, equal to or less than 80 m? Explain your answer by considering the forces acting on a car. Assume that the speed limit of the highway and the braking force acting on the car remain unchanged. (4 marks)",
+      "images": [
+        "images/q167a.png",
+        "images/q167b.png"
+      ],
+      "marking_scheme": "(a) t = 80 / 27.8 = 2.88 s [1]\n(b) (i) < Two axes correctly labelled with units > [1]; < From 0 s to 0.8 s correct > [1]; < From 0.8 s to 4.8 s correct > [1]\n(ii) Stopping distance = area under the v-t graph [1] = ½(0.8 + 4.8) × 27.8 = 77.8 m [1]\nAs the stopping distance is less than 80 m, the car will not hit the lorry. [1]\n(iii) Deceleration of the car = slope = 27.8 / 4 = 6.95 m s⁻² [1]\nAverage braking force = ma [1] = 1200 × 6.95 = 8340 N [1]\n(c) When the car is running downhill on the slope, there is a component of weight acting on it down the slope. [1]\nPart of the braking force is used to overcome this component, [1]\nthus the net braking force is reduced and the deceleration is decreased. [1]\nAs a result, the stopping distance becomes larger and distance between 2 arrows should be larger than 80 m. [1]",
+      "marking_scheme_images": [
+        "images/q167_ms.png"
+      ]
+    },
+    {
+      "id": 168,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 2",
+      "question": "The Figure above shows a water rocket. The rocket is filled with water and compressed air. Explain why the rocket rises when the trigger is pulled and name the law or principle involved. (3 marks)",
+      "images": [
+        "images/q168.png"
+      ],
+      "marking_scheme": "The compressed air exerts a force on the water to push the water out. [1]\nBy Newton's third law, [1]\nthe water exerts an opposite reaction force on the rocket to lift it up. [1]\nOR\nWhen the water is pushed down, the water acquires a downward momentum. [1]\nBy the principle of conservation of momentum, [1]\nthe rocket acquires an upward momentum and rises. [1]"
+    },
+    {
+      "id": 169,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 13",
+      "question": "Read the following descriptions about ejection seats and answer the questions that follow.\nEjection seats (see Figure 1) are important safety devices in military planes. The pilot, together with the seat, are ejected out of the plane in an emergency. Figure 2 shows a test of the ejection process. A dummy pilot sitting on the ejection seat is initially placed on the ground. The ejection process can be divided into two phases.\nPhase 1 : At time t = 0, a rocket installed under the seat is ignited. From t = 0 to 0.5 s, the seat accelerates upwards.\nPhase 2 : At t = 0.5 s, the rocket exhausts its fuel. After a while, the seat reaches its maximum height. The seat is then detached from the dummy and a parachute carried by the dummy is opened. The dummy eventually reaches the ground.\nFigure 3 shows the velocity-time graph of the dummy during the ejection process. Assume that the motion of the dummy is vertical throughout the process, and the effect of air resistance is negligible before the parachute is opened. (The acceleration due to gravity is taken to be 10 m s⁻².)\n(a) In the Figure below, label the point which corresponds to the instant when the dummy reaches the maximum height. (Note : Use P to denote the point.) (1 mark)\n(b) Find the maximum height above the ground reached by the dummy. (2 marks)\n(c) The mass of the dummy is 80 kg. Find the force exerted by the ejection seat on the dummy in Phase 1. (3 marks)\n(d) By considering the forces acting on the dummy, explain the following motion of the dummy in Phase 2 :\nAfter the parachute has been opened, the dummy accelerates downwards at first and then falls with a uniform velocity (see Figure 3).\nIt is known that the force exerted by the parachute on the dummy increases with its speed. (3 marks)",
+      "images": [
+        "images/q169a.png",
+        "images/q169b.png",
+        "images/q169c.png"
+      ],
+      "marking_scheme": "(a) Point P at (t = 5.5 s, v = 0) [1]\n(b) Maximum height = area from 0 to 5.5 s = (50 × 5.5)/2 [1] = 137.5 m < accept 138 m > [1]\n(c) acceleration a = slope in phase 1 = 50 / 0.5 = 100 m s⁻² [1]\nR - mg = ma [1] ⇒ R - (80)(10) = (80)(100) ⇒ R = 8800 N [1]\n(d) Initially, the air resistance exerted by the parachute R is smaller than the weight mg of the dummy. Since a net downward force acts on the dummy, thus the dummy accelerates downwards. [1]\nAs the speed of dummy increases, the air resistance R increases. [1]\nFinally, when the air resistance just equals the weight of the dummy, i.e. R = mg, the resultant force is zero and the dummy falls with a uniform velocity. [1]",
+      "marking_scheme_images": [
+        "images/q169_ms.png"
+      ]
+    },
+    {
+      "id": 170,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 4",
+      "question": "The above Figure shows a conveyor belt in a factory. A parcel of mass 10 kg is placed at position P when the belt remains at rest. The workman controls the belt such that the parcel undergoes a motion described in the below Table. The parcel and the conveyor belt move together without slipping during the entire motion.\n• P → Q: Uniform acceleration (PQ = 5 m and time required = 2 s)\n• Q → R: Uniform velocity\n• R → S: Uniform deceleration to rest\n(a) Consider the motion when the parcel travels from P to Q.\n(i) Draw a free-body diagram to show all forces acting on the parcel in the space provided below. Name the forces. (2 marks)\n(ii) Find the net force acting on the parcel. (3 marks)\n(b) In the Figure below, sketch a graph to show the variation of the frictional force exerted by the conveyor belt on the parcel. (3 marks)",
+      "images": [
+        "images/q170a.png",
+        "images/q170b.png"
+      ],
+      "marking_scheme": "(a) (i) < Any one force with label correct > [1]; < The other forces with label correct > [1] (normal reaction upwards, weight downwards, friction to the right)\n(ii) By s = ut + ½at²: 5 = 0 + ½a(2)² ⇒ a = 2.5 m s⁻² [1]\nF = ma [1] = 10 × 2.5 = 25 N [1]\n(b) < P to Q: a horizontal line above or below the x-axis > [1]; < Q to R: a horizontal line at the x-axis > [1]; < R to S: a horizontal line at the opposite side of the line PQ > [1]",
+      "marking_scheme_images": [
+        "images/q170_ms1.png",
+        "images/q170_ms2.png"
+      ]
+    },
+    {
+      "id": 171,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 2",
+      "question": "The Figure below shows Player X trying to block the ball from Player Y in a volleyball game. Standing on the ground with his arms fully stretched upwards, Player X's hands are 2.25 m above the ground. In order to block the ball, Player X has to jump up such that his hands reach a height of 3 m.\n(a) Using Newton's laws of motion, explain why Player X can gain an initial speed to leave the ground vertically. (3 marks)\n(b) Player X jumps up vertically and his hands can just reach a height of 3 m. Estimate the initial speed of Player X at the instant he leaves the ground. Assume that air resistance is negligible. (2 marks)\n(c) Player Z is a teammate of Player X. His hands can also reach a height of 2.25 m when his arms are fully stretched upwards, but he is heavier than Player X. If he jumps up such that his hands just reach a height of 3 m, explain whether the initial vertical speed of Player Z will be the same as Player X. (2 marks)",
+      "images": [
+        "images/q171.png"
+      ],
+      "marking_scheme": "(a) Player X exerts an action force on the ground when he jumps. [1]\nBy Newton's third law, the ground exerts an equal reaction force on him. [1]\nIf the normal reaction is greater than his weight, he can jump up with an initial acceleration. [1]\n(b) v² = u² + 2as < OR > ½mu² = mgh [1]\n0 = u² + 2(-9.81)(3 - 2.25) ⇒ u = 3.84 m s⁻¹ [1]\n(c) The initial vertical speed of Player Z should be the same as Player X [1]\nsince the acceleration due to gravity is independent of the mass. [1]"
+    },
+    {
+      "id": 172,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 1",
+      "question": "A balloon is filled with air and is attached to a puck. It releases air through a hole at the bottom of the puck. The balloon puck then moves on a horizontal straight track as shown in the above figure and its velocity-time graph is also shown.\n(a) (i) Describe the motion of the balloon puck from time t = 0 to 1.4 s. (2 marks)\n(ii) Explain why the motion of the balloon puck changes at t = 1.0 s. (2 marks)\n(b) If the balloon is filled with less air and its initial velocity is still 0.5 m s⁻¹, sketch the corresponding velocity-time graph of the balloon puck in the above velocity-time graph. (2 marks)",
+      "images": [
+        "images/q172.png"
+      ],
+      "marking_scheme": "(a) (i) From t = 0 to 1.0 s, the balloon puck moves with uniform velocity. [1]\nFrom t = 1 to 1.4 s, the balloon puck decelerates uniformly from 0.5 m s⁻¹ to zero. [1]\n(ii) After t = 1.0 s, the balloon puck does not release air. [1]\nFriction acts on the puck to oppose the motion. [1]\n(b) < shorter time to come to rest > [1]; < same slope of deceleration > [1]",
+      "marking_scheme_images": [
+        "images/q172_ms.png"
+      ]
+    },
+    {
+      "id": 173,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 3",
+      "question": "Read the following passage about Mega Drop and answer the questions that follow.\nFigure 1 shows a \"Mega Drop\" in an amusement park. The vehicle carrying the passengers is lifted by an electric motor-winch and steel ropes. Once it reaches the top of the tower, the vehicle remains at rest for a while. It is then released and falls under gravity. When the vehicle gets very close to the ground, it decelerates downward and finally stops.\nLet's consider why the passengers experience weights when the vehicle is at rest at the top of the tower (Figure 2). The earth attracts our bodies while the seat also gives a supporting force on us. These two forces are equal in magnitude but opposite in direction. Our bodies experience the supporting force and thus we can experience our weight.\nWhen we are falling in a \"Mega Drop\", we are nearly free falling and experience weightlessness. This feeling gives an excitement to the passengers.\n(a) Consider when the passenger is at rest at the top of the tower :\n(i) Explain in terms of force acting on the passenger why the passenger is at rest. (2 marks)\n(ii) Explain whether the forces acting on the passenger mentioned in the passage are action-reaction pair. (2 marks)\n(b) Consider when the \"Mega Drop\" falls with acceleration :\n(i) Compare the magnitude of the vertical forces acting on the passenger with those mentioned in (a)(ii). (2 marks)\n(ii) Hence, explain why the passenger experiences \"weightlessness\". (1 mark)",
+      "images": [
+        "images/q173.png"
+      ],
+      "marking_scheme": "(a) (i) Weight of the passenger and the supporting force exerted by the seat are acting on the passenger. [1]\nThese two forces balance each other. [1]\n(ii) They are not action-reaction pair [1] since they act on the same body (OR since they are different types of forces). [1]\n(b) (i) The weight is the same as the one at the top. [1]\nThe supporting force by the seat is zero (OR smaller). [1]\n(ii) There is no supporting force by the seat to the passenger (OR There is no normal reaction acting on the passenger). [1]"
+    },
+    {
+      "id": 174,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 9",
+      "question": "An experiment is set up to measure the average friction acting on a plastic block sliding on a wooden plane with an inclination 25° to the horizontal as shown in the figure below. When the block is released from rest at X, the timer starts. When the block reaches Y, the timer stops. The experiment is repeated by varying the positions of Y along the plane. The results obtained are shown in the Table:\n• D = 0.4 m, t = 0.79 s\n• D = 0.8 m, t = 1.12 s\n• D = 1.2 m, t = 1.37 s\n• D = 1.6 m, t = 1.59 s\n(a) (i) Plot a graph of t² against D in the below Figure. A scale of 1 cm representing 0.2 s² and 0.2 m is used. (4 marks)\n(ii) Find the slope of the graph plotted in (a)(i). (1 mark)\n(iii) Hence, find the average acceleration of the block. (2 marks)\n(b) Draw a free-body diagram to show all the forces acting on the sliding block in the space provided below. Name the forces. (2 marks)\n(c) The mass of the block is 0.178 kg. Find the average friction acting on the sliding block. (2 marks)",
+      "images": [
+        "images/q174a.png",
+        "images/q174b.png"
+      ],
+      "marking_scheme": "(a) (i) t² values: 0.62, 1.25, 1.88, 2.53 s²\n< Correct labelled axes with units > [1]; < Correct scale > [1]; < Correct points plotted > [1]; < Straight line drawn > [1]\n(ii) slope = 1.57 s² m⁻¹ < accept 1.5 - 1.6; accept 2 sig. fig.; accept no unit > [1]\n(iii) By s = ½at², slope of the graph = 2/a [1]\na = 2 / slope = 1.27 m s⁻² < accept 1.25 - 1.33; accept 2 sig. fig. > [1]\n(b) < 3 forces drawn correctly > [1]; < names of 3 forces correct with correct spelling > [1]\n(c) mg sin θ - f = ma [1]\n(0.178)(9.81) sin 25° - f = (0.178)(1.27) ⇒ f = 0.512 N < accept 0.506 N - 0.530 N > [1]",
+      "marking_scheme_images": [
+        "images/q174_ms1.png",
+        "images/q174_ms2.png"
+      ]
+    },
+    {
+      "id": 175,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 1",
+      "question": "Figure 1 shows a 15 kg parcel resting on the floor of a train which travels along a straight horizontal path. The parcel and the train move together without slipping during the entire motion. Take the direction of the motion of the train as positive.\nThe velocity-time graph of the train is shown in Figure 2.\n(a) In Figure 1, use an arrow to show the direction of the frictional force acting on the parcel by the train floor between t = 0 and 30 s. (1 mark)\n(b) In Figure 3, sketch the force-time graph showing the net force acting on the parcel between t = 30 s and 210 s. (The part between t = 0 and 30 s has been shown in the graph.) (2 marks)\n(c) Find the magnitude of the net force acting on the parcel between t = 0 and 30 s. (2 marks)\n(d) Find the distance travelled by the train from t = 0 to 210 s. (2 marks)",
+      "images": [
+        "images/q175a.png",
+        "images/q175b.png",
+        "images/q175c.png"
+      ],
+      "marking_scheme": "(a) < Friction towards the right > [1]\n(b) < From t = 30 to 150 s, F is zero > [1]; < From t = 150 to 210 s, F is negative and its magnitude is smaller than that in the first 30 s > [1]\n(c) a = slope = 36 / 30 = 1.2 m s⁻² [1]\nF = ma = 15 × 1.2 = 18 N [1]\n(d) d = area [1] = ½(120 + 210) × 36 = 5940 m [1]",
+      "marking_scheme_images": [
+        "images/q175_ms1.png",
+        "images/q175_ms2.png"
+      ]
+    },
+    {
+      "id": 176,
+      "type": "long",
+      "year": "Supplemental",
+      "question": "Susan takes part in a 100 m race at an athletic meet. She starts at time t = 0 s and accelerate at a uniform rate of 1.6 m s⁻² for 5 s. She then maintains a uniform speed afterwards and reaches the finishing line at t = 15 s. Susan's mass is 45 kg.\n(a) Find the resultant force acting on Susan in the race during the first 5 s. (2 marks)\n(b) Find the resultant force acting on Susan in the race after t = 5 s. (1 mark)",
+      "marking_scheme": "(a) Resultant force acting on Susan during the first 5 s = ma = 45 × 1.6 [1] = 72 N [1]\n(b) Resultant force acting on Susan after 5 s = 0 N [1]"
+    },
+    {
+      "id": 177,
+      "type": "long",
+      "year": "Supplemental",
+      "question": "A helicopter of mass 1500 kg is initially at rest at a certain level above the ground. It accelerates uniformly and vertically upwards for 75 m and reaches a speed of 15 m s⁻¹. Assume the air resistance is negligible.\n(a) Calculate the acceleration of the helicopter. (2 marks)\n(b) Calculate the uplifting force acting on the helicopter. (3 marks)",
+      "marking_scheme": "(a) v² = u² + 2as [1]\n(15)² = 0 + 2a(75) ⇒ a = 1.5 m s⁻² [1]\n(b) F - mg = ma [1]\nF - (1500)(9.81) = (1500)(1.5) [1]\n∴ F = 16965 N < accept 17000 N > [1]"
+    },
+    {
+      "id": 178,
+      "type": "long",
+      "year": "Supplemental",
+      "question": "A hot-air balloon is tied to the ground by a rope to stop it from rising as shown in the above figure. The total mass of the balloon and the basket is 750 kg. There also exists an upward force of 8000 N acting on the balloon.\n(a) What is the tension of the rope? (3 marks)\n(b) The rope is then cut and the balloon starts to rise up.\n(i) What is the acceleration of the balloon after the rope is cut? (3 marks)\n(ii) What is the height that the balloon has risen after 1 minute? (2 marks)\n(iii) If the balloonist throws some sandbags out of the basket during the rise, what is the effect on the acceleration of the balloon? Explain briefly. (3 marks)",
+      "images": [
+        "images/q178.png"
+      ],
+      "marking_scheme": "(a) Weight of the balloon = 750 × 9.81 = 7360 N [1]\n8000 = 7360 + T [1]\n∴ T = 640 N < accept 643 N > [1]\n(b) (i) Upward force - weight = ma [1]\n8000 - 7360 = 750a [1] ⇒ a = 0.853 m s⁻² < accept 0.840 - 0.865 > [1]\n(ii) s = ut + ½at² = 0 + ½(0.853)(60)² [1] = 1540 m < accept 1500 - 1580 > [1]\n(iii) Since the weight of the balloon is reduced, [1] the upward net force is increased, [1] thus the upward acceleration is increased. [1]"
+    },
+    {
+      "id": 179,
+      "type": "long",
+      "year": "Supplemental",
+      "question": "John is riding a bicycle along a straight road with uniform speed 10 m s⁻¹. At time t = 0, he sees a warning signal. John applies the brake for 2.0 s to bring the bicycle to rest with uniform deceleration. Assume John's reaction time (i.e. the time lapse between seeing the signal and starting to apply the brake) is 0.2 s.\n(a) Find the distance travelled by the bicycle from t = 0 to t = 0.2 s. (2 marks)\n(b) Find the distance travelled by the bicycle when it is decelerating. (2 marks)\n(c) By using Newton's laws of motion, explain why it is dangerous for John to carry an excessive amount of goods on the bicycle when he is riding in the street. (3 marks)",
+      "marking_scheme": "(a) d = ut = 10 × 0.2 [1] = 2 m [1]\n(b) s = ½(u + v)t = ½(10 + 0) × 2 [1] = 10 m [1]\n< OR > v = u + at ⇒ 0 = 10 + a(2) ⇒ a = -5 m s⁻² [1]; s = ut + ½at² = (10)(2) + ½(-5)(2)² = 10 m [1]\n(c) As the mass of the bicycle increases, by Newton's second law, [1]\nthe deceleration of the bicycle would become smaller for the same braking force. [1]\nAs a result, the stopping distance would increase, and the chance of having an accident is larger. [1]"
+    },
+    {
+      "id": 180,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 4",
+      "question": "Read the following description about accelerometers and answer the questions that follow.\nAn accelerometer is a device for measuring acceleration. The following example illustrates the principle of a simple accelerometer. An object of mass M is suspended by a spring balance inside a box. If the box is at rest without acceleration, the object is h above the bottom of the box (Figure 1). When the box accelerates upward, h decreases (Figure 2). Likewise, when the box accelerates downwards, h increases (Figure 3). Since it is known that the tension of the spring balance is directly proportional to its extension, we can therefore determine the magnitude and direction of the box's acceleration by measuring h.\n(a) Draw a labelled free-body diagram in the space provided below showing the forces acting on the object when the box accelerates upward with acceleration a. Explain why h decreases in this case. (4 marks)\n(b) The scale of the spring balance is calibrated such that the pointer moves 1 cm for a change of 2 N of force. The weight of the object is 5 N. If h decreases by 0.5 cm compared to the situation in Figure 1, what is the reading of the balance? Hence find the magnitude of the corresponding acceleration of the box. (Acceleration due to gravity g = 9.81 m s⁻²) (3 marks)\n(c) Electronic accelerometers employing similar principles are widely used in smart phones. The phone's orientation is detected by a set of built-in accelerometers each detecting the acceleration due to gravity along mutually perpendicular axes of the phone. A phone in vertical orientation is shown on the left of Figure 4, its accelerometer along the Y axis would be sensing the acceleration due to gravity, denoted by a_Y = -g. When the phone is rotated about a horizontal axis perpendicular to both X and Y axes by more than 45°, 'portrait display' would change to 'landscape display' as shown on the right of Figure 4.\nWhat would the kind of display be if the phone is rotated clockwise until the acceleration a_Y sensed by the accelerometer along the Y axis is -0.5 g? Explain. (2 marks)",
+      "images": [
+        "images/q180a.png",
+        "images/q180b.png",
+        "images/q180c.png"
+      ],
+      "marking_scheme": "(a) < Upward force labelled with T or tension (labelled with F not accepted) > [1]; < Downward force labelled with W or mg or weight > [1]\nAs the acceleration is upwards, the net force is upwards, thus tension T is greater than mg. [1]\nAs the tension increases, the extension of the spring increases, thus h decreases. [1]\n(b) Reading of the balance = 5 + 2 × 0.5 = 6 N [1]\nBy T - Mg = Ma: 6 - 5 = (5 / 9.81)a < do not accept g = 10 m s⁻² > [1]\n∴ a = 1.96 m s⁻² < accept 1.962 m s⁻² > < do not accept 2 m s⁻² > [1]\n(c) If a_Y = -0.5g ⇒ a_Y = -g cos θ = -0.5g ⇒ θ = 60° [1]\nSince the angle is greater than 45°, the display is landscape. [1]\nOR\nAt 45°, magnitude of a_Y = g cos 45° = 0.707g [1]\nWhen magnitude of a_Y = 0.5g, it is less than that of 45°, thus the display is landscape. [1]",
+      "marking_scheme_images": [
+        "images/q180_ms.png"
+      ]
+    },
+    {
+      "id": 181,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 4",
+      "question": "The motion of a block on an inclined plane can be investigated using a motion sensor connected to a computer (not shown in the figure.)\nA block is given a push up a rough inclined plane and then released. The velocity-time (v-t) graph recorded by the sensor is shown below. Assume that the frictional force acting on the block is constant in magnitude throughout the motion. Neglect air resistance. (g = 9.81 m s⁻²)\nPoint A on the graph corresponds to the instant at which the push is removed.\n(a) Describe the block's motion from A to B. (2 marks)\n(b) (i) Find the magnitude of the block's acceleration from t = 1.5 s to t = 3.5 s. (2 marks)\n(ii) Draw the corresponding acceleration-time (a-t) graph of the block. With the direction up the inclined plane taken to be positive, the part during which the block is being pushed has been drawn for you. (2 marks)\n(c) Draw a free-body diagram to show the force(s) (with labels) acting on the block as it moves up the inclined plane after the push is removed. (2 marks)\n(d) If the mass of the block is 1.0 kg, find the magnitude of the frictional force. (3 marks)",
+      "images": [
+        "images/q181a.png",
+        "images/q181b.png",
+        "images/q181c.png",
+        "images/q181d.png"
+      ],
+      "marking_scheme": "(a) From t = 0.5 s to 1.5 s, the block moves up the inclined plane with uniform deceleration. [1]\nFrom t = 1.5 s to 3.5 s, the block moves down the inclined plane with uniform acceleration. [1]\n(b) (i) a = |slope| = |-1 - 0| / (3.5 - 1.5) [1] = 0.5 m s⁻² < no mark for -0.5 m s⁻² > [1]\n(ii) < a horizontal line at a = -2 m s⁻² > [1]; < a horizontal line at a = -0.5 m s⁻² > [1]\n(c) < Weight W and normal reaction R correctly drawn and labelled > [1]; < Friction f correctly drawn and labelled > [1] [Weight can be labelled with mg] [Names of forces instead of symbols are accepted]\n(d) Upward motion : mg sin θ + f = ma₁ = (1)(2) = 2 [1]\nDownward motion : mg sin θ - f = ma₂ = (1)(0.5) = 0.5 [1]\nCombine the two equations : 2f = 2 - 0.5 ⇒ f = 0.75 N [1]",
+      "marking_scheme_images": [
+        "images/q181_ms1.png",
+        "images/q181_ms2.png"
+      ]
+    },
+    {
+      "id": 182,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 5",
+      "question": "You are given a long light string, a protractor and a metal ball with a hook.\nSuppose you are inside a train which is at rest initially and later it travels along a straight horizontal track with constant acceleration. With the aid of a diagram, describe how to measure the acceleration of the train. Show your working including mathematical derivation. (6 marks)",
+      "images": [
+        "images/q182.png"
+      ],
+      "marking_scheme": "< set-up of apparatus with force diagram : tension T and weight mg drawn > [1]\nTie one end of the string to the metal ball and the other end through the hole of the protractor. [1]\nWhen the train is at rest, hold fixed the protractor in the plane along the direction of motion such that the string is on the 90° mark. [1]\nWhen the train is accelerating with acceleration a, the string will make an angle θ with the vertical. Measure the angle θ. [1]\nResolve the tension T into vertical component and horizontal component. The horizontal component of the tension provides the net force for acceleration a: T sin θ = ma\nThe vertical component of the tension balances the weight of the metal ball: T cos θ = mg [1]\nCombine the two equations : tan θ = a / g ⇒ a = g tan θ [1]",
+      "marking_scheme_images": [
+        "images/q182_ms.png"
+      ]
+    },
+    {
+      "id": 183,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB - 3",
+      "question": "A person of mass m stands on a balance inside a lift. The lift goes down from the top of a building at time t = 0 and it reaches the ground at t = T. The velocity-time (v - t) graph of the lift is shown in the Figure below. (g = 9.81 m s⁻²)\n(a) Calculate the acceleration of the lift from t = 0 to t = 2 s. (2 marks)\nThe reading of the balance changes during the person's ride on the lift and the readings registered are 685 N, 569 N and 395 N.\n(b) Match these readings with the three stages, A, B and C, of the ride shown in the above Figure. Hence deduce the mass of the person. (3 marks)\n(c) (i) Show that T = 15 s. (2 marks)\n(ii) Hence estimate the height of the building. (2 marks)",
+      "images": [
+        "images/q183.png"
+      ],
+      "marking_scheme": "(a) a = slope = 6 / 2 [1] = 3 m s⁻² [1]\n(b) A: 395 N, B: 569 N, C: 685 N [1]\nIn stage B, balance reading = weight ⇒ 569 = mg = m × 9.81 [1]\n∴ m = 58.0 kg [1]\n(c) (i) At C: R - mg = ma ⇒ 685 - 569 = 58a ⇒ a = 2 m s⁻² (upwards) [1]\nBy v = u + at: 0 = 6 + (-2)(T - 12) [since a is upwards, it undergoes deceleration] [1]\n∴ T = 15 s\n(ii) Height = area under graph = ½(15 + 10) × (6) [1] = 75 m [1]"
+    },
+    {
+      "id": 184,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 3",
+      "question": "A life net is a rescue equipment formerly used by firefighters. It gives people on the upper floors of a burning building an opportunity to jump to safety, usually to ground level. It became obsolete due to advances in firefighting technology.\nThe practical height limit for successful use of life nets is about six storeys, although a few people once have survived jumps from an eight-storey building into a life net with various degree of injuries. The diagrams below explain its working principle.\nWhen a person hits the net, it deforms and puts the person to a stop in a longer time as compared to hitting the solid ground.\n(a) A person falls from a height of 12 m above a life net with negligible initial speed. Neglect air resistance and the size of the person. (g = 9.81 m s⁻²)\n(i) Estimate (1) the vertical speed v and (2) the time of fall t of the person just before hitting the life net. (4 marks)\n(ii) If this falling person of mass 70 kg is stopped in 0.3 s by the life net, estimate the average force acting on the person by the net within this time interval. (3 marks)\n(iii) What form of energy is stored by the life net during the deceleration of the falling person? (1 mark)\n(b) (i) Give a reason why there exists a height limit of using life nets. (1 mark)\n*(ii) The falling person might hit the rim of the net, thus the person or the firemen holding the rim would be injured. Explain why it is not easy for a person jumping from a height to reach the life net's central part. (2 marks)",
+      "images": [
+        "images/q184a.png",
+        "images/q184b.png"
+      ],
+      "marking_scheme": "（原 PDF 未收錄此題 Marking Scheme）\n參考解答：\n(a)(i) v = √(2gh) = √(2 × 9.81 × 12) = 15.3 m s⁻¹；t = v / g = 1.56 s\n(ii) F_net = mv / Δt = 70 × 15.34 / 0.3 = 3580 N（向上）；F_net = F_avg - mg ⇒ F_avg = 3580 + 70 × 9.81 = 4270 N\n(iii) Elastic potential energy\n(b)(i) From a greater height, the impact speed/kinetic energy is too large, exceeding the maximum deformation/strength of the net (or causing excessive impact force/injury).\n(ii) Jumping outwards gives horizontal velocity/displacement; air resistance/wind or difficulty in aiming accurately from a great height makes it hard to land at the centre."
+    },
+    {
+      "id": 185,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 5",
+      "question": "(a) A block P of mass 10 kg is kept stationary on a smooth incline by a horizontal force F as shown in Figure 5.1. The incline makes an angle of 30° with the horizontal. (g = 9.81 m s⁻²)\n(i) On Figure 5.1, indicate and label all other forces acting on P. (2 marks)\n(ii) Find the magnitudes of the force F and the force exerted by the block on the incline respectively. (3 marks)\n(b) Now F is removed and neglect air resistance.\n(i) What is the magnitude of the acceleration of the block? (1 mark)\n(ii) Explain whether the force exerted by the block on the incline would increase, decrease or remain unchanged when compared with that in (a)(ii). (2 marks)",
+      "images": [
+        "images/q185.png"
+      ],
+      "marking_scheme": "（原 PDF 未收錄此題 Marking Scheme）\n參考解答：\n(a)(i) Weight W (or mg) vertically downwards; normal reaction R (or N) perpendicular to the incline upwards.\n(ii) F = mg tan 30° = 10 × 9.81 × tan 30° = 56.6 N；R = mg / cos 30° = 10 × 9.81 / cos 30° = 113 N（由作用力與反作用力，木塊施於斜面的力亦為 113 N）。\n(b)(i) a = g sin 30° = 9.81 × 0.5 = 4.91 m s⁻²。\n(ii) Decrease. Without F, there is no horizontal component of F pressing the block against the incline (R' = mg cos 30° = 85.0 N < 113 N)."
+    }
+  ]
+}

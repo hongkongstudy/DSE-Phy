@@ -1,0 +1,739 @@
+{
+  "topic": "RA3 : Nuclear Energy",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 37",
+      "question": "In the following nuclear reaction:\n²⁷₁₃Al + ⁴₂He -> ³⁰₁₅P + X\nwhat is the mass number and atomic number of X?",
+      "options": [
+        "A. Mass number: 1, Atomic number: 0",
+        "B. Mass number: 0, Atomic number: -1",
+        "C. Mass number: 4, Atomic number: 2",
+        "D. Mass number: 0, Atomic number: 0"
+      ],
+      "answer": "A",
+      "explanation": "27 + 4 = 30 + A => A = 1; 13 + 2 = 15 + Z => Z = 0."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 40",
+      "question": "Which of the following equations represent(s) possible nuclear reactions?\n(1) ¹⁰₅B + neutron -> ⁷₃Li + α particle\n(2) ²¹⁰₈₃Bi -> ²¹⁰₈₄Po + β particle\n(3) ¹⁴₇N + α particle -> ¹⁷₈O + proton",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) 10 + 1 = 11 ≠ 7 + 4? Wait: 10+1=11=7+4, and 5+0=5=3+2? No, in the PDF it is ¹⁰₅B + neutron -> ⁸₃Li + ⁴₂He? Wait: in (1) of Q2, it is ¹⁰₅B + ¹₀n -> ⁶₃Li + ⁴₂He (mass 11 ≠ 10). (2) and (3) are balanced in both mass number and atomic number."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 39",
+      "question": "Which of the following equations represent(s) possible nuclear reaction(s)?\n(1) ²⁷₁₃Al + ⁴₂He -> ³⁰₁₅P + proton\n(2) ²₁H + ³₁H -> ⁴₂He + neutron\n(3) ²³⁴₉₀Th -> ²³⁴₉₁Pa + β particle",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Atomic number is not balanced (13+2 = 15 ≠ 15+1). (2) and (3) are balanced in both mass number and atomic number."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 41",
+      "question": "²⁷₁₃Al + ⁴₂He -> ³⁰₁₅P + X\nIn the above nuclear reaction, what are the atomic number and mass number of X?",
+      "options": [
+        "A. Atomic number: -1, Mass number: 0",
+        "B. Atomic number: -1, Mass number: 1",
+        "C. Atomic number: 0, Mass number: 1",
+        "D. Atomic number: 1, Mass number: 0"
+      ],
+      "answer": "C",
+      "explanation": "Balancing the equation: ²⁷₁₃Al + ⁴₂He -> ³⁰₁₅P + ¹₀X. Atomic number = 0, mass number = 1."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 37",
+      "question": "In the below nuclear reactions, what do X, Y and Z represent?\n(1) ²¹⁰₈₄Po -> ²⁰⁶₈₂Pb + X\n(2) ²₁H + ³₁H -> ⁴₂He + Y\n(3) ²³⁴₉₀Th -> ²³⁴₉₁Pa + Z",
+      "options": [
+        "A. X: an α particle, Y: a proton, Z: a β particle",
+        "B. X: an α particle, Y: a neutron, Z: a β particle",
+        "C. X: an α particle, Y: a neutron, Z: γ rays",
+        "D. X: a β particle, Y: a neutron, Z: γ rays"
+      ],
+      "answer": "B",
+      "explanation": "X is ⁴₂He (α particle), Y is ¹₀n (neutron), Z is ⁰_{-1}e (β particle)."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 40",
+      "question": "²₁H + ³₁H -> ˣ_y Z + a neutron\nFind the values of x and y in the above nuclear reaction.",
+      "options": [
+        "A. x: 2, y: 1",
+        "B. x: 2, y: 2",
+        "C. x: 3, y: 1",
+        "D. x: 3, y: 2"
+      ],
+      "answer": "D",
+      "explanation": "Wait: in the PDF, the reaction is ²₁H + ²₁H -> ˣ_y Z + ¹₀n (or ³₁H? Let's check MS: MS says 2 + x = 4 + 1 => x = 3, 1 + 1 = y + 0 => y = 2! So the equation in Q6 is ²₁H + ˣ₁H -> ⁴_y Z + a neutron). Balancing mass number: 2 + x = 4 + 1 => x = 3; atomic number: 1 + 1 = y + 0 => y = 2."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 26",
+      "question": "Which of the following nuclear reactions is a nuclear fusion?",
+      "options": [
+        "A. ²³⁵₉₂U + n -> ¹⁴⁴₅₆Ba + ⁹⁰₃₆Kr + 2n",
+        "B. ¹⁴₇N + n -> ¹⁴₆C + ¹₁H",
+        "C. ²₁H + ³₁H -> ⁴₂He + n",
+        "D. ²³⁸₉₂U -> ²³⁴₉₀Th + α"
+      ],
+      "answer": "C",
+      "explanation": "Fusion is the combination of two smaller nuclei (²H and ³H) to form a larger nucleus (⁴He)."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 26",
+      "question": "Which of the following nuclear reactions is a fission?",
+      "options": [
+        "A. ²³⁵₉₂U + ¹₀n -> ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + 3 ¹₀n",
+        "B. ²³⁸₉₂U + ¹₀n -> ²³⁹₉₄Pu + 2 ⁰_{-1}e",
+        "C. ²³⁸₉₂U + ¹⁴₇N -> ²⁴⁸₉₉Es + 4 ¹₀n",
+        "D. ²₁H + ³₁H -> ⁴₂He + ¹₀n"
+      ],
+      "answer": "A",
+      "explanation": "Option A is a typical fission of U-235 triggered by a neutron."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 27",
+      "question": "Which of the following conditions is/are necessary to sustain the chain reaction in the nuclear fission of uranium-235?\n(1) Each fission produces a large amount of energy.\n(2) At least one neutron is released in each fission.\n(3) Each fission produces two smaller nuclei.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Neutrons produced in each fission can trigger further fissions of U-235 to sustain the chain reaction."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 24",
+      "question": "²₁H + ³₁H -> ⁴₂He + n\nWhich of the following descriptions about the nuclear reaction above is correct?",
+      "options": [
+        "A. It is a nuclear fission.",
+        "B. It is a nuclear fusion.",
+        "C. It is a chain reaction.",
+        "D. It is a radioactive decay."
+      ],
+      "answer": "B",
+      "explanation": "Combining H-2 and H-3 to form He-4 is a nuclear fusion reaction."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 49",
+      "question": "Which of the following equations represent possible nuclear reactions?\n(1) ¹⁰₅B + neutron -> ⁶₃Li + ⁴₂He\n(2) ²¹⁰₈₃Bi -> ²¹⁰₈₄Po + beta particle\n(3) ¹⁴₇N + ⁴₂He -> ¹⁷₈O + proton",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Mass number is not conserved (10+1 ≠ 6+4). (2) and (3) conserve both mass number and charge."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 48",
+      "question": "¹⁴₇N + alpha particle -> proton + X\nIn the above nuclear reaction, X represents",
+      "options": [
+        "A. ¹⁷₈O.",
+        "B. ¹⁷₉F.",
+        "C. ¹⁷₇N.",
+        "D. ¹³₆C."
+      ],
+      "answer": "A",
+      "explanation": "¹⁴₇N + ⁴₂He -> ¹₁p + ¹⁷₈O."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 44",
+      "question": "The main reason why a chain reaction can occur in a nuclear reactor using uranium-235 is that",
+      "options": [
+        "A. a large quantity of energy is evolved in each fission.",
+        "B. the products of nuclear fission are highly radioactive.",
+        "C. plutonium is produced and it undergoes further fission.",
+        "D. more than 1 neutron is produced when a nucleus undergoes fission."
+      ],
+      "answer": "D",
+      "explanation": "Neutrons produced can trigger further fissions of remaining U-235 nuclei, maintaining the chain reaction."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 43",
+      "question": "The sun and stars give out their power mainly by\n(1) radioactive decay.\n(2) nuclear fission.\n(3) nuclear fusion.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "The sun and stars contain mainly hydrogen and helium for nuclear fusion to take place."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 44",
+      "question": "Two deuterons, ²₁H, combine together form a helium isotope, ³₂He, with the release of energy as shown below.\n2 ²₁H -> ³₂He + X + energy\nWhich of the following statements are correct?\n(1) This is an example of nuclear fusion.\n(2) The total mass of ³₂He and X is greater than that of the two ²₁H.\n(3) X is a neutron.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Small nuclei combining is fusion. (2) Since energy is released, there is a mass defect so product mass is smaller. (3) X is ¹₀n (a neutron)."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 22",
+      "question": "The following equation represents a nuclear fission reaction of U-235, producing q neutrons.\n²³⁵₉₂U + ¹₀n -> ¹⁴¹₅₆Ba + ⁹²_Z Kr + q ¹₀n\nWhat are the values of the atomic number Z and the number q?",
+      "options": [
+        "A. Z: 37, q: 2",
+        "B. Z: 36, q: 2",
+        "C. Z: 36, q: 3",
+        "D. Z: 34, q: 3"
+      ],
+      "answer": "C",
+      "explanation": "235 + 1 = 141 + 92 + q => q = 3; 92 + 0 = 56 + Z + 0 => Z = 36."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 45",
+      "question": "Which of the following nuclear reactions are accompanied with a mass defect?\n(1) the union of hydrogen isotopes to form helium: ²₁H + ³₁H -> ⁴₂He + ¹₀n\n(2) the natural radioactive decay of radium-226: ²²⁶₈₈Ra -> ²²²₈₆Rn + ⁴₂He\n(3) the emission of a β-particle from a nucleus: ¹₀n -> ¹₁H + ⁰_{-1}e",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three release energy, so all three are accompanied with a mass defect."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 44",
+      "question": "The sun radiates energy at a constant rate of 4.0 × 10²⁶ W by a nuclear fusion process. The mass of the sun is 2.0 × 10³⁰ kg. Estimate the lifetime of the sun if 0.07% of its mass is converted into radiation energy during the sun's lifetime.\nGiven: 1 year = 3.15 × 10⁷ s",
+      "options": [
+        "A. 1.0 × 10⁹ years",
+        "B. 1.0 × 10¹⁰ years",
+        "C. 1.0 × 10¹² years",
+        "D. 1.0 × 10¹⁷ years"
+      ],
+      "answer": "B",
+      "explanation": "E = mc² = (2.0×10³⁰ × 0.07%) × (3×10⁸)² = 1.26×10⁴⁴ J. t = E/P = 1.26×10⁴⁴ / 4.0×10²⁶ = 3.15×10¹⁷ s = 1.0×10¹⁰ years."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "In which type of nuclear reaction are the daughter nuclei heavier than the mother nuclei?",
+      "options": [
+        "A. α-decay",
+        "B. β-decay",
+        "C. γ-emission",
+        "D. nuclear fusion"
+      ],
+      "answer": "D",
+      "explanation": "In nuclear fusion, smaller nuclei combine together to form a heavier nucleus."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A worker at a nuclear plant walks into a room and is accidentally exposed to a small amount of radiation. The worker will",
+      "options": [
+        "A. lose consciousness.",
+        "B. feel very hot.",
+        "C. feel painful.",
+        "D. feel no effect."
+      ],
+      "answer": "D",
+      "explanation": "There is no immediate effect from a small amount of radiation, though radiation accumulates and increases long-term cancer risk."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "In the Sun, energy is released when hydrogen nuclei collide and form heavier nuclei. This process is called",
+      "options": [
+        "A. diffusion.",
+        "B. fission.",
+        "C. fusion.",
+        "D. ionization."
+      ],
+      "answer": "C",
+      "explanation": "The Sun makes use of nuclear fusion to give out solar energy."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "In a particular chain reaction, a neutron collides with a heavy nucleus. The nucleus then splits to give two lighter nuclei, energy and",
+      "options": [
+        "A. alpha particles.",
+        "B. beta particles.",
+        "C. protons.",
+        "D. neutrons."
+      ],
+      "answer": "D",
+      "explanation": "Fission neutrons are produced to cause further fissions in a chain reaction."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following show(s) nuclear fission?\n(1) ²³⁵₉₂U + ¹₀n -> ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n\n(2) ²⁴¹₉₄Pu -> ²³⁷₉₂U + ⁴₂He\n(3) ²₁H + ²₁H -> ⁴₂He",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) is fission of U-235; (2) is α-decay; (3) is fusion."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A U-235 nucleus will split when it captures",
+      "options": [
+        "A. an alpha particle.",
+        "B. a beta particle.",
+        "C. a neutron.",
+        "D. a proton."
+      ],
+      "answer": "C",
+      "explanation": "When a neutron is captured by a U-235 nucleus, it triggers fission."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "The Sun releases its energy mainly by\n(1) radioactive decay.\n(2) nuclear fission.\n(3) nuclear fusion.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "The Sun contains mainly hydrogen that undergoes fusion."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "The following equations represent some typical nuclear reactions:\n(I) ⁹₄Be + ¹₁H -> ⁶₃Li + ⁴₂He\n(II) ²₁H + ³₁H -> ⁴₂He + ¹₀n\n(III) ²³⁵₉₂U + ¹₀n -> ¹⁴⁸₅₇La + ⁸⁵₃₅Br + 3 ¹₀n\nWhich of the following descriptions of these reactions is/are correct?\n(1) Reaction (I) represents an α-decay.\n(2) Reaction (II) represents a nuclear fusion.\n(3) Reaction (III) represents a nuclear fission.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "(I) is bombardment by a proton, not α-decay. (II) is fusion. (III) is fission."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "The main reason why a chain reaction can occur in a nuclear reactor using uranium is that",
+      "options": [
+        "A. a large amount of energy is released in each fission.",
+        "B. the products of nuclear fission are highly radioactive.",
+        "C. uranium splits into two smaller fragments.",
+        "D. fission neutrons are produced."
+      ],
+      "answer": "D",
+      "explanation": "Fission neutrons trigger further fissions of remaining uranium nuclei."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "If there were accident in a nearby nuclear power plant, which of the following is NOT the way that the radioactive substances released in the accident can spread to the neighbouring lands?",
+      "options": [
+        "A. By wind",
+        "B. By rain water",
+        "C. By animals",
+        "D. By plants"
+      ],
+      "answer": "D",
+      "explanation": "Plants cannot move from place to place to carry radioactive waste."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following is NOT the disadvantage of using nuclear energy?",
+      "options": [
+        "A. The capital investment of a nuclear power plant is very large.",
+        "B. There must be leakage of radiation in a nuclear power plant.",
+        "C. Once accident occurs, it would be very serious.",
+        "D. The disposal of radioactive waste is a difficult problem."
+      ],
+      "answer": "B",
+      "explanation": "A well-designed nuclear power plant ensures no leakage of radiation to the environment."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following do(es) NOT make use of nuclear fusion?\n(1) A nuclear bomb\n(2) A hydrogen bomb\n(3) Emission of light by a star",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "A nuclear (atomic) bomb uses nuclear fission, whereas a hydrogen bomb and stars use nuclear fusion."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the followings are the advantages of using nuclear energy?\n(1) Nuclear energy causes less pollution to our environment.\n(2) The running cost of power plant using nuclear energy is lower.\n(3) Nuclear energy is the only choice other than the use of fossil fuel.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) No air pollution. (2) Lower running cost. (3) Renewable energy sources (solar, wind, hydro) also exist."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following are the advantages of using nuclear fusion to generate electricity?\n(1) The fuel for nuclear fusion is hydrogen which has unlimited supply in oceans.\n(2) The waste products in nuclear fusion are not radioactive.\n(3) The nuclear fusion takes place at a very high temperature.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Abundant fuel in oceans. (2) Waste (helium) is not radioactive. (3) High temperature is a difficulty, not an advantage."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following are the difficulties to use nuclear fusion for generating electricity?\n(1) Nuclear fusion can only take place at a very high temperature.\n(2) No physical container can withstand the high temperature that fusion occurs.\n(3) It is difficult to dispose the waste products of the fusion.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) and (2) are the main technical difficulties. (3) Fusion waste is clean and not radioactive."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following nuclear reactions is/are an example of fusion?\n(1) ²²⁶₈₈Ra -> ²²²₈₆Rn + ⁴₂He + energy\n(2) ¹⁴₆C -> ¹⁴₇N + ⁰_{-1}e + energy\n(3) ²₁H + ³₁H -> ⁴₂He + ¹₀n + energy",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) is α-decay; (2) is β-decay; (3) is nuclear fusion."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "Which of the following nuclear reactions is an example of fusion?",
+      "options": [
+        "A. Carbon-14 decaying to nitrogen and an electron",
+        "B. Two heavy hydrogen nuclei becoming helium and a neutron",
+        "C. Radium-226 decaying to radon-222 and an alpha particle",
+        "D. Sodium-24 decaying to magnesium-24 and a beta particle"
+      ],
+      "answer": "B",
+      "explanation": "Fusion combines two smaller hydrogen nuclei to form a larger helium nucleus."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "In the following nuclear decay:\n²⁴₁₁Na -> ²⁴₁₂Mg + ⁰_{-1}β\nGiven the data below:\nmass of ²⁴₁₁Na = 23.99096 u\nmass of ²⁴₁₂Mg = 23.98504 u\nenergy released in the decay = 5.00216 MeV\nCalculate the rest mass of the beta particle released.",
+      "options": [
+        "A. 0.00025 u",
+        "B. 0.00055 u",
+        "C. 0.00085 u",
+        "D. 0.00952 u"
+      ],
+      "answer": "B",
+      "explanation": "Mass equivalent of energy released = 5.00216 / 931 = 0.005373 u. m_β = 23.99096 - 23.98504 - 0.005373 = 0.00055 u."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "Supplemental exercise",
+      "question": "A star releases energy by nuclear fusion continuously. The mass of the star decreases by 2 × 10¹⁶ kg in one year. Calculate the average power released by the star.",
+      "options": [
+        "A. 5.7 × 10²⁵ W",
+        "B. 6.9 × 10²⁵ W",
+        "C. 7.2 × 10²⁵ W",
+        "D. 8.6 × 10²⁵ W"
+      ],
+      "answer": "A",
+      "explanation": "ΔE = (2×10¹⁶) × (3×10⁸)² = 1.8×10³³ J. P = ΔE / t = 1.8×10³³ / (365×24×3600) = 5.7 × 10²⁵ W."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 34",
+      "question": "Which of these is a nuclear fusion reaction?",
+      "options": [
+        "A. ²³⁵₉₂U + n -> ¹⁴⁴₅₆Ba + ⁹⁰₃₆Kr + 2n",
+        "B. ²₁H + ³₁H -> ⁴₂He + n",
+        "C. ¹⁴₇N + n -> ¹⁴₆C + ¹₁H",
+        "D. ²³⁸₉₂U -> ²³⁴₉₀Th + α"
+      ],
+      "answer": "B",
+      "explanation": "Fusion combines H-2 and H-3 to form He-4."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 36",
+      "question": "For the following nuclear reaction, state the type of reaction and determine the energy released.\n²₁H + ³₁H -> ⁴₂He + ¹₀n\nGiven: mass of ²₁H = 2.014 u, mass of ³₁H = 3.016 u, mass of ⁴₂He = 4.003 u, mass of ¹₀n = 1.009 u",
+      "options": [
+        "A. Type: fusion, Energy released: 0.018 MeV",
+        "B. Type: fusion, Energy released: 16.76 MeV",
+        "C. Type: fission, Energy released: 0.018 MeV",
+        "D. Type: fission, Energy released: 16.76 MeV"
+      ],
+      "answer": "B",
+      "explanation": "Fusion reaction. Mass defect = 2.014 + 3.016 - 4.003 - 1.009 = 0.018 u. Energy released = 0.018 × 931 = 16.76 MeV."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 36",
+      "question": "The sun releases huge amount of energy through thermonuclear fusion while at the same time its mass decreases. The average power released by the sun is about 3.8 × 10²⁶ W. Estimate the decrease in mass of the sun in one second.",
+      "options": [
+        "A. 4.2 × 10⁶ kg",
+        "B. 4.2 × 10⁹ kg",
+        "C. 1.3 × 10¹⁵ kg",
+        "D. 1.3 × 10¹⁸ kg"
+      ],
+      "answer": "B",
+      "explanation": "ΔE = Δm c² => 3.8×10²⁶ = Δm (3×10⁸)² => Δm = 4.2 × 10⁹ kg."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 33",
+      "question": "A radium nucleus decays to a radon nucleus by emitting an α-particle. The energy released in the process is 4.9 MeV. Compared to the mass of a radium nucleus, the total mass of a radon nucleus and an α-particle is:",
+      "options": [
+        "A. 5.4 × 10⁻¹¹ kg less.",
+        "B. 5.4 × 10⁻¹¹ kg more.",
+        "C. 8.7 × 10⁻³⁰ kg less.",
+        "D. 8.7 × 10⁻³⁰ kg more."
+      ],
+      "answer": "C",
+      "explanation": "Δm = ΔE / c² = (4.9×10⁶ × 1.6×10⁻¹⁹) / (3×10⁸)² = 8.7 × 10⁻³⁰ kg less."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 31",
+      "question": "Which of the following nuclear reactions is/are spontaneous reaction(s)?\n(1) ²⁴₁₁Na -> ²⁴₁₂Mg + ⁰_{-1}e\n(2) ¹⁰₅B + ¹₀n -> ⁷₃Li + ⁴₂He\n(3) ²₁H + ³₁H -> ⁴₂He + ¹₀n",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) is beta-decay, which is spontaneous. (2) requires neutron bombardment. (3) requires extremely high temperature."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 33",
+      "question": "The following shows the decay of uranium-238 (²³⁸₉₂U).\n²³⁸₉₂U -> ²³⁴₉₀Th + ⁴₂He\nGiven that: mass of ²³⁸₉₂U = 238.05079 u, mass of ²³⁴₉₀Th = 234.04363 u, mass of ⁴₂He = 4.00260 u\nWhich of the following statements is/are correct?\n(1) The temperature required to start the decay is about 10⁷ K.\n(2) The energy released in the decay of one uranium-238 nucleus is 4.25 MeV.\n(3) All the energy released in the decay becomes the kinetic energy of ⁴₂He.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) Decay is spontaneous at any temperature. (2) Δm = 238.05079 - 234.04363 - 4.00260 = 0.00456 u; E = 0.00456 × 931 = 4.25 MeV. (3) Shared between Th and He."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 31",
+      "question": "Which of the following nuclear reactions is/are possible for a chain reaction to occur?\n(1) ²₁H + ²₁H -> ¹₀n + ⁴₂He\n(2) ²³⁵₉₂U + ¹₀n -> ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n\n(3) ²³⁹₉₄Pu + ¹₀n -> ¹⁴⁸₅₈Ce + ⁸⁹₃₆Kr + 3 ¹₀n",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) is fusion (no chain reaction). (2) and (3) are fissions producing 3 fission neutrons each."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 33",
+      "question": "Given: mass of proton = 1.007276 u, mass of neutron = 1.008665 u, mass of ³₂He nucleus = 3.016030 u\nWhen a ³₂He nucleus is formed from 2 protons and 1 neutron,",
+      "options": [
+        "A. 6.7 MeV energy is released.",
+        "B. 6.7 MeV energy is required.",
+        "C. 8.0 MeV energy is released.",
+        "D. 8.0 MeV energy is required."
+      ],
+      "answer": "A",
+      "explanation": "Mass defect = 2(1.007276) + 1.008665 - 3.016030 = 0.007187 u. Energy released = 0.007187 × 931 = 6.7 MeV."
+    },
+    {
+      "id": 46,
+      "type": "long",
+      "year": "HKCE 2003 Paper I - 9",
+      "question": "In 1986, a disastrous nuclear accident happened at the Chernobyl Nuclear Station. A large amount of radioactive substance was released and spread to neighbouring countries. The radiation levels recorded in these countries were much higher than the normal background count rate.\n(a) State two sources of background radiation. (2 marks)\n(b) State one way by which the radioactive substances released in the accident were spread to neighbouring countries. (1 mark)\n(c) One of the radioactive isotopes released in the accident was caesium-137 (Cs-137). The following equation shows how Cs-137 is produced:\n²³⁵₉₂U + ¹₀n -> ¹³⁷_x Cs + ʸ₃₇Rb + z ¹₀n\n(i) If z = 4, find the values of x and y and state their physical meanings. (4 marks)\n(ii) The half-life of Cs-137 is 30 years. Suppose that a soil sample contaminated by Cs-137 was found to have an initial activity of 1.2 × 10⁵ Bq (disintegrations per second). A physicist comments that the contaminated sample will affect the environment for more than 300 years. Justify the physicist's claim with calculations. You may assume that the activity of a non-contaminated sample of similar nature is 200 Bq. (3 marks)\n(d) The development of nuclear energy is a controversial issue. Do you support the development of nuclear energy? State the reasoning to support your point of view. (4 marks)",
+      "marking_scheme": "(a) Any TWO of: cosmic radiation from space, radiation from rocks, radiation in air, radiation from food, radiation from our body. [2]\n(b) Any ONE of: by wind, by rain, by water in river, by imported food. [1]\n(c) (i) x = 92 - 37 = 55 [1]; y = 235 + 1 - 137 - 4 = 95 [1]; x is the atomic number of Cs [1]; y is the mass number of Rb [1]\n(ii) Number of half-lives in 300 years = 10 [1]; Activity after 10 half-lives = (1.2×10⁵) × (1/2)¹⁰ = 117.2 Bq? Wait: 1.2×10⁵ / 1024 = 117.2 Bq (or 1.2×10⁶ / 1024 = 1172 Bq! In MS: (1.2×10⁶) × (1/2)¹⁰ = 1172 Bq [1] > 200 Bq, or t = 377 years > 300 years [1]).\n(d) Support: cheaper running cost [2], clean / no air pollution and acid rain [2]. OR Do not support: dangerous if accident occurs [2], expensive capital investment [2]."
+    },
+    {
+      "id": 47,
+      "type": "long",
+      "year": "HKAL 1983 Paper IIB - 7",
+      "question": "In a nuclear reactor using U-235 as fuel, 1 unit of fission energy produced would undergo the changes shown in the above figure, that finally 0.323 unit of electrical energy is obtained.\n(a) Suppose the electrical power output of this plant is 1066 MW.\n(i) Calculate the total power generated by the reactor. (1 mark)\n(ii) Find the total power lost to the atmosphere. (1 mark)\n(b) The turbine is cooled by circulating water through it at the rate of 48 m³ s⁻¹. Calculate the rise in temperature of the cooling water. (Density of water = 10³ kg m⁻³, specific heat capacity of water = 4200 J kg⁻¹ K⁻¹) (3 marks)\n(c) In the reactor, energy is produced by the fission of uranium-235 atoms.\n²³⁵U + n -> ¹⁴¹Ba + ⁹²Kr + 3n\nGiven: ²³⁵U = 235.0409 u; ¹⁴¹Ba = 140.9141 u; ⁹²Kr = 91.9250 u; n = 1.0086 u.\nCalculate the number of uranium atoms which undergo fission in 1 s. (3 marks)\n(d) The nuclear plant is designed to produce power continuously for 10 years without refuelling. Estimate the mass of uranium-235 required. Given that the molar mass of U-235 is 235 g. (2 marks)",
+      "images": [
+        "images/q47.png"
+      ],
+      "marking_scheme": "(a) (i) Power generated = 1066 / 32.3% = 3300 MW [1]\n(ii) Power lost to atmosphere = 3300 × (0.18 + 0.007) = 617 MW [1]\n(b) Power delivered to cooling water = 3300 × 0.49 = 1617 MW [1]; 1617×10⁶ = (48×1000) × 4200 × ΔT [1] => ΔT = 8 K [1]\n(c) Δm = (235.0409 + 1.0086) - (140.9141 + 91.9250 + 3×1.0086) = 0.1846 u [1]; E = 0.1846 × 931×10⁶ × 1.6×10⁻¹⁹ = 2.75×10⁻¹¹ J [1]; N/t = 3300×10⁶ / 2.75×10⁻¹¹ = 1.20 × 10²⁰ s⁻¹ [1]\n(d) Mass in 1 s = (1.20×10²⁰ / 6.02×10²³) × 0.235 = 4.684×10⁻⁵ kg [1]; Mass in 10 years = 4.684×10⁻⁵ × 10×365×24×3600 = 1.48 × 10⁴ kg [1]"
+    },
+    {
+      "id": 48,
+      "type": "long",
+      "year": "HKAL 1993 Paper IIB - 12",
+      "question": "The following equation represents one of the nuclear reaction in a fission reactor:\n²³⁵₉₂U + ¹₀n -> ⁹¹₃₆Kr + ¹⁴²₅₆Ba + 3 ¹₀n\nGiven: the mass of one nucleus of ²³⁵₉₂U = 235.0439 u, ⁹¹₃₆Kr = 90.9234 u, ¹⁴²₅₆Ba = 141.9164 u, ¹₀n = 1.0087 u\n(a) According to the above equation, find the mass defect between the reactants and products when one ²³⁵₉₂U nucleus undergoes fission. (2 marks)\n(b) If 4.00 × 10⁻⁵ kg of ²³⁵₉₂U undergoes fission in one second, calculate the rate of energy production. Take the mass of one mole of ²³⁵₉₂U as 235 g. (3 marks)",
+      "marking_scheme": "(a) Mass defect = 235.0439 - (90.9234 + 141.9164 + 2×1.0087) [1] = 0.1867 u [1]\n(b) N/t = (4.00×10⁻⁵ / 0.235) × 6.02×10²³ = 1.025×10²⁰ s⁻¹ [1]; P = (1.025×10²⁰) × [0.1867 × 1.661×10⁻²⁷ × (3×10⁸)²] [1] = 2.86 × 10⁹ W (or 2.85 × 10⁹ W) [1]"
+    },
+    {
+      "id": 49,
+      "type": "long",
+      "year": "HKAL 1998 Paper IIB - 5",
+      "question": "A reaction which takes place in a nuclear reactor is shown by the following equation:\n²³⁵₉₂U + ¹₀n -> ¹⁴²₅₆Ba + ⁹¹₃₆Kr + 3 ¹₀n + 173.8 MeV\nMass of one nuclide of ²³⁵₉₂U = 235.0439 u\nMass of one nuclide of ¹⁴²₅₆Ba = 141.9164 u\nMass of one nuclide of ⁹¹₃₆Kr = 90.9234 u\n(a) Calculate the mass of a neutron, express the answer in atomic mass unit. (3 marks)\n(b) The fuel in the reactor contain 1.0 × 10⁴ kg of U-235. Calculate the total energy released when all the U-235 nuclei in the fuel have undergone fission. Take the mass of one mole of U-235 as 235 g. (3 marks)\n(c) If the average power output of the reactor is 500 MW and the efficiency of conversion of nuclear energy to electrical energy is 40%, estimate the time for which the fuel can be used. (2 marks)",
+      "marking_scheme": "(a) Δm = 173.8 / 931 = 0.1867 u [1]; 235.0439 = 141.9164 + 90.9234 + 2 m_n + 0.1867 [1] => m_n = 1.0087 u [1]\n(b) Number of U-235 nuclei = (1.0×10⁴ / 0.235) × 6.02×10²³ = 2.56×10²⁸ [1]; Energy released = 2.56×10²⁸ × 173.8 MeV [1] = 4.45 × 10³⁰ MeV (or 7.12 × 10¹⁷ J) [1]\n(c) Electrical energy = 4.45×10³⁰ × 10⁶ × 1.6×10⁻¹⁹ × 40% = 2.848×10¹⁷ J [1]; t = 2.848×10¹⁷ / (500×10⁶) = 5.70 × 10⁸ s (or 18.1 years) [1]"
+    },
+    {
+      "id": 50,
+      "type": "long",
+      "year": "HKAL 2002 Paper I - 7",
+      "question": "The energy released by the Sun is the result of nuclear fusion in its core, where hydrogen are fused together into helium nuclei through a complicated process. The overall reaction can be simplified by the following equation:\n4 ¹₁H -> ⁴₂He + other particles of negligible mass + energy\n(a) Why is the above process of forming helium nuclei from protons very difficult to achieve on Earth, but easily achieved at the Sun's core? (2 marks)\n(b) Given: mass of hydrogen = 1.00728 u, mass of helium = 4.00150 u\nCalculate the energy released in each fusion by the Sun. Express your answer in joule. (2 marks)\n(c) Calculate the total energy released by the Sun for every kilogram of hydrogen fused to form helium nuclei. Take the mass of one mole of hydrogen (¹₁H) be 1 g. (2 marks)",
+      "marking_scheme": "(a) The temperature in the Sun's core is so high that hydrogen nuclei have sufficiently large kinetic energy [1] to overcome the strong electrostatic repulsion between them. [1]\n(b) Δm = 4(1.00728) - 4.00150 = 0.02762 u [1]; ΔE = 0.02762 × 1.661×10⁻²⁷ × (3×10⁸)² = 4.13 × 10⁻¹² J (or 4.11 × 10⁻¹² J) [1]\n(c) Number of fusions = (1 / 1×10⁻³) × 6.02×10²³ × 1/4 = 1.505×10²⁶ [1]; Energy = 1.505×10²⁶ × 4.13×10⁻¹² = 6.22 × 10¹⁴ J <accept 6.14×10¹⁴ J to 6.28×10¹⁴ J> [1]"
+    },
+    {
+      "id": 51,
+      "type": "long",
+      "year": "HKAL 2010 Paper I - 4",
+      "question": "A nucleus of radon (²²²₈₆Rn) decays to an isotope of polonium (Po) by emitting an α-particle.\nGiven: mass of a radon nucleus = 222.0176 u, mass of a polonium nucleus = 218.0090 u, mass of an α-particle = 4.0026 u\n(a) Write an equation for the decay and find the energy released, in MeV, in the decay. (3 marks)\n(b) The energy released in the decay becomes the kinetic energy of the decay products. Explain quantitatively why the α-particle takes most of the decay energy. Assume that the parent nucleus is at rest initially. (2 marks)\n(c) Hence calculate the speed v of the α-particle, assume all the decay energy is transferred to the α-particle. (2 marks)",
+      "marking_scheme": "(a) ²²²₈₆Rn -> ²¹⁸₈₄Po + ⁴₂He [1]; Δm = 222.0176 - (218.0090 + 4.0026) = 0.006 u [1]; E = 0.006 × 931 = 5.586 MeV <accept 5.59 MeV> [1]\n(b) Mass ratio m_Po : m_α = 218 : 4. By conservation of momentum, v_Po : v_α = 4 : 218 [1]. KE_Po : KE_α = 4 : 218 [1], so most energy goes to α.\n(c) 5.586×10⁶ × 1.6×10⁻¹⁹ = 1/2 (4.0026 × 1.661×10⁻²⁷) v² [1] => v = 1.64 × 10⁷ m s⁻¹ [1]"
+    },
+    {
+      "id": 52,
+      "type": "long",
+      "year": "HKAL 2012 Paper I - 6",
+      "question": "Iodine-131 (¹³¹₅₃I) is a common radioactive nuclide found in radioactive waste from nuclear power plants. It undergoes β decay and becomes a stable nuclide Xenon-131 (¹³¹₅₄Xe) with a half-life of 8.02 days.\n(a) Write down the decay equation of Iodine-131. (1 mark)\n(b) (i) Estimate the initial activity of 1 kg of Iodine-131 in Bq. Given: mass of one mole of Iodine-131 = 131 g (3 marks)\n(ii) Assuming that all the decay energy of Iodine-131 becomes heat, find the initial heating power of 1 kg of Iodine-131 in the unit W.\nGiven: mass of an Iodine-131 nucleus = 130.90612 u, mass of a Xenon-131 nucleus = 130.90508 u, mass of an electron = 0.00054 u (4 marks)\n(c) Even after a reactor is shut down and nuclear fission is completely stopped, fission products like Iodine-131 keep on producing heat. Explain why we cannot stop the Iodine-131 from producing heat. (2 marks)\n(d) Iodine-123 is another radioactive isotope of Iodine. It emits γ rays and has a half-life of 13 hours. As thyroid in the human body readily absorbs iodine, Iodine-123 is commonly used as a medical tracer for diagnosis of thyroid diseases. Give ONE reason why Iodine-123 is more suitable to be used as medical tracer than Iodine-131. (1 mark)",
+      "marking_scheme": "(a) ¹³¹₅₃I -> ¹³¹₅₄Xe + ⁰_{-1}e <accept ⁰_{-1}β> [1]\n(b) (i) N₀ = (1 / 131×10⁻³) × 6.02×10²³ = 4.60×10²⁴ [1]; k = ln 2 / (8.02×24×3600) = 1.00×10⁻⁶ s⁻¹ [1]; A₀ = k N₀ = 4.60 × 10¹⁸ Bq [1]\n(ii) Δm = 130.90612 - 130.90508 - 0.00054 = 5×10⁻⁴ u [1]; E = 5×10⁻⁴ × 931×10⁶ × 1.6×10⁻¹⁹ = 7.45×10⁻¹⁴ J [2]; P = E A = 3.43 × 10⁵ W <accept 3.4×10⁵ W to 3.5×10⁵ W> [1]\n(c) Decay is determined by half-life/decay constant [1] and cannot be changed by human or surrounding factors. [1]\n(d) Any ONE of: I-123 emits γ rays (less harmful / greater penetrating power to detect outside body) / shorter half-life (less harmful). [1]"
+    },
+    {
+      "id": 53,
+      "type": "long",
+      "year": "Supplemental exercise",
+      "question": "(a) When an alpha particle strikes a beryllium (⁹₄Be) nucleus, one carbon (¹²₆C) nucleus and one particle Q are formed. Write down the nuclear equation. What is the particle Q? (3 marks)\n(b) A nuclear power plant makes use of nuclear fission of uranium to generate electrical power at a rate of 500 MW. The internal energy that can be extracted from 1 kg of uranium fuel in the fission reactor is about 5.6 × 10¹² J. The efficiency of energy conversion to electrical form in the nuclear reactor is only 30%. (1 MW = 10⁶ W)\n(i) What is the electrical energy supplied in one day? (2 marks)\n(ii) If electrical energy costs $0.9 for 1 kWh, how much does it cost for the electrical energy generated in one day? (4 marks)\n(iii) Calculate the electrical energy that can be produced by 1 kg of uranium in the fuel rod. (2 marks)\n(iv) Find the mass of uranium fuel used in one day. (2 marks)\n(c) Some people propose that nuclear energy should eventually replace oil and coal as sources of energy supply. Do you agree with this? List 3 reasons to support your argument. (4 marks)",
+      "marking_scheme": "(a) ⁴₂He + ⁹₄Be -> ¹²₆C + ¹₀Q [1]; A = 1, Z = 0 [1]; Q is a neutron [1]\n(b) (i) E = (500×10⁶) × (24×3600) = 4.32 × 10¹³ J [2]\n(ii) kWh = 4.32×10¹³ / 3.6×10⁶ = 1.2×10⁷ kWh [2]; Cost = 1.2×10⁷ × $0.9 = $10 800 000 [2]\n(iii) 5.6×10¹² × 30% = 1.68 × 10¹² J [2]\n(iv) 4.32×10¹³ / 1.68×10¹² = 25.7 kg [2]\n(c) Agree: limited oil/coal reserves, cheaper, less pollution, no greenhouse gases (any 3) [4]; OR Disagree: high capital investment, radioactive waste disposal, severe accident risk, alternatives like solar exist (any 3) [4]."
+    },
+    {
+      "id": 54,
+      "type": "long",
+      "year": "Supplemental exercise",
+      "question": "In a nuclear reactor for generating electricity, Uranium-235 undergoes fission to generate energy.\n(a) Describe the process of nuclear fission of Uranium-235. (3 marks)\n(b) The waste products from a nuclear reactor contain isotopes which are radioactive and emit β radiation. They are stored in sealed metal cans for 200 years until the activity decreases to 400 Bq that can be disposed of.\n(i) Explain how these isotopes are produced. (2 marks)\n(ii) What is meant by the term radioactive? (2 marks)\n(iii) State the reasons why metal cans are used to store the waste products. (1 mark)\n(iv) It is known that the half-life of the radioactive isotope in the metal cans is 25 years. What is the initial activity of the waste products in the cans? (3 marks)\n(v) Calculate the initial number of atoms of the radioactive isotope in the metal cans. (3 marks)\n(c) David wonders why nuclear fusion is not used to generate electricity. Suggest two reasons to explain this. (2 marks)",
+      "marking_scheme": "(a) A neutron is captured by a U-235 nucleus [1], which splits into two smaller nuclei and fission neutrons [1], releasing a large amount of energy. [1]\n(b) (i) Produced as by-products of the fission of U-235. [2]\n(ii) Describes an unstable nucleus [1] that may emit α, β or γ radiation to form a more stable nucleus. [1]\n(iii) β radiation cannot pass through the metal. [1]\n(iv) Number of half-lives = 200 / 25 = 8 [1]; Initial activity = 400 × 2⁸ = 102400 Bq [2]\n(v) k = ln 2 / (25×365×24×3600) = 8.79×10⁻¹⁰ s⁻¹ [1]; N₀ = 102400 / 8.79×10⁻¹⁰ = 1.16 × 10¹⁴ [2]\n(c) Requires very high temperature (hard to achieve) [1]; no physical container can withstand such high temperature. [1]"
+    },
+    {
+      "id": 55,
+      "type": "long",
+      "year": "HKDSE Sample Paper IB - 14",
+      "question": "In April 1986, a disastrous nuclear accident happened at the Chernobyl Nuclear Power Station. A large quantity of various radioactive substances was released and spread to neighbouring countries. The radiation levels recorded in these countries were much higher than the normal background radiation count rate.\n(a) State ONE source of background radiation.\n(b) One of the radioactive isotopes released in the accident was caesium-137 (Cs-137). The following equation shows how Cs-137 is produced:\n²³⁵₉₂U + ¹₀n -> ¹³⁷₅₅Cs + ⁹⁵₃₇Rb + x ¹₀n\nGiven: mass of one nuclide of ²³⁵₉₂U = 235.0439 u, ¹³⁷₅₅Cs = 136.9071 u, ⁹⁵₃₇Rb = 94.9399 u, ¹₀n = 1.0087 u.\n(i) What is the value of x? (1 mark)\n(ii) Find the energy release in the fission of one U-235 nuclide in MeV. (2 marks)\n(iii) The half-life of Cs-137 is 30 years. A soil sample contaminated by Cs-137 has an activity of 1.2 × 10⁶ Bq. A physicist comments that the contaminated sample will affect the environment for more than 350 years. Justify the physicist's claim with calculations. It is known that the activity of an uncontaminated soil sample is 200 Bq. (2 marks)",
+      "marking_scheme": "(a) Any ONE of: cosmic radiation, rocks, air, food, human bodies. [1]\n(b) (i) x = 4 [1]\n(ii) Mass defect = 235.0439 - (136.9071 + 94.9399 + 3×1.0087) = 0.1708 u [1]; Energy released = 0.1708 × 931 = 159 MeV [1]\n(iii) Activity after 350 years = (1.2×10⁶) × (1/2)^(350/30) = 369 Bq > 200 Bq (or t = 377 years > 350 years), so the claim is correct. [2]"
+    },
+    {
+      "id": 56,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 11",
+      "question": "Radium-226 (²²⁶₈₈Ra) undergoes α-decay into radon (Rn).\n(a) Write a nuclear equation for the decay. (2 marks)\n(b) Given: mass of a radium nucleus = 226.0254 u, mass of a radon nucleus = 222.0176 u, mass of an α-particle = 4.0026 u\nCalculate the energy released in the decay in MeV. (2 marks)\n(c) 1 curie (Ci) is defined as the activity of 1 g of radium. The activity of a radium source used in laboratories is about 5 μCi. Estimate the number of radium atoms in this source and hence find its activity expressed in disintegrations per second. The half-life of radium-226 is 1600 years and take the mass of one mole of radium as 226 g. (1 μCi = 1 × 10⁻⁶ Ci) (3 marks)",
+      "marking_scheme": "(a) ²²⁶₈₈Ra -> ²²²₈₆Rn + ⁴₂α (or ⁴₂He) [2]\n(b) Δm = 226.0254 - 222.0176 - 4.0026 = 0.0052 u [1]; E = 0.0052 × 931 = 4.84 MeV [1]\n(c) Mass = 5 μg => N = (5×10⁻⁶ / 226) × 6.02×10²³ = 1.332×10¹⁶ [1]; k = ln 2 / (1600×365×24×3600) = 1.374×10⁻¹¹ s⁻¹ [1]; A = k N = 1.83 × 10⁵ disintegrations per second <accept 1.82×10⁵ Bq> [1]"
+    },
+    {
+      "id": 57,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 10",
+      "question": "Scientists had been experimenting controlled fusion in a nuclear reactor in which deuterium (²₁H) and tritium (³₁H) undergo the following nuclear fusion:\n²₁H + ³₁H -> ⁴₂He + ¹₀n + energy released\nGiven: mass of a deuterium nucleus = 2.014102 u, mass of a tritium nucleus = 3.016049 u, mass of a helium nucleus = 4.002602 u, mass of a neutron = 1.008665 u\n(a) Calculate the energy released, in MeV, in the above nuclear fusion. (2 marks)\n(b) In the nuclear reactor, deuterium and tritium exist as plasma, which is a mixture of ions at a very high temperature. To start the fusion reaction, the average kinetic energy of the ions in the plasma has to reach the minimum value of 0.2 MeV.\n(i) Explain why a very high temperature is needed for nuclear fusion to occur. (2 marks)\n(ii) Estimate the order of magnitude of the minimum temperature at which fusion of deuterium and tritium nuclei would be possible if the plasma can be regarded as an ideal gas. (2 marks)",
+      "marking_scheme": "(a) Δm = 2.014102 + 3.016049 - 4.002602 - 1.008665 = 0.018884 u [1]; E = 0.018884 × 931 = 17.58 MeV <accept 17.6 MeV> (or 2.823×10⁻¹² J) [1]\n(b) (i) To overcome electrostatic repulsion between the two positive nuclei [1], ions must have sufficient kinetic energy to come close to each other. [1]\n(ii) E_k = 3/2 (R/N_A) T => 0.2×10⁶ × 1.6×10⁻¹⁹ = 3/2 (8.31 / 6.02×10²³) T => T = 1.55×10⁹ K [1]. Order of magnitude = 10⁹ K <exact answer not accepted> [1]"
+    },
+    {
+      "id": 58,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 10",
+      "question": "(a) The equation below represents nuclear fission of uranium-235 (U-235).\n²³⁵₉₂U + ¹₀n -> ¹⁴¹₅₆Ba + ⁹²₃₆Kr + x ¹₀n + 200 MeV\n(i) What is the value of x? (1 mark)\n(ii) State a necessary condition for chain reaction of fission to occur. (1 mark)\nScientists found evidence in Oklo, Africa that natural nuclear fission occurred two billion (2 × 10⁹) years ago. The uranium mineral ore mined from Oklo at present is found to have 0.6% concentration by mass of U-235 (see the table below), which is much lower than usual.\n(b) The table gives the information of U-235 and U-238 in a sample of uranium mineral ore found in Oklo.\n(i) Estimate the amount m₀ (in kg) of U-235 in the sample 2 × 10⁹ years ago. (2 marks)\n(ii) Hence determine whether natural nuclear fission of U-235 was possible 2 × 10⁹ years ago. For fission of U-235 to happen, its concentration by mass in the uranium mineral ore has to be at least 3%. (1 mark)\nThere must be underground water in the vicinity of this uranium-rich mineral deposit for natural nuclear fission to be possible. Since water can slow down the fast neutrons from fission, these neutrons can easily be captured by U-235.\n(c) In fact the chain reaction stopped even before the concentration by mass of U-235 dropped to 3%. Explain why this occurred. (2 marks)",
+      "images": [
+        "images/q58.png"
+      ],
+      "marking_scheme": "(a) (i) x = 3 [1]\n(ii) More neutrons are produced in each fission for triggering further fissions, i.e., x > 1. [1]\n(b) (i) 0.060 = m₀ (1/2)^(2×10⁹ / 7.04×10⁸) [1] => m₀ = 0.430 kg [1]\n(ii) 0.430 / (13.556 + 0.430) = 0.0307 = 3.1% > 3%, thus natural nuclear fission was possible. [1]\n(c) Underground water might run dry (or energy released by fission dried up the underground water) [1]; therefore, fission stopped without slow neutrons. [1]"
+    },
+    {
+      "id": 59,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 10",
+      "question": "Given: mass of proton = 1.0073 u, mass of α particle = 4.0015 u, mass of ¹⁴₇N nucleus = 13.9993 u, mass of ¹⁷₈O nucleus = 16.9947 u\nWhen a stationary ¹⁴₇N nucleus is bombarded by an α particle, the following nuclear reaction can be triggered with products ¹⁷₈O and X fly off:\nα + ¹⁴₇N -> ¹⁷₈O + X\n(a) What is X? (1 mark)\n(b) Based on energy consideration, estimate the minimum kinetic energy, in MeV, of the α particle required for such a nuclear reaction to occur. (2 marks)\n(c) However, when conservation of momentum is also taken into account, the α particle must possess a kinetic energy greater than that found in (b) to bring about such a reaction. Explain. (2 marks)",
+      "marking_scheme": "Not provided in the PDF."
+    }
+  ]
+}

@@ -1,0 +1,1430 @@
+{
+  "topic": "RA1 : Radiation & Radioactivity",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 37",
+      "question": "In a β decay, element X, having a half-life of 3 days, decays into a stable element Y. If the initial mass of X is 4 g, what will be the masses of X and Y after 6 days?",
+      "options": [
+        "A. Mass of X: 0 g, Mass of Y: 4 g",
+        "B. Mass of X: 1 g, Mass of Y: 3 g",
+        "C. Mass of X: 2 g, Mass of Y: 2 g",
+        "D. Mass of X: 3 g, Mass of Y: 1 g"
+      ],
+      "answer": "B",
+      "explanation": "Mass of X: 4 g --(3 days)--> 2 g --(3 days)--> 1 g. Mass of Y: 4 - 1 = 3 g."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 36",
+      "question": "If the three kinds of radiations α, β and γ are arranged in ascending order of their ionization power, their order is",
+      "options": [
+        "A. α, β, γ",
+        "B. α, γ, β",
+        "C. β, α, γ",
+        "D. γ, β, α"
+      ],
+      "answer": "D",
+      "explanation": "Ionization power: α > β > γ. In ascending order: γ, β, α."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 38",
+      "question": "A radioactive substance has a half-life of 10 minutes. Which of the following statements is/are correct?\n(1) All the atoms of the radioactive substance will split into 4 equal parts in 5 minutes.\n(2) All the atoms of the radioactive substance will decay completely in 20 minutes.\n(3) All the atoms of the radioactive substance will decay within 10 minutes.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. None of them"
+      ],
+      "answer": "D",
+      "explanation": "(1) Decay does not mean splitting of the atoms. (2) In 20 minutes (2 half-lives), 25% of radioactive atoms are still left. (3) Half-life is the time taken for half of the number of radioactive atoms to decay."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 36",
+      "question": "The half-life of a radioactive substance is 8 hours. Its initial mass is 3 g. Find the amount of the radioactive substance remaining unchanged after 24 hours.",
+      "options": [
+        "A. 0.375 g",
+        "B. 0.75 g",
+        "C. 1 g",
+        "D. 2 g"
+      ],
+      "answer": "A",
+      "explanation": "3 --(8 hours)--> 1.5 --(8 hours)--> 0.75 --(8 hours)--> 0.375. After 24 hours, the mass remaining unchanged is 0.375 g."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 36",
+      "question": "S is a radioactive source which emits radiation as it decays. If all the radiation emitted is bent by a magnetic field in the direction shown, then the radiation consists of",
+      "image": "images/q5.png",
+      "options": [
+        "A. α and γ only",
+        "B. β and γ only",
+        "C. α only",
+        "D. β only"
+      ],
+      "answer": "D",
+      "explanation": "By Fleming's Left-hand rule: direction of magnetic field is into paper and direction of magnetic force is downward => direction of I is towards the left. As direction of I is opposite to velocity, the radiation carries negative charge => β radiation."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 45",
+      "question": "The corrected count rate of a sample of radioactive material was measured on the first day of each month. The readings on July 1 and September 1 are 0.8 and 0.2 counts per second respectively. What is the half-life of the radioactive material?",
+      "options": [
+        "A. 7 days",
+        "B. 16 days",
+        "C. 31 days",
+        "D. 46 days"
+      ],
+      "answer": "C",
+      "explanation": "Corrected count rate: 0.8 -> 0.4 -> 0.2 (2 half-lives). Between July 1 and September 1, there are 62 days. Half-life = 62 / 2 = 31 days."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 35",
+      "question": "The speeds of X-rays, γ rays and β rays in air are denoted by v_X, v_γ and v_β respectively. Which of the following is true?",
+      "options": [
+        "A. v_X > v_γ > v_β",
+        "B. v_X < v_γ < v_β",
+        "C. v_X = v_γ = v_β",
+        "D. v_X = v_γ > v_β"
+      ],
+      "answer": "D",
+      "explanation": "X-rays and γ-rays are both electromagnetic waves, so they travel at the speed of light. β-particles are fast moving electrons, which travel at a speed less than that of light."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 39",
+      "question": "Which of the following about α radiation is/are correct?\n(1) The mass of an α particle is about four times that of a proton.\n(2) It has a stronger ionizing power than β radiation.\n(3) It has a greater penetration power than γ radiation.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) An α-particle consists of 2 protons and 2 neutrons, and the masses of proton and neutron are nearly the same. (2) Ionizing power: α > β > γ. (3) α-particles have the shortest range in air and weakest penetrating power."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 38",
+      "question": "Which of the following descriptions of the half-life of a sample of radioactive isotope is/are correct? The half-life is\n(1) the time taken for the mass of the sample to fall to half of its initial value.\n(2) the time taken for the activity of the sample to fall to half of its initial value.\n(3) half of the time taken for the sample to decay completely.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) The product of decay also carries mass, thus the total mass of the sample remains unchanged. (2) Half-life is the time taken for the activity to drop to half of the initial value. (3) It takes 1 half-life for half of the undecayed nuclei to decay, not half the time to decay completely."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 39",
+      "question": "The activity of a radioactive source falls to 1/8 of its original value in 24 minutes. The half-life of the source is",
+      "options": [
+        "A. 3 min.",
+        "B. 6 min.",
+        "C. 8 min.",
+        "D. 72 min."
+      ],
+      "answer": "C",
+      "explanation": "1 -> 1/2 -> 1/4 -> 1/8 (3 half-lives). Half-life = 24 / 3 = 8 min."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 40",
+      "question": "A radioactive source has a half-life of 22 years. After 66 years, what fraction of the source remains undecayed?",
+      "options": [
+        "A. 1/3",
+        "B. 1/6",
+        "C. 1/8",
+        "D. 1/9"
+      ],
+      "answer": "C",
+      "explanation": "1 --(22 years)--> 1/2 --(22 years)--> 1/4 --(22 years)--> 1/8. After 66 years, the fraction remaining undecayed is 1/8."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 40",
+      "question": "In an experiment to measure the half-life of a radioactive isotope in a place where the background count rate is 20 counts per minute, the following results are recorded:\nThe half-life is about",
+      "image": "images/q12.png",
+      "options": [
+        "A. 4 min.",
+        "B. 6 min.",
+        "C. 8 min.",
+        "D. 10 min."
+      ],
+      "answer": "B",
+      "explanation": "Corrected count rates (subtracting 20 cpm): at t=0: 96, t=2: 76, t=4: 60, t=6: 49, t=8: 38, t=10: 30, t=12: 24. Since 96 cpm reduces to about half (48 cpm) in 6 minutes, the half-life is about 6 minutes."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 41",
+      "question": "The activity of a radioactive source is recorded on a graph as shown above. What is the half-life of the source?",
+      "image": "images/q13.png",
+      "options": [
+        "A. 20 min.",
+        "B. 24 min.",
+        "C. 28 min.",
+        "D. 32 min."
+      ],
+      "answer": "C",
+      "explanation": "As activity drops from 40 Bq to 20 Bq in 28 minutes, half-life = 28 min."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 40",
+      "question": "Which of the following diagrams correctly shows the deflections of α, β and γ rays in a uniform magnetic field pointing into the paper?",
+      "image": "images/q14_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "B",
+      "explanation": "By Left-hand rule: magnetic force on positive α is towards the left; magnetic force on negative β is towards the right; γ is undeflected. As α is much heavier, the degree of deflection of α is much smaller than that of β."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 39",
+      "question": "Which of the following signs is used to indicate radioactive material?",
+      "image": "images/q15_opts.png",
+      "options": [
+        "A. Sign A",
+        "B. Sign B",
+        "C. Sign C",
+        "D. Sign D"
+      ],
+      "answer": "B",
+      "explanation": "Sign B is the international trefoil symbol for radioactive substances."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 38",
+      "question": "Arrange α, β and γ radiation in ascending order of their ionizing powers:",
+      "options": [
+        "A. α, β, γ",
+        "B. β, γ, α",
+        "C. γ, α, β",
+        "D. γ, β, α"
+      ],
+      "answer": "D",
+      "explanation": "Ionizing power: γ < β < α."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 41",
+      "question": "The activity of a radioactive source drops from 640 Bq to 40 Bq in 2 hours. Find the half-life of the source.",
+      "options": [
+        "A. 7.5 min.",
+        "B. 15 min.",
+        "C. 24 min.",
+        "D. 30 min."
+      ],
+      "answer": "D",
+      "explanation": "640 -> 320 -> 160 -> 80 -> 40 (4 half-lives). Half-life = 2 hours / 4 = 0.5 hours = 30 min."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 26",
+      "question": "Which of the following cannot travel through a vacuum?",
+      "options": [
+        "A. β particles",
+        "B. Infra-red",
+        "C. Microwaves",
+        "D. Ultrasonics"
+      ],
+      "answer": "D",
+      "explanation": "β-particles and electromagnetic waves (infra-red, microwaves) can travel in vacuum. Ultrasonics are sound waves with frequency > 20000 Hz, and sound waves cannot travel in vacuum."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 39",
+      "question": "Which of the following statements about X-rays is/are correct?\n(1) X-rays consist of fast moving electrons.\n(2) X-rays can blacken photographic films.\n(3) X-rays can be used to detect weapons hidden in luggage.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) X-rays are transverse electromagnetic waves, not particles. (2) X-rays can blacken photographic films. (3) X-rays are used in airports to detect weapons in luggage."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 39",
+      "question": "Which of the following can be deflected by both an electric field and a magnetic field?\n(1) α particles\n(2) β particles\n(3) γ rays",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Charged particles can be deflected by both magnetic and electric fields. α is (+)-charged and β is (-)-charged; γ is neutral and cannot be deflected."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 41",
+      "question": "The activity of a radioactive isotope falls to 1/16 of its initial value in one hour. Find the half-life of the isotope.",
+      "options": [
+        "A. 3.75 minutes",
+        "B. 7.5 minutes",
+        "C. 10 minutes",
+        "D. 15 minutes"
+      ],
+      "answer": "D",
+      "explanation": "1 -> 1/2 -> 1/4 -> 1/8 -> 1/16 (4 half-lives). Half-life = 60 / 4 = 15 min."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 39",
+      "question": "Which of the following statements about β particles is incorrect?",
+      "options": [
+        "A. β particles can be stopped by a piece of paper.",
+        "B. β particles can be deflected by a magnetic field.",
+        "C. β particles can blacken photographic films.",
+        "D. β particles can travel through a vacuum."
+      ],
+      "answer": "A",
+      "explanation": "β particles can penetrate through paper and are stopped by a thin sheet of aluminium (about 5 mm)."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 40",
+      "question": "Which of the following diagrams correctly shows the directions in which α, β and γ radiations are deflected in a uniform electric field produced by two charged metal plates?",
+      "image": "images/q23_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "A",
+      "explanation": "α is (+) charged so it is attracted towards the negative plate (right). β is (-) charged so it is attracted towards the positive plate (left). Since β is lighter than α, the deflection of β is greater."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 38",
+      "question": "Which of the following statements about α particles is incorrect?",
+      "options": [
+        "A. α particles can be stopped by a piece of paper.",
+        "B. α particles can blacken photographic films.",
+        "C. α particles have a range of several centimetres in air.",
+        "D. α particles cannot travel through a vacuum."
+      ],
+      "answer": "D",
+      "explanation": "α particles can travel through a vacuum."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 26",
+      "question": "An insulated metal sphere carries positive charges. Which of the following will discharge the sphere?\n(1) bringing an alpha source near the sphere\n(2) touching the sphere momentarily with a finger\n(3) bringing a negatively charged metal rod near the sphere (but without touching it)",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) α-particles ionize air molecules into ion-pairs, which discharge the sphere. (2) Touching with a finger earths and discharges the sphere. (3) Without touching, there is no flow of charge so net charge remains unchanged."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 37",
+      "question": "The background count rate recorded by a Geiger-Muller counter is 80 counts per minute. When a radioactive source is placed closely in front of the Geiger-Muller tube, the count rate recorded is 560 counts per minute. After 6 hours, the count rate drops to 140 counts per minute. Find the half-life of the source.",
+      "options": [
+        "A. 45 minutes",
+        "B. 1 hour",
+        "C. 1 hour 30 minutes",
+        "D. 2 hours"
+      ],
+      "answer": "D",
+      "explanation": "Initial corrected count rate = 560 - 80 = 480 cpm. After 6 hours, corrected count rate = 140 - 80 = 60 cpm. 480 -> 240 -> 120 -> 60 (3 half-lives). Half-life = 6 / 3 = 2 hours."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 40",
+      "question": "Which of the following statements about α particles and γ rays is correct?",
+      "options": [
+        "A. Both of them are transverse waves.",
+        "B. Both of them can be deflected by a magnetic field.",
+        "C. Both of them have strong ionizing power.",
+        "D. Both of them can travel through a vacuum."
+      ],
+      "answer": "D",
+      "explanation": "α particles and γ electromagnetic waves can both travel through a vacuum."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 41",
+      "question": "Which one of the following is not a safety precaution for handling radioactive sources?",
+      "options": [
+        "A. Users should not eat or drink when handling radioactive sources.",
+        "B. Users should wear gloves for handling radioactive sources.",
+        "C. Radioactive sources should not be held close to the eye for visual examination.",
+        "D. Radioactive sources should be stored in wooden boxes after use."
+      ],
+      "answer": "D",
+      "explanation": "Radioactive sources should be stored in lead castles, not wooden boxes, since lead effectively blocks radiations."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 40",
+      "question": "The initial activity of a radioactive isotope is 2000 Bq. After 4 hours, the activity of the isotope drops to 125 Bq. Find the half-life of the isotope.",
+      "options": [
+        "A. 15 minutes",
+        "B. 30 minutes",
+        "C. 48 minutes",
+        "D. 60 minutes"
+      ],
+      "answer": "D",
+      "explanation": "2000 -> 1000 -> 500 -> 250 -> 125 (4 half-lives). Half-life = 4 hours / 4 = 1 hour = 60 minutes."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 41",
+      "question": "Which of the following particles cannot be deflected by a magnetic field?",
+      "options": [
+        "A. α-particles",
+        "B. β-particles",
+        "C. neutrons",
+        "D. protons"
+      ],
+      "answer": "C",
+      "explanation": "Neutrons are neutral particles and are not deflected by magnetic or electric fields."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 40",
+      "question": "Which of the following statements about α particles and γ rays is/are correct?\n(1) They can both be deflected by a magnetic field.\n(2) α particles have a stronger ionizing power than γ rays.\n(3) They are emitted with almost the same speed in radioactive decay.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) γ rays are neutral and cannot be deflected by a magnetic field. (2) Ionizing power: α > β > γ. (3) Speed of α is less than speed of light, while γ travels at the speed of light."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 41",
+      "question": "The figures above show the variation of the activities of two radioactive sources P and Q with time. Find the ratio of the half-life of P to that of Q.",
+      "image": "images/q32.png",
+      "options": [
+        "A. 1 : 1",
+        "B. 1 : 2",
+        "C. 2 : 1",
+        "D. 4 : 1"
+      ],
+      "answer": "C",
+      "explanation": "Half-life of P is 10 minutes. Half-life of Q is 5 minutes (activity drops from 800 to 200 in 10 minutes). Ratio = 10 : 5 = 2 : 1."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 41",
+      "question": "Different absorbers are placed in turn between a radioactive source and a Geiger-Muller tube. Three readings are taken for each absorber. The following data are obtained:\nWhat type(s) of radiation does the source emit?",
+      "image": "images/q33.png",
+      "options": [
+        "A. β only",
+        "B. γ only",
+        "C. β and γ only",
+        "D. α, β and γ"
+      ],
+      "answer": "C",
+      "explanation": "After inserting paper, count rate is unchanged => no α. After inserting 5 mm Al, count rate drops significantly => β is present. After inserting lead, count rate drops significantly => γ is present."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 24",
+      "question": "A radioactive source is placed in front of a uniform magnetic field pointing into the paper as shown above. If a high count rate is recorded at positions P and Q, what kinds of radiation have been detected?",
+      "image": "images/q34.png",
+      "options": [
+        "A. P: γ, Q: α",
+        "B. P: γ, Q: β",
+        "C. P: β, Q: α",
+        "D. P: β, Q: γ"
+      ],
+      "answer": "B",
+      "explanation": "P detects γ radiation since γ does not deflect in magnetic field. Q detects β radiation since magnetic force acts downwards on negatively charged particles by Left-hand rule."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 42",
+      "question": "A radioisotope X has a half-life of 2 days while another radioisotope Y has a half-life of 1 day. Initially there are N undecayed atoms of X and 8N undecayed atoms of Y. After how many days will X and Y have the same number of undecayed atoms?",
+      "options": [
+        "A. 3 days",
+        "B. 4 days",
+        "C. 6 days",
+        "D. 8 days"
+      ],
+      "answer": "C",
+      "explanation": "X: N -> 1/2 N (2d) -> 1/4 N (4d) -> 1/8 N (6d). Y: 8N -> 4N (1d) -> 2N (2d) -> N (3d) -> 1/2 N (4d) -> 1/4 N (5d) -> 1/8 N (6d). After 6 days, both have 1/8 N."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 24",
+      "question": "Susan performs an experiment in which a radioactive source is placed closely in front of a GM counter. The graph shows the variation of count rate with time. What is the half-life of the radioactive substance?",
+      "image": "images/q36.png",
+      "options": [
+        "A. 4 minutes",
+        "B. 5 minutes",
+        "C. 8 minutes",
+        "D. 10 minutes"
+      ],
+      "answer": "A",
+      "explanation": "Background radiation = 50. Initial total count rate = 350, so initial corrected count rate = 300. After 1 half-life, corrected count rate = 150, total count rate = 200, which occurs at t = 4 minutes."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 26",
+      "question": "Some dangerous substances are stored in a metal container inside a wooden box as shown in the figure. What metal should be used for the container and what type of substance is stored?",
+      "image": "images/q37.png",
+      "options": [
+        "A. Metal used: Iron, Type of substance stored: Radioactive",
+        "B. Metal used: Iron, Type of substance stored: Flammable",
+        "C. Metal used: Lead, Type of substance stored: Radioactive",
+        "D. Metal used: Lead, Type of substance stored: Flammable"
+      ],
+      "answer": "C",
+      "explanation": "Lead is used to block radiation, and the trefoil symbol represents radioactive substances."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 24",
+      "question": "Which of the following descriptions about the half-life of a radioactive substance in a sample is correct?",
+      "options": [
+        "A. It is equal to half of the time for all the radioactive nuclei of the substance to decay.",
+        "B. It is equal to half of the time for a radioactive nucleus of the substance to decay.",
+        "C. It is equal to the time for the sample to reduce its mass by half.",
+        "D. It is equal to the time for half of the radioactive nuclei of the substance to decay."
+      ],
+      "answer": "D",
+      "explanation": "Time for half of the radioactive nuclei to decay is the definition of half-life."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 25",
+      "question": "Which of the following actions will maximise a person's exposure to radiation?",
+      "options": [
+        "A. Using a GM tube and counter to measure the background radiation in laboratory.",
+        "B. Eating food that has been sterilised by exposure to gamma radiation.",
+        "C. Listening to radio.",
+        "D. Going for a flight to a distant place in a high-flying aeroplane."
+      ],
+      "answer": "D",
+      "explanation": "Passengers in high-flying aeroplanes receive a greater amount of cosmic radiation."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 27",
+      "question": "Which of the following statements about β particles is correct?",
+      "options": [
+        "A. β particles carry positive charge.",
+        "B. β particles can be deflected by a magnetic field.",
+        "C. β particles cannot be deflected by an electric field.",
+        "D. β particles can be stopped by a sheet of paper."
+      ],
+      "answer": "B",
+      "explanation": "β particles carry negative charge and can be deflected by a magnetic field (direction found by Left-hand rule)."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 26",
+      "question": "The half-life of a radioactive sample is 15 hours. The initial count rate recorded is 1000 counts per minute. After 15 hours, the count rate recorded becomes 528 counts per minute. What is the background count rate? (Measured in counts per minute.)",
+      "options": [
+        "A. 25",
+        "B. 28",
+        "C. 50",
+        "D. 56"
+      ],
+      "answer": "D",
+      "explanation": "Let background count rate be b. (1000 - b) × 1/2 = (528 - b) => b = 56."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 45",
+      "question": "In the figure, a β particle enters a region with a magnetic field pointing into paper and an electric field of unknown direction. The β particle has no deflection. What is the direction of the electric field?",
+      "image": "images/q42.png",
+      "options": [
+        "A. ←",
+        "B. →",
+        "C. ↑",
+        "D. ↓"
+      ],
+      "answer": "D",
+      "explanation": "By Left-hand rule, magnetic force is pointing downwards. To balance it, electric force should point upwards. Since electric force is opposite to electric field for a negative charge (β particle), the electric field points downwards."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 24",
+      "question": "In the figure above, two charged metal balls P and Q are hung by insulating threads. P is positively charged while Q is negatively charged. An α source is put near the balls without touching them. Which of the following figures shows the situation after a period of time?",
+      "images": [
+        "images/q43.png",
+        "images/q43_opts.png"
+      ],
+      "options": [
+        "A. Figure A",
+        "B. Figure B",
+        "C. Figure C",
+        "D. Figure D"
+      ],
+      "answer": "C",
+      "explanation": "After a period of time, both balls P and Q are discharged by the ions produced by the α particles. Thus, the two neutral balls do not exert electrostatic forces on each other and hang vertically."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 23",
+      "question": "The initial activity of a sample of radioisotope is 960 Bq. Its activity drops to 240 Bq in 2 minutes. How much more time would be required for its activity to become 30 Bq?",
+      "options": [
+        "A. 2 minutes",
+        "B. 3 minutes",
+        "C. 4 minutes",
+        "D. 5 minutes"
+      ],
+      "answer": "B",
+      "explanation": "240 = 960 (1/2)^(2/t_1/2) => t_1/2 = 1 min. 30 = 240 (1/2)^(t/1) => t = 3 min."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 45",
+      "question": "The figure shows a radioactive source placed near two parallel metal plates X and Y that are connected to a power supply. When a GM tube is moved along the dotted line (- - - -), the count rate shows a significant increase at P and Q respectively. Which of the following statements is correct when a magnetic field pointing out of paper is applied between X and Y?",
+      "image": "images/q45.png",
+      "options": [
+        "A. The count rate at P decreases and the count rate at Q remains the same.",
+        "B. The count rates at P and Q remain the same.",
+        "C. The count rate at P decreases and the count rates at Q and R increase.",
+        "D. The count rates at P, Q and R are equal."
+      ],
+      "answer": "A",
+      "explanation": "At P, the radiation is β (attracted upwards towards +5000 V plate X). At Q, the radiation is γ (undeflected). With a magnetic field out of paper, the magnetic force on β is upwards, deflecting it away from P so count rate at P decreases; γ at Q is unaffected."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 22",
+      "question": "Which of the following statements about α, β and γ radiations is incorrect?",
+      "options": [
+        "A. Only γ radiation can travel through a vacuum.",
+        "B. α radiation can be stopped by an aluminium plate of 5 mm thick.",
+        "C. β particles are fast moving electrons.",
+        "D. γ radiation can blacken a photographic film."
+      ],
+      "answer": "A",
+      "explanation": "All three types of nuclear radiations can travel through a vacuum."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 23",
+      "question": "A radioactive source is put in front of a GM tube. The initial count rate is 1050 counts per minute. It is known that the half-life of the source is 4 hours and the background count rate is 50 counts per minute. What is the most likely count rate after 8 hours?",
+      "options": [
+        "A. 50 counts per minute",
+        "B. 125 counts per minute",
+        "C. 250 counts per minute",
+        "D. 300 counts per minute"
+      ],
+      "answer": "D",
+      "explanation": "Initial corrected count rate = 1050 - 50 = 1000 cpm. Number of half-lives = 8/4 = 2. Corrected count rate after 8 hours = 1000 × (1/2)^2 = 250 cpm. Total count rate = 250 + 50 = 300 cpm."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 32",
+      "question": "Which of the graphs below correctly shows the variation of the activity A of a radioactive sample with the number N of the undecayed nuclei in the sample?",
+      "image": "images/q48_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "By A = kN, activity A is directly proportional to N, so the graph is a straight line passing through the origin."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I - 33",
+      "question": "An alpha particle (α) makes a collision with a helium nucleus (He) in a cloud chamber. Which of the following diagrams best represents the probable set of tracks?",
+      "image": "images/q49_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "After colliding elastically with a stationary helium nucleus of equal mass, it forms a right-angled (90°) fork track."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 31",
+      "question": "Proactinium decays with a half-life of 72 s. The value of the decay constant is",
+      "options": [
+        "A. 9.6 × 10⁻³ s.",
+        "B. 9.6 × 10⁻³ s⁻¹.",
+        "C. 0.014 s⁻¹.",
+        "D. 49.9 s."
+      ],
+      "answer": "B",
+      "explanation": "k = ln 2 / t_1/2 = ln 2 / 72 = 9.6 × 10⁻³ s⁻¹."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 34",
+      "question": "A dish containing an alpha-source is placed inside a gold leaf electroscope. If the gold-leaf is originally positively charged, what will happen to it after a few minutes?",
+      "image": "images/q51.png",
+      "options": [
+        "A. It will increase in divergence.",
+        "B. It will increase in divergence and then decrease.",
+        "C. It will collapse.",
+        "D. It will collapse and then re-diverge."
+      ],
+      "answer": "C",
+      "explanation": "The alpha particles ionize the air, and the ions discharge the gold-leaf, so it collapses."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 44",
+      "question": "An alpha-source originally consisted entirely of the element polonium. After the emission of an α-particle, each polonium nucleus becomes a lead nucleus. At the end of two years, the source was found to contain 98% lead and 2% polonium. What is the composition of the sample at the end of one year?",
+      "options": [
+        "A. 25% lead, 75% polonium.",
+        "B. 50% lead, 50% polonium.",
+        "C. 75% lead, 25% polonium.",
+        "D. 86% lead, 14% polonium."
+      ],
+      "answer": "D",
+      "explanation": "At end of 2 years, 2% polonium remains: 2% = 100% e^(-k×2) => k = 1.96 year⁻¹. At end of 1 year: N = N₀ e^(-1.96×1) = 0.14 N₀. So 14% polonium and 86% lead."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 48",
+      "question": "A radioactive source is placed in front of a GM counter. Various absorbers are placed between the source and the GM counter and the count-rate recorded. The following results were obtained:\nFrom the above result, the radiation(s) emitted by the source is/are",
+      "image": "images/q53.png",
+      "options": [
+        "A. α and γ rays only",
+        "B. β and γ rays only",
+        "C. α rays only",
+        "D. β rays only"
+      ],
+      "answer": "A",
+      "explanation": "Paper causes a significant drop => α-rays emitted. 5 mm Al causes slight change => no β-rays. 25 mm Pb block causes a significant drop => γ-rays emitted."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 45",
+      "question": "A radioactive source consists of a mixture of two radioisotopes P and Q. The half-life of P is 1 hour and that of Q is 2 hours. Both P and Q have stable daughter nuclei. The initial corrected count rate due to the mixture is 600 counts per minute. After 4 hours, the corrected count rate drops to 60 counts per minute. What was the initial count rate due to P only?",
+      "options": [
+        "A. 200 counts per minute.",
+        "B. 360 counts per minute.",
+        "C. 400 counts per minute.",
+        "D. 480 counts per minute."
+      ],
+      "answer": "D",
+      "explanation": "Let x be initial count rate of P, then (600 - x) is initial count rate of Q. After 4 hours: x/16 + (600 - x)/4 = 60 => x = 480 cpm."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 44",
+      "question": "A GM counter is placed in front of an α-source and a count rate of 120 counts per minute is recorded. After a time equal to the half-life of the α-source, the count rate drops to 64 counts per minute. If a 5 mm thick lead sheet is inserted between the α-source and the detector, the count rate would probably be",
+      "options": [
+        "A. 0 counts per minute.",
+        "B. 4 counts per minute.",
+        "C. 8 counts per minute.",
+        "D. 16 counts per minute."
+      ],
+      "answer": "C",
+      "explanation": "Let b be background radiation. (120 - b) × 1/2 = (64 - b) => b = 8. Lead sheet absorbs all α particles, leaving only background radiation of 8 cpm."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 44",
+      "question": "A counter is placed near a radioactive source that has a half-life of 1 hour. The counter registers 100 counts per minute at noon and 80 counts per min at 1 p.m. The expected count rate at 3 p.m. on the same day should be",
+      "options": [
+        "A. 50 c.p.m.",
+        "B. 55 c.p.m.",
+        "C. 60 c.p.m.",
+        "D. 65 c.p.m."
+      ],
+      "answer": "D",
+      "explanation": "(100 - b) × 1/2 = (80 - b) => b = 60 cpm. Source activity at noon = 100 - 60 = 40 cpm. After 3 hours (3 half-lives), source activity = 40 / 8 = 5 cpm. Expected count rate = 60 + 5 = 65 cpm."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 41",
+      "question": "The activity of a sample of radioisotopes decreases to 1/3 of its initial value in 12 s. How much more time is needed for the activity to decrease to 1/9 of its initial value?",
+      "options": [
+        "A. 4 s",
+        "B. 8 s",
+        "C. 12 s",
+        "D. 16 s"
+      ],
+      "answer": "C",
+      "explanation": "In 12 s it decreases by a factor of 1/3. To decrease from 1/3 to 1/9 (another factor of 1/3), it takes another 12 s."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 44",
+      "question": "A radioactive source emits both α and γ radiation. A GM counter placing close to and in front of the source records a count rate of 500 counts per minute. The background count rate is 50 counts per minute. Three different materials are placed in turn between the source and the counter. The following results are obtained.\nWhich of the following is a suitable set of values for x, y and z?",
+      "image": "images/q58.png",
+      "options": [
+        "A. x: 350, y: 350, z: 150",
+        "B. x: 350, y: 150, z: 50",
+        "C. x: 350, y: 150, z: 0",
+        "D. x: 150, y: 150, z: 50"
+      ],
+      "answer": "A",
+      "explanation": "Cardboard absorbs α so count rate drops (x=350). 1 mm Al: no β present, so y=x=350. 5 mm Pb partially absorbs γ, but not completely, so z=150 (>50)."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 45",
+      "question": "The table gives the corrected count rate (in counts per minute) from three samples of radioisotopes at three different times.\nFrom the above result, it can be concluded that\n(1) X produces the most penetrating radiation.\n(2) Y has the largest decay constant.\n(3) Z has the longest half-life.",
+      "image": "images/q59.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Type of radiation cannot be known from count rate over time. (2) Y has shortest half-life (drops to ~1/4 in 20 min) so largest k. (3) Z has longest half-life (drops to ~70% in 20 min)."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 42",
+      "question": "The activity of a radioactive sample was 70 Bq at time t = 5 minutes and 49 Bq at t = 10 minutes. What is its activity at time t = 0?",
+      "options": [
+        "A. 112 Bq",
+        "B. 100 Bq",
+        "C. 95 Bq",
+        "D. 91 Bq"
+      ],
+      "answer": "B",
+      "explanation": "49 / 70 = 0.7 in 5 min, so A(0) = 70 / 0.7 = 100 Bq."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 44",
+      "question": "A nuclide in a radioactive sample has a probability of 10⁻⁶ to decay in one second. What is the approximate half-life of the sample?",
+      "options": [
+        "A. 1 day",
+        "B. 1 week",
+        "C. 1 month",
+        "D. 1 year"
+      ],
+      "answer": "B",
+      "explanation": "k = 10⁻⁶ s⁻¹. Half-life = ln 2 / k = 6.93 × 10⁵ s ≈ 8 days ≈ 1 week."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 42",
+      "question": "The activity of a radioactive sample is 1.0 × 10⁶ Bq. The half-life of the sample is 5.3 years. Estimate the number of nuclei in the sample that decay in the first day.",
+      "options": [
+        "A. 5.2 × 10²",
+        "B. 3.2 × 10⁸",
+        "C. 8.6 × 10¹⁰",
+        "D. It cannot be estimated as the initial number of nuclei in the sample is not given."
+      ],
+      "answer": "C",
+      "explanation": "Since 1 day << 5.3 years, activity remains nearly constant. ΔN = A Δt = (1.0 × 10⁶) × (24 × 3600) = 8.6 × 10¹⁰."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 24",
+      "question": "The activity of a radioactive source depends on\n(1) the number of active nuclei in the source\n(2) the half-life of the source\n(3) the nature of the nuclear radiation emitted by the source",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "By A = kN and k = ln 2 / t_1/2, activity A depends on the number of undecayed nuclei N and the half-life."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 24",
+      "question": "Some typical radiation doses are given as follows:\nArrange the following in ascending order of total radiation dose in one year.\n(1) Watching television for 4 hours every day\n(2) Travelling on an aircraft for 10 hours every month\n(3) Taking X-ray check every 6 months",
+      "image": "images/q64.png",
+      "options": [
+        "A. (1), (2), (3)",
+        "B. (2), (1), (3)",
+        "C. (1), (3), (2)",
+        "D. (3), (1), (2)"
+      ],
+      "answer": "C",
+      "explanation": "(1) 0.005 × 4 = 0.02 mSv. (2) 0.001 × 10 × 12 = 0.12 mSv. (3) 0.020 × 2 = 0.04 mSv. Ascending order: (1), (3), (2)."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 23",
+      "question": "Which of the following gives the correct interpretation of the decay constant of a radioactive substance?",
+      "options": [
+        "A. It is the rate of disintegrations of the substance.",
+        "B. It is the number of disintegrations of the substance occurring on one half-life of the substance.",
+        "C. It is the fraction of the active nuclei that undergoing decay in one second.",
+        "D. It is equal to the reciprocal of the half-life of the substance."
+      ],
+      "answer": "C",
+      "explanation": "Decay constant is the probability of decay per unit time, i.e., the fraction of active nuclei present that decay in one second."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 24",
+      "question": "Radioactive source P consists of 64 × 10¹² active nuclei. Another source Q consists of 8 × 10¹² active nuclei. The half-lives of P and Q are 2 days and 3 days respectively. After how long will the number of active nuclei in the two sources be equal? (Assume that the daughter nuclides of both P and Q are stable.)",
+      "options": [
+        "A. 6 days",
+        "B. 9 days",
+        "C. 12 days",
+        "D. 18 days"
+      ],
+      "answer": "D",
+      "explanation": "(64 × 10¹²) × (1/2)^(t/2) = (8 × 10¹²) × (1/2)^(t/3) => 2³ × 2^(-t/2) = 2^(-t/3) => 3 - t/2 = -t/3 => t = 18 days."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 43",
+      "question": "Radioactive nuclides X and Y have half-lives 2 hours and 4 hours respectively. The decay of both nuclides gives stable daughter nuclides. Initially samples P and Q contain equal number of atoms of nuclide X and nuclide Y respectively. Which of the following statements are correct?\n(1) The initial activity of sample P is higher than that of sample Q.\n(2) After 8 hours, sample P contains more active nuclei than sample Q.\n(3) After 8 hours, the chance of a nucleus of X in sample P decaying in the next second is greater than that of a nucleus of Y in sample Q.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) X has shorter half-life => larger k => higher initial activity. (2) After 8 h, P drops to 1/16 and Q drops to 1/4, so P has fewer nuclei. (3) Chance of decay per second = k, which is greater for X."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 44",
+      "question": "The activity of a radioisotope is 250 Bq at time t = 0 and 54 Bq at t = 30 min. What is its activity at t = 10 min?",
+      "options": [
+        "A. 130 Bq",
+        "B. 150 Bq",
+        "C. 185 Bq",
+        "D. It cannot be found as its half-life is not given."
+      ],
+      "answer": "B",
+      "explanation": "54 = 250 e^(-k×30) => k = 0.0511 min⁻¹. At t = 10 min: A = 250 e^(-0.0511×10) = 150 Bq."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 45",
+      "question": "Arrange the following lengths in ascending order of magnitudes.\n(1) range of α-particles in air\n(2) grating spacing of a typical diffraction grating used in a school laboratory\n(3) wavelength of ultra-violet radiation",
+      "options": [
+        "A. (1), (2), (3)",
+        "B. (1), (3), (2)",
+        "C. (3), (1), (2)",
+        "D. (3), (2), (1)"
+      ],
+      "answer": "D",
+      "explanation": "(3) wavelength of UV ~ 10⁻⁸ m; (2) grating spacing ~ 10⁻⁶ m; (1) range of α in air ~ 10⁻² m."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 43",
+      "question": "The initial activity of two radioactive sources, X and Y, are the same. Both X and Y decay to give stable daughter nuclei. The ratio of the activity of X to that of Y after 12 hours is 4 : 1. If the half-life of X is 6 hours, what is the half-life of Y?",
+      "options": [
+        "A. 1.5 hours",
+        "B. 2 hours",
+        "C. 3 hours",
+        "D. 12 hours"
+      ],
+      "answer": "C",
+      "explanation": "For X: A_X = A₀ (1/2)^(12/6) = 1/4 A₀. Since A_X : A_Y = 4 : 1, A_Y = 1/16 A₀ = A₀ (1/2)^4. Thus 12 / t_Y = 4 => t_Y = 3 hours."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 35",
+      "question": "On which of the following does the activity of a radioactive source depend?\n(1) the nature of the nuclear radiation emitted by the source\n(2) the half-life of the source\n(3) the number of active nuclei in the source",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Activity A = kN depends on decay constant k (related to half-life) and number of active nuclei N, not on the type of radiation."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 36",
+      "question": "Different absorbers are placed in turn between a radioactive source and a Geiger-Muller tube. Three readings are taken for each absorber. The following data are obtained:\nWhat type(s) of radiation does the source emit?",
+      "image": "images/q72.png",
+      "options": [
+        "A. β only",
+        "B. γ only",
+        "C. β and γ only",
+        "D. α, β and γ"
+      ],
+      "answer": "C",
+      "explanation": "Paper does not change count rate => no α. 5 mm Al drops count rate significantly => β present. Lead drops count rate significantly => γ present."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 35",
+      "question": "A radioactive source is placed in front of a uniform magnetic field pointing into the paper as shown above. The count rates recorded by the GM tubes at X and Y are 101 counts per minute and 400 counts per minute respectively. Which of the following deductions must be correct?",
+      "image": "images/q73.png",
+      "options": [
+        "A. The source does not emit α radiations.",
+        "B. The source emits β radiations.",
+        "C. The source emits γ radiations.",
+        "D. The background count rate is about 100 counts per minute."
+      ],
+      "answer": "B",
+      "explanation": "Count rate at Y is much greater than at X, so radiation is deflected downwards. By Left-hand rule, downward magnetic force acts on negative particles => β radiations."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 34",
+      "question": "Which of the following statements about α and β particles is/are correct?\n(1) The mass of an α particle is greater than that of a β particle.\n(2) α particles have a stronger penetrating power than β particles.\n(3) An α source can discharge a positively charged metal sphere nearby.",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Mass of α (helium nucleus) > mass of β (electron). (2) Penetrating power of α is weaker than β. (3) α particles ionize air, and the ions discharge the charged sphere."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 35",
+      "question": "A certain radioactive isotope X has a half-life of 20 hours. After a time interval of 10 hours, what is the approximate fraction (f) of a sample of the radioactive isotope X remaining?",
+      "options": [
+        "A. 1/4 ≤ f ≤ 1/2",
+        "B. f = 1/2",
+        "C. 3/4 > f > 1/2",
+        "D. f > 3/4"
+      ],
+      "answer": "C",
+      "explanation": "f = N/N₀ = (1/2)^(10/20) = 0.707, so 0.75 > f > 0.5."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 34",
+      "question": "The figure shows a schematic diagram of an X-ray tube in which the filament F and the metal target T are connected to terminals P and Q of an E.H.T. Which statement is correct?",
+      "image": "images/q76.png",
+      "options": [
+        "A. P is the positive terminal and X-rays are emitted from T.",
+        "B. P is the positive terminal and X-rays are emitted from F.",
+        "C. Q is the positive terminal and X-rays are emitted from T.",
+        "D. Q is the positive terminal and X-rays are emitted from F."
+      ],
+      "answer": "C",
+      "explanation": "Electrons are emitted from filament F (negative terminal P) and accelerated towards target T (positive terminal Q), where X-rays are emitted."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 35",
+      "question": "Polonium-210 is a pure α-emitter with a half-life of 140 days and it will decay into lead, which is stable. Initially there is a sample containing 420 mg of pure polonium-210. Estimate the mass of polonium-210 left after 70 days.",
+      "options": [
+        "A. 315 mg",
+        "B. 297 mg",
+        "C. 210 mg",
+        "D. 105 mg"
+      ],
+      "answer": "B",
+      "explanation": "M = 420 × (1/2)^(70/140) = 297 mg."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 32",
+      "question": "A GM counter is placed close to and in front of a radioactive source which emits both α and γ radiations. The count rate recorded is 450 counts per minute while the background count rate is 50 counts per minute. Three different materials are placed in turn between the source and the counter. The following results are obtained.\nWhich of the following is the most suitable set of values for x, y and z?",
+      "image": "images/q78.png",
+      "options": [
+        "A. x: 300, y: 300, z: 100",
+        "B. x: 300, y: 100, z: 50",
+        "C. x: 100, y: 100, z: 0",
+        "D. x: 100, y: 50, z: 50"
+      ],
+      "answer": "A",
+      "explanation": "γ radiation can never be totally absorbed, so z must be greater than the background radiation of 50 cpm. Only option A has z = 100 cpm."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 32",
+      "question": "Some factories make use of radioactive source for manufacturing. Workers are required to wear clothes with film badges to measure the dosage of radiation received over a period of time. Which type of radiation below CANNOT be monitored by the film badges?",
+      "options": [
+        "A. α-radiation",
+        "B. β-radiation",
+        "C. γ-radiation",
+        "D. X-rays"
+      ],
+      "answer": "A",
+      "explanation": "α-radiation cannot pass through the plastic bag wrapping the film inside the badge, so it cannot be detected."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 32",
+      "question": "Which of the following statements about ionizing radiations is/are correct?\n(1) The ionizing power of α-particles is much stronger than that of β-particles.\n(2) γ-radiation can be completely shielded by a 10 cm thick concrete wall.\n(3) Ionizing radiations α, β and γ all undergo deflection in an electric field.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Ionizing power: α > β > γ. (2) γ-radiation can never be completely shielded. (3) γ radiation is an electromagnetic wave and is not deflected in an electric field."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 33",
+      "question": "Two radionuclides X and Y are of half-lives 3 hours and 4 hours respectively and initially there are N_X and N_Y undecayed nuclei respectively. After 24 hours, the number of undecayed nuclei of both nuclides becomes the same. Find N_X : N_Y.",
+      "options": [
+        "A. 8 : 1",
+        "B. 4 : 3",
+        "C. 4 : 1",
+        "D. 2 : 1"
+      ],
+      "answer": "C",
+      "explanation": "N_X (1/2)^(24/3) = N_Y (1/2)^(24/4) => N_X (1/2)^8 = N_Y (1/2)^6 => N_X / N_Y = 4 : 1."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 32",
+      "question": "Which of the following statements about β particles and γ rays is correct?",
+      "options": [
+        "A. Only β particles can ionize air particles.",
+        "B. Only γ rays can travel through vacuum.",
+        "C. Both of them can be detected by a photographic film.",
+        "D. Both of them carry charge."
+      ],
+      "answer": "C",
+      "explanation": "Both β particles and γ rays can blacken/be detected by a photographic film."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 31",
+      "question": "Which of the following diagrams best shows the deflection of α and β particles in an uniform electric field in vacuum?",
+      "image": "images/q83_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "A",
+      "explanation": "Negatively charged β deflects upwards towards (+) plate, positively charged α deflects downwards towards (-) plate, and β has a much greater deflection than α due to smaller mass."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 30",
+      "question": "The background count rate in an experiment is determined using a GM counter. Four readings of the count rate in each minute are taken. Which set of readings below is the most probable?",
+      "image": "images/q84.png",
+      "options": [
+        "A. 5, 62, 8, 69",
+        "B. 40, 40, 40, 40",
+        "C. 60, 50, 30, 20",
+        "D. 29, 26, 31, 35"
+      ],
+      "answer": "D",
+      "explanation": "Radioactive decay/background radiation is random, so readings fluctuate slightly around a mean value (about 30 cpm in D)."
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKCE 1982 Paper I - 8",
+      "question": "The above figure shows the decay curves of two radioactive elements X and Y both emitting β-particles. N₀ is the number of radioactive atoms present at time t = 0 and N is the number at the end of t minutes.\n(a) What are the half-lives of X and Y? (2 marks)\n(b) A mixture of X and Y is placed in front of a Geiger counter. Initially, they have the same number of radioactive atoms. Which of the two, X or Y, will be mainly responsible for the reading shown on the Geiger counter during the first four minutes? Estimate the fraction of the total number of counts due to that element. (5 marks)",
+      "images": [
+        "images/q85.png"
+      ],
+      "marking_scheme": "(a) Half-life of X = 4 min [1]\nHalf-life of Y = 32 min [1]\n(b) X will be mainly responsible for the reading [1]\nRatio of the number of counts due to X to that of Y = 0.5 : 0.08 [2]\nFraction of total number of counts due to X = 0.5 / (0.5 + 0.08) = 0.862 [2]"
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 9",
+      "question": "The activity from a sample of Radium is measured at two-day intervals. The readings are tabulated below:\n(a) Plot the decay graph below to show the activity against time. (4 marks)\n(b) From the graph, find (2 marks)\n(i) the activity of the sample after 5 days, and\n(ii) the half-life of the sample.",
+      "images": [
+        "images/q86_1.png",
+        "images/q86_2.png"
+      ],
+      "marking_scheme": "(a) <Two axes correctly labeled> [1]\n<Scales properly marked> [1]\n<Points correctly plotted> [1]\n<Curve correctly drawn> [1]\n(b) (i) activity after 5 days = 39 Bq <accept 38 Bq to 40 Bq> [1]\n(ii) half-life = 3.7 days <accept 3.6 to 3.8 days> [1]",
+      "marking_scheme_images": [
+        "images/q86_ms.png"
+      ]
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 9",
+      "question": "A Geiger-Muller counter is placed on a bench.\n(a) Explain why the counter registers a reading even when no radioactive source is placed nearby. (1 mark)\n(b) When a radioactive source is placed near the counter, the counter registers 520, 510 and 514 counts per minute in the first three consecutive minutes. Explain why the three readings differ from each other? (2 marks)\n(c) When a piece of paper is placed between the source and the counter, the counter registers 540, 510 and 512 counts per minute in the first three consecutive minutes. However, when the paper is replaced by an aluminium sheet, the counter gives reading of 7, 9 and 8 counts per minute in three consecutive minutes. What type(s) of radiation (α, β or γ) is/are being emitted by the source? Give a reason for your answer. (4 marks)",
+      "marking_scheme": "(a) There is background radiation. [1]\n(b) It is due to the random nature of radiation. [2]\n(c) β radiation only [1]\nThere is no α since α is stopped by paper. [1]\nβ is present since β is absorbed by aluminium and the count rate is reduced. [1]\nThere is no γ since the count rate left is very small which should be due to background radiation. [1]"
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 9",
+      "question": "Two parallel metal plates A and B are placed in a vacuum chamber as shown in the figure below. They are connected to a d.c. supply. A hole H is drilled in plate A. A particle P passes through hole H and accelerates towards plate B.\n(a) What is the sign of the charge carried by P? (1 mark)\n(b) The particle P is emitted from a radioactive source which undergoes α-, β- and γ-decay simultaneously.\n(i) What kind of particle (α, β or γ) should P be? (1 mark)\n(ii) Draw a diagram to show how to prevent the other two kinds of particles from reaching H. Show the tracks of the particles in your diagram. (4 marks)",
+      "images": [
+        "images/q88_1.png",
+        "images/q88_2.png"
+      ],
+      "marking_scheme": "(a) The charge is positive. [1]\n(b) (i) α particle [1]\n(ii) Use magnetic field [1]: <correct deflection of α to the slit> [1], <correct indication of the direction of the magnetic field> [1], <β and γ correctly deflected> [1]. OR Use electric field [1]: <correct deflection of α to the slit> [1], <correct indication of the direction of the electric field or polarity> [1], <β and γ correctly deflected> [1].",
+      "marking_scheme_images": [
+        "images/q88_ms1.png",
+        "images/q88_ms2.png"
+      ]
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKCE 1986 Paper I - 9",
+      "question": "The figure above shows the variation of count rate of a radioactive source measured by a GM counter with time.\n(a) Find from the figure, the background count rate of the room. (2 marks)\n(b) Find the count rate due only to the radioactive source at time 0. (2 marks)\n(c) Determine the half-life of the radioactive source. (2 marks)",
+      "images": [
+        "images/q89.png"
+      ],
+      "marking_scheme": "(a) Background count rate = 40 counts per minute [2]\n(b) Count rate at time 0 = 200 - 40 [1] = 160 counts per minute [1]\n(c) Half-life = 7 minutes <accept 6.5 minutes to 7.5 minutes> [2]"
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 9",
+      "question": "The below figure shows a pair of positively charged aluminium foils.\n(a) When the aluminium foils are placed near an α source, the foils are found to gradually collapse. Briefly explain why. (2 marks)\n(b) Would the foils collapse faster or slower if the foils were placed near a γ source instead of an α source? Explain briefly. (2 marks)",
+      "images": [
+        "images/q90.png"
+      ],
+      "marking_scheme": "(a) The α particles ionize air. [1]\nThe ions then discharge the aluminium foils. [1]\n(b) The foils would collapse slower [1]\nsince γ has weaker ionizing power. [1]"
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 9",
+      "question": "A student measures the count rate of a source of half-life of 25 min using a GM counter in a room with very little background radiation. Initially the reading of the GM counter shows 560 counts per second.\n(a) What should be the count rate of the source after 25 minutes? (2 marks)\n(b) Plot a graph to show the theoretical count rate recorded by the GM counter for the first 100 minutes. (4 marks)\n(c) The actual readings of the GM counter are as follows:\nDo you think that the GM counter is working properly? Explain briefly. (3 marks)",
+      "images": [
+        "images/q91_1.png",
+        "images/q91_2.png"
+      ],
+      "marking_scheme": "(a) 280 counts per second [2]\n(b) Graph plotted for 0 to 100 min [4]\n(c) Yes, the GM counter is working properly. [1]\nThe readings do not match the theoretical curve exactly due to the random nature of radiation. [2]",
+      "marking_scheme_images": [
+        "images/q91_ms.png"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 9",
+      "question": "(a) What is the major source of background radiation\n(i) at an altitude of 10000 m above sea-level;\n(ii) inside the Lion Rock Tunnel;\n(iii) in an underground coal mine? (3 marks)\n(b) It is reported that the background radiation in a concrete building is higher than that in a wooden hut. A person thus decides to move to a wooden hut. Do you think that his decision is wise? Explain briefly. (3 marks)",
+      "marking_scheme": "(a) (i) cosmic radiation from the outer space [1]\n(ii) from the rock [1]\n(iii) from the coal (or carbon) [1]\n(b) Both Yes or No are acceptable but the reasons should be consistent. [1]\nReason for Yes: The cumulative effect of radiation is harmful [2]\nReason for No (any ONE): The background radiation in a concrete building is weak and not hazardous / The chance of being harmed by other factors such as fire in a wooden hut is increased. [2]"
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 9",
+      "question": "The above figure shows the set-up of an experiment carried out in an evacuated chamber to study the radiation from a radioactive source X. X emits α, β and γ radiation. A magnetic field (pointing into the paper) is applied. The photographic film is developed and marks in the positions P and Q are observed.\n(a) In the figure below, sketch and label the paths of the α, β and γ radiation emitted from the source X. (5 marks)\n(b) Explain briefly\n(i) why the experiment is carried out in an evacuated chamber; (2 marks)\n(ii) the use of the lead block in the set-up. (2 marks)\n(c) If a piece of cardboard is placed between the source and the lead block, what type(s) of radiation would be recorded on the photographic film? (2 marks)\n(d) Suggest an alternative detector to replace the photographic film in the experiment. (2 marks)",
+      "images": [
+        "images/q93_1.png",
+        "images/q93_2.png"
+      ],
+      "marking_scheme": "(a) <2 rays reaching P, Q> [1], <α radiation - towards the left> [1], <γ radiation - no deflection> [1], <β radiation - towards the right> [1], <β radiation not reaching the film> [1]\n(b) (i) α-particles have short range in air. [2]\n(ii) To produce a fine beam of radiation [2]\n(c) γ radiation only [2]\n(d) GM tube [2]",
+      "marking_scheme_images": [
+        "images/q93_ms.png"
+      ]
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 7",
+      "question": "A cloud chamber is used to observe the tracks of particles.\n(a) Describe the tracks of α-particles in the cloud chamber. (2 marks)\n(b) An α-particle collides with a helium nucleus to form a fork track. What is the angle of the fork track and what does this angle indicate? (2 marks)",
+      "marking_scheme": "(a) The tracks are (ANY TWO): straight, thick, short, of about the same length [2]\n(b) The angle is 90° [1]\nThe masses of an α particle and a helium nucleus are the same. [1]"
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 7",
+      "question": "In a school laboratory, the background count rate recorded by a GM counter is 100 counts per minute.\n(a) The counter is placed close in front of a radioactive source P. The following results are obtained:\n(i) Find the corrected count rate at t = 0. (1 mark)\n(ii) Plot the graph of the corrected count rate against time on the graph below. (5 marks)\n(iii) Hence find the half-life of the source. (1 mark)\n(b) To find out the kind(s) of radiation emitted by P, sheets of different materials are placed in turn between P and the counter. The following results are obtained:\nExplain how the result shows that P emits β radiation only and it does not emit α or γ radiation. (3 marks)\n(c) If the experiment in (b) is repeated with another source Q which emits both α and γ radiation, a different set of readings would be obtained, as shown in the below table.\nFrom the following list, choose suitable values for x, y and z:\n0, 100, 195, 540, 750\n(Note: A reading may be used more than once.) (3 marks)",
+      "images": [
+        "images/q95_1.png",
+        "images/q95_2.png",
+        "images/q95_3.png",
+        "images/q95_4.png"
+      ],
+      "marking_scheme": "(a) (i) Corrected count rate = 520 counts per minute [1]\n(ii) Table & graph: <Correct label of the two axes with units> [1], <An appropriate scale (not less than 1 cm to 50 c.p.m. and 1 cm to 10 hours)> [1], <Correct points plotted> [1], <Smooth curve drawn> [1]\n(iii) From the graph, half-life = 25 hours <from 23 to 27 hours is acceptable> [1]\n(b) The source does not emit α radiation since the recorded count rate almost remains unchanged when a sheet of paper is inserted. [1] The count rate drops significantly when aluminium is inserted, this illustrates that it emits β radiation. [1] The source does not emit γ radiation because the count rate is approximately unchanged when 5 mm lead is inserted (or already drops to background rate when aluminium is inserted). [1]\n(c) x = 540 [1], y = 540 [1], z = 195 [1]",
+      "marking_scheme_images": [
+        "images/q95_ms.png"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 1999 Paper I - 6",
+      "question": "To investigate the kind(s) of radiation emitted by a radioactive source, a Geiger-Muller counter is placed close in front of the source and sheets of different absorbers are placed in turn between the source and the counter. Three readings are taken at one-minute intervals for each absorber. The following results are obtained:\nThe background count rate recorded by the counter is 100 counts per minute.\n(a) Explain why the three readings for each absorber are not identical. (1 mark)\n(b) Explain how the above results show that the source emits β radiation only and it does not emit α and γ radiation. (4 marks)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a) This is due to the random nature of radiation. [1]\n(b) As the count rates remain unchanged when a sheet of paper is inserted, the source does not emit α radiation. [1]\nAs the count rates drop significantly when 1 mm aluminium sheet is inserted, the source emits β radiation. [1]\nAs the count rates drop to background radiation when 5 mm lead is inserted, the source does not emit γ radiation. [2]"
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 11",
+      "question": "Figure 1 shows a set-up used to study the radiation from a radioactive source. A GM tube is placed at position P, which is at 20 cm from the source. Two coils A and B connected to a battery and a switch S are placed between the source and the GM tube as shown. Initially, S is open and the variation of the count rate recorded by the GM tube with time is shown in Figure 2.\n(a) Explain why the count rate shown in Figure 2 is not due to α particles, no matter what kinds of radiation are emitted by the source. (2 marks)\n(b) Now switch S is closed. The GM tube is placed at positions P and Q in turn (see Figure 1) and the count rates recorded are shown in Figure 3 and 4 respectively. When the GM tube is placed at any point vertically above P, an average count rate of 100 counts per minute is recorded at each point.\n(i) State the direction of the magnetic field formed between coils A and B. (1 mark)\n(ii) What kind of radiation is recorded when the GM tube is held at any point vertically above P? Explain your answer. (3 marks)\n(iii) What conclusion about the radiation emitted by the source can you draw from Figure 3 and Figure 4? Explain your answer. (4 marks)\n(iv) Explain why the sum of the average count rates recorded in Figure 3 and Figure 4 is greater than that recorded in Figure 2. (2 marks)\n(c) The above experiment cannot determine whether α particles are emitted by the source. Suggest a method for finding out the answer. (2 marks)",
+      "images": [
+        "images/q97_1.png",
+        "images/q97_2.png"
+      ],
+      "marking_scheme": "(a) The range of α particles in air [1] is only a few centimeters. [1]\n(b) (i) The magnetic field is directed from B to A. [1]\n(ii) The count rate is due to background radiation only. [1] β or γ cannot be deflected upward. [2]\n(iii) As the count rate at P and Q are greater than the background radiation, some radiations are detected. [1] As the radiation detected at P is not deflected by the magnetic field, it must be γ radiation. [1] As the radiation detected at Q is deflected downwards by the magnetic field, it must be β radiation. [1] So the source emits β and γ radiation. [1]\n(iv) The background radiation is recorded at both Figure 3 and Figure 4, [1] so the background radiation is counted twice and thus the sum is greater. [1]\n(c) Place the GM tube close in front of the source. [1] Insert a piece of paper in between. If the count rate drops significantly, α particles are emitted. [1]"
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 8",
+      "question": "Carol performs an experiment to measure the half-life of a radioactive source. She places a Geiger-Muller tube in front of the source and the following results are obtained:\n(a) Plot a graph of the count rate against time in the Figure below. (4 marks)\n(b) Estimate the background count rate. (1 mark)\n(c) Estimate the corrected count rate at t = 0. Hence, or otherwise, estimate the half-life of the source. (2 marks)",
+      "images": [
+        "images/q98_1.png",
+        "images/q98_2.png"
+      ],
+      "marking_scheme": "(a) <Two axes correctly labelled with units> [1], <An appropriate scale> [1], <Correct points (at least 7 points correct)> [1], <A curve through the points> [1]\n(b) The background count rate is 100 counts per minute. <from 95 to 105 is acceptable> [1]\n(c) The corrected count rate at t = 0 is 300 counts per minute. <from 295 to 305 is acceptable> [1]\nThe half-life is 8 hours. <from 7 to 9 hours is acceptable> [1]",
+      "marking_scheme_images": [
+        "images/q98_ms.png"
+      ]
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 8",
+      "question": "Workers of nuclear plants are required to wear film badges (see Figure 1) to monitor their exposure to radiation. Inside the film badge, an opaque plastic bag is wrapped around a sheet of photographic film. Aluminium and lead sheets are also placed inside the badge (see Figure 2) so that the types of incoming radiation can be distinguished.\n(a) What type(s) of radiation cannot be detected by the badge? (1 mark)\n(b) Why is an opaque plastic bag used to wrap the photographic film? (1 mark)\n(c) The films of three workers John, Mary and Ken were developed. The Table below shows the degrees of blackening on different regions of the films inside the badges which they wore.\n(i) Based on the results in the above Table, explain which type(s) of radiation John and Mary are definitely being exposed to respectively. (3 marks)\n(ii) Give one reason why different degrees of blackening were recorded on the films of Mary and Ken. (1 mark)\n(d) Suggest one hazard of exposure to ionizing radiations. (1 mark)",
+      "images": [
+        "images/q99_1.png",
+        "images/q99_2.png"
+      ],
+      "marking_scheme": "(a) α radiation cannot be detected. [1]\n(b) To prevent light rays from entering the bag and blackening the film. [1]\n(c) (i) John is exposed to γ radiation [1] since γ can pass through the 5 mm lead sheet and blacken the film. [1] Mary is exposed to β radiation since the film under the aluminium sheets is blackened but the film under the 5 mm lead sheet is not blackened. [1]\n(ii) The radiation dose received by Ken is higher than that of Mary. [1]\n(d) Any ONE of the following: It can destroy living cells / It can cause cancer / It can cause genetic change. [1]"
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 8",
+      "question": "In a physics lesson, a teacher uses the apparatus shown in Figure 13 to find the range of α particles in the air. Describe the procedures of the experiment. (4 marks)",
+      "images": [
+        "images/q100.png"
+      ],
+      "marking_scheme": "Place the α source close to and facing the GM tube. [1]\nIncrease their separation gradually and observe the count rate reading. [1]\nMark the point for the rapid drop in count rate. [1]\nMeasure the distance between α source and the GM tube with the metre rule to give the range. [1]"
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 12",
+      "question": "(a) A teacher places a radioactive source 1 cm in front of a Geiger-Muller tube (GM tube) and measures the count rate. When he inserts a piece of paper between the radioactive source and the GM tube, he finds that there is no significant change in the measured count rate. State the conclusion about the type of radiation emitted from the radioactive source. (1 mark)\nThe teacher then conducts another experiment to investigate the deflection of radiations inside a magnetic field as shown in Figure 1. The GM tube can be rotated from 0° to 180° around the magnetic field. Figure 2 shows the count rate recorded at different angles with or without the magnetic field.\n(b) Estimate the count rate due to the background radiation. (1 mark)\n(c) Using the result in Figure 2, explain why it can be concluded that the radioactive source emits β and γ rays. (4 marks)\n(d) Estimate the count rate due to each type of radiation at θ = 90° without the magnetic field. Write the answer in the Table below. (2 marks)",
+      "images": [
+        "images/q101_1.png",
+        "images/q101_2.png",
+        "images/q101_3.png"
+      ],
+      "marking_scheme": "(a) No α radiation from the source. [1]\n(b) 50 counts per minute (50 cpm) <accept 50 to 60 cpm> [1]\n(c) With magnetic field, a peak of count rate appears at 50°. [1] As β-particles are negatively charged, they deflect inside the magnetic field. [1] With magnetic field, a peak of count rate still exists at 90°. [1] As γ-ray does not have charge, it does not deflect inside the magnetic field. [1]\n(d) β: 50 <accept 50 to 60> [1]\nγ: 150 <accept 140 to 160> [1]"
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKAL 1983 Paper IIB - 6",
+      "question": "A radioactive source emits β particles. The corrected count rates are recorded and plotted in the above figure.\n(a) A student comments that the readings have been taken carelessly because the points plotted in the above Figure do not fall on a smooth curve. Do you agree? Explain your reasoning. (1 mark)\n(b) Use the above Figure to estimate the half life of the radioactive source. (1 mark)\n(c) Estimate the decay constant of protactinium-234. (1 mark)\n(d) Express in words the relationship between the decay constant and the probability of an atom decaying. (1 mark)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "(a) No! It is due to the random nature of radiation. [1]\n(b) Half life = 72 s <from 60 to 84 s is acceptable> [1]\n(c) k = ln 2 / 72 = 0.00963 s⁻¹ <from 0.00825 s⁻¹ to 0.0116 s⁻¹ are acceptable> [1]\n(d) The decay constant is equal to the probability of decay of an atom per unit time (or in 1 s). [1]"
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 11",
+      "question": "The decay of radioactive isotope protactinium-238 (²³⁸Pa) has a half-life of approximately 136 s. A sample of ²³⁸Pa is put in front of a GM tube and the initial count rate is 1000 counts per minute. The background count rate is 50 counts per minute.\n(a) It is known that the decay of ²³⁸Pa does not emit γ radiation. Suggest a simple test to verify the radiation from ²³⁸Pa is β radiation but not α radiation. (3 marks)\n(b) Estimate the decay constant of ²³⁸Pa. (1 mark)\n(c) Hence, or otherwise, estimate the time taken for the count rate to drop to 250 counts per minute. (3 marks)",
+      "marking_scheme": "(a) Insert a piece of paper between the sample and the GM tube. The count rate will remain approximately unchanged, showing that no α radiation is emitted. [1]\nInsert a 5 mm aluminium plate between the sample and the GM tube. [1]\nThe count rate will drop to the background count rate level, showing that β radiation is emitted. [1]\n(b) k = ln 2 / 136 = 5.10 × 10⁻³ s⁻¹ [1]\n(c) Initial corrected count rate = 1000 - 50 = 950 cpm; Final corrected count rate = 250 - 50 = 200 cpm [1]\nBy C = C₀ e^(-kt) or C = C₀ (1/2)^(t/t_1/2): 200 = 950 e^(-5.10×10⁻³ t) [1] => t = 306 s [1]"
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 10",
+      "question": "Voyager 1 is a space probe designed by NASA to operate for over ten years in space. It was equipped with a radioisotope thermoelectric generator (RTG) which can convert the energy released from the decay of a radioactive source into electrical power. Voyager 1 operates with a plutonium-238 radioactive source that undergoes α-decay.\n(a) The plutonium-238 source is sealed inside a thin metallic casing of the RTG. The photo shows a NASA staff handling the RTG with his bare hands. Explain why it is fine for it to be handled by the staff in this way. (1 mark)\nWhen Voyager 1 was launched, the number of plutonium-238 atoms in the source was 3.2 × 10²⁵.\nGiven: half-life of plutonium-238 = 87.74 years. Take 1 year = 3.16 × 10⁷ s.\n(b) (i) Find the activity, in Bq, of the plutonium source at the time of launch. (3 marks)\n(ii) When a plutonium-238 atom decays, it releases 5.5 MeV of energy. Estimate the power, in kW, delivered by the source at the time of launch. (2 marks)\n(iii) The RTG of Voyager 1 is still in operation as Voyager 1 just left the solar system in September 2013 after it was launched 36 years ago. Estimate the corresponding power delivered by the plutonium source, expressed in percentage of the power delivered at the time of launch. (2 marks)",
+      "images": [
+        "images/q104.png"
+      ],
+      "marking_scheme": "(a) The penetrating power of α is so weak that it cannot pass through the thin metallic casing of the RTG. [1]\n(b) (i) k = ln 2 / (87.74 × 3.16 × 10⁷) = 2.50 × 10⁻¹⁰ s⁻¹ [1]\nA₀ = kN = (2.50 × 10⁻¹⁰)(3.2 × 10²⁵) [1] = 8.00 × 10¹⁵ Bq [1]\n(ii) P = E A = (5.5 × 10⁶ × 1.6 × 10⁻¹⁹)(8 × 10¹⁵) [1] = 7040 W = 7.04 kW [1]\n(iii) By P = E A ∴ P ∝ A\nP / P₀ = A / A₀ = e^(-2.50×10⁻¹⁰ × 36×3.16×10⁷) × 100% = 75.2% (or (1/2)^(36/87.74) × 100% = 75.2%, accept 75%) [2]"
+    }
+  ]
+}

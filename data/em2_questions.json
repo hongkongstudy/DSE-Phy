@@ -1,0 +1,2740 @@
+{
+  "topic": "EM2 : Electric Circuits",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper I-32",
+      "question": "In the circuit shown, the battery has an e.m.f. of 6 V with negligible internal resistance. Four resistors are connected to the battery as shown in the figure. 4Q P 82 . : 6V What is the potential difference between points P and 07 A LV B. 2V Cc. 3V D. 4V EE eee : : |",
+      "image": "images/q1.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "D Voltage given to the upper two resistors — 6 V Since voltage is proportional to the resistance for two resistors in series, voltage across the upper 8-Q resistor = 6 x <a 4V 448 potential difference between points P and Q = 4V"
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1980 Paper I-38",
+      "question": "I | R A) R K == oo Two identical resistors X, an ammeter, a switch K and a cell are connected as shown. When K is open, the ammeter reading is 1 A. When X is closed, the reading will",
+      "image": "images/q2.png",
+      "options": [
+        "A. not change,",
+        "B. increase to 2 A.",
+        "C. increase to 4 A.",
+        "D. decrease to tA"
+      ],
+      "answer": "A",
+      "explanation": "A When K is closed, the voltage across the upper resistor R remains unchanged. Thus same current flows through the ammeter 4, reading of amuneter will nol change. 35 D K open: all voltage of the cell would be across the voltmeter since its resistance is very large V=2V XK closed : all voltage of the cell would be across the 100 Q resistor but no voltage across the ammeter | “ V=0V"
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1980 Paper I - 44",
+      "question": ") 100 2 —. In the circuit shown, V is a voltmeter of high internal resistance and A is an ammeter of low internal 1 resistance. What is the voltmeter reading when (a) switch X is open, and (b) switch K is closed ? ; XK open K closed A OV OV B, OV 2Vv Cc. 1V lv D, 2V ov",
+      "image": "images/q3.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 198] Paper II - 25",
+      "question": "Suppose that it takes 8 minutes to boil a kettle of water. If the heating coil of the kettle is shortened to half its original length and the supply voltage remains unchanged, then to boil the same amount of water will take",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "G As the length is halved, the resistance of the heating coil is also halved | since Ra £ ., RO 4R 2 Power: P= Yo i Pox i P+ 2P R R Since EF = Pt, as same energy is required for boiling, . Po2P 2 tode “. Time taken = 8 x = = 4 min,"
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 29",
+      "question": "2V | 4Q | 2Q In the circuit shown, what is the power dissipated in the 4 Q resistor ? A OS W B 10W CG sw D. 20W ~~ |",
+      "image": "images/q5.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "B Since the two resistors are connected in parallel, each of them has a voltage of 2 V. 2 2 p-L _@ liw Rk 4 |"
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 28",
+      "question": "R Ld Ss a («) [some }-- -| B In the circuit shown, ammeter 4) reads 2 mA and ammeter Az reads 8 mA. What is the voltage across AB ? A lV B. 40V Cc. 50V D. 100V",
+      "image": "images/q6.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "c Current through the 5000 Q resistor = 2+8 = 10mA | Van = IR = (10x 107) x (5000) = 50V | | ee T | \\ F 7 7 Ts B The two resistors at the left hand side are in parallel, equivalent resistance is z. The three resistors at the right hand side are in parallel, equivalent resistance is a < o R= 242 a 1670 a 3 As D and B are at the same potential, equivalence resistances across 4B and AD are the same."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1981 Paper Il- 27",
+      "question": "; ' = A Be The diagram shows a network of resistors, whore the resistance of each resistor is 2, What are the equivalent resistances { across AB and AD respectively ? AB AD A 1.672 1.002 B. 1.672 1.672 Cc 1.670 3.672 D. 2.50 Q 1,009",
+      "image": "images/q7.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1982 Paper I-31",
+      "question": "In the circuit shown, the cell has negligible internal resistance. R The two resistors R are identical. If the power dissipated in the cirouit is P when K is open, find the power dissipated when XK is closed, i",
+      "image": "images/q8.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "¢€ Let the voltage of the cell be V When X is open, the equivalent resistance of the two resistors is 2R. 2 pee 2R When X is closed, one of the resistors is shorted and the resistance of the circuit is R 2 Pe ee a IY R 3. A v a) Weight is a type of force which is a vector that has both magnitude and direction ¥ (2) Charge is a scalar which has no direction (+ or — only indicates two types of charge) x Gy Voltage is a scalar which has no direction i D Since the voltage across Z) remains unchanged although L; burns out .. the current through Z1 and the power given out by Z1 remain unchanged «. brightness of L; remains unchanged. (Note that Lo will go out when Ls burns out) les Cc 2 Since power: P= wa R decreases => power given out by the cell increases —> total brightness increases R As more lamps in parallel => equivalent resistance R decreases .. C gives the maximum brightness overall. , BR B | As the voltmeter has same resistance R, the equivalent resistance of the voltmeter and the resistor in parallel is 2 or 0.52 2 «. Voltage across the voltmeter = 6 x —O5R 12V R+O.5R+R | ‘ | BOA 2 Equivalent resistance = 2 + a =32 av 8. Current flows through 2: = RR 3\" 2A 2 = Current flows through Ra = 27 1A (as Ry and Ry are equal.) Power dissipated by R, = 1?R = (1)* (2) = 2W 14, B v (yy Radius decreases => cross-sectional area decreases => R increases v (2) Length increases => R increases * @) Resistance of wire is independent of its shape. 15. D When connecting in series, same current flows through 2 resistors. APLAR ER »RlRe! Be RR 4 When connecting in parallel, same voltage flows through 2 resistors 2 nh Paved w Aum eg R OR BRR | 16. Cc Reading of Ay: same voltage across and same resistance = samecurrent .. reading remains unchanged Reading of d2: Sclosed => voltage across the resistor with 42 increases => reading of 42 increases Reading of 43: Sclosed => no current flows through 43 as it is shorted .. reading becomes zero ne) Total current flows into a junction point = total current flows out of the junction point ~ o 342 = 147 0 L=4A - | 18. D 2 2 Energy given out by the heater . a = 200)\". (3x60) = 144k5 R (50) Energy absorbed by the water = mc AT = (1) x (4.2) x (20) = 84 kJ Energy wasted = 144-84 = 60kJ v | Cre @ Rr, = RR 3p R+3R 4 2 ®) R, = 2Rx2R _ p 2R+2R R © R, == “4 oe Ro < Re < Rp 20. A Brightness of P : equivalent resistance of the circuit decreases => current from cell increases => voltage across resistor increases => voltage across P decreases Brightness of R : same voltage across R after the switch is closed => same brightness 21. Cc Since A, indicates the current flowing through the three bulbs, but A2 indicates the current flowing through one of the light bulb. o A, Ea 18 = 06A 3 22: D 2 E=Pt= aa “. £0 R assame energy Z is required for same heating process | ~ om & 2 GO) Fa * Rp = 4002 th Ry (10) (100) 23, B x A. Resistance of V >> resistance ofbulb *.. voltage across voltmeter = voltage across the cell v B. Resistance of A is very small .. very large current flows to ammeter .. ammeter burns out * Lon Very small current through the bulb\". the light bulb would not burn out but go out | x D. Only the ammeter will burn out ; there is only very small current through the voltmeter wa B v Q) Length increases => resistance increases x (2) Cross-sectional area increases => resistance decreases v GB) T increases => resistance increases . . . 255 A When X) is closed, voltmeter reads 12 V => unknown resistance = 6 Q. Both switches are closed => equivalent resistance of parallel circuit = 3 Q F 3 “ V = 24x——— = 8V 3+6 26. Cc Reading of 4): same voltage across the resistor with 4) and same resistance = same current Reading of A2: S closed = voltage across the resistor with 42 increases = reading of Az increases Reading of 43: Sclosed = shorted circuit .. no current flows through As } 27, A Assume the resistance of each resistor is 1 2. 1 3 Ix2_ 2 1 (1) R ==4+1==Q Q) R, =—===0 3) R= = meta e142 3 OR=5 Ry < Rp < Ry | i} 28. A Pisblown => equivalent resistance of the whole circuit increases => current given out by the battery decreases = voltage across Q and S decreases“. Q and S' both become less bright (...B, C and D are wrong.) => voltage across R increases (.*. A is correct.) 29. Cc There is a drop in potential when current flows through a resistor. “. QOand R are at the same potential, As Ri> Ry “. p.d. across PQ > p.d. across RS 30, c Current passing through 1* row = current passing through 2\" row = 1 A | Current passing through 3“ row = 1 x = = O5A Current delivered from the battery = 1+1+05 = 25A } a For parallel circuit, voltage across X = voltage across Y, Same voltage and same charge => same energy required, by FE = OV - B= & —<—$—$—<$<—<$<$<—$—<—<<——————————— a EO OOOO T | 32. (G Potential difference between P and Q = voltage across the 3 Q resistor Vig = 3x12 = 99 3+1 33. B IfX is closed, all the lamps will be short-circuited and go out. If Yis closed, current will only flow through L but not the other two lamps, Z would then give out maximum brightness. 34. D Si 1 ince Roc — A For the same length: area < volume « mass m RE il oC a Am Ba. Ma 2 * Ry om 4 95: c When X is open, power dissipated by 4 : p= VILL R 4, R When K is closed, power dissipated by 4 : re ee R 9 R wn Alt? Roy 4 36. A Reading of ammeter A : Kisclosed => equivalent resistance of circuit decreases = current through ammeter increases Reading of voltmeter V: Kis closed => the part with K is shorted = no voltage across K > no voltage across V | 37. Cc Connect the additional resistor parallel to the resistor(s) of the largest R (excluding the bulb) => equivalent resistance of that part of circuit decreases => current given out from the battery increases => greatest brightness of the light bulb -. The additional resistor should be connected across CD. | , (If connected across the bulb, the equivalent resistance with the bulb 4 and voltage across the bulb 4) ! 7 j ; 38. =D in B= i = aa R - As same energy £ is required for boiling : 5 1 & oer 2 SK, & oof 4 “7 doo? “= = 47 39. B equivalent resistance of the circuit = 4 o~ =62 6 1 current through XY = Fa =05A p.d. between X and Y = voltage across the 3 Qresistor = 3x 0.5 = 1.5 V 4. =D « qd) same voltage across Z; => no change in cutrent through Z: .. same brightness y (2) Ly and L3 are in series => same current flowing through = equal brightness v (3) voltage across Ly = 2 x voltage across Lz => P,>P2(by P = ¥?/R) = Lris brighter 410A Sis closed j => equivalent resistance 4 } => current given out by the battery T (-, D is incorrect but A is correct by P = PI) => voltage across PT (.\". B is incorrect.) => voltage across Q + | => current across Q1 (by V = IR) (.. Cis incorrect.) | ; 4 A Voltmeter 41: Sis closed = short circuit across the voltmeter => Vj = 0V- _ Voltmeter ¥2: YY, - 20 3 20y"
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1982 Paper Ii- 1",
+      "question": "Which of the following are vectors ? (1) weight (2) charge (3) voltage",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1982 Paper I~ 27",
+      "question": "hh Ss, 7 O—_ 4 In the circuit shown, the cell has negligible internal resistance. If the lamp Zs burns out, then",
+      "image": "images/q10.png",
+      "options": [
+        "A. Li becomes brighter.",
+        "B. La becomes brighter. ,",
+        "C. Ly becomes dimmer.",
+        "D. £; retains the same brightness."
+      ],
+      "answer": "D",
+      "explanation": "+20 43. c qd) Equivalent resistance = 12 @) Equivalent resistance » 1 MQ. (10®Q) @) Equivalent resistance * 1kQ. .. Equivalent resistance in descending order : (2), (3), (1) Jit yet ty AS e Ie | 44, A v qd) momentum is a vector which has direction _ x (2) power is energy per time, power is a scalar x (3) voltage is energy per charge, voltage is a scalar _ 45, °C By E=QV * (OJ) = (1 C) x (10 V) Cis correct while A and B are incorrect. Voltage has no direct relationship with resistance .. D is incorrect. 46. ic If Sis closed, the second row resistor and the third row resistor are shorted, current flows through 42, S, the 1st row resistor and 4; only ”._43 becomes zero As cquivalent resistance decreases. current given out by battery increases”. A, increases and 42 increases (A. = Az after the switch 5 is closed) 47. B Current of the circuit: 7 = ¥_ 6 O4A RK 10+5 ; Power dissipated in the 10 9 resistor: P = 17 = (0.4)? (10) = 1.6W 48. Cc v dd) As they are in parallel, thus same voltage across Zz and Ls to give same brightness v (2) Current through £1 is the sum of current through Le and Ls, thus Z, is brighter. x GB) Consider Lz and Ls as one equivalent bulb Z, same current flowing Z; and L, but equivalent resistance of L< Ll, > P,+P, <P, (by P=I?R) | 49, D The 1st row has an equivalent resistance of 2R while the 2nd row has a resistance of R ~ As V = JR, the reading of 42 must be two times the reading of A1 “. reading of Az = 2x2 =4A . “ 43 = Art 42.=24+4=6A ; 9. B x A. The voltmeter should not be connected in series to the light bulb. v B. Voltmeter is connected in parallel correctly while ammeter is in series correctly. * [on Ammeter should not be in parallel and voltmeter should not be in series. ee D. Voltmeter should not be in series with the ammeter. De ————— 0 eee SS eae ese ee e_e_—__—eeeeeeee | ; 51. D x A Large resistance voltmeter in series => current is very smal! => ammeter would not burn out * B. Very small current => light bulb would not burn out * cc, Large resistance voltmeter => share all the voltage of the circuit => reading of voltmeter is 6 V v D. Very small current => reading of ammeter is zero 52. A Sis closed => no current through Z; as it is shorted = brightness of L; decreases to zero Without Zy, all the voltage of the battery is given to La, thus brightness of Z increases. Same voltage across Zs as Ls is connected in parallel to the battery = brightness of L3 is no change 53. Cc Equivalent resistance of the circuit: R = 44 s =62 Current flows from the battery: y = a é =1A R Current flow through point X = 0.5A P.d. between Xand ¥ = 0.5x4 =2V 54, Cc x A Work > unit: J (watt: unit of power) x B. Electromotive force > unit: V (Newton : unit of force) v fon Momentum > unit: Ns or kgm s! x Dd. Heat capacity -> unit: J °C\"! (joule per kilogram : specific latent heat) | 55. A p.d. between P and Q = p.d. across 5 Q resistor = (0.65) = 3V 36, c x (1) Same voltage across the light bulb with 4; => J; : no change v Q) Sclosed => equivalent resistance decreases => more current given out by battery => J increases ¥ (3) Same voltage across voltmeter after Sis closed since the voltmeter measures the voltage of the battery | 37. Cc « A. Charge: C=As Current: A * B. Work : J voltage : V @ [es Kinetic energy : J Heat : J * D. Force : N Momentum; N s — | . . + 1 580A Since the resistance is 5 kQ, it is a large resistance. Circuit in A is used to measure a large resistance. Current measured by ammeter = current flowing through R Voltage across R >> voltage across ammeter = voltage measured by voltmeter ~ voltage across R 59. ° ¥ A. Force x displacement = Work v B. % x mass x (speed)? = KLE. x Lon (Current)? x resistance = Power v D. Current x voltage x time = Power x time = Energy 60. A Voltage across the lower 6 92 resistor: V =JR = (0.3)(6)=18V Current through the 4 Q resistor: y = 3 = 045A i Reading of A; = total current through the two resistors = 0.3 + 0.45 = 0.75A él. D Equivalent resistance of (a) = 2R Equivalent resistance of (b) = Ammeter reading : pect = pe FR pear ROR R/2 i Total power dissipated: =p — ve ce i > P= BR ip =4P RR R/2 ne) vy A Hap t } 2 vy op Lap R v c. Fv=P ; x Dd me, =E 63. A Let the resistance of each resistor be R. 1 (2R\\(R) 2 R 3 1) R,==R 2) R, =A LAR 3 =AyRa2 () R=4 @) x, -E2®.2 @ R=Zir-3R ; .. Equivalent resistance in ascending order : R1 < Ro < Rs ¥ 64. Cc x A IfX burns out, ammeter becomes zero. * B. If Y burns out, ammeter becomes zero. v Lon As Xis shorted, current by-passes X and flows to Y. Thus, voltmeter gives zero reading. x D. If Yis shoried, current would flow through X and voltmeter would give a non-zero reading. 65. Cc Voltage across 6 Q = (0.4) x (6) = 24V Current through the 12 © resistor = a =02A Current through the resistor R = 0.4+0.2 = 0.6A Voltage across the resistor R = 6-2.4 = 3.6V Resistor: R= ¥ =36 =60 I 06 66. =D x re) Asometer reads the total current through the resistor R and the voltmeter. x (2) Since the voltmeter is connected in parallel with & .\", voltmeter gives the actual voltage across K | Y @) By R=H tard. | oO ; . ; 60 . . Equivalent resistance of two 60 © resistors = zy = 30.Q. = the resistance at the 3 row (30 Q resistor) “. Current through 30 © resistor = Z 68. ce; vot ; * (¢3) For same voltage : J = mop current through Xt is doubled that through Re v @ Ri and Ry are in parallel => same voltage across each of them v GB) Equivalent resistance of PO ae =4Q _ .. Voltage across PQ and 4 2 resistor are the same, + -, Energy dissipated by each coulomb of charge are the same. (By Z= QV) | 69, A v qd) S closed => cquivalent resistance of circuit} => current T = x (2) For same voltage, J = a oc - . Ratio of R kept unchanged = ratio of Jis unchanged x @) Sclosed = Rs is shorted => no current through Az *. reading of A; becomes zero | 70. DB } Power given out by the battery = VJ = (9) (5) = 45 W Power dissipated by the bulb = 45 - 18 = 27W v | TAs, A Ammeter : in series with the bulb and rheostat => wire (1) connected to P _ Voltmeter : in parallel with bulb = wires (2) and (3) connected to Q and R Current flows into voltmeter via (+) terminal = wire (2) connected to Q «= 72, ic v A Resistance = Voltage / current 6 Q2VAt v B Power = Energy/ time “2 W=Iet * Cc Charge = Current x time - C#As vy oD Voltage = Energy / charge . V=tc 73. Cc vA As equivalent resistance of the circuit +, current given out by battery T . reading of Ai T v B Since still same voltage across Az and the resistor in series -. same current through 42 | x Cc Voltage between X and Y is equal to the voltage across the battery which is unchanged | ¥ D__ Ascurrent given out by battery .. power delivered by battery T | 74 A Equivalent resistance of the circuit = = +3=3.672 + Voltage of the battery = 7R = (3) x (3.67) = 11V | | 75. B * (1) Slope of V-J graph = R. As Yhasa greater slope than X .’. resistance of Yis higher than that of X , * (2) The equivalent resistance of X and Y in series must be greater .. the slope must be greater than Y. v (3) The equivalent resistance of X and Y in parallel must be smaller «. the slope must be smaller than X | | 7% ¢ When switch S is open, 7 = 1 A since same voltage of the battery is across the 3 {-resistor ~ | Voltage across the 3 Q-resistor = voltage of the battery = (1)(3) = 3 V Voltage across the 6 Q-resistor = 3 V \"= ‘Current through the 6 Q-resistor = 3V . OSA 62. ‘Current through the ammeter Az = 1+0.5 =15A 77. D For a thinner wire, the resistance should be greater. Since the slope of the V-J graph represents the resistance of the wire, thus the slope should be greater as shown in D. EEEEE—EEESE BC Suppose each length of the square has a resistance of 1 Q. x= P38 Loe y= 2X2 210 z= 28 0759 143 242 1+3 1 X= Z< ¥ 79. B The current flows through the resistance coil between XB only. Resistance of coil between XB = 40 x : = 300 Current: J = YO 024A R30 80. c Q=1 = (190 x 10°) x (16 x 60 x 60) = 10944 81. D Since the ammeter has no resistance, the two resistors at the right are shorted and no current flows through then, The current will flow through the resistor at the left and then through the ammeter. Ammeter reading = ‘ =3A Voltmeter reading = 6 V a ne) Let the resistance of X be 2. | 2 2 ByP=-~ jz e@n=O »RH=180 R R Equivalent resistance of Y and Z = = 0.92 2 2 Total power dissipated in Y and Z = Y ~ 02) 2 160 W R (0.9) | 83. D Since the voltage of the battery 12 V is shared between R; and Ro, the resistances of Ri and Rz have to be given in order to calculate the reading of the voltmeter. 84. B When temperature @ is increased, resistance of the thermistor is decreased, thus the current should increase as shown in B. - 85. A Since the volimeter measures the voltage across the battery, the reading should be constant. 86. D Reading of 42 is two times that of 41 since the resistance is halved, Thus, reading of 42 = 2A Reading of 43 is the sum of Ai and Az -. reading of 4; = 1+2 = 3A 87. c v (1) The polarity of the ammeter is wrongly connected in reverse direction. Current should flow into the (+) terminal and out of the (—) terminal. * (2) The voltmeter is correctly connected, v (3) The voltmeter should be connected across the resistor R only. 88. B \\ 10) Capacity: @ = 800 mAh = (800 x 10° A) x (3600 s) = 2880 C ® E = QV = (2880) x (3.6) = 103683 ® pu. — 10368 _ gogw = 4omw t 3x24«3600 8% D oO Q = 11 = (0.8)x(1 x60) = 48C ®@ number of electrons = __48_ = 3.0 x 10 L6x1o” 90 A Current passing through point P = 4x1 =4A Voltage across each light bulb = 4x15 = 6V Current through each light bulb = 1A Power of each light bulb = VJ = (6)x (1) = 6W a) ; If filament of bulb Z breaks, equivalent resistance of the whole circuit increases. Current delivered by the cell decreases. Voltage across bulb X decreases, thus brightness of X decreases. Voltage across bulb ¥ increases, thus brightness of Y increases. { 92. c Voltage across the 8 QO and 2 © resistors = 10 V Equivalent resistance of the 8 Q and 2 Q resistors = 8+2 = 100 Current through the two resistors : J = v = x“ =1A R 0 93. A Equivalent resistance of the whole circuit = st 2 = 2.8332 + Voltage of the battery: 7 = JR = (3) x (2.833) = 8.5 V 94, B = By Q=I/t ©. (700 mA h) = F(15 h) 2 I = 0.04667 A By P= VI -. P = (3.6) (0.04667) = 0.168 W 95. D If switch X is closed, the left light bulb is shorted, and the equivalent resistance of the circuit would decrease, thus current given by the cell is increased, If switch Y is closed, the light bulb P would be shorted and would not light, thus ¥ must be opened. | 96. A v a5) From 4 to B, the resistance of the circuit decrease, thus the current in the circuit increases. * (2) As current increases, the voltage across the rheostat increases, thus the voltage across the wire decreases. \\ x 3) Since the resistance of the wire is not constant, the voltage across the wire will not be proportion to the current through the wire. on A v qd) Since the two light bulbs are in series, same current flows through each of them. Thus, the voltage is proportional to the resistance. Since voltage across A is greater, thus the resistance of A is greater than B. x (2) Current must be the same for two light bulbs in series. | x (3) By P = VJ, since A has greater yoltage and same current, power of A is greater, thus 4 is brighter. | 98. D Q = It = (0.225) (10 x 3600) = 8100 C OR P = VI = (1.2) (225 x 10%) = 0.27 W & = OV = (8100) (1.2) = 9720] E = Pt = (0.27) (10 x 3600) = 9720) ss 9% CC Current through the upper 6 Q-resistor = 0,3.A Current through the lower 6 Q-resistor = 0.3 A Current through the 12 Q-resistor = 0.3+0.3 = 0.6A Thus current delivered from the cell = 0.6A Total equivalent resistance of the circuit = 12 + J =150 2 Voltage of the battery V = 1.R = (0.6) (15) = 9.0V v | 100. B Assume the circumference of the circle consists of 4 equal ares, each arc has a resistance of R. = X : The equivalent resistance is two resistors, each of 2R in parallel, i.e. equal to R. Y : The equivalent resistance is two resistors, one of 32 and the other of R, in parallel, ic. equal to 3R/ 4. Z ; The equivalent resistance is two resistors, onc of R and the other of 38, in parallel, i.e. equal to 3K / 4. ve AK>Y=Z 101. oC When S is open, the left resistor and the voltmeter are in series. As the resistance of the voltmeter is infinite, all the voltage would be given to the voltmeter, reading is 12 V. When S'is closed, the two resistors are in series, and each resistor shares half of the voltage of the battery. The voltmeter measures the voltage of the right resistor, thus the reading is 12 x 7 =6V. , 102 =D * A When both switches are open, the Jamp would not light up. x B When either switch is open, the lamp would not light up. * Cc When only one switch is open and onc is closed, the lamp would not light up, v D. When either or both switches are open, the lamp lights up. 103. oC When the switch is open, no current is given out by the cell. As no current flows through the light bulb, voltage across the light bulb is zero, thus reading of voltmeter Q is 0 V. All the voltage of the cell is then given to the switch, thus the reading of voltmeter P is 1.5 V. , 104 ¢ “ () Let the resistance of each bulb be R. The equivalent resistance of Y and Z is R/2, which is less than that of X. Thus the voltage across PQ should be less than 6 V. =: v (2) As Q and S are shorted, there is no voltage across these two points. v @) If Y bums out, voltage across Z would increase to 6 V, thus Z becomes brighter. 105. D Equivalent resistance between PO = 1.332 Equivalent resistance between QR = 0.83 2 Equivalent resistance between RS = 02 } Equivalent resistance between SP = 1.5.92 As the equivalent resistance across 5 and P is the maximum, minimum current would be given out by the cell, thus the ammeter reading is the minimum. . . . 106. B w (1) Since both of them are straight line passing through the origin, / o V, thus they obey Ohm’s Law. x (2) Resistance is equal to the reciprocal of slope, ie, R = 1/ slope. As the slope of P is greater, resistance of P is smaller. v (3) In parallel, J 1/R, since resistance of P is smaller, current passing through P is greater. 107, =D Assume each resistor has a resistance of 2.2. R= 242 220 rs = 466 2240 2 446 Ro = 2X10 2 1670 Ro = 24242 =30 2+10 2 Network D has the largest equivalent resistance. 108. A Voltage of the cell = (1) (6+ 6) = 12V When S is closed, total equivalent resistance of the whole circuit = 6 + Sx 2 gg 6+3 Current given out by the cell = BL LSA 8 109, D x A. IfX is short circuit, current still flows through X, Y and the ammeter. ¥ B. If Yis short circuit, current still flows through X, Y and the ammeter. x Cc. IfX is open circuit, no current can flow through X, thus both ammeter and voltmeter have zero reading. v DB If Yis open circuit, since ideal voltmeter has infinite resistance, no current flows from the cell. Reading of ammeter is zero. However, the volimeter will read the voltage of the cell and is non-zero. 110, Cc As 1 kQ resistor and voltmeter are in parallel, Veotmeter = Vin = 3 V. For series circuit, ¥ oc R an 15-3 = 3 “ R=0.75kQa 3 R ee a F wi yt 2 Ry = 3kQ RoR Ry (075) @) lll, A v a) Short circuit across Lz => current does not flow through Lz and LZ; => Ly lights only * (2) Filament of Z2 burnt out => current can flow through Ly => LZ, can also light * @) Both filament burnt out => no current flow through Z; => Z; does not light I — | 112. c By E=q¥ “Va, = Pa, = Hi=H2 — (qis the charge of one electron) 113. Cc Equivalent e.m.f. of the two cells = 10 V Equivalent internal resistance of the two cells = Ae 22 2 pao v 10 Current through the resistor: 7 = — = ——_ =14 R248 Current given out by each cell = 1 x b =O05A 114. D 0) When S is open, the volimeter is connected in series with the 12 V battery, thus there is no current flow as the resistance of the voltmeter is infinite. H There is no voltage shared by the 3 resistor. Thus all the voltage of 12 V is given to the voltmeter to give the reading of 12 V. @ When S$ is closed, the 3 Q and 5 Q resistors are in series. I Voltage shared by the 5 Q resistor = 12 x3 =75V 3+5 15. D ¥ (1) euk I nn) ne q v 3) Open circuit > no current > no voltage drop across the internal resistance => ¢ = V 116, B t The circuit diagram can be redrawn as shown : A 8 5+8+8 x Y \\. Equivalent resistance = + =102 B w= Ke Mora R 10 \\ unc Since resistance of voltmeter is infinite, there is no current flaws through AS, thus no voltage across AS. Voltmeter thus measures the voltage across the battery which is always equal to 2 V. Thus, the graph should be a horizontal line. ' . + + . EM? : Electric Circuits 118. B | Ais the mid-pointof AB > Rax = Rx = 6Q Equivalent resistance across AX = S24) =4Q = 6+12 as et Rox & Rss ~ Vx. 4 * Pax =12V 3) 4+6 19. =D Kopen: Voltmeter is in series with the 10 (2-resistor, thus no current given out by the cell As no voltage across the 10 Q-resistor, all the voltage of the cell is given to the voltmeter -. reading = 3 V Kctosed: Voltmeter is in parallel with the ammeter, all the voltage of the cell is given to the 10 Q-resistor There is no voltage across the ammeter \\ “. reading = 0V 120. A 30 The circuit diagram can be redrawn as shown. [a | Let R be the equivalent resistance. a eeeeeewes a aa, Rr OOO@ Ya | | “ R= 0.80 f=] 121. oD | The circuit diagram can be'redrawn as shown. 3V The three resistors are in parallel. Equivalent resistance ; 62 ) e229 a 3 aaa = R @Q) ~ 122. D ‘To measure a high resistance R, voltmeter should be connected in parallel across the resistor and the ammeter. The ammeter can read the actual current flowing through the resistor. Since the resistance of the ammeter is small compared with the resistor, the voltage across the ammeter is negligible. Thus, the voltmeter reading is close to the actual voltage actoss the resistor. Circuit A is used to measure a low resistance R. Note that current flowing through the ammeter and voltmeter must be from (+) terminal to the (+) tetminal of the meters, SLAP V IIe hi Ly | if } : : : 123, D The cell 3 V is discharging and gives out current while the 1 V cell is under charging. Netemf = 3-1 =2V Mohs — = 0.333 A 2+4 - Van = 0.333% 4 = 1.33 V p.d. across Xand Y = 1.33+1 = 2.33 V 124, D . AI . i P-PR-L ad o J? peli o fot oc J? 6? where volume of wire : V= 4-£ 4 Ae Vv 2 2 “ a dy fx = 1V gy = & RB Ty} ley 2 4 125. D Note that the device does not obey Ohm’s law, resistance is found by Rp = ¥ I Ar = 210 _ 60 5 ol The resistance decreases by 6 Q_ ; 126 A The circuit diagram can be redrawn as : | | | Sopen: Voltage of the battery is shared among 2 resistors. Then, voltmeter measures voltage across 1 resistor only, which is equal to half of the e.m.f,, that is, 2 V. Sclosed: The right resistor is shorted, all the voltage of the battery $ is given to the left resistor. j Thus, voltmeter measures the e.m.f. of the battery, that is, 4 V. j 27 Db | = * qd) Resistors in parallel have same voltage => same energy dissipated by the 1 C charge (by FE = QV) ¥ Q) For paralle! circuit, equivalent resistance < resistance of every individual resistor, “. R< Ri ~ v @) Less resistors in parallel > R* | i 128. D | Sis closed => equivalent resistance of Ry and Rot => p.d. across Riv but p.d, across Rs T Potential at the earthed point is 0 V. Potential at ¥: decrease (as p.d. across Ri 1) Potential at Y: decrease (as p.d. across Rs T ) TT | | 129, ¢c ¥ a) Reading of ammeter gives the sum of current flowing through R and voltmeter, v (2) By R= E , larger measured J => smaller measured R x (3) High resistance of resistor R —> large current across volimeter => incorrect ammeter reading 130. A Ja = 03-02 = 0.1 A (from left to right) Vea = (0.28) = 1V Vin = (0.11) = 0.1 : ~. The lower intersection point is at a higher potential since the potential drops only 0.1 V which is less than 1 V. \\ Day “ee 0.3A (from bottom to top) - Fe = 0.3-0.1 = 0.2 A (from right to left) 131. D The potential of earthed point is 0 V. Before switch S'is closed, potential difference across the 10 Q resistor = 2 V, Thus potential at P = +2 V. 5 After switch S' is closed, potential difference across the 10 Q resistor = 3 V. Thus potential at P = +3 V. 132. Cc When the voltmeter with infinite resistance is connected, there is no current flowing through the two I Q resistors. Since voltage across the middle 2 © resistor is 2 V, the battery has e.m.f. of 6 V. When the ammeter with zero resistance is connected, the equivalent resistance of the whole circuit is 5 Q. Current delivered from the battery is 1.2 A. Current flows from X to Yis 0.6 A. 133. B R Across CD, no current flows through the 10 © resistor and S. 8 Cc The two resistors R and R are in parallel. j 109 R Raa R= 502 2 Across 4C, no current flows through S. A n D B £ C 50.2 Ea 102 A (4 102 R = J B } 50 D {__} Ss 50 Equivalent resistance = 10+ %, = 350 T | : . . 134. A voltage V/V wCLLEL ILL PEE BZ eae CVT ‘CeCe 2 a ra ZA rent a 0 02 04 0.6 Since the current through the two light bulbs are the same, draw a vertical line such that Vx + Vy = 12. The current is 0.3 Aand Wx =9V, Py =3 V. 135. A V_ 05 v QQ) ByR= - 2 =00 I o x Q) When ¥=2V:R =? = 1002. : 20107 When V=3V:R=— 3 __ =750. 40x10\" The resistance is not constant. x Q) As the line does not pass through the origin, the current is not directly proportional to the voltage. 436. ¥ = 92707120 =5V 270 137. 0«€ b b 62 cal] a — {} Kars, ao (———} ob ao — oh Equivalent resistance: R = a 2 OY { 138. =D v ()) As an ammeter is used to measure current, it should be connected in series for current to flow through it. v {2) An ideal ammeter has zero resistance, a practical ammeter should have low resistance. Y (3) For high resistance ammeter, it would increase the equivalent resistance of the circuit, thus it would seriously affect the current of the circuit. ' . . : 139, C v A. The p.d, between PQ is equal to the p.d. across the battery, which is equal to the e.m.f. of the battery, thus it is unchanged. a v B. Afier switch Sis closed, equivalent resistance of the whole circuit decreases, thus more current flows out from the battery, and the p.d, across Ri increases. As the right hand side of R: is earthed at zero potential, the potential at P increases. x CG The p.d. across 2, decreases after the switch is closed. As the left hand side of R2 is at zero potential, potential at Q should increase. v BD. As the p.d. across Rz decreases, the current flowing through R2 decreases. 140. D A 32 A 302 (A) — — 19 = Fea (A) 3 I 3V 3V | As each resistor is connected between point 4 and point B, they are in parallel, The voltage across each resistor is equal to the e.m.f. of the cell, that is, each has a voltage of 3 V. Current through the 1 © resistor = 3=3A 1 Current through the 2 © resistor = a 15A 2 3 Current through the 3 Q resistor = 2 = 1A 3 | Ammeter 4, = 15+) = 25A Ammeter 4. = 34+1.5 = 45A 141. B = x qy As they are connected in parallel, their voltages must be the same. v (2) As the resistance of P is greater, the current through it is smaller. ~ x 3} By P = VJ, as current J through P is smaller, power of P is smaller, thus P should be dimmer. | 142, oC a dg As the resistance of P is greater, the voltage across P is greater by V = IR. | * (2) As they are connected in series, their currents must be the same. v 3) By P = VJ,as voltage to P is greater, power of P is greater, thus P is brighter. T | 143. D When P is at_X, current flows directly from_X to P without passing through the resistance wire XY, current is maximum. When P is at the mid point of XY, current flows from X and Y to P through the resistance wire XY, current is minimum. When P is at Y, current flows directly from Y to P without passing through the resistance wire XY, current is maximum. As a whole, current decreases and then increases when P is moved from.X to Y. 144. °C v ay Two resistors consume two times the power compared with that of one resistor. v (2) Two resistors draw two times the current compared with that of one resistor. x GB) The equivalent resistance of two resistors in parallel is halved of that of one resistor, 145. D Ohm's law states that the voltage across a conductor is directly proportional to the current provided the temperature is constant, which is equivalent to say that the resistance of a conductor is constant provided the temperature is constant. 146. C & = (2.0) (Str) e = (1.2)(10+r) Combine the two equations : (2.0) (5+r) = (1.2) 10+r) “wre 25O0 147, B Reading of A2 is two times that of A, since the resistance is halved. Thus, reading of 4. = 2A Reading of A; is the sum of A: and 42. Thus, reading of ds = 1+2 = 3A 148. CC wa qd) The polarity of the ammeter is wrongly connected in reverse direction. Current should flow into the (+) terminal and out of the (-) terminal. x (2) The voltmeter is correctly connected. - v @G) The voltmeter should be connected across the resistor R only. 149. D = | ‘ Fete Ele ig Peet trey 2 4 A AL ¥ .L>2L>R>4R OR Since the volume is the same,L > 2L => dA» 44 pete 2 R> 2R=4R AoA 2 | 150. A X should be closed so that current would not pass through the light bulb below the switch X. Y should be opened so that current would not pass through the light bulb beside the switch Y. If no current flows to other light bulbs, the current or voltage of P would be maximum, thus the brightness is maximum. 151. B Since the resistance of the voltmeter is very large, negligible current is drawn by the voltmeter. Current given out by the battery = 3.0. 0.25 A 2+10 Voltage given to the light bulb = 0.25x 10 = 2.5V OR Voltage given to the light bulb = 3.0 x 10. 25V 2+10 d52) B Voltage across each resistor in Figure (a) = i v Voltage across each resistor in Figure (b) = V 2 Byp= vO fh pe yt 3 V4 aK > P+ 4P R 153. B Assume the equivalent resistance of the four resistors R is R’, 1 1,1 By —=—;— 6 12) R' R= 120 Ifthe 12 © resistor is replaced by a 6 Q resistor, equivalent resistance = 8%12 — 40 6+12 154. B If the variable resistor is set to zero, the light bulb is shorted, all the current will flow through the zero resistance path, thus no current will flow through the light bulb, the light bulb will not light up. 155. B Equivalent resistance of the 3 © and 6 © resistors which are in parallel = os =22 + Total equivalent resistance of the whole circuit = 2+2 = 40 Current given out by the cell = 2 =3A | Terminal voltage of the cell = © - Jr = 12 - 3x2 =6V | Current flowing through the 6 @ resistor = § = 1A | T | 156, B 21 I | x I ae = {] Let the current passing through Z be J. Current passing through Y should also be J. Thus the current passing through X is 2 J. Total power dissipated by X, Yand Z = (2/)?R + 1?R + [?R = 24 . PR=4 Power dissipated in resistor Z = J7R = 4 W 157, A s Af ‘ ; : 1 L;: The above two circuits are equivalent. Current would not flow to the right part of the rheostat, ; When the slider shifts to the right, the resistance of the rheostat increases, current decreases, thus L, becomes dimmer. | Z,: As the light bulb and the rheostat are connected in parailel to the cell, the voltage across Zz is constant. ; Thus the brightness of 2 is not affected by the rheostat, and therefore brightness of Lz remains unchanged. 158. Cc x A. If Xis shorted, the ammeter A should have reading but voltmeter V reads zero and Y is lit. x B. If Yis shorted, both the ammeter A and the voltmeter V have readings, and X is lit. v c. IfX is burnt out, no current flows through ammeter A, X and Y, thus X and Y are not lit. However, the voltmeter V reads the voltage of the cell, thus the reading of V is not zero. x D, if Yis burnt out, X and Y are not lit, but both the voltmeter V and ammeter A have no readings. 159. =D If the voltmeter reads 6 V when switch S'is closed, then one of the following may happen : tO) P is burnt out and becomes open circuit. The voltage of the cell would then shate between Q and the voltmeter. As the resistance of the voltmeter is much larger than Q, all the voltage of the cell would be given to the voltmeter and the voltmeter reads 6 V. @ Q is short-circuited, The voltage across 9 becomes 0 V. All the voltage of the cell would be given to P and the voltmeter reads 6 V. | 160. Cc Let the e.m.Z. of the cell be and the internal resistance of the cell ber. When Sis closed, the 3 £2 resistor is shorted, thus, the total resistance of the circuit is (6 + 1) Q. _ . €=3x(6tn When S'is open, the total resistance of the circuit becomes (3 + 6 + r}.Q. Let the current be J, . 6=IxQ9+n ~ Combine the two equations : * 3x(6+H =Ix (9+) & A, If 7 = 1.6A, then 3x (647) = 16x (O+7) « pis negative .. itis impossible x B. If J = 2.0 A, then 3x (6+7) = 20x 94/7 2 r=0Q *. itis impossible ¥ c. If J = 24A,then 3x (6t+7) = 2.4x(9+7) “r= 69 “. possible x D. As the total resistance increases, the current must decrease and less than3 A —._ it is impossible 161. D x A IfR1 becomes a short circuit (that is, Ry = 0 ), (Vv) current would not flow through R2 and Rs. Voltmeter reading would become zero. Ry ae a ® B. _ If. Ry becomes a short circuil (that is, Re=0 ), read the voltmeter reading pou econ zero. — (A) x Cc. IRs becomes a short circuit (that is, Rs = 0), Vv the total resistance of the circuit decreases. fansenoa=d Current given out by the cell increases, H H H As terminal voltage: ¥ = e-Ir .IT= VL I (a Reading of ammeter would decrease. v D. If Xz becomes an open circuit (that is, Re = ), the total resistance of the circuit increases. Current given out by the cell decreases, As terminal voltage: ¥ = e-Ir IL >yVt As voltage across R; increases since it is equal to the terminal voltage, current through R; increases. Reading of ammeter thus increases and reading of voltmeter also increases. 162. c The light bulb will light uponly when S| is closed (seat is occupied) and S2 is open (seat belt not yet fastened), e Option C is correct. If both switches are closed (seat is occupied and seat belt fastened), the light bulb is shorted by 52, current would pass through the resistor, 52 and S, and the light bulb is shut off. = Option D is not a good design since the cell would be shorted and damaged when both switches are closed. 163. B oO When the variable resistor is adjusted to 0 Q, the equivalent resistance is 10 2 and 10 kQ in parallel. Since 10 Q is much smaller than 10 kQ, the equivalent resistance is about 10 Q. @ When the variable resistor is adjusted to 10 MQ, the equivalent resistance is 10 MQ and 10 kQ in parallel. Since 10 kQ is much smaller than 10 MQ, the equivalent resistance is about 10 kQ. v | 164. OD | v qd) Since X is brighter than Y, the power of Xis greater than that of Y. AsP=VI, bala bulbs in parallel have same voltage, thus the current flowing through X’is greater. Current is the — of charge flowing in | s, thus, number of charges through X in 1 s is greater. v (2) Power is the energy given out in 1 s, = As the power : X is greater, the electrical energy dissipated by X is greater. ¥ (3) Voltage (p.d.) 7 the conversion of electrical energy to other energy per unit charge. As they are in parallel, they must have same voltage, thus the electrical energy dissipated by X is equal to that of Y. 165. B | Assume each light bulb has a resistance of 2 Q and the voltage of the supply is 6 V. The equivalent resistance of P enki Qis1Q. They are in series with R and share the voltage of 6 V in proportional. Thus, voltage across P and Q adh: 2 V and voltage across R is 4 V. As Tand § are in series and combed across the supply voltage of 6 V, each of them shares 3 V. | The highest voltage across the light bulb is 2, thus, R will burn out first. 166. B | In the circuit, all the resistors all identical. ov Assume the resistance of each sean? is 29. f- | H———_ The voltage across R, is 9 V and i irrelevant. Rt : F f=) Resistors R; and Rg are in poner their equivalent resistance = = =i [ ad Y Resistor Rz and this equivalent mepistance are in series. x Voltage across XY = 9 xt =3V 241 | |"
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 30",
+      "question": "Suppose you were given four similar lamps and a battery. Which of the following ways of connecting the lamps to the battery would give the maximum brightness overall ?",
+      "image": "images/q11_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1982 Paper H - 33",
+      "question": "| | | | In the given circuit diagram, the battery has a voltage of 6 V and negligible internal resistance, The three resistors are identical and the voltmeter has the same resistance as each resistor. What is the reading on the voltmeter ? A 10V B. 12V Cc 15V D, 2.0V ee Pete Car ena cre oman ns T | . .",
+      "image": "images/q12.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 27",
+      "question": "év Hifi| Ro Ri In the circuit shown, the resistances of ft), Ro and Rs are all equal to 2.Q, The power dissipated by Ra is",
+      "image": "images/q13.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1983 Paper IL -32",
+      "question": "The resistance of a given conducting wire may be increased by : (1) decreasing the radius of the wire. (2) increasing the length of the wire. (3) winding the wire in the form ofa coil.",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "& AKCE 1983 Paper IL 28> . : When connected in series in an electric circuit, the power dissipated in two resistors R; and Ro is in the ratio of 1: 4. What will be the ratio of the power dissipated in R, and Ry when they are connected in parallel? * Ao 1:2 B. 2:1 c 1:4 D. 4:1",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II -31",
+      "question": "(4) Be [ In the above circuit, dr, Az and 43 are ammeters of negligible internal resistance. What will happen to the readings of the ammeters if the switch S is closed ? Reading of Ar Reading of 42 Reading of A3",
+      "image": "images/q16.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1983 Paper Il - 30",
+      "question": "| | 3A 1A 2A In the circuit shown, what is the current passing through the ammeter 4?",
+      "image": "images/q17.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1984 Paper I-12",
+      "question": "An immersion heater of resistance $0 Q raises the temperature of | kg of water by 20°C in 3 minutes, the voltage supply being 200 V. What would be the energy wasted ? (Specific heat capacity of water = 4,2 kJ kg! °C7!)",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1984 Paper Il - 32",
+      "question": "The diagrams below show three possible arrangements of four identical resistors R. {a} R = | og = ss ee, | 0) R R a ia * ag | \" a (3 | ©) R es ae = = List the arrangements in order of incregsing equivalent resistance, as measured between X and Y. A @, 0), © B. 0) @) i c. ©), @),®) D. (©); 6), @) ew we 8 ee ee ee — |",
+      "image": "images/q19.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1984 Paper Tt - 33",
+      "question": "“uv P R Q Ss Four identical bulbs P, Q, R and S are connected as shown in the two circuit diagrams above. What happens to the brightness of P and R if the switches of both circuits are closed ? Brightness of P Brightness of R",
+      "image": "images/q20.png",
+      "options": [
+        "A. — decreases remains constant",
+        "B. remains constant decreases",
+        "C. increases remains constant",
+        "D. — decreases decreases"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1985 Paper IL - 36",
+      "question": "I (a) =. : . } In the circuit shown, all bulbs B are identical. If ammeter 4) reads 1.8 A, what does ammeter 42 read ? A 12A . B. 09A \\ C. 06A D OBA",
+      "image": "images/q21.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1985 Paper Il - 34",
+      "question": "An immersion heater 4 takes 10 minutes to boil a kettle of water while another heater B takes 40 minutes to boil the same kettle of water under the same voltage supply. If the resistance of heater 4 is 100 ©, what is the resistance of heater B ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 35",
+      "question": "A student, who wishes to find the resistance of a light bulb when i | | connected to a certain battery, incorrectly connects a practical Pox: voltmeter and a practical ammeter as shown. What would be the most probable outcome of his error ?",
+      "image": "images/q23.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 44",
+      "question": "Which of the following will increase the resistance of a metal wire ? (1) increasing the length of the wire (2) increasing the cross-sectional area of the wire - (3) increasing the temperature of the wire",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only ss",
+        "C. (2) & (3) only",
+        "D. (1), (2) & GB)"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 38",
+      "question": "Ki R? “v= 6Q 6Q) | In the circuit, when A; is closed the volimeter reads 12 V. What would the reading be ifboth Ai and K2 are closed 7",
+      "image": "images/q25.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1986 Paper I-31",
+      "question": "(4) = “/s | Tn the above circuit Ai, A2 and A3 are ammeters connected to a constant voltage source, What will happen to the readings of the ammeters if the switch S' is closed ? AL Aa As",
+      "image": "images/q26.png",
+      "options": [
+        "A. decreases increases becomes zero",
+        "B. increases decreases decreases",
+        "C. no change increases becomes zero",
+        "D. nochange decreases increases"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II- 30",
+      "question": "~ Arrange the following circuits in ascending order of equivalent resistances () @) . ta} {+ @) =",
+      "image": "images/q27.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 28",
+      "question": "_ ig R - Q s Four identical lamps P, Q, R and S are connected to a battery as shown above, If lamp P is blown, which of the following would happen ?",
+      "image": "images/q28.png",
+      "options": [
+        "A. Lamp 2 becomes brighter.",
+        "B. Lamp Q becomes brighter.",
+        "C. Lamp S becomes brighter.",
+        "D. Lamps Q and S remain at the same degree of brightness."
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 32",
+      "question": "Ri Ra P Q R Ss The above circuit shows two resistors Ri and Rz connected in series'to a battery, The resistance of R; is greater than that of Ra, The ends of the resistors are matked P, Q, R and S. Which of the graphs best shows how the potential V varies along PS ?",
+      "images": [
+        "images/q29.png",
+        "images/q29_opts.png"
+      ],
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 1987 Paper Il - 30",
+      "question": "In the circuit shown, all resistors are the same. If the current R passing through point X is 1 A, what will the current delivered 3 A LA [_ = B 2A C254 D 3A = ==",
+      "image": "images/q30.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 26",
+      "question": ". In the circuit shown, the energy required by an electron to travel Pp 22 Q from Q to P through ¥is £; and that through Yis £y. Which of the following is true ? ABS B. £, = 2% : CG R= | | D. 2£, = £2 Oooo | 5 7 |",
+      "image": "images/q31.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 1988 Paper IL- 27",
+      "question": "What should be the potential difference between P and Q in the RV Q circuit shown ? I |",
+      "image": "images/q32.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 30",
+      "question": "In the circuit shown, which of the switches should be closed in order I | to get the maximum brightness in lamp L ?",
+      "image": "images/q33.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 34",
+      "question": "Two copper wires, A and B, of the same length have the ratio of mass of 4: 9. Assuming the cross-sections are uniform, what is the ratio of the resistance of A to that of B?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 1989 Paper I-31",
+      "question": "In the circuit shown, resistors A, B and C are identical. When K is open, A the power dissipated by 4 is P;, When K is closed, the power dissipated Cc by A becomes P2, The ratio P; : P2 is equal to B K",
+      "image": "images/q35.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 1989 Paper III - 38",
+      "question": "Tl R R K In the circuit above, the two resistors are identical. When the switch K is closed, what happens to the readings of the ammeter A and the voltmeter V7? Reading of ammeter A Reading of voltmeter V",
+      "image": "images/q36.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 1989 Paper I - 33",
+      "question": "A B Cc D 22 : uk 82 In the circuit shown, a 4 resistor is to be connected to two of the terminals A, B, C and D to give the greatest brightness in the lamp bulb. Which connection should be made ?",
+      "image": "images/q37.png",
+      "options": [
+        "A. across 4B",
+        "B. across BC",
+        "C. across CD",
+        "D. across AD"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 35",
+      "question": "An electric heater takes a time T to boil a kettle of water when connected to a 200 V source. What will be the time required to boil the same kettle of water when the heater is connected to a 100 V source ? (You may assume that the resistance of the heater remains unchanged.)",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 1990 Paper IT - 32",
+      "question": "j 3Q yy 12 a [_) {___ °s {| | i| 6Vv In the circuit shown, the potential difference between X and Yis",
+      "image": "images/q39.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 34",
+      "question": "In the circuit shown, Li, Lz and Ls are identical light bulbs. Ly Ss \\ Which of the following statements is/are correct when the switch S is closed ? j (1) The brightness of L; decreases, (2) Lz and Z; are of same brightness. Lh Ly (3), is brighter than Lo. .",
+      "image": "images/q40.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only +"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 30",
+      "question": "yl P Q - R Ss In the above circuit, P, Q and 2 are identical resistors. Which of the following is true when switch Sis closed ?",
+      "image": "images/q41.png",
+      "options": [
+        "A. The power output from the battery increases.",
+        "B. The voltage across P remains unchanged.",
+        "C. The current through Q remains unchanged. ‘",
+        "D. The current through P decreases."
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 33",
+      "question": "In the circuit shown, what are the readings of voltmeters 1 and V2 Ss oN if switch Sis closed ? oe I | Voltmeter Vi Voltmeter V2 (%) a OW av 109 200 B. ov 3V eae aE D. 3V ov (%:) |",
+      "image": "images/q42.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "IIKCE 1991 Paper II - 31",
+      "question": "The following diagrams show three networks consisting of different resistors. a) 19 oe | ° ES) 0 | @) 10 1kO 1 Mo o—___}+ + H+ GB) 1MQ : 1kQ Arrange the above networks in descending order of equivalent resistances :",
+      "image": "images/q43.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 1991 Paper I-1",
+      "question": "Which of the following is/are vectors ? (1) momentum @) power (3) voltage",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 1992 Paper IT - 29",
+      "question": "The potential difference between two points X and Y in a circuit is 10 V. Which of the following must be true ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 31",
+      "question": "—@-+ (4) — () — In the circuit above, what happens to the readings of the threc ammeters if switch S' is closed ? A A Ay",
+      "image": "images/q46.png",
+      "options": [
+        "A. increases increases increases",
+        "B. remains unchanged becomes zero increases",
+        "C. increases increases becomes zero",
+        "D. decreases increases becomes zero"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II- 32",
+      "question": "6v 10.2 52 Ir the circuit shown, what is the power dissipated in the 10 Q resistor 7 A 0.8 W B. 16W Cc. 24W D. 3.6W | |",
+      "image": "images/q47.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 32",
+      "question": "I | - | Li Ly a | ls | . ; ; In the circuit, £; , L2 and Z3 are identical light bulbs. Which of the following statements is/are true ? (1) £2 and Ly are of the same brightness. (2) Ly is brighter than L2. : (3) The power dissipated in L; is equal to the sum of powers dissipated in Lz and Ls.",
+      "image": "images/q48.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 1993 Paper I-29",
+      "question": "— a €)) In the circuit shown above, all resistors are identical and the ammeters are of negligible resistance. If the readings of ammeter A; is 2 A, find the readings of ammeters 42 and 43. Az A",
+      "image": "images/q49.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 1993 Paper I - 30",
+      "question": "Which of the following circuits can be used to measure the resistance of the light bulb ?",
+      "image": "images/q50_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 1994 Paper Ii - 26",
+      "question": "A student uses an ammeter and a voltmeter to find the resistance SV of a light bulb. He incorrectly connects the circuit as shown, 1 | Which of the following is the most probable outcome ? (Vv)",
+      "image": "images/q51.png",
+      "options": [
+        "A. The ammeter burns out. ~~",
+        "B. The light bulb burns out, iy,",
+        "C. The reading of the voltmeter is zero. (A)",
+        "D. The reading of the ammeter is zero. EEE SY eee 8s ey eee See -"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 28",
+      "question": "| AY Ly In In the above circuit, all the light bulbs are identical. What happens to the brightness of the bulbs L,, Lz and Ls if switch Sis closed ? Li In Ls",
+      "image": "images/q52.png",
+      "options": [
+        "A. decreases increases remains unchanged",
+        "B. increases remains unchanged increases",
+        "C. decreases remains unchanged remains unchanged",
+        "D. remains unchanged decreases increases"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 27",
+      "question": "ay ] xX 4Q 42 ae [g { ¥ Find the p.d. between X and Y in the above circuit.",
+      "image": "images/q53.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 1994 Paper I-1",
+      "question": "Which of the following is a correct unit for the corresponding physical quantity ? Physical quantity Unit + A. Work watt B. Electromotive force newton C. Momentum newton second D. Heat capacity joule per kilogram",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKCE 1995 Paper 1-27",
+      "question": "WA p-—i|-—1_+~ 2 $Q en [}+-—{A2) In the above circuit, the reading of ammeter A, is 0.6 A. Find the p.d. between points P and Q.",
+      "image": "images/q55.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 33",
+      "question": "| O—® ; Ss Ss “a = In the circuit above, the ammeters have noyligible resistance. Which of the following statements are true if switch S is closed ? (1) The reading of ammeter 4, decreases. « (2) ‘The reading of ammeter 42 increases. ” (3) The reading of the voltmeter remains unchanged.",
+      "image": "images/q56.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), @) & 3)"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKCE 1995 Paper I-1",
+      "question": "Which of the following pairs of physical quantities has the same units 7",
+      "options": [
+        "A. Charge and current",
+        "B. Work and voltage",
+        "C. Kinetic energy and heat",
+        "D. Force and momentum"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 30",
+      "question": "It is known that the resistance of a resistor 2 is about 5 kQ. Which of the following circuits is most suitable for measuring the resistance of R? The atometer and voltmeter used are common moving coil meters. A B. | i| R R dl ol Y) () © D. | R R",
+      "image": "images/q58_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKCE 1996 Paper W-1",
+      "question": "Which of the following expressions does not represent energy ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKCE 1996 Paper IE - 27",
+      "question": "y 4a 6a {| . HOH a | H(z) In the circuit shown, the reading of ammeter 4; is 0,3 A. Find the reading of ammeter A1,",
+      "image": "images/q60.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 32",
+      "question": "; | I|t—@) R a =z Figure (a) Figure (b) In Figure (a), the ammeter reading and the total power dissipated in the two identical resistors are J and P respectively. The resistors are rearranged as shown in Figure (b). Find the ammeter reading and the total power dissipated in the two resistors. Ammeter reading Total power dissipated",
+      "image": "images/q61.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II-1",
+      "question": "Which of the following expressions represents a physical quantity which is different from the others ?",
+      "options": [
+        "A. Work/ Time",
+        "B. (Voltage)*/ Resistance",
+        "C. Force x Velocity",
+        "D. Mass x Specific latent heat of fusion"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II -29",
+      "question": "All the resistors in the below networks are identical. - | a) Q) @) | Arrange the networks in ascending order of equivalent resistances :",
+      "image": "images/q63.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 31",
+      "question": "¢ 1|hK—* «) |r Xx a In the circuit shown, X and Y are identical beaters. The ammeter has negligible resistance while the voltmeter has very high resistance. When switch Sis closed, the ammeter records a reading but the voltmeter reading is zero, Which of the following provides a possible explanation ?",
+      "image": "images/q64.png",
+      "options": [
+        "A. The heater Xburns out.",
+        "B. The heater Y burns out.",
+        "C. The heater Xis short-circuited.",
+        "D. The heater Yis short-circuited."
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKCE 1998 Paper IL-30",
+      "question": "6v yl 62 2 PA = Ea 4 In the above circuit, the reading of the ammeter is 0.4 A. Find the resistance of the resistor R.",
+      "image": "images/q65.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 27",
+      "question": "| | R A a | A student uses the above circuit to find the resistance of a resistor R 0 ; voltmeter reading (i.e, resistance = —), ammeter reading Which of the following statements is/are correct ? (1) The ammeter reading records the actual current passing through 2. (2) The voltmeter reading records the actual voltage across R. (3) The value of the resistance of R obtained is smaller than its actual value.",
+      "image": "images/q66.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKCE 1999 Paper IL - 28",
+      "question": "I 60.2 [we =z 1 = In the above circuit, the current delivered by the cell is J. What is the current passing through the 30 Q resistor ?",
+      "image": "images/q67.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 30",
+      "question": "| R=62 4Q P QO Ri=122 Three resistors are connected to a battery as shown above, Which of the following statements is/are correct ? (1) The current passing through R) is equal to that passing through R2. (2) The voltage across Ri is equal to that across Ro. (3) The energy dissipated by one coulomb of charge passing through the 4 Q-tesistor is equal to that dissipated by one coulomb of charge passing through PQ. ) A. (3) only “B, (1) & (2) only \\ C. (2) &(3) only D. (1),2)&@)",
+      "image": "images/q68.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKCE 2000 Paper i - 31",
+      "question": "s RB A i| i 4(a)}= Ry A a (A)= : ee | Ay @) If switch S' in the above circuit is closed, which of the following statements is/are correct ? (1) The readings of ammeters A) and 42 are both increased. (2) The ratio of the readings of ammeters 4; and 42 is increased. (3) The reading of ammeter 43 remains unchanged.",
+      "image": "images/q69.png",
+      "options": [
+        "A. (only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only t | | f : e"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKCE 2000 Paper I-34",
+      "question": "ov yl A oy, A resistor and a bulb are connected in parallel to a 9 V battery as shown above. The reading of the ammeter is 5 A. If the power dissipated by the resistor is 18 W, find the power dissipated by the bulb.",
+      "image": "images/q70.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKCE 2000 Paper H - 36",
+      "question": "+ . \\. - LP L} 4 K> pe, a NAAN) SS AG\\ Battery my = - “@ Variable resistor D o (1) Y, 28) SA é 0 Switch @/ pest LU—-H QR : ry Bulb —— } Ammeter Voltmeter 1 The above figure shows an experimenial set-up for measuring the resistance of a bulb. To which of the terminals P, Q and R of the ammeter and voltmeter should each of the wires be connected 7 Wire (1) Wire (2) Wire (3) 3 A P Q R BP R Q a @ P R - DR OR P Q",
+      "image": "images/q71.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKCE 2001 Paper Il - 27",
+      "question": "Which of the following relations is incorrect ?",
+      "options": [
+        "A. tohm(Q) = 1 volt per ampere (V A“)",
+        "B. 1 watt (W) = 1 joule per second (J s™)",
+        "C. lcoulomb(C) = | ampere per second (A s“)",
+        "D. 1 volt ¢¥) = 1 joule per coulomb (J C*) 2 BOP Vv Be aeeen A Canyvweora aad T | - EM2 : Electric Circuits"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 30",
+      "question": "te—a « L oe 4 S x a 8 Y In the above circuit, the two resistors are identical. If switch S'is closed, which of the following predictions is incorrect ?",
+      "image": "images/q73.png",
+      "options": [
+        "A. The reading of the ammeter 4; increases.",
+        "B. The reading of the ammeter 42 remains unchanged.",
+        "C. The voltage between points ¥ and Y increases.",
+        "D. The power delivered by the battery increases,"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKCE 2001 Paper If - 29",
+      "question": "if the ammeter in the circuit reads 3 A, find the voltage of the battery. I |",
+      "image": "images/q74.png",
+      "options": [
+        "A. 11V nn",
+        "B. 12V .",
+        "C. 135V Sam 30",
+        "D. 1SV 16 [—+—_{A) + —"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 33",
+      "question": "v Y xX Region P | | Region 9 0 > The figure above shows the voltage-current ( ¥ — I) graphs of two resistors X and Y. Which of the following deductions is/are correct ? (1) The resistance of X is higher than that of Y. (2) IfXand Yare connected in series, the V-J graph of the combined resistor will lie in region P. (3) IfXand Yare connected in parallel, the ¥-J graph of the combined resistor will lie in region Q.",
+      "image": "images/q75.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKCE 2002 Paper IT - 30",
+      "question": "In the circuit shown, both ammeters 4, and 42 read 1 A when the switch S is open. Find the readings of the two I | ammeters when S'is closed. Ai Ap 32 A ;",
+      "image": "images/q76.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKCE 2003 Paper I-33",
+      "question": "|) + Resistance wire om | ara Cv) 0 cs Figure (a) Figure (b) Figure (a) shows a circuit used to investigate how the voltage V across a resistance wire varies with the current J through the wire. The result is shown in Figure (b). If the experiment is repeated using a thinner wire of the same material and of equal length, which of the following graphs (denoted by the dashed line) represents the expected result ?",
+      "images": [
+        "images/q77.png",
+        "images/q77_opts.png"
+      ],
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKCE 2003 Paper Il - 32",
+      "question": "A square loop P QRS is made of uniform resistance wire. Let X, ¥ and Z be the equivalent resistance of the loop when connected as shown below : | Method of connection . 7 i P Q xX Ld. Ky P Q Yi AY R | —— \\— | Zz Ss R Which of the following relations is correct ? A X=Y=Z B X=Z>Y Cc X=Z7<Y DX<¥<Z -",
+      "image": "images/q78.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 31",
+      "question": "7 y ALN 6 V battery x A. A ») yy) ‘\\7 Wy q a yp F rT e ys theostat fk 2) fr} D An ammeter and a rheostat of range 0 — 40 Q are connected to a 6 V battery. The sliding contact is located at a position X where AX = 448 as shown above. Find the ammeter reading.",
+      "image": "images/q79.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKCE 2004 Paper I-28",
+      "question": "The photograph shows a rechargeable cell. If the cell is charged Bese: ; for 16 hours using the standard charge mode, estimate the total ae amount of charge flowed through the charging circuit.",
+      "image": "images/q80.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKCE 2004 Paper If - 29",
+      "question": "An ammeter with negligible resistance and a high-resistance voltmeter 6v are connected into a circuit as shown, Find the ammeter and voltmeter 1 -| readings. Ammeter reading / A Voltmeter reading /'V 22 22 22",
+      "image": "images/q81.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKCE 2004 Paper IL -32",
+      "question": "6V 12V FH r+ x x a | I In the above circuits, X, Y and Z are identical resistors. The power dissipated in Yis 20 W. Find the total power dissipated in Yand Z.",
+      "image": "images/q82.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKCE 2005 P: W-19",
+      "question": "=a RV | | as Ri Rr s In the above circuit, what is the reading of the voltmeter when switch S is closed ?",
+      "image": "images/q83.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKCE 2005 Paper 11-40",
+      "question": "Which of the following shows the variation of the ammeter reading J with the temperature of the thermistor 6?",
+      "images": [
+        "images/q84_a.png",
+        "images/q84_b.png",
+        "images/q84_opts.png"
+      ],
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKCE 2005 Paper It - 41",
+      "question": "Which of the following shows the variation of the voltmeter reading V with the temperature of the thermistor 8?",
+      "images": [
+        "images/q84_a.png",
+        "images/q84_b.png",
+        "images/q85_opts.png"
+      ],
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 18",
+      "question": "A -—_o\" A Ou vib ape In the above circuit, the bulbs are identical. If the reading of ammeter 4) is | A, find the readings of ammeters 42 and 43. F Reading of Az Reading of A3 A O5A lA B 05 A 5A C 2A 2A D. 2A 3A",
+      "image": "images/q86.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 87,
+      "type": "mc",
+      "year": "HKCE 2005 Paper IL - 39",
+      "question": "= + switch battery box bis: e \\ voltmeter Bg? _ +e Be / : , i + theostat ammeter _¥ P > at | | R A student wants to measure the resistance ofa resistor R and sets up a circuit as shown above. Which of the following describe(s) the mistake(s) made by the student in setting up the circuit 7 (1) The polarity of the ammeter is reversed. (2) The polarity of the voltmeter is reversed. (3) The voltmeter is connected across both R and the rheostat, ¢",
+      "image": "images/q87.png",
+      "options": [
+        "A. (tony",
+        "B. (2)only",
+        "C. (1) & (3) only",
+        "D. (2)&(3) only"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 88,
+      "type": "mc",
+      "year": "HKCE 2006 Paper I- 35",
+      "question": "~ | Lithium ceil : 3.6V Capacity : 800 mA h Time (stand-by mode): about 3 days ‘The figure shows a label on a lithium cell of a mobile phone, The capacity 800 mA h indicates the quantity of electric charges that the cell will discharge in 3 days when the mobile phone is in stand-by mode. Estimate the average powor of the cell assuming the voltage remains constant during the discharge.",
+      "image": "images/q88.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 89,
+      "type": "mc",
+      "year": "HKCE 2006 Paper I-23",
+      "question": "If the current in the circuit shown is 0.8 A, what is the number of electrons passing through the point.Y in 1 minute ? A 83x 1016 B. 16x 10” Cc 50x 10% D, 3.0.x 107",
+      "image": "images/q89.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 90,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II -24",
+      "question": "patie poset n ester ieee mene emee o i i i i Pj i i ‘ : : i i H Ha v— H H ; 11.5 V — i i i i13Vv— ; ; i i1sV = H 4 : q eee u Feiatavetnsaua nes Gnasesameted battery box The diagram shows the circuit of a camping light which uses four 1.5 V cells and four identical light bulbs. The current passing through each light bulb is 1 A. What is the current passing through the point and what is the power of each light bulb 7 Current passing through the point P Power of each bulb",
+      "image": "images/q90.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 91,
+      "type": "mc",
+      "year": "HKCE 2006 Paper IT - 26",
+      "question": "x reish Three identical light bulbs are connected to a cell as shown in the diagram. After some time, the filament of bulb Z breaks. ‘What will happen to the brightness of the remaining light bulbs ? Brightness of X Brightness of ¥ A increases increases B increases decreases Cc. decreases increases D. decreases decreases a ~~ |",
+      "image": "images/q91.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 92,
+      "type": "mc",
+      "year": "BKCE 2007 Paper II- 20",
+      "question": "8Q 22 62 49 In the circuit shown, a voltage of 10 V is applied across .X Y. What is the current passing through the 8 2 resistor 7",
+      "image": "images/q92.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 93,
+      "type": "mc",
+      "year": "HKCE 2007 Paper IT -21",
+      "question": "19 | 2Q [—+—{A) ia) If the ammeter in the above circuit reads 3 A, what is the voltage of the battery ?",
+      "image": "images/q93.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 94,
+      "type": "mc",
+      "year": "HKCE 2007 Paper Il - 22",
+      "question": "The voltage and the capacity of the cell, of a portable music player are 3.6 V and 700 mA h respectively. The continuous , playing time of the player is 15 hours. ‘The capacity 700 mA h indicates the quantity of electric charges that the cell will H discharge in 15 hours of playirig” Assume that the voltage remains constant during discharge, what is the estimated power of } the player when it is playing ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 95,
+      "type": "mc",
+      "year": "HKCE 2007 Paper I-23",
+      "question": "In the following circuit, three identical light bulbs are connected to a cell, Under what conditions will light bulb P have the maximum brightness? _—— } ¥. Xx | | P Switch X Switeh Y A open. closed B. ‘open. open Cc. closed closed D. closed open ' A 5 5",
+      "image": "images/q95.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 96,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 41",
+      "question": "R battery { irr) : —— ZEN 7 AG SAAN . 74 ashy) © - =—— pall \\ theostat ——— ammeter a U ul t) A resistance wire B 1 SS A student sets up the above circuit {o study the effect of the length of a resistance wire on its resistance, As the crocodile clip is moved from 4 to B along the resistance wire, which of the following statements is/are correct ? (1) The reading of the ammeter increases. (2) The reading of the voltmeter increases. (3) The voltmeter reading is directly proportional to the reading of the ammeter. } A. (lL) only B. (2)only Cc. (1) & (3) only D. (2) & (3) only",
+      "image": "images/q96.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 97,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 20",
+      "question": "The figure shows two light bulbs 4 and B, which are connected in series. 4v The voltages across A and B are 3 V and 1 V respectively. Which of the following statements is/are correct ? F- -| (1) The resistance of A is gteater than that of B. (2) The current flowing through A is greater than that through 3. @) Ais dimmer than B. A B",
+      "image": "images/q97.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 98,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 23",
+      "question": "o A cell fully discharges at a constant current 225 mA in 10 hours. If its average voltage is 1.2 V, what is the estimated total energy stored in the cell ? 7 AL 277 B. 6750J Cc. 8100) D. 97207 ~",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 99,
+      "type": "mc",
+      "year": "HKCE 2008 Paper I - 21",
+      "question": "V F--| = 62 pa -A— eI == In the above circuit, the reading of the ammeter is 0.3 A. What is the voltage V of the battery ?",
+      "image": "images/q99.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 100,
+      "type": "mc",
+      "year": "HKCE 2008 Paper IL - 18",
+      "question": ", ‘ O Z t A circular loop is made of uniform resistance wire. Let X, Y and Z be the equivalent resistance of the loop when connected as shown above. Which of the following is correct ? A X= Y=Z B X¥>Y=Z CQ X<Y=Z DX<Y<Z",
+      "image": "images/q100.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 101,
+      "type": "mc",
+      "year": "HKCE 2009 Paper I-19",
+      "question": "} Two identical resistors are connected in series in the circuit shown. Ry What are the readings of the volimeter when Sis open and when 5 is closed respectively ? I- {| \"Sis open Sis closed s ; A. zero 6Vv B. ZeI0 12V c 12V 6V D. 12V 12V",
+      "image": "images/q101.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 102,
+      "type": "mc",
+      "year": "HKCE 2010 Paper Il - 17",
+      "question": "A car has two doors and an indicator lamp is installed to act as a car door warning signal. When either or both doors are open, the lamp lights up. A student designs four different circuits for this application. A switch is installed in each door. The switch is open when the car door opens. Which of the following circuits is correct 7 A B. (On D. rr aS |",
+      "image": "images/q102_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 103,
+      "type": "mc",
+      "year": "HKCE 2010 Paper I-18",
+      "question": "Lsv P Q In the circuit above, voltmeters P and Q of very high resistance are connected across the switch and the light bulb respectively. What are the voltmeter readings when the switch is open ? reading of P/V reading of 0/ V",
+      "image": "images/q103.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 104,
+      "type": "mc",
+      "year": "HKCE 2010 Paper IT - 21",
+      "question": "x (r~\\ P R Se, av 7 Zz Q 5 Three identical bulbs X, Y and Z are connected to a 12 V battery in the circuit above, Which of the following statements are correct ? (1) The voltage across PQ is greater than 6 V. (2) The voltage across QS is zero. G3) If Y burns out and becomes open circuit, Z becomes brighter.",
+      "image": "images/q104.png",
+      "options": [
+        "A. (1) & Q) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (),@)&@) | |"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 105,
+      "type": "mc",
+      "year": "HKCE 2010 Paper TT - 41",
+      "question": "s 32 Y P R x 22 1Q Q In the circuit shown, wires X and Y are to be connected to two points in the resistor network PORS. Across which two points should ¥ and Y be connected to so that the ammeter reading will be a minimum ?",
+      "image": "images/q105.png",
+      "options": [
+        "A. PandQ",
+        "B. QandR",
+        "C. Rand S",
+        "D. Sand P re T- |"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 106,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 18",
+      "question": "The figure below shows the current-voltage (/-V ) graphs of two resistors P and Q. if P @ 0 Vv Which of the following statements about the two resistors are correct ? (1) Both of them obey Ohm’s law. (2) The resistance of P is greater than that of Q. (3) If they are connected in parallel to a battery, the current passing through P will be greater than that passing : through Q.",
+      "image": "images/q106.png",
+      "options": [
+        "A. (D) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (4), 2) & G3)"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 107,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 19",
+      "question": "Which of the following resistor networks gives the largest equivalent resistance across PQ if all the resistors have the same resistance 7",
+      "image": "images/q107_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 108,
+      "type": "mc",
+      "year": "HKCE 2011 Paper IT - 20",
+      "question": "62 = In the circuit shown, the ammeter reading is 1.0 A when S is open. What is the ammeter reading when S is closed ? (A) A 115A 62 B. 204 — Cc. USA S dD, 3.0A oo",
+      "image": "images/q108.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 109,
+      "type": "mc",
+      "year": "HKCE 2011 Paper IL - 40",
+      "question": "In the circuit shown, both bulbs Y and Y light up normally. Both the ammeter reading and the voltmeter reading are non-zero. Which of x O (4) the following will cause the ammeter reading to drop to zero while y the voltmeter reading is still non-zero ? Assurne meters are ideal. EX",
+      "image": "images/q109.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 110,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I-21",
+      "question": "The voltmeter reads 3 V in the circuit shown. The e.m.f. of the battery is ~ 15 V. If the internal resistance of the battery is negligible. What is the internal resistance of the voltmeter ?",
+      "image": "images/q110.png",
+      "options": [
+        "A. 0.75 kQ 3kQ 1kQ si",
+        "B. 1.50kQ",
+        "C. 3.00 kQ I |",
+        "D. 3.75kQ 15 V"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 111,
+      "type": "mc",
+      "year": "HKAL 1980 Paper 1- 47",
+      "question": "\\ When the switch Sis closed in the circuit shown, only Zy lights up. hi ©) li (-~ ts fi Which of the following possibilities would account for this ? : CO iS (1) There is a short circuit across L4, (2) The filament of Z2 is burnt out. ie, G) The filaments of both Lz and Z4 are bumt out. 2V 8",
+      "image": "images/q111.png",
+      "options": [
+        "A. (1) only -",
+        "B. @)only",
+        "C. (1) & (2) only",
+        "D. (2) &@) only"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 112,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I-22",
+      "question": "In the circuit shown, an electron travelling from Y to X through Ri loses . energy £, and an electron travelling from ¥ to X through R2 loses energy r £2, What is the relation between £) and £, 7 iy = 18 A 48 = Ey Xx == Y Cc E=-k = DF, = 3",
+      "image": "images/q112.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 113,
+      "type": "mc",
+      "year": "HKAL 1983 Paper L- 20",
+      "question": "In the circuit shown, X and Y are two identical cells, of e.m.f. 10 V and internal resistance 4 Q. What is the current given out by each cell 7 j A, zero B. 042A 4% pa F Cc. 050A - D. 083A",
+      "image": "images/q113.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 114,
+      "type": "mc",
+      "year": "HKAL 1984 Paper I-21",
+      "question": "~ An ideal voltmeter is connected between points Y and Y in the circuit RV 30 ‘ shown. Find the readings of the voltmeter when the switch is open and closed respectively, switch open switch closed. 52 AY A 1SV 25V # of B. 25V 8.0V ie 12V 45V D, l2v TSV — |",
+      "image": "images/q114.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 115,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 44",
+      "question": "The em,f. of a battery is equal to (1) the electrical power it given out divided by the current it delivers. _ (2) the electrical energy it transfers to unit coulomb of charge passing through the battery, (3) its terminal voltage when the battery is on open circuit,",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 116,
+      "type": "mc",
+      "year": "HKAL 1986 Paper I - 34",
+      "question": "8Q 82 82 =e { [=] 4 §Q xX YY 8Q A Ls ° . — B = =a =a In the circuit shown, if a battery of e.m.f. 20 V with negligible internal resistance is connected actoss XY, what is the current given out by this battery ? AL JOA, B. 2.0A. C. 254A. D. 40A.",
+      "image": "images/q116.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 117,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 31",
+      "question": "@) ) des 2 0 | 2Vv In the above figure, AB is a resistance wire of uniform cross-section, and S' is a sliding contact. The 2 V battery has negligible internal resistance, and the connected voltmeter is ideal. Which of the following graphs shows the correct variation of voltage measured by the voltmeter when the contact § is moved from 4 to B?",
+      "images": [
+        "images/q117.png",
+        "images/q117_opts.png"
+      ],
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 118,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 31",
+      "question": "In the circnit shown, AB is a metre-wire of resistance 12 Q. When X is moved. 3V to the mid-point of AB, the p.d, across AX will be f--- |",
+      "image": "images/q118.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 119,
+      "type": "mc",
+      "year": "HKAL 1989 Paper [- 28",
+      "question": ", Vv @- 10Q Lt Jn the circuit shown, is a voltmeter of_high internal-resistance and A is an ammeter of low internal resistance. What is the voltmeter reading when (a) switch K is open, (b) switch K is closed 7 Kopen K closed",
+      "image": "images/q119.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 120,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I-29",
+      "question": "32 In the circuit shown, four resistors are connected to form a network. — The equivalent resistance between A and B is",
+      "image": "images/q120.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 121,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 33",
+      "question": "In the circuit shown, the battery has negligible internal resistance. The current / delivered by the battery is 62 SS ——I C B, 0.94. I C 12h, | D. ISA, 3V",
+      "image": "images/q121.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 122,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I-34",
+      "question": "Which of the following circuits is best used for the measurement of a high resistance R 7",
+      "image": "images/q122_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 123,
+      "type": "mc",
+      "year": "HKAL 1995 Paper ITA - 23",
+      "question": "Two cells of negligible internal resistance are connected with two resistors ay s as shown. What is the potential difference between X and Y? x I |",
+      "image": "images/q123.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 124,
+      "type": "mc",
+      "year": "HKAL 1997 Paper IA - 25",
+      "question": "Two cylindrical wires, X and Y, are made from the same metal and have the same volume. The length of 1 is three times that of Y. Ifcurrents of 1 A and 2 A pass through ¥ and Y respectively, the ratio of the power dissipation in to that in Yis A 1:4 B, 9:2 C. 3:4 D. 9:4",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 125,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IA - 19",
+      "question": "current / AL S.0 perersersaheenneer=a H ' ' ' ' t 1.0 Pewssenons ; 4 t Hi ' voltage / V 7 10 20 The variation of current with the voltage applied across a device is as shown in the figure. What is the change in resistance j of the device when the voltage increases from 10 V to 20 V7 H A. It increases by 2.5 9. B. itdecreases by 15 Q. C. Itincreases by 6 Q. D. It decreases by 6 Q. |",
+      "image": "images/q125.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 126,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 39",
+      "question": "1 | Ss | \\ | In the above circuit, the two resistors are identical. The battery has an e.m.f. of 4 V and it has negligible internal resistance. The voltmeter is ideal. What are the voltmeter readings when Sis open and when S is closed ? S open S closed A 2v 4Vv B. 2V 2vV cov 4v D. 4v OV EM? : Electric Circuits",
+      "image": "images/q126.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 127,
+      "type": "mc",
+      "year": "HKAL 1999 Paper ILA - 17",
+      "question": "Three resistors of resistance Ry, Ro and Rs are connected in parallel, Jt is known that Ri > R2> R3. The equivalent resistance of this combination is 2. Which of the following statements is/are correct ? : (1) Snergy dissipated in moving 1 C of charge through the resistor of resistance Xj is greater than that through Ro a (2) Ris smaller than R). (3) Ifthe resistor with resistance Ra is removed, the resulting equivalent resistance is increased. P;",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 128,
+      "type": "mc",
+      "year": "HKAL 1999 Paper IIA - 19",
+      "question": "In the circuit shown, the battery has negligible internal resistance. The three resistors have same resistance. If switch Sis closed, what E-- --| would happen to the electric potential at points Y and at Y? Potential at X Potential at Y R t",
+      "image": "images/q128.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 129,
+      "type": "mc",
+      "year": "HKAL 1999 Paper ITA - 16",
+      "question": "| R The above circuit can be used to find the resistance of the resistor X. The voltmeter and the ammeter are not ideal. Which of the following statements is/are correct ? (1) The reading of the ammeter is in fact larger than the actual current passing through 2. {2} The ratio of voltmeter reading to ammeter reading is in fact smaller than the resistance of R. (3) The circuit is suitable for measuring high resistance.",
+      "image": "images/q129.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 130,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 23",
+      "question": "2A 52 32 O3A 1Q R The figure shows part of the circuit in a network of resistors. According to the marked values, find the magnitude and direction of the current passing through the resistor R.",
+      "image": "images/q130.png",
+      "options": [
+        "A. 0.2 A from right to left",
+        "B. 0.2 A from left to right",
+        "C. 0.4A from right to iefl",
+        "D. 0.4 A from left to right oy Rew Re sy Re wena — |"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 131,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 25",
+      "question": "In the circuit shown, a battery of emf. 6 V and negligible 6v internal resistance is connected to three resistors. What are l | | _ the electric potential at X before and after switch S is closed ? . Before After ete A +6V +3V 7 Hue - B. +3V +3V 2002 s§ cc +2V +2V = dD. +2V +3V",
+      "image": "images/q131.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 132,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 27",
+      "question": "5a 12 In the circuit shown, the battery has constant e.m.f. and xX negligible internal resistance. An ideal voltmeter connected across terminals X and Y reads 2 V. If an ideal ammeter is connected across X and Y, the ammeter should read =. 22",
+      "image": "images/q132.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 133,
+      "type": "mc",
+      "year": "HKAL 2003 Paper ITA - 20",
+      "question": "R B [~ c - Pe , A == D Ss In the network of resistors shown above, the resistance of S is infinitely large and the two resistors R are identical. If the equivalent resistance across CD is 25 92, what is the equivalent resistance across AC ?",
+      "image": "images/q133.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 134,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 16",
+      "question": "voltage V/V “4 ee Cte 10 7 VA | Tae TV . coy aap SLA |_| 2 ~ | AT | Lt current //A H 0 02 04 06 The above figure shows the ¥—/ characteristic curves of resistance wire X and filament bulb ¥. If they are connected in series toa 12 V dc. supply of negligible internal resistance, what is the voltage across the resistance wire X ?",
+      "image": "images/q134.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 135,
+      "type": "mc",
+      "year": "HKAL 2008 Paper IA - 15",
+      "question": "current J/ mA. 100 80 60 40 20 a) ea ae voltage V/V The above graph shows the J-V relationship of an electric device, Which of the following statements is/are correct ? (1) When the applied voltage is 0.5 V, the resistance of the device is infinite. (2) When the applied voltage is between 1 V and 5 Y, the resistance of the device is constant. @) When the applied voltage is between 1 V and 5 V, the current is directly proportional to the voltage.",
+      "image": "images/q135.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only ‘",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 136,
+      "type": "mc",
+      "year": "HKAL 2009 Paper ILA - 28",
+      "question": "Zz \"ig 120° xX R oF preset P . ov — t t \\ R hg id Q Figure (a) Figure (b) Figure (a) shows a rotary-type potential divider POR connected to an 9 V batiery of negligible internal resistance. The internal structure of the potential divider is shown in Figure (b). XYZ is a uniform resistance wire in the form of a circuit arc with centre O and ZXOY= 90°. OZ is a sliding contact and <Y¥OZ = 120°. Find the reading of the ideal voltmeter.",
+      "image": "images/q136.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 137,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 23",
+      "question": "In the network shown, the resistance of each resistor is 6 Q. YA Find the equivalent resistance-of the network across a and b. A 12Q 62 | | 6n 1 B. 152 Cc. 202 D. 242 ao = ob",
+      "image": "images/q137.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 138,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IA - 25",
+      "question": "= Which of the following statements concerning an ammeter are correct ? w An ammeter should be connected in series to a circuit. @) An ammeter should have a low resistance. (3) An ammeter of high resistance significantly changes the current in the circuit to which it is connected.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), @) & @) ; EO T | EN2 : Electric Circuits"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 139,
+      "type": "mc",
+      "year": "HKAL 2013 Paper TIA - 24",
+      "question": "In the circuit shown, the battery has negligible internal resistance. F--| The three resistors have the same resistance. Which statement is Ro NOT correct when switch 5 is closed ?",
+      "image": "images/q139.png",
+      "options": [
+        "A. The potential difference across P and Q remains unchanged. Ri",
+        "B. The electric potential at P increases. i Rs s",
+        "C. The electric potential at 0 decreases. ~ Q",
+        "D. The current flowing through resistor R2 decreases."
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 140,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 25",
+      "question": "A 32 eee | ; 3V In the above circuit, the cell has an e.m.f. of 3 V and negligible internal resistance. Ammeters 4; and 42 have zero resistance. What are the readings of the two ammeters ? armmeter Ax ammeter Az H A. . LOA 15A B. 5A 3.0A Cc. LSA 4.54 dD. 254A ASA _ Part C : Supplemental exercise",
+      "image": "images/q140.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 141,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Two light bulbs P and Q are connected in parailel to a power supply. The resistance of P is greater than that of Q. Which of the following statements is/are correct ? (1) The voltage across P is greater than that across Q. (2) The current through P is smaller than that of Q. (3) P is brighter than Q.",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 142,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Two light bulbs P and Q are connected in series to a power supply. The resistance of P is greater than that of Q, Which of the following statements is/are correct? © (1) The voltage across ’ is greater than that across Q. ; (2) The current through P is smaller than that of Q. 7 (3) P is brighter than Q. 7",
+      "options": [
+        "A. (1) only",
+        "B. ()only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only ’ |"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 143,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "| ) x P Y In the above circuit, XY is a uniform resistance wire. What is the change of the reading of the ammeter A when the sliding contact P is moved from X to ¥?",
+      "image": "images/q143.png",
+      "options": [
+        "A. gradually increases",
+        "B. gradually decreases",
+        "C. increases and then decreases",
+        "D. decreases and then increases"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 144,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following statements concerning two identical resistors connected in parallel compared with one resistor is/are correct ? (1) Two resistors consume more power than one resistor. (2) Two resistors draw more current than one resistor. (3) The equivalent resistance of two resistors is greater than that of one resistor.",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 145,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following is a correct statement of Ohm's Law ?",
+      "options": [
+        "A. The resistance of a conductor is always constant.",
+        "B. The voltage across a conductor is always proportional to the current flowing through it.",
+        "C. The resisiance of a conductor increases with the temperature.",
+        "D. The resistance of a conductor is constant only if the temperature of the conductor is constant,"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 146,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "200A 12a 7 ; +! - A cell has a constant e.m.f. and internal resistance. If a resistor of resistance 5 Q is connected in series with the cell, the current is 2.0 A. If the resistor is replaced by another resistor of resistance 10 Q, the current in the circuit becomes 1.2 A. What is the value of the internal resistance 7 A 152 B. 2.02 C. 2.52 D. 3.02 v | | : F zi",
+      "image": "images/q146.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 147,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 27",
+      "question": "- A: t-|F-—_@* . (A) (a) A; S ~ (A) Ay In the above circuit, the bulbs are identical. If the reading of ammeter 4) is | A, find the readings of arameters 42 and A. Reading of Az Reading of As",
+      "image": "images/q147.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 148,
+      "type": "mc",
+      "year": "]HKDSE Sample Paper TA - 30",
+      "question": "gf switch battery box A s \\ voltmeter . —y) —S' \\ ee -_— Ese BS) ae Ves + [tee ay NS >, a” theostat ammeter | A student wants to measure the resistance of a resistor R and sets up a circuit shown. The student made which of these mistakes in setting up the circuit ? (1) The polarity of the ammeter was reversed. {Z) The polarity of the voltmeter was reversed. = (3) The voltmeter was connected across both R and the rheostat.",
+      "image": "images/q148.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 149,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 26",
+      "question": "Two metal rods, XY and Y, of uniform cross-sectional area are made of the same material and have the same volume. The length and resistance of ¥ are Z and R respectively. What is the resistance of Y if it has a length of 21 ?",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 150,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 29",
+      "question": "| x, Y P In the circuit shown, three identical light bulbs are connected to a cell. Under what conditions will light bulb P have the maximum brightness ? Switch X Switch Y",
+      "image": "images/q150.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 151,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 27",
+      "question": "1| — | | The figure shows a battery of-e.m.f. 3.0 V and internal resistance 2.0 Q is connected to a light bulb of resistance 10.0.0. A voltmeter of internal resistance 10 kQ is connected in parallel with the light bulb. What is the reading of the voltmeter ?",
+      "image": "images/q151.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 152,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 28",
+      "question": ": v Vv R R R Figure (a) Figure (b) | In Figure (a), two identical resistors are connected in series to a cell of e.m.£ Vand negligible internal resistance. The power dissipated by each resistor is P. If the two resistors are now connected in parallel as shown in Figure (b), what is the power dissipated by each resistor ?",
+      "image": "images/q152.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 153,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 26",
+      "question": "8 St | a b 122 In the above network, the resistance across terminals a and 6 is 6 2. If the 12 Q resistor is replaced by a 6 Q resistor, the resistance across terminals a and 5",
+      "image": "images/q153.png",
+      "options": [
+        "A. becomes 2.Q.",
+        "B. becomes 4.Q.",
+        "C. becomes 6 Q.",
+        "D. cannot be found as the value of R is unknown."
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 154,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper TA - 27",
+      "question": "What will happen if the variable resistor is set to zero in the circuit ?",
+      "image": "images/q154.png",
+      "options": [
+        "A. The light bulb will burn out.",
+        "B. The light bulb will not light up.",
+        "C. The brightness of the light bulb will increase.",
+        "D. The brightness of the light bulb will remain unchanged."
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 155,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper FA - 28",
+      "question": "ane) 4 { In the above circuit, the cell has e.m.f. 12 V and internal resistance 2.Q. What is the current in the 6 Q resistor ?",
+      "image": "images/q155.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 156,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA -30",
+      "question": "al Y {_ os | Resistors X, Y and Zin the above circuit are identical while the battery of negligible internal resistance supplies a total power of 24. W. What is the power dissipated in resistor Z? A 3W B 4W Cc 6W D 8W ’",
+      "image": "images/q156.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 157,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 31",
+      "question": ": . Ia hy = oa | In each of the above circuits, the cell has constant e.m.f. and negligible internal resistance. When the sliding contact S of each rheostat shifts from the mid-position to the right, how would the brightness of each bulb change ? bulb Li bulb Z2",
+      "image": "images/q157.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "A",
+      "explanation": "Correct answer: A."
+    },
+    {
+      "id": 158,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 32",
+      "question": ". Ss ee ©), OO | In the above circuit, the cell has negligible internal resistance. When switch S is closed, both bulbs are not lit. The voltmeter has a reading but the ammeter reads zero. If only one fault has been developed in the circuit, which of the following is possible ?",
+      "image": "images/q158.png",
+      "options": [
+        "A. Bulb X has been shorted accidentally,",
+        "B. Bulb Y has been shorted accidentally.",
+        "C. Bulb Yis burnt out and becomes open circuit.",
+        "D. Bulb Yis burnt out and becomes open circuit,"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 159,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA ~ 25",
+      "question": "6V s _ | (v) 7 Q ate The figure shows two light bulbs P and Q connected to a cell of emf. 6 V and negligible internal resistance. The voltmeter reads 6 V when the switch Sis closed. Which of the following is possible ?",
+      "image": "images/q159.png",
+      "options": [
+        "A. Both P and Q are short-circuited,",
+        "B. Both P and Q are burnt out and become open circuit.",
+        "C. Pis short-circuited or Q is burnt out and becomes open circuit,",
+        "D. P is burnt out and becomes open circuit or Q is short-circuited, | T |"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 160,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 24",
+      "question": "s 32 62 In the above circuit, the cell has constant e.m.f. and a fixed internal resistance. When S'is closed, the ammeer reads 3.0 A. When S is open, which of the following is a possible reading of the ammeter ? A 16A B. 2.0A CG 24A D. 3.2A",
+      "image": "images/q160.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 161,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper TA - 26",
+      "question": "[| os a] I (A) yreeeenes | — | i In the above circuit, the cell has a finite internal resistance and both meters are ideal. In which situation below will the readings of the ammeter and the voltmeter suddenly increase ?",
+      "image": "images/q161.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 162,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 25",
+      "question": "For safety purposes, the driver seat of a car is equipped with a seat belt warning light. When the driver seat is occupied, the switch Si under his seat will close. If the seat belt is not yet fastened, switch 52 will remain open and the warning light will light up. If the seat belt is fastened, the switch 52 will close and the warning light will shut off. Which circuit below is the best design ?",
+      "image": "images/q162_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "C",
+      "explanation": "Correct answer: C."
+    },
+    {
+      "id": 163,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 25",
+      "question": "102 0-10MQ = LZ} R ao ob 10kQ C4 In the above circuit, the variable resistor R can be adjusted over its full range from 0 to 10 MQ. What is the approximate range of resistance between a and b 7?",
+      "image": "images/q163.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 164,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 26",
+      "question": "Two filament light bulbs X and Y are connected in parallel to a dry cell. X is brighter than Y. Which statements are correct ? (1) In 1s, the number of charges flowing through X is greater than that flowing through Y. } (2) In 1s, the electrical energy dissipated by is greater than that dissipated by Y. ' (3) For every unit charge passing, the electrical energy dissipated by X is equal to that dissipated by ¥. ‘A. (1) & (2) only B. (1) & (3) only C. (2) & (3) only D. (1), 2) & (3)",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "D",
+      "explanation": "Correct answer: D."
+    },
+    {
+      "id": 165,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 27",
+      "question": "oppo P R oe Q)s | | Ss In the above circuit, all the bulbs are identical. If the voltage V gradually increases, which bulb(s) will burn out first 7",
+      "image": "images/q165.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 166,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 24",
+      "question": "Pst In the circuit, all resistors are identical. The internal resistance k . of the battery can be neglected. What is the potential difference . between XY and ¥? AO 1L5OV B. 3.0V y CG 45 V D. 6.0V x EE T |",
+      "image": "images/q166.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 167,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA-22",
+      "question": ". , ame metal. Which one would produce the most The cylindrical resistors below we made au) —. the two ends of each resistor 7 power when the same voltage is applied in turn ; » : Ses",
+      "image": "images/q167_opts.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 168,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA-23",
+      "question": "‘Three identical resistors, a battery of negligibie internal resistance and an ideal voltmeter are connected to form Circuits (a) and (b) respectively, — =a Circuit (a) Clreuit (b) Given that the voltmeter reading is 8 V in Circuit (a), what is the voltmeter reading in Circuit (b) ? - AL av B. 6V > G av 5 D my T |",
+      "image": "images/q168.png",
+      "options": [
+        "A. Diagram/Option A",
+        "B. Diagram/Option B",
+        "C. Diagram/Option C",
+        "D. Diagram/Option D"
+      ],
+      "answer": "B",
+      "explanation": "Correct answer: B."
+    },
+    {
+      "id": 169,
+      "type": "long",
+      "year": "HKCE 1980 Paper I- 8",
+      "question": "LOPS\n! saa\nie OW Oe Rae a\nERESHRE eae i ae rh\n+4 ood) AE neee hoed|\nTA gst f E : : | t cuit\n\"betes HEHE\nS (A) cit rete tere\nHe aaueananeneaues\n~) EEE BERLE\nVIV\n0 1 2\n|\nA student performed an experiment to investigate Ohm’s Law using the circuit as shown above. ‘The results are shown in the\ngraph above.\n|\n(a) What is the range of voltages for which Ohm’s Law is obeyed 7 (1 mark)\nrr\n(b) Suggest a reason why Ohm’s Law is not obeyed outside this range. (2 marks)\n(c) Find the resistance of the lamp when the voltage is\nG@ 05 V; and\n(ii) 15. (2 marks)\n$$ $$ SSS\nSs rer rt\n{\nEM2 ; Electric Circuits",
+      "images": [
+        "images/q169a.png",
+        "images/q169b.png"
+      ],
+      "marking_scheme": "(@ From0Vto1 V, Ohm’s Law is obeyed. (J\n(b) The temperature of the lamp increases, [0\nthus the resistance of the lamp increases. ty\n© @ Ra = 9522433.  <accept 130  14.0> i\nI 0.375\n~ > . 15\nG) R= — = ——=155Q  <accept 1.532 to 1.56Q> ty\nL 0,97"
+    },
+    {
+      "id": 170,
+      "type": "long",
+      "year": "HKCE 1984 Paper 1- 7",
+      "question": "1| Wess\nR mn\nna\nThe figure above shows a circuit diagram to measure an unknown resistance R.\n(a) The figure below shows the components used in the circuit. You are then given 8 pieces of conducting wires. Draw in\nthe figure below the wires connecting the terminals of the components to complete the circuit above. (7 marks)\n+\nSo ee ie\nCc Ss\n; dry ee\nIDRY CH cell dey\nDRY Ci cell\n1,5 volt\nammeter i 1.5 volt\nGa resistor slider\nR \\ 2 xe,\nP th =<; switch\ni. eee\nb\\\nWy) YALE\n; voltmeter () —theostat_ :\n(b) State where you should set the slider of the rheostat at the beginning of the experiment. State the reason for your choice.\n(3 marks)\nI a\n: (c) If the resistor were connected in reverse direction, how would the readings of the ammeter and voltmeter be affected ?\n(2 marks)\n(d) Using the same components provided, draw a circuit diagram you would use to measure a resistance comparable to that\nof the voltmeter, (3 marks)\noe\n)\n|\n’\nEM? : Electric Circuits",
+      "images": [
+        "images/q170a.png",
+        "images/q170b.png"
+      ],
+      "marking_scheme": "a)\n+\na\nIDRY Cc: ay,\nip\n1,5 volt Si *\nIDRY CH ied\npamaly, —_ 1.5 volt\nammeter ling aaa resistor\n+ 4 Zz\noo\n1 hing slider Q\n\\\n\\ P —_—\nCT\nSy )\ne\\a—_\n>\n») ~ Y\nKO theostat\n< Cells, switch, rheostat, resistor and anameter in serics > [5]\n< voltmeter is connected in parallel to resistor > [2]\n(b) Towards P ty\nso that the resistance is maximum (\nand current is smallest. ft\n|\n(c) Reading of voltmeter : no change [\nReading of ammeter : no change ty]\n¥\n|\n2 @ [3]\nI| CZ\nR\nee |\n§ < The cells, the switch, the rheostat, ihe resistor and the ammeter are in series > 11]\n\\ < The voltmeter is connected in parallel > 0]\n<The voltmeter is connected across the resistor and the ammeter > 0)",
+      "marking_scheme_images": [
+        "images/q170_ms_a.png",
+        "images/q170_ms_d.png"
+      ]
+    },
+    {
+      "id": 171,
+      "type": "long",
+      "year": "HKCE 1987 Paper [- 7",
+      "question": "ammeter fj\n_ ami\nbatierey oy i lp =\nwt \\\\4 sI—i\nswitch oH) LY\nZe AY ea\nSES 1) y i ~\nrheostat B f f\nUf\na SS —P\nox\nee a Fw —o\nLe ) voltmeter ——~\nH The figure above shows an experiment set-up to measure the resistance of a light bulb.\n(a) Draw a circuit diagram for the experiment, Indicate on your drawn diagram the positive terminals of the ammeter and\nvoltmeter with “+” signs, (5 marks)\n|\n|\n|\n|\n|\n*\n|\n|\n|\n(b) Ifthe slider in the rheostat moves from A to B, how does the reading of the ammeter change 7 (2 marks)\nes\ngs\n|\n= Sr |\n. . .\n3. ©)\n12 3 4 412 3 4\n< a a Q\n(0~ 500 mA) -5V)\nThe figure above shows the voltmeter and the ammeter used in the experiment. What is\n(i) the ammeter reading, and\n(if) the voltmeter reading\nas indicated in the diagram ? Hence calculate the resistance of the light bulb at this moment. (4 marks)\n(d) (i) When the current increases, how does\n(1) the temperature, and\n(2) the resistance\nof the light bulb change ? (2 marks)\nHl (ii) Make a rough sketch of the voltage across the light bulb against the current. (2 marks)\na\ni\n|\n|",
+      "images": [
+        "images/q171a.png",
+        "images/q171b.png",
+        "images/q171c.png"
+      ],
+      "marking_scheme": "@ 15]\n—l|\n|\n@)\n+\na na\n|\n(b) The reading increases 2]\n|\n(c) @) 440mA fj\n(ii) 2.69 4\nV_ 26\n. Rewnw So = 5, 2.\n7704 5.91.Q 22]\n(@) (@ (1) Temperature increases (t] -\n1\n(2) Resistance increases 1)\nai\ni) > :\n< initial portion is a straight line > {4]\n< final portion curves upwards ? 1]\n|\n9 i\n|\nT a |\n|",
+      "marking_scheme_images": [
+        "images/q171_ms_a.png",
+        "images/q171_ms_d.png"
+      ]
+    },
+    {
+      "id": 172,
+      "type": "long",
+      "year": "HKCE 1989 Paper [-8",
+      "question": "The figure shows the apparatus of an experiment to study how the resistance of a metallic coil changes with temperature.\nThe temperature is controlled by changing the output voltage of the DC supply.\n+H\nDC supply +A\nA = tL Lu—t\n° ° ammeter\n=———\nvolimeter\nQO\ncoil\n(a) Draw the wires connecting the terminals of the apparatus to complete the circuit for the experiment, (4 marks)\n(b) Describe how to measure the temperature of the coil, @ marks)\ni\nOO OOo hUHWNW hh\n!\n—  —— SSSSSSSSSSSSSSSSSSSSSS——\n|\na\n$$ eee\nSe a *\",\n|\n(c) When the voltmeter reads 12 V, the ammeter reads 2 A, Calculate the resistance of the coil at this reading. (3 marks)\nee eS\neee\n|\n|\n(d) How would the resistance of the metallic coil change with temperature 7 (2 marks)\na a SS\n(e) For a particular output voltage, if the resistance coil were shortened, how would the ammeter and the voltmeter reading\nchange ?\n(The internal resistance of the DC supply and the ammeter are negligible.) (3 marks)\n: F i",
+      "images": [
+        "images/q172.png"
+      ],
+      "marking_scheme": "(a)\nZo—O,\n= DC supply +h 4\n_ 4. eae: Lu— Oh U\n=\nvoltmeter\n0000\ncoil\n<ammeter in series with the coil and supply > {1]\n< voltmeter in parallel with the coil > f)\n< polarity of the ammeter correct > [1]\n< polarity of the voltmeter correct > {i]\n(b) Immerse the coil into the water in a water bath. [1]\nThen measure the temperature of the water {]\nby a thermometer, aa)\nVv\n() R= — 1\nvi Hn\n= 12, ey)\n2\n=62 M4\n(d) Resistance increases when temperature increases. [2]\n(e) Ammeter reading increases. [1]\nVoltmeter reading remains unchanged. [2]\nF V_ 47",
+      "marking_scheme_images": [
+        "images/q172_ms.png"
+      ]
+    },
+    {
+      "id": 173,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 6",
+      "question": "6v\nFigure 1 R\nal\nAn electronic device D is connected to a resistor R and a 6 V power supply as shown in Figure 1 above. The resistance of R\nis 470 ©. A voltmeter of high resistance is connected across R. Figure 2 shows the variation of the resistance of the device D\nwith temperature.\nResistance /Q\n‘a a\nats EEE aeeiecrteceitteeatee\nhE SSERESteGGeeeGecuamasgnagegeaa|\ncae HERSORE SRR AE SERS ERROR ERE\nHe ai H | SEE Hi\nCOURSE ELSE EEE EES SE\nPREECE tre SEC PEEH Cece\nBt\n; CECE ECE See eee eee eee ee]\nmies sistszess Seer sSEEETETEneve\n‘a sereceseraees: aueee sinaenmes|\nRies SGee Re GUanGennWaGeMGSGnaGunnan\nSessaaaaaseetocsauieiteasatiattncad\nFRceSSRESSReRRSSSEGRERRGHSRHOGREME\nFI HHH THEI ceticttal Ree ci cit ae\n0 - at ee oo — ao rh Temperature /°C\n(a) The reading of the voltmeter is 4.7 V. At this instant, find (5 marks)\nGi) the current flowing through R,\nee eee\n(id) the resistance of the device D,\n|\n(iti) the temperature of the device D,\n(b) How would the volimeter reading change if the temperature of the device D increases ? Explain briefly. (3 marks)\n|\nOT\n: ~ ’ oe nnneeneeeee\n|\n|",
+      "images": [
+        "images/q173a.png",
+        "images/q173b.png"
+      ],
+      "marking_scheme": "a) (i) Curent: f= = 2 (1]\n_ an R470\n= 001A Il]\no | (ii) Voltage across the device D = 6-4.7 = 1.3V (1]\nResistance of the device D = on = 1302 [t]\nGii) Temperature of the device D = 20°C < from the graph > fj\n|\n|\n(b) When temperature increases, resistance of the device D decreases. [1]\nVoltage across the device D thus decreases. (\nTherefore, voltmeter reading increases. {]\nLT\n|"
+    },
+    {
+      "id": 174,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 19",
+      "question": "Extension of spring / cm\nsiuaapnoeneaneneneens onan aOR eee oH\nS Ht Roseaean Eekceeeeri -\nS | EEEEEEEEEH rH Sane fee\nBa Spring A pees bebcpecccs tee\nSs EEEEEEEEE EDEL pa\nFigure 1 — Figure 2 CY earn 7, A\ntesra act beet Biccedit\n0\n4s EErecuce sees site ay\nage Gs, beer ct ee SEH Fee\nSannne ite] nana ee  Gefohing' farce lH\nFy 500 Zoe” Stetching force\nA spring is hanging freely from the ceiling and John stretches the spring with his hand as shown in Figure 1. It is known that\nihe extension of the spring is directly proportional to the stretching force (see Figure 2).\n(a) Using Figure 2, find the stretching force if the extension of the spring is 5 cm. (1 mark)\n(b) Seaeeheiieaueateee ieee\n5 Ts\nS Insulator to)\nSs / ran DP\n> J\n5 (a\nS\n— ‘e Zoo\n= (*f\n|\nfas?\no ey 4S-V battery\n¥\\ su.\n|_| Variable resistor\nJohn wants to use a voltmeter to measure the force he applies to stretch the above spring. He seis up a device as shown\nin Figure 3. XY is a uniform resistance wire of length 20 cm and P is a metallic sliding contact. XY is fixed vertically\nand P can slide smoothly along XY as the spring is stretched. The voltage of the battery is 4.5 V and the resistance of XY\nis 20 ©. The resistance of the variable resistor is set to 40. Q. P touches end_X of the wire when the stretching force is\nzero.\n@ Draw a circuit diagram for the circuit in Figure 3. (4 marks)\n(ii) Show that the voltmeter reads 1.5 V when P touches end Y of the wire. (2 marks)\nT |\n6  (b) iii) Ifthe voltmeter reading is 1.2 V, find\n(i) the distance of P from end X,\n(2) the stretching force. (4 marks)\n(iv) John finds that the device is not scnsitive enough (ic. the voltmeter reading shows no observable change when he\nslightly alters his stretching force). In order to increase the sensitivity, he suggests reducing the resistance of the\nvariable resistor. Explain whether John’s suggestion is appropriate. (3 marks)",
+      "images": [
+        "images/q174a.png",
+        "images/q174b.png"
+      ],
+      "marking_scheme": "(a) F= 100N ()\noo) @\nrl\nxX ¥\nP\n<For correct symbols > [1]\n< Battery, variable resistor and XY in series > {1]\n< Polarity of battery : (+) to ¥ > (1]\n< Voltmeter in parallel with PX> (1]\n(i) Current = 2 = 45 = 9.075 a\nR  40+20\n|\nWhen P touches ¥,\nvoltmeter reading = 7R = (0.075) (20) = 1.5V (1)\n(iii) (1) Distance of Pftom x = 2 x 20 1]\nA\n= l6cm {]\n(2) Since extension of spring = 16 cm , From Figure 2 [1]\nstretching force = 320 N 0)\n(iv) His suggestion is appropriate.\n1 If the resistance of the variable resistor is reduced, the voltage across XY is increased. [1]\nThus a change in the position of P will result in a greater change in the voltmeter reading. [1]\nSo the sensitivity of the device is increased. 11]\n|",
+      "marking_scheme_images": [
+        "images/q174_ms.png"
+      ]
+    },
+    {
+      "id": 175,
+      "type": "long",
+      "year": "HKCE 2005 Paper 1-9",
+      "question": "bulb to be connected to a\ne data-logger\ncell Af\n£ (Mea, ti\n. Ge =\"Sp)\nFigure 1 ss - SS\nswitch voltage sensor\nIris uses the apparatus shown in Figure 1 to study the lifetime of AA-size cells for lighting up a bulb. She connects a cell and\na switch to the bulb and uses a voltage sensor to measure the voliage across the bulb.\n(a) Draw acircuit diagram to illustrate how the apparatus is connected. Use the symbol @) to denote the voltage sensor.\n(3 marks)\n|\noO\n7. (b) Iris conducts the experiment for a zinc-carbon cell, an alkaline cell and a lithium cell separately. Figure 2 shows the\nvariation of the voltage across the bulb with time for the cells. The bulb will light up as long as the voltage across it is\nabove 0.6 V.\nVoltage /V\na ee ee\nORAL ime SA\nFigure CNRS LEE EL |\nPiNe ib ED? i debe bale ba\nee Ge ee Oe eee cee\nLobo we i bof a; Gog bog bo aM ne a |\nrigecabineelIN\nbid) | OMABRR LN\ney A ee ee ee ee, yogi\n0 1 2 3 4 5 6 7 8 9 10\nTime / hour\nH (i) A salesman claims that the lifetime of a lithium cell for lighting up the bulb is five times that of an alkaline cell.\nDetermine whether the claim is correct or not. (2 marks)\nGi} The prices of the three types of cells are shown in the Table below.\nType of cells Price per cell\n|\n|\n|\nWhich type of cells is the best buy, in terms of the cost per hour for lighting up the bulb ? Show your calculations.\n(3 marks)\nSS\ner\n|\nKr OSS SF POO S88 ea",
+      "images": [
+        "images/q175a.png",
+        "images/q175b.png"
+      ],
+      "marking_scheme": "(a)\n|\n|\n|\n|\n< Cell, switch and bulb in series > eg]\n< Bulb and sensor in parallel > 0\n< Correct circuit symbols > (1]\n|\nSh ee ee\n~~ |\n; ; : ‘\n: q D\n, 7 (b) @ lifetime of lithium cells = 8.2 hours <accept 8 to 9 hours >\nlifetime of alkaline cells = 4.4 hours <accept 4 to 5 hours > f1]\nsince 82 = 1.96 # 5\n44\nso the claim is not correct. 1]\nGi) Lifetime of the cells ; 30)\nzinc-carbon = 1.4 hours <accept 1.3 to 1.5 hours>\nalkaline = 4.4 hours <accept 4.4 to 4.5 hours >\nlithium = 8.2 hours <accept 8.2 to 8.3 hours >\nCost per hour for zinc-carbon celis = = = $1.07 <accept 1.09 to 1.15> fi]\nCost per hour for alkaline cells = 4 = $0,864 <accept 0.84 to 0.86>\nCost per hour for lithium cells = = = $3.05 <accept 3.01 to 3.05>\n2\nSo alkaline cells are the best buy. 1",
+      "marking_scheme_images": [
+        "images/q175_ms.png"
+      ]
+    },
+    {
+      "id": 176,
+      "type": "long",
+      "year": "HKCE 2006 Paper 1- 11",
+      "question": "hint HiRee ae ts Sat y\nlow voltage power supply Way ose f Niesaen i 5 ae iY\n(with negligible internal resistance) JRE Ok Geen RS |\nWebs Abort\nWe is Rete epee ch\nese\na SCE Aah\nswitch i Ergun ae\nvariable UESy Saas ees)\ntesistor Ree ea aay light bulb ae33 at\nih rien ammeter\n: sealed box\nF A teacher gives Jane a sealed box in which a light bulb is connected to a variable resistor. The teacher asks Jane to find out\nhow the bulb and the variable resistor are connected together inside the sealed box. Jane then sets up a circuit as shown in\nthe above Figure. She reduces the resistance R of the variable resistor and records the changes as shown in the below Table.\nData: Voltage of the power supply = 3 V\nInitial value of R = 15.Q Initial ammeter reading = 2.6 A\nFinal value of R = 52 Final ammeter reading = 3.0 A\nObservation: Brightness of the bulb remains unchanged\n(a) (i) Jane correctly concludes that the variable resistor and the bulb are connected in parallel inside the box. Give a\nreason to support Jane’s conclusion. (1 mark)\nGi) Draw a circuit diagram to illustrate how the apparatus shown in the above Figure are connected, including the\ncomponents inside the box. Use the symbol — o— to denote the low voltage power supply. (2 marks)\n(iii) Using the data in the above Table, find the resistance of the bulb. (3 marks)\n(b) Jane’s classmate Mary conducts the same experiment by replacing the low voltage power supply with two 1.5 V dry\ncells which are connected in series. If the internal resistance of the dry cells is not negligible, explain why the brightness\n\\ of the bulb decreases when R is reduced. (3 marks)\n|\nCC\n’\n|\nA a :\nEM? : Electric Circuits\n|\n8. (c)_ The teacher asks Mary, “What happens if the variable resistor is set to zero 2”\n“The light bulb will burn out,” Mary answered.\nExplain whether Mary’s answer is correct. (2 matks)",
+      "images": [
+        "images/q176a.png",
+        "images/q176b.png"
+      ],
+      "marking_scheme": "(a) G) Since the brightness of the bulb is unchanged,\nthus the voltage across the bulb is unchanged when the resistance of the rheostat is reduced. [i]\nGi)\n+ 7\ni\nea\n(A)\n~<rheostat and light bulb in parallel > ty\n<all the symbols and connections correct > 0\n|\n(iii) Initial resistance of R = 15.0 <OR> Final resistance of rheostat = 5\nCurrent through R= Fa =02A Current through R = 2 = 0.6A |\n3}\nCurrent through the bulb = 2.6~0.2 = 24A Current through the bulb = 3-0.6 =24A 1\nResistance of the light bulb = a = 1252 1]\n2.\n'\n|\n8 (b)_ When the resistance R decreases, the current through the dry cells increases, 0]\n|\nThe voltage across the internal resistance of the dry cells increases, |\nThus, the voltage across the light bulb decreases. {1} =\nTherefore, the brightness of the bulb decreases.\n(c) Mary is not correct 0] =\nReason : (ONE of the following) eal\n%* since the light bulb is shorted\n%* since there is no current flowing through the light bulb\n%* since the voltage across the light bulb is zero",
+      "marking_scheme_images": [
+        "images/q176_ms.png"
+      ]
+    },
+    {
+      "id": 177,
+      "type": "long",
+      "year": "HKCE 2007 Paper I-7",
+      "question": "cH\n-O-—_®\n(y)\ni}\nA teacher conducts an experiment to study the energy conversion of a filament light bulb. A simple circuit is connected as\nshown in the above figure and the bulb is immersed into 0.09 kg of oil inside a foam cup as shown below. The bulb is lighted\nup for 300 s, and the temperature of the oil is increased from 20°C to 42°C.\n|\nth te\nfoam cover Semone\nfilament light bulb\noil foam cover\nIn the experiment, the ammeter and voltmeter readings are 1.4 A and 12 V respectively. The specific heat capacity of the oil\nI is 2100 J kg °c,\n(a) Calculate the energy absorbed by the oil. (2 marks)\n(b) Describe the energy conversion when a current passes through the filament light bulb. (1 mark)\n(c) @ Estimate the amount of energy that is converted into light energy in the experiment, and state ONE assumption =\nmade in your calculation. (4 marks)\n(ii) Hence, determine the percentage of electrical energy consumed by the filament light bulb that is converted into\nlight energy. (2 marks)\n|\nee\n‘\nT |\nEM? : Electric Circuits",
+      "images": [
+        "images/q177a.png",
+        "images/q177b.png"
+      ],
+      "marking_scheme": "(a) E= meAT ea]\n= (0.09) (2100) (42 - 20)\n= 4158] = 4160] (1\n(b) Electrical energy changes to heat and light energy. 1\n<OR>\nElectrical energy changes to internal energy. e3]\n<OR>\nElectrical energy changes to heat. a5]\n(©) @ P=VI= (12)(1.4) = 168 W (y\n|\nElecizical energy: E = Pt = (16.8) (300) = 50407 (1\nLight energy = 5040 — 4160 = 8803  <accept 5040-4158 = 882J> f]\nAny ONE of the following : 11]\n%* No energy lost to the surroundings,\n* The voltmeter is ideal.\n%* ~The resistance of the connecting wires is negligible.\n; Gi) Percentage = 880, 100% < accept Be 100% > fy\n5040 5040\n= 17.5% 11] 7\n|\n|"
+    },
+    {
+      "id": 178,
+      "type": "long",
+      "year": "HKCE 2009 Paper I- 6",
+      "question": "Using the apparatus shown in the figure below, describe the procedures of an experiment to study how the resistance of a\nnichrome wire depends on its thickness. (4 marks)\n~ REA RP STE a a EEA DS ON Te\nSC SERS ea can ee npaneac Sl ear alam cet SS\nos Neem iammeter ae as iio .\nTet ae aor inpSte ka 1°\" Parca ag eee to, Cae\noe a en a ee oe 2) ae\n~ eclanas ai se ait Ni Pa vianst teas Riis eur ek aeons i CAPSS St eaeeeairast\nPOP SH y\"(/ SEMIN pete cs «iia AR eee RE ss. EIS Oa ae\nPisin: WE coi Rar erat 0 26 i thin nichrome wire ia 2 Sepang\nices aan <2 Ce ACA anon eats Sates I IRs REPRE Be oe qactlanan ieee tetas\nales ap Mmm rr 42 Cone aparece uasi t ee Patient |S itny We ot\npbattery VADIGS 205, DET ermine cue Ars ase artes me adie Sena\nTs SE cvowodil CTEM cae Un PRS tear racic oe Sai WR UDR REL EA\nA Beeicrocodile clips awit sa pul pages cpp FEN aati uinaet\nDrees aaa ee a be actos a i are a eet “Aa, REST Ain\nisa: ). Cie SCAU MERE PY Sut Tacs oRy arene tote ol > i eak accel\nSa imeem Oe sie ciel AA mM ae Pa he fe At (RRR) CRRA ea\noe | Senupeeee ce ee i Hits ih aa FEE) . NEI\nDe Sus Miabnto trios I2 c.g, op sepa geeieeanars thick nichrome wire }:c QMS Crogan ia ana\nRTT Goud Pi cacrrpanercieay >, di\nSG RO O52 GREE SURG CASTER Yoo OE a\nSN ————————\nSSS eee\".\neee",
+      "images": [
+        "images/q178.png"
+      ],
+      "marking_scheme": "Connect the two crocodile clips across a certain length of the thin nichrome wire. (1)\nRecord the ammeter reading. {1]\nRepeat the experiment using the thicker nichrome wire of the same length. [1]\nThe ammeter reading should be larger, showing that the resistance of the thicker wire is smaller. (1)\n-\nA"
+    },
+    {
+      "id": 179,
+      "type": "long",
+      "year": "HKCE 2011 Paper I-5",
+      "question": "Jane wants to find the resistance of a resistance wire by measuring the voltage across and current through the resistance\n(a) As shown in Figure (a), Jane has connected the resistance wire in series with a battery, an ammeter, a switch and a\nvariable resistor, Add a voltmeter (@) in Figure (a) to complete the circuit. (1 mark)\nFigure (a)\n= | (b) After the teacher has checked the circuit, Jane performs the experiment.\n{i) The ammeter reading in a certain trial is shown in Figure (b). In this setting, the maximum current that can be\n- measured by the ammeter is 1 A. What is the reading shown ? (1 mark)\nCi seaeaaa MRR Een SCT Cn 5\nZoyel a Ls a\npire) le Ri Nl | H\nie eames:\nFigure (b) RE A l\npec ag\n} Ammeter reading =\nEEE\n| DSE Physics - Section D : Question PD - EM2-Q/13\nJL. (bv) (ii) Measurements are repeated with different settings of the variable resistor. The Table shows the data obtained.\n|\n|\n!\nPlot a graph of voltmeter reading against ammeter reading in the Figure below. Use a scale of 1 cm representing\n1Vand0.1 A.\neee eer EEE ERECT\nEDGER Ueued;oeecevestcceecGr sett eeed GaSnaGtSGEICEEE\nLi ‘4 Lt a) it m 3-14\nAEEEESEEgEEEEE ctor ccesssss MRnnLEEEETEEEEEEEGES\nCree H + pean sone\nshan rl fH eeceneee Hy ‘a\nit lj eoherfede chek jg Jobb\nEEE eee ee ee ESE\nSe\nfiihads bakbol\nEREeee ae teen ee\n} i t Ht + cece ; + + H\nLer Reeeseoseteagcm fone a a\nae\nTARR AR HORRRRR HR BEERS ea\nEE EEE\na ie\nFeb 06 35 BE A AEE rt\nEEE eee ECE eee EEE EE\nFane aE EER rH coo coCaeRRER RED\nOe em ry] at\nececracre Guenawanke tt abo HE nnaES\nRanee RRGRanaeheneana Ganeaeneeanaae\nHct nea BEE EEE EEE ERE EEEH\n(iii) From the graph plotted in (b) (ii), find the resistance of the resistance wire. (2 marks)\n|\neee\n|\n|\n(c) Now the resistance of a filament light bulb is studied using the same experimental setup. The voltage-current graph\nobtained is shown in Figure (c). Explain why the graph is not a straight line. (2 marks\n)\nv\n|\nFigure (c)\n7\nLeen cn cnn n cnn ae nenen eee eeneene |\n'\n. : 2",
+      "images": [
+        "images/q179a.png",
+        "images/q179b.png",
+        "images/q179c.png",
+        "images/q179d.png",
+        "images/q179e.png"
+      ],
+      "marking_scheme": "(a)\n= I lI\n<The voltmeter is connected in parallel across the resistor only. > [1]\n(b) @ Reading = 0.32 A 1]\nGi)\nvVIV\nAH aa Peay.\neee GeEEeC Ee EEREREEEGEH|\nHE cuEseeatereatott\n: ae\naoe H LH ote He ert it anes poe\nEREtiitrt etter et ere\nHEEEEEEEEEEEEE SEE EEE i\nae\nEE EEE TET\nHEE FEE HEE HH nantes Becta\nFoden am\n(Ee Ee aree ee egeteee Ese\nEre Hee eee EET\ni ae be cai He HE :\nPee ae at ieeiiaet teal\n2 EEE EeePC EEE\nEE ee ect e erect\nLa ofthe tutatdubet ddd ttt ped tape oho\n, EE\nGaia feosaeesuittnae a cue RaeSueaeen anes A\ne 02 0.4 0.6 08\n- < Correct labels with units and correct scale > (\n. } < Data points plotted correctly > (1)\n= < Best-fitted straight line drawn > Q]\n(ii) R = slope of the straight line fl}\n= 3 = 6.670  <Acceptable range of R : 6.36 — 6.83 Q> 1)\n(c) As the temperature of the filament increases with the current, (yj\nits resistance increases with the temperature, [i] -",
+      "marking_scheme_images": [
+        "images/q179_ms_a.png",
+        "images/q179_ms_b.png"
+      ]
+    },
+    {
+      "id": 180,
+      "type": "long",
+      "year": "HKAL 1995 Paper [-8",
+      "question": "er\nwe\nThe above circuit is employed to measure the e.m.f., ¢, and the internal resistance, r , of a dry cell, Assume that the voltmeter\nand the ammeter used are ideal.\nvVIV\nLES txena Cined Sees fenea Cane ERExe Caney erEEs\na\nee\n1.2 ee Ree te\nHtc nas a\neee\nPanan WRuer Geet Eeeee Fetes Seeee CnaRS\n08 Rpaes caer canes 4 benne Gnone sgnee\ni\nae Faces SEagritans ee eH apne pera\nPe\n‘ee\nrut itetucepsgest EP an\ncans\nffaee SER ESHEEEG SugeCSuESTSSLOE Sent 2 Mae gO\noO 100 206 300 400\nThe voltmeter readings, V, and the ammeter readings, /, obtained for different rheostat settings are used to plot the above\ngraph.\n(a) Express V in terms of ¢, J andr. (1 mark)\na\n|\n(b) Hence deduce from the graph the e.m_f. and the internal resistance of the cell. (2 marks)\na  e\n|\n|\n————————$$$———\nee\nF —\n|\n|",
+      "images": [
+        "images/q180a.png",
+        "images/q180b.png"
+      ],
+      "marking_scheme": "(a) «= V+Ir\n“ We-Irte fi]\n(b) @ = y-intercept = 1.6V t\nr= -slope = 40 (i)"
+    },
+    {
+      "id": 181,
+      "type": "long",
+      "year": "JUKDSE 2013 Paper IB - 10",
+      "question": "(a) In the circuit shown in the below Figure, a 12 V battery of negligible internal resistance is connected with a thermistor R ~\nand a resistor of resistance 120 2. The graph shows the variation of the thermistor’s resistance with temperature,\nThermistor’s resistance 7\nes\nEEE EEE EEE EERE\n\\ CCC OCC Cece cee reer\nCOCO Cece\noe APEC EEE PE\nBEE EEE EERE EEE EEE\nCEC CECE Ce eee eee eee\na CACC OCC CCE eee reer\nH R 200 RCE\n~ COACCE ECE\n= 8 ECeNeEEEereeeee eee\n12 ¥V — 5 COCO\nA & is0 SORER CORSE SSSR SRS\n& BEER EEE EERE EEE\nta COCCCERE CCC eee\n3 COCO CCC eee\n4 GECCCCS CCE eee eee\nH 1202 100 -- EEE SEC\n} CeCCC CCS CCC\nACESS eee\nB EEEEEE EEE HERR\n50 BEERS\nCCC CCC CCCs\neee\nCCE CeCe cerce eee ererr\nCCC CCE\n9 --CCO COCO}\n0 10 2» 30 40 50\nTemperature /°C\n|\n(i) Find the resistance of the thermistor R at 25°C. (1 mark)\n(ii) Whatis the potential difference Vay across A and B at 25°C ? (2 marks)\n()\n|\n“\n2 —— A\n5 —\nKelly wants to confirm the above calculation by measuring Vag using a voltmeter of about 1 kQ resistance. She\nfinds that the reading registered is slightly different from the value found in (a) despite making careful measurements.\nExplain why this is so. Suggest how the accuracy of the measurement could be improved. (3 marks)\nee\na a\nfi a ees\nee eee\na ee eS |\n|\n_B © &\nR\nrv A\nTo\n23 12029 electronic\nswitch\nB\nThe potential difference Van is used to drive an electronic switch connected across AB to turn on a fan if\ntemperature rises above a certain value such that Vay is 6.0 V or above. Using the information provided in the\ngtaph, find the minimum temperature needed to keep the fan on. Show you working. (2 marks)\nGi)\nil\nRy\nTo\nelectronic\nswitch\n—_—————2\nWithout using additional components, complete the new circuit diagram below to illustrate how the circuit can be\n~ \\ modified to turn on a heating device when temperature falls below a certain value. Explain the action of the circuit,\nNo calculation is required, (3 marks)\nSeen ee ee ene ee\n|\neee eee eee\n|\n|\n|",
+      "images": [
+        "images/q181a.png",
+        "images/q181b.png",
+        "images/q181c.png",
+        "images/q181d.png",
+        "images/q181e.png"
+      ],
+      "marking_scheme": "(a) (i) R= 802 (1)\n(i) Yan = 12 x —120_ tt]\n120+80\n=72V UJ\n(b) As Ry and 120 Q are in parallel, their equivalent resistance is smaller than 120 Q. {]\nTherefore, the voltage shared across AB is smaller than that expected. aa\nThe accuracy can be improved by using a voltmeter with resistance much higher than 120 Q. (1)\n(c) (i) Vas =6V\n“Ve = 12-6 =6V\n“R= 1209 1]\nMinimum temperature is 16°C |< accept 15 to 16 °C > (1)\nGi)\n120.2\n2Vv——\nTo\nR electronic\nswitch\n< circuit diagram : 120 Q and R are interchanged > inal\nWhen temperature falls below a certain value, resistance of R increases. Q]\nHl Voltage across & increases to 6 V or above, the heating device is then turned on. (2)\n144, @ @ = Cirevitl: R = 10kQ\nEquivalent resistance = * = 5kQ\n|\nV=6x 2 ]\n5+10\nply; 0\nT |\n{",
+      "marking_scheme_images": [
+        "images/q181_ms.png"
+      ]
+    },
+    {
+      "id": 182,
+      "type": "long",
+      "year": "HKDSE 2016 Paper IB-7",
+      "question": "(a) The circuits in the above Figure each contains two resistors connected in series with a 6 V battery of negligible internal\nresistance, The resistors in circuit I are 10 kQ each while those in circuit II are 100 Q each.\n6 i 6 i\ncircuit I circuit II\n10kQ 10 kQ 1002 100 Q\nRy =10kQ Ry = 10k\nA voltmeter of internal resistance Ry = 10 KQ is used to measure the potential difference across one of the resistors as\nshown,\n(i) What would be the respective voltmeter readings ? (3 marks)\nee ee\nee eee\n—— eee\n(ii) In fact, the potential difference across each resistor before connecting the voltmeter is 3 V in both circuits, Explain.\nwhy this voltmeter gives a relative inaccurate value for circuit J. Hence state the general principle of selecting a\nsuitable voltmeter for such measurement. (2 marks)\n|\nee ee\n(b) Circuit III shows a possible method for measuring resistance using a voltmeter and an ammeter. The internal resistance\nfor the voltmeter and the ammeter are Ry and Ra respectively and their readings Vi, and Jm give the measured resistance\nRy = Lo, The true resistance value of the resistor is R.\nLn\n|\ncireuit I Ry (V)\n+)\n|\n() State which reading(s), Vm, Jm or both, do(es) NOT give the irue voliage across the resistor and/or the true current\npassing through the resistor. Hence write down an equation relating Ra, Rm and R, (2 marks)\n(ii) Find the percentage error associated with Rm when measuring the resistance of this resistor.\nGiven: Ry = 10kQ, Ra=1 QandR= 109. (2 marks)\n—<$<$<$<$<$<$<< LL a\n— |\n: : ;",
+      "images": [
+        "images/q182a.png",
+        "images/q182b.png"
+      ],
+      "marking_scheme": "() @) Cirouit I: R = 1000\nEquivalent resistance = ch + ty = 99.01 2\n100 10000\ny=6x 2901\n99.01+100\n= 2.985 V  <accept2.99 V> <accept3 V> {]\n(ii) In circuit I, the resistance of the part of circuit decreases significantly after the voltmeter is connected. a3]\nOR\nIn circuit I, the resistance of the voltmeter is comparable to the resistance of the resistor in parallel, 1\n{ Resistance of voltmeter should be much higher than the resistance of the resistor connected in parallel. [1]\n(b) (i) Vn does not give the true voltage for the resistor. (y\nRn = R+Ra (1)\nGi) For cireuit III:\nRn = 1Wt1 = 112\nPercentage error = 1-10 | 100% f]\n160\n= 10% icy"
+    },
+    {
+      "id": 183,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 8",
+      "question": "A student uses the following apparatus to measure the resistance of a tungsten filament light bulb,\na battery, a switch, a variable resistor, an ammeter, a voltmeter, a light bulb\n(a) Figure 1 shows an incomplete circuit for the experiment. The ‘+’ symbol represents the positive terminal of the\nammeter.\nUse suitable circuit symbols to complete the circuit, and mark the positive terminal of the volimeter with ‘+’. (3 marks)\ngS\nFigure £ ) )\nThe table below and Figure 2 show the results obtained.\nVoltage across the lightbulb V/V [| 0 | 01 | 02 | 03 | 04 | 05 | 10\n[Current //mA | 76 | 2 | 126 | 133 | 139 | 170\n300 eee ee\nSEASUesPeuOneucecnespecescucer tice:\n_ pages fee ganas faa Beam pee eeene\nSHecoeiietcasiteooscectatites a4\n4 bes cHsee ee cat EERE ff Eee\nRal hueee upon LE jadob geene sebebked aguen\n/ Fi 2 m 150 oa\n= g CECE ECEEEE EEE SEE CELE EEE PEE EE\n100 COCO ee\nEA 0 Oe 8\nPee cecdseece ceececectsccesdsdueecegad\na\nj 0 05 #10 $15 20 25 3.0 3,5\nVoltage across the light bulb V/V\n{b) Briefly explain the variation of the resistance of the light bulb with the voltage across the light bulb. (2 marks}\n* ’ —_—=— — = — ——\n: r .\n15. (c) The student ciaims that since the resistance of the light bulb is not a constant, the equation R = V/J cannot be used to\ncalculate the resistance of the light bulb. Briefly explain why his claim is wrong. (1 mark)\n(d) Determine the resistance of the light bulb at ¥= 0.1 V and 2.5 V. (3 marks) =\n(e) Itis given that the cross-sectional area of the tungsten filament in the light bulb is 1.66 x 10-9 m’, and the resistivity of\ntungsien at room temperature is about 5.6 x 10° Q m. Estimate the length of the tungsten filament in the light bulb\nusing the appropriate resistance found in (d).. ( marks)\nte\nee ee\n|",
+      "images": [
+        "images/q183a.png",
+        "images/q183b.png",
+        "images/q183c.png"
+      ],
+      "marking_scheme": "(a)\nLt\n@\nmall Zz\n*W\n|\n< correct symbols of light bulb, voltmeter and variable resistor (rheostat) > (1\n< correct positions of the components > ea]\n<correct positive terminal of the voltmeter > [1]\n(b) As the voltage across the light bulb increases, temperature of the light bulb increases, (1]\n) thus ifs resistance increases. fly\n(©) R= ¥ is the definition of resistance. Q]\nrf\nIt can be applied to all conductors even if the resistance is not constant.\n'\ni\n5. @ Aroiv:r= 9! -1329 WJ\n76x10\"\nASV: R= —25 _= 100 21 s\n250x107 f\n(e) Atroom temperature, resistance is 1.32 Q. [II .\nt\nBy R= p—\niy o\n2. (1.32) = (5.6 * 107%) — aa\n(1.66x10\"}\n“ €= 0.0391 in < accept 0.039 m> (]",
+      "marking_scheme_images": [
+        "images/q183_ms.png"
+      ]
+    },
+    {
+      "id": 184,
+      "type": "long",
+      "year": "AKDSE 2019 Paper-IB-7",
+      "question": "‘You are provided with a battery (of fixed c.m.f. fand internal resistance r), a variable resistor (with several\nknown resistance values & ta be selected), a switch, a voltmeter (assumed ideal} and a few connecting wires.\n= ie\nZz +( ) =\n(a) With the aid of a circuit diagram, describes the procedure of an experiment to study how the terminal\nvoltage /' delivered by the battery depends on the resistance & connected to if State ONE precaution of .\nthe experiment. , (5 marks)\n(b) Describe the variation of Y with & and express ¥ in terms of & r and R. (2 marks)\n|\n|\n|\n— T |",
+      "images": [
+        "images/q184.png"
+      ],
+      "marking_scheme": "i\nSolution Remarks\n(a)\ni|\naA Correct circuit with correct symbol\n+ = 14 Correct polarity\n|\nternative circuit\n!\not]\n|\nV)-\nClose the switch and record comesponding V and 2 readings 1A\nAdjust the resistance 2 to Jowee/other value(s) and repeat the [14\nexperimant\n|\nPrecaution:\n+ Piret see the variable resistor to its mucdimum / a large 1A\nvalue Any\n~ Open the switch after cach measurement ONE\n~ Any reasonable answer\ner)\n¥,\n4) Terminal voltage ¥ delivered increases with increasing (loading) [1A Accept: cles nae.\nresistance 8 (or graphical representation) 5 a\nR “\nH y a :\na OR ¥ae go 1A\n0 +R\n| 4 “\ng\n|\n= = a sTOVICCR DY GSC. 1 |",
+      "marking_scheme_images": [
+        "images/q184_ms_a1.png",
+        "images/q184_ms_a2.png",
+        "images/q184_ms_b.png"
+      ]
+    },
+    {
+      "id": 185,
+      "type": "long",
+      "year": "HKDSE 2020 Paper 1B -8",
+      "question": "Figure 8.1 shows a simplified circuit of the lighting system of a car. Each of the taillights (7), 72), high\nheadlights (A), 42) and low-beam headlights (/,, £2) has resistance 30 Q, 2 Q and 3.Q respectively\ninternal resistance of the 12 V battery and the resistance of the fuse are negligible,\n- B\na a\nOO\n0a\ncure 8.1 .\n* : °\nSy\na A;\na 5) 1O1®\n30.2 € fuse ap:\n2V-=\nF D\nE\nWhen switch S| is closed and switch 5, is set at the position shown in Figure 8.1, only 7; and 7s as w\nH, and HH, are lit, The current drawn from the battery is at a maxinnuin in this setting.\n{a) Explain why £, and Ly are net lit. a\n(b) (i) What is the potential difference across the taillight T, 7 (im\ni) Indicate on Figure 8.1 the direction of current in each of the branches 4B, GB and BC. Which br:\ncarries the largest current 7 (3 ma\n{c) Calculate the power delivered by the battery and show that the equivalent resistance of the circuit\nslightly Jess than 1 Q in this setting, G mar\n(d) Based on your answer in {c}, explain whether a fuse rating of 15 A is suitable for this circuit er not.\n= (2 mar\neS aa",
+      "images": [
+        "images/q185.png"
+      ],
+      "marking_scheme": "(Marking scheme not included in PDF)"
+    }
+  ]
+}

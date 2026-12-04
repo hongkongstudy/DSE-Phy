@@ -1,0 +1,1669 @@
+{
+  "topic": "EM4 : Magnetic Field",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 33",
+      "question": "Which of the following will be deflected by a magnetic field?\n(1) Electromagnetic waves\n(2) A beam of electrons\n(3) A beam of protons",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "Charged particles will be deflected by a magnetic field. Electromagnetic waves contain no charged particles, whereas beams of electrons and protons are charged particles."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 32",
+      "question": "The figure shows two iron rods A and B suspended by two light strings so that they are close together. Their lower ends are inside a solenoid. When a current flows through the solenoid, what will happen to A and B?",
+      "image": "images/q2.png",
+      "options": [
+        "A. A: moves to the left | B: moves to the right",
+        "B. A: moves to the right | B: moves to the left",
+        "C. A: moves to the right | B: moves to the right",
+        "D. A: moves to the left | B: moves to the left"
+      ],
+      "answer": "A",
+      "explanation": "Both iron rods are magnetized in the same direction (both upper ends N-pole, lower ends S-pole). Like poles repel, so A moves to the left and B moves to the right.",
+      "marking_scheme_images": [
+        "images/q2_ms.png"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 28",
+      "question": "P and Q are two long parallel straight wires carrying currents as shown. What is the direction of the force on Q?",
+      "image": "images/q3.png",
+      "options": [
+        "A. to the left",
+        "B. to the right",
+        "C. out of this page",
+        "D. into this page"
+      ],
+      "answer": "B",
+      "explanation": "Two parallel currents flowing in opposite directions repel each other, so the magnetic force on Q is to the right."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 33",
+      "question": "Two close, long, parallel, straight metal wires X and Y form part of the circuit shown above. X and Y",
+      "image": "images/q4.png",
+      "options": [
+        "A. attract each other.",
+        "B. repel each other.",
+        "C. first repel and then attract each other.",
+        "D. first attract and then repel each other."
+      ],
+      "answer": "B",
+      "explanation": "Currents in X and Y always flow in opposite directions, so they repel each other."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 32",
+      "question": "The figure shows the path of an electron in a magnetic field PQRS. What should be the direction of the magnetic field?",
+      "image": "images/q5.png",
+      "options": [
+        "A. PQ",
+        "B. QR",
+        "C. into the paper",
+        "D. out of the paper"
+      ],
+      "answer": "C",
+      "explanation": "A downward magnetic force acts on the electron. Since conventional current is opposite to electron velocity (to the left), by Fleming's left-hand rule, B points into the paper."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 31",
+      "question": "In the figure shown above, a copper rod is suspended horizontally by two insulating threads AB and CD, and the direction of the magnetic field is into the paper. What happens when the switch of the circuit is closed?",
+      "image": "images/q6.png",
+      "options": [
+        "A. The copper rod will move into the paper.",
+        "B. The copper rod will move out of the paper.",
+        "C. The tension in each thread is decreased.",
+        "D. The tension in each thread is increased."
+      ],
+      "answer": "C",
+      "explanation": "Current flows from B to D and B-field is into the paper. By Fleming's left-hand rule, an upward magnetic force acts on the copper rod, so the tension in each thread decreases."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 32",
+      "question": "Two long parallel wires AB and CD are connected to batteries as shown in the figure. The force acting on CD is",
+      "image": "images/q7.png",
+      "options": [
+        "A. in a direction to the left.",
+        "B. in a direction to the right.",
+        "C. in a direction out of the paper.",
+        "D. in a direction into the paper."
+      ],
+      "answer": "B",
+      "explanation": "Current in AB flows from B to A, and in CD from C to D (opposite directions), so they repel and the force on CD is to the right."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 33",
+      "question": "A small compass is placed near a long current carrying wire. In which of the following diagrams is/are the compass needle pointing in the correct direction?\n(1) Compass above the wire\n(2) Compass below the wire\n(3) Current flowing out of paper",
+      "image": "images/q8.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "By the right-hand grip rule: in (1) needle should point upward; in (2) B-field below the wire is downward (correct); in (3) needle should point upward."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 35",
+      "question": "A motor lifts a load of 40 N vertically upwards at a steady speed of 0.2 m s^-1. The voltage applied to the motor is 12 V and the current drawn is 2 A. Find the efficiency of the motor.",
+      "options": [
+        "A. 12%",
+        "B. 16.7%",
+        "C. 33.3%",
+        "D. 66.7%"
+      ],
+      "answer": "C",
+      "explanation": "eta = P_out / P_in = (F * v) / (V * I) = (40 * 0.2) / (12 * 2) = 8 / 24 = 33.3%."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 33",
+      "question": "The diagram shows three long straight wires X, Y and Z. X and Y carry currents flowing into the paper while Z carries a current flowing out of the paper. The currents are all equal in magnitude. What is the direction of the resultant force acting on X?",
+      "image": "images/q10.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "B",
+      "explanation": "Z and X have opposite currents (repulsion -> force to the right). Y and X have same-direction currents (attraction -> downward force). Resultant force is along Q."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 31",
+      "question": "Which of the following involve(s) the application of electromagnets?\n(1) An electric bell\n(2) A telephone receiver\n(3) A moving-coil loudspeaker",
+      "options": [
+        "A. (3) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Electric bell and (2) telephone receiver use electromagnets. (3) Moving-coil loudspeaker uses a permanent magnet and a current-carrying coil."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 34",
+      "question": "The above diagram shows a simple electromagnet. Which of the following can increase the strength of the electromagnet?\n(1) Decreasing the resistance of the variable resistor.\n(2) Replacing the soft iron core with one made of steel.\n(3) Replacing the battery with a 50 Hz a.c. source.",
+      "image": "images/q12.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Decreasing resistance increases current and field strength. (2) Steel is harder to magnetize than soft iron. (3) a.c. reverses field direction."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 35",
+      "question": "Two long insulated wires carrying equal currents are placed perpendicular to each other on a table as shown in the figure. The points P, Q, R and S are all of equal distances from the wires. At which point(s) is the resulting magnetic field pointing out of the paper?",
+      "image": "images/q13.png",
+      "options": [
+        "A. P only",
+        "B. Q only",
+        "C. R only",
+        "D. S only"
+      ],
+      "answer": "B",
+      "explanation": "Vertical downward current gives B out of paper at Q and R. Horizontal rightward current gives B out of paper at P and Q. Thus both point out of paper at Q."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 31",
+      "question": "A motor is connected in series with a 10 Ω resistor and a 12 V power supply as shown. If the current in the circuit is 0.5 A, find the power consumed by the motor.",
+      "image": "images/q14.png",
+      "options": [
+        "A. 3.5 W",
+        "B. 5 W",
+        "C. 6 W",
+        "D. 7 W"
+      ],
+      "answer": "A",
+      "explanation": "Power supplied = 12 * 0.5 = 6 W. Power dissipated in 10 Ω resistor = 0.5^2 * 10 = 2.5 W. Power consumed by motor = 6 - 2.5 = 3.5 W."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 32",
+      "question": "The above diagram shows the cross-section of three parallel straight wires X, Y and Z. X and Y carry currents flowing out of the paper and Z carries a current flowing into the paper. What is the direction of the resultant force acting on Y?",
+      "image": "images/q15.png",
+      "options": [
+        "A. towards the left",
+        "B. towards the right",
+        "C. upwards",
+        "D. downwards"
+      ],
+      "answer": "A",
+      "explanation": "X and Y attract (force on Y to the left). Y and Z repel (force on Y to the left). Net force on Y is towards the left."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 36",
+      "question": "The figure shows an electromagnet which is used to pick up iron objects. Which of the following can increase the strength of the electromagnet?\n(1) increasing the number of turns of the coil\n(2) reducing the resistance of the variable resistor\n(3) replacing the battery with a 12 V a.c. power supply",
+      "image": "images/q16.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) More turns and (2) larger current increase electromagnet strength. (3) a.c. reverses polarity periodically."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 32",
+      "question": "P, Q and R are three parallel straight wires carrying equal currents flowing out of the paper. R is equidistant from P and Q. What is the direction of the resultant force acting on R by P and Q?",
+      "images": [
+        "images/q17.png",
+        "images/q17_opts.png"
+      ],
+      "options": [
+        "A. right",
+        "B. left",
+        "C. up",
+        "D. down"
+      ],
+      "answer": "D",
+      "explanation": "Same-direction currents attract. Both P and Q attract R, so the resultant force on R is downward.",
+      "marking_scheme_images": [
+        "images/q17_ms.png"
+      ]
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 37",
+      "question": "Two compasses P and Q are placed near the poles of an electromagnet as shown above. In which of the following diagrams are the north poles of the compass needles pointing in the correct directions?",
+      "images": [
+        "images/q18.png",
+        "images/q18_opts.png"
+      ],
+      "options": [
+        "A. P: down | Q: up",
+        "B. P: down | Q: down",
+        "C. P: up | Q: up",
+        "D. P: up | Q: down"
+      ],
+      "answer": "D",
+      "explanation": "By the right-hand grip rule, P is near a North pole (needle points away, i.e. upwards) and Q is near a South pole (needle points towards it, i.e. downwards)."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 30",
+      "question": "David wants to design a battery-powered toy car. Which of the following circuits should he use?",
+      "image": "images/q19_opts.png",
+      "options": [
+        "A. Circuit A",
+        "B. Circuit B",
+        "C. Circuit C",
+        "D. Circuit D"
+      ],
+      "answer": "A",
+      "explanation": "B and D use an a.c. supply instead of a battery. C shorts the battery when the switch is closed. A connects the battery, switch, and motor in series."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 34",
+      "question": "Two parallel straight wires P and Q carry equal currents flowing into the paper. A compass is placed at a point R where PR = QR. In which of the following diagrams is the north pole of the compass needle pointing in the correct direction? The effect of the Earth's magnetic field may be ignored.",
+      "images": [
+        "images/q20.png",
+        "images/q20_opts.png"
+      ],
+      "options": [
+        "A. left",
+        "B. right",
+        "C. up",
+        "D. down"
+      ],
+      "answer": "B",
+      "explanation": "The vector sum of B_P and B_Q at R points to the right, so the compass needle points to the right.",
+      "marking_scheme_images": [
+        "images/q20_ms.png"
+      ]
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 22",
+      "question": "Which of the following diagrams shows the magnetic field pattern formed around a flat circular current-carrying coil, in the plane as shown above?",
+      "images": [
+        "images/q21.png",
+        "images/q21_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "A",
+      "explanation": "By the right-hand grip rule, the magnetic field lines at the centre of the loop point into the loop, matching A."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 23",
+      "question": "The figure shows a simple motor. Which of the following changes can increase the turning effect of the coil?\n(1) using a stronger magnet\n(2) reducing the resistance of the rheostat\n(3) using a coil with a smaller number of turns",
+      "image": "images/q22.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Stronger magnet increases B, increasing turning effect. (2) Lower rheostat resistance increases current I, increasing turning effect. (3) Fewer turns decreases turning effect."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 36",
+      "question": "The diagram shows a home-made device which can produce sound. In the device, a magnet is fixed to the base of a plastic cup. When a signal passes through the coil, the base vibrates to produce a sound. Which of the following methods can make the sound louder?\n(1) using a stronger magnet\n(2) inserting a copper rod into the coil\n(3) increasing the number of turns in the coil",
+      "image": "images/q23.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) Stronger magnet and (3) more turns increase the magnetic force. (2) Copper is non-magnetic and does not increase the magnetic field."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 19",
+      "question": "Two parallel wires carry equal currents flowing in the same direction. Which of the following statements are correct?\n(1) The magnetic forces acting on the two wires form an action-reaction pair.\n(2) The two wires attract each other.\n(3) If the directions of the current in the two wires are both reversed, the wires will repel each other.",
+      "image": "images/q24.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) and (2) are correct. (3) Reversing both currents keeps them in the same direction, so they still attract."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 42",
+      "question": "The above figure shows a rectangular loop of wire carrying a steady current I. The rectangular loop can rotate freely about PQ. If a uniform magnetic field to the right is applied, which of the following is correct?",
+      "image": "images/q25.png",
+      "options": [
+        "A. Resultant magnetic force: non-zero | Rotation: clockwise",
+        "B. Resultant magnetic force: non-zero | Rotation: anti-clockwise",
+        "C. Resultant magnetic force: zero | Rotation: clockwise",
+        "D. Resultant magnetic force: zero | Rotation: anti-clockwise"
+      ],
+      "answer": "C",
+      "explanation": "The forces on the two vertical sides are equal and opposite (into and out of paper), so resultant force is zero, creating a clockwise couple as viewed from Q.",
+      "marking_scheme_images": [
+        "images/q25_ms.png"
+      ]
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 43",
+      "question": "A compass is placed inside an air-cored solenoid XY which is connected to a d.c. supply with terminals P, Q as shown. If the end X of the solenoid behaves as magnetic north pole, what are the polarity of the terminal P and the direction in which the north pole of the compass needle points? (The tip of the arrow represents the north pole of the compass needle.)",
+      "images": [
+        "images/q26.png",
+        "images/q26_opts.png"
+      ],
+      "options": [
+        "A. Polarity of P: + | Compass: left",
+        "B. Polarity of P: + | Compass: right",
+        "C. Polarity of P: - | Compass: left",
+        "D. Polarity of P: - | Compass: right"
+      ],
+      "answer": "C",
+      "explanation": "Since X is N-pole, by right-hand grip rule current flows from Q (+) to P (-), so P is (-). Field inside solenoid points from S to N (to the left), so compass points left.",
+      "marking_scheme_images": [
+        "images/q26_ms.png"
+      ]
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 22",
+      "question": "A current carrying wire, perpendicular to the plane of the paper, is located at P. P is in the midway between two identical bar magnets with unknown polarities X and Y as shown in the figure. The current in the wire is flowing into the paper. The magnetic force F acting on the wire is downward. Which of the following statements are correct?\n(1) X is a north pole and Y is a south pole.\n(2) F is reversed if the current direction is reversed.\n(3) F is larger if stronger bar magnets are used.",
+      "image": "images/q27.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "By Fleming's left-hand rule, B points to the right, so X is N and Y is S ((1) correct). Reversing current reverses F ((2) correct). Stronger magnets increase B and F ((3) correct)."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 21",
+      "question": "The figure above shows two parallel straight wires carrying equal currents. Which of the following diagrams correctly shows the resultant magnetic field lines?",
+      "images": [
+        "images/q28.png",
+        "images/q28_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "D",
+      "explanation": "Both currents flow out of the paper, producing anticlockwise magnetic fields around each wire, giving the resultant pattern in D."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 22",
+      "question": "A current carrying wire Y is placed between two bar magnets as shown above. The wire experiences an upward force. Which of the following is/are the possible combination(s) of the direction of the current in Y and the magnetic poles of X and Z?\n(1) pole X: N | current: from P to Q | pole Z: S\n(2) pole X: S | current: from P to Q | pole Z: N\n(3) pole X: N | current: from Q to P | pole Z: S",
+      "image": "images/q29.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "By Fleming's left-hand rule, an upward force requires either B to the left and current P->Q ((2) correct), or B to the right and current Q->P ((3) correct)."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 21",
+      "question": "Rectangular coil PQRS is carrying a current flowing in clockwise direction. It is placed inside a uniform magnetic field pointing into the paper as shown in the figure below. Which of the following statements are correct?\n(1) A magnetic force pointing to the right acts on RS.\n(2) No magnetic force acts on QR.\n(3) The resultant magnetic force acting on the coil is zero.",
+      "image": "images/q30.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) By left-hand rule, force on RS is to the right. (2) Force on QR is upwards (non-zero). (3) Forces on opposite sides balance, so resultant force is zero."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 41",
+      "question": "In the figure below, the arrow shows the direction of the magnetic field at Z due to a current-carrying solenoid. The direction of current through the solenoid and the magnetic north pole of the solenoids are",
+      "image": "images/q31.png",
+      "options": [
+        "A. Direction of current: from P to Q | Magnetic north pole: X",
+        "B. Direction of current: from P to Q | Magnetic north pole: Y",
+        "C. Direction of current: from Q to P | Magnetic north pole: X",
+        "D. Direction of current: from Q to P | Magnetic north pole: Y"
+      ],
+      "answer": "A",
+      "explanation": "Field lines outside a solenoid go from N to S, so X is the N-pole. By right-hand grip rule, current flows from P to Q.",
+      "marking_scheme_images": [
+        "images/q31_ms.png"
+      ]
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 44",
+      "question": "Two charged particles X and Y enter a region where a magnetic field acts perpendicular to the plane of their motion. The resulting paths shown in the diagram may be affected by the mass, charge and initial speed of the particles. Which of the following quantities alone could cause the observed difference in the paths?\n(1) X has a smaller mass than Y.\n(2) X has a smaller charge than Y.\n(3) X has a greater speed than Y.",
+      "image": "images/q32.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "r = mv / (BQ), and r_X > r_Y. Smaller Q ((2)) or greater v ((3)) increases r."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKAL 1980 Paper I - 46",
+      "question": "Which of the following affects the magnetic field strength on the axis of a long solenoid?\n(1) The diameter of the solenoid\n(2) The number of turns per unit length of the solenoid\n(3) The current flowing through the solenoid",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "B = μ_0 n I, which depends on turns per unit length n and current I, and is independent of diameter."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 44",
+      "question": "A free electron travelling horizontally with speed v enters a uniform vertical magnetic field B. Which of the following statements is/are correct?\n(1) The path of the electron is circular on a vertical plane.\n(2) The speed of the electron remains constant.\n(3) The radius of curvature of the path of the electron is inversely proportional to the magnetic field B.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) Incorrect: Force is horizontal, so the circular path is in a horizontal plane. (2) Correct: Magnetic force does no work. (3) Correct: r = mv / (BQ) ∝ 1/B."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKAL 1981 Paper I - 13",
+      "question": "A vertical wire of 0.4 m long carries a constant current of 5 A. It is placed in a magnetic field of strength 10^-3 T, which dips at an angle of 30° to the horizontal. Determine the magnetic force acting on the wire.",
+      "options": [
+        "A. 5.0 x 10^-4 N",
+        "B. 8.7 x 10^-4 N",
+        "C. 1.5 x 10^-3 N",
+        "D. 1.7 x 10^-3 N"
+      ],
+      "answer": "D",
+      "explanation": "F = B cos(30°) * I * L = (10^-3 cos 30°) * 5 * 0.4 = 1.73 x 10^-3 N."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 43",
+      "question": "A solenoid with a solid core has a diameter d and n turns per length. It carries a current I. The magnetic field B inside is\n(1) independent of d.\n(2) proportional to n.\n(3) independent of the material of the core.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "B = μ n I, which is independent of diameter d and proportional to n, but depends on core permeability μ."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKAL 1982 Paper I - 19",
+      "question": "X and Y are identical flexible conducting wires, suspended from fixed points P and Q. The bottom parts of the wires R and S are also fixed. When a current 2 A is passed from R to P through X, and a current 1 A is passed from Q to S through Y, which of the following diagrams best represents the shapes of the two wires?",
+      "images": [
+        "images/q37.png",
+        "images/q37_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "A",
+      "explanation": "Opposite currents repel with equal action-reaction forces, so both wires bow outward symmetrically as in A."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKAL 1983 Paper I - 18",
+      "question": "Two parallel wires attract each other with a force F when the same current passes through them. If the current is doubled and the distance between the wires is also doubled, the force of attraction will become",
+      "options": [
+        "A. (1/4) F.",
+        "B. (1/2) F.",
+        "C. F.",
+        "D. 2 F."
+      ],
+      "answer": "D",
+      "explanation": "F ∝ (I_1 I_2) / r. Doubling both currents and doubling r gives F' = (2 * 2 / 2) F = 2 F."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 25",
+      "question": "Which of the following graphs best represents the variation of the strength of the magnetic field B along the axis of a long solenoid carrying a constant current, with the distance x from the centre of the solenoid along the axis to one of its end?",
+      "image": "images/q39_opts.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "The magnetic field inside a long solenoid is uniform (constant B) and drops gradually near the end to zero outside."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKAL 1985 Paper I - 27",
+      "question": "A small particle with mass 3.2 x 10^-26 kg and charge -1.6 x 10^-19 C enters a uniform magnetic field of flux density 0.08 T at a speed of 10^5 m s^-1, as shown in the above figure. It will",
+      "image": "images/q40.png",
+      "options": [
+        "A. pass undeviated through the magnetic field.",
+        "B. be deflected upward in a circular arc of radius 0.25 m.",
+        "C. be deflected upward in a circular arc of radius 0.50 m.",
+        "D. be deflected downward in a circular arc of radius 0.25 m."
+      ],
+      "answer": "D",
+      "explanation": "By Fleming's left-hand rule (negative charge moving right -> current left), force is downward. r = mv/(BQ) = (3.2x10^-26 * 10^5) / (0.08 * 1.6x10^-19) = 0.25 m."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKAL 1987 Paper I - 34",
+      "question": "As shown in the figure, S is an a.c. supply of frequency 50 Hz connected to a resistor R via two long, parallel, straight metal wires X and Y. The magnetic forces acting on X and Y",
+      "image": "images/q41.png",
+      "options": [
+        "A. are always equal to zero.",
+        "B. always attract.",
+        "C. always repel.",
+        "D. sometimes attract and sometimes repel; the frequency of variation is 50 Hz."
+      ],
+      "answer": "C",
+      "explanation": "Currents in X and Y always flow in opposite directions at any instant, so they always repel."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 38",
+      "question": "In the above figure, PQ is a fixed long wire carrying a current I_1. RS is another wire perpendicular to PQ. When a current I_2 flows through RS in the direction shown, the magnetic force on the wire RS",
+      "image": "images/q42.png",
+      "options": [
+        "A. acts in the +y direction.",
+        "B. acts in the -y direction.",
+        "C. acts in the +x direction.",
+        "D. acts in the -x direction."
+      ],
+      "answer": "A",
+      "explanation": "B-field at RS due to I_1 in PQ points into the paper. By Fleming's left-hand rule with I_2 in +x direction, force on RS is in +y direction."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKAL 1988 Paper I - 37",
+      "question": "A particle of mass m and charge q moves in a circular orbit inside a magnetic field B. The time taken for a single orbit is",
+      "options": [
+        "A. B q / (2 π m)",
+        "B. 2 π m / (B q)",
+        "C. 2 m q / (B π)",
+        "D. B m / (2 π q)"
+      ],
+      "answer": "B",
+      "explanation": "B q v = m v^2 / r and v = 2 π r / T => T = 2 π m / (B q)."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKAL 1989 Paper I - 32",
+      "question": "A square loop carrying a current I is placed in a uniform magnetic field B in the xy plane as shown in the figure. If the loop is free to rotate, the magnetic forces acting on the loop will cause it to",
+      "image": "images/q44.png",
+      "options": [
+        "A. rotate about the y-axis as indicated by p.",
+        "B. rotate about the y-axis as indicated by q.",
+        "C. rotate about the x-axis as indicated by r.",
+        "D. rotate about the x-axis as indicated by s."
+      ],
+      "answer": "D",
+      "explanation": "By Fleming's left-hand rule, force on the upper wire is out of paper and on the lower wire is into the paper, rotating it about the x-axis as indicated by s."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 45",
+      "question": "A beam of particles, of different masses, charges, polarities and speeds, travels along PQ and passes through a narrow slit S1. In the region between S1 and S2, an electric field E and a magnetic field B are directed perpendicularly to each other. The E-field acts vertically upward and the B-field acts out of the plane of the paper. The particles that are undeflected and emerge from slit S2 must have the same",
+      "image": "images/q45.png",
+      "options": [
+        "A. polarity.",
+        "B. speed.",
+        "C. charge.",
+        "D. mass."
+      ],
+      "answer": "B",
+      "explanation": "For no deflection, qE = Bqv => v = E/B, so all undeflected particles must have the same speed."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKAL 1992 Paper I - 36",
+      "question": "Two parallel straight wires separated by a distance r carry currents in the same direction. Which of the following statements is/are correct?\n(1) The two wires attract each other.\n(2) The force acting on each wire is inversely proportional to r^2.\n(3) The current in two wires produce a magnetic field with maximum flux density midway between them.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Correct. (2) Incorrect: F ∝ 1/r, not 1/r^2. (3) Incorrect: B-fields cancel midway between them (neutral point)."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 49",
+      "question": "Two particles P and Q of the same charge and mass but moving with different speeds v_P and v_Q respectively enter a region of uniform magnetic field B directed into the plane of the paper. The subsequent circular paths are as shown in the figure. Which of the following statements is/are correct?\n(1) Both particles P and Q are positively charged.\n(2) Speed of particle P is smaller than that of Q.\n(3) The period of circular motion of P is shorter than that of Q.",
+      "image": "images/q47.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Correct by left-hand rule. (2) Correct: r = mv/(BQ), r_P < r_Q => v_P < v_Q. (3) Incorrect: T = 2πm/(BQ) is independent of speed."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKAL 1993 Paper I - 36",
+      "question": "Two long parallel straight wires, each carries a current of 1 A in opposite directions, are separated by a distance of 0.2 m as shown in the figure. The magnetic field at a point X mid-way between the two wires is",
+      "image": "images/q48.png",
+      "options": [
+        "A. 2 x 10^-6 T out of paper.",
+        "B. 2 x 10^-6 T into paper.",
+        "C. 4 x 10^-6 T out of paper.",
+        "D. 4 x 10^-6 T into paper."
+      ],
+      "answer": "D",
+      "explanation": "Both wires produce B into the paper at X. B_total = 2 * (μ_0 I) / (2 π r) = 2 * (4π x 10^-7 * 1) / (2π * 0.1) = 4 x 10^-6 T into paper."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 31",
+      "question": "For two long, straight parallel conducting wires carrying the same current, the magnitude of the magnetic force acting on a section of the wires would be affected by\n(1) the distance between the wires\n(2) the length of that section of the wires\n(3) the directions of current flowing in the wires",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "F = (μ_0 I^2 L) / (2 π r), which depends on r and L. Current direction only affects the direction of force, not magnitude."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 32",
+      "question": "An electron moves in a circular path of diameter 0.01 m in a plane with a uniform magnetic field of 0.02 T directed perpendicular into the plane as shown in the figure. Find the speed and the direction of circular motion of the electron.",
+      "image": "images/q50.png",
+      "options": [
+        "A. 1.76 x 10^7 m s^-1 in anticlockwise direction",
+        "B. 1.76 x 10^7 m s^-1 in clockwise direction",
+        "C. 3.52 x 10^7 m s^-1 in anticlockwise direction",
+        "D. 3.52 x 10^7 m s^-1 in clockwise direction"
+      ],
+      "answer": "B",
+      "explanation": "v = B Q r / m = (0.02 * 1.6x10^-19 * 0.005) / (9.11x10^-31) = 1.76 x 10^7 m s^-1. By left-hand rule, motion is clockwise.",
+      "marking_scheme_images": [
+        "images/q50_ms.png"
+      ]
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 34",
+      "question": "Particles A and B moving at the same speed enter a square region of uniform magnetic field as shown. Particle A leaves at X while particle B leaves at Y. If the charge to mass ratio of particle A is k, then the charge to mass ratio of particle B would be",
+      "image": "images/q51.png",
+      "options": [
+        "A. k / 2",
+        "B. k / 4",
+        "C. 2 k",
+        "D. 4 k"
+      ],
+      "answer": "A",
+      "explanation": "Q/m = v / (Br) ∝ 1/r. Since r_B = 2 r_A, k' = (r_A / r_B) k = k / 2."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 26",
+      "question": "Four infinitely long straight parallel wires P, Q, R, S carrying equal currents are situated at the four corners of a square as shown. The currents in P, Q are into paper and those in R, S are out of paper. What is the direction of the resultant magnetic field at the centre of the square?",
+      "image": "images/q52.png",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "A",
+      "explanation": "By the right-hand grip rule, the resultant B-field at the centre points in direction I (to the left).",
+      "marking_scheme_images": [
+        "images/q52_ms.png"
+      ]
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 30",
+      "question": "The above diagram shows a rectangular current-carrying coil ABCD in a uniform magnetic field between two pole pieces. The magnetic field is perpendicular to the plane of the coil. Which of the following statements is/are correct?\n(1) There is a magnetic force acting on the side BC of the coil.\n(2) The magnetic forces acting on the coil tend to reduce its area.\n(3) There is a resultant force acting on the coil.",
+      "image": "images/q53.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) BC is perpendicular to B, so a force acts on it. (2) Forces on all four sides point inward, tending to reduce area. (3) Opposite forces balance, so resultant force is zero."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 26",
+      "question": "The above figure shows a charged particle moving in a circular orbit with a constant speed v on a plane perpendicular to a uniform magnetic field directed into the paper. Which of the following graphs represents the relation between the time T for the particle to complete a circle and its speed v?",
+      "images": [
+        "images/q54.png",
+        "images/q54_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "T = 2 π m / (B Q), which is independent of v, so the graph is a horizontal line."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 1998 Paper IIA - 27",
+      "question": "Two long, straight parallel wires, each carrying a current I into paper, are separated by a distance r as shown in the figure. What is the magnitude and direction of the resultant magnetic field at the point P at the same distance r from both wires?",
+      "image": "images/q55.png",
+      "options": [
+        "A. μ_0 I / (2 π r) to the left",
+        "B. √3 μ_0 I / (2 π r) to the left",
+        "C. μ_0 I / (π r) to the left",
+        "D. √3 μ_0 I / (2 π r) to the right"
+      ],
+      "answer": "D",
+      "explanation": "B = 2 B_1 cos 30° = 2 * (μ_0 I / (2 π r)) * (√3 / 2) = √3 μ_0 I / (2 π r) to the right.",
+      "marking_scheme_images": [
+        "images/q55_ms.png"
+      ]
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 25",
+      "question": "Four parallel long straight wires carrying currents of equal magnitude pass vertically through the four corners of a square PQRS. In one wire, the current is directed into paper. In the other three wires, the currents are directed out of paper. Which of the following can produce a resultant magnetic field with the indicated direction at the centre O?",
+      "image": "images/q56.png",
+      "options": [
+        "A. Current into paper: P | Current out of paper: Q, R, S",
+        "B. Current into paper: Q | Current out of paper: P, R, S",
+        "C. Current into paper: R | Current out of paper: P, Q, S",
+        "D. Current into paper: S | Current out of paper: P, Q, R"
+      ],
+      "answer": "D",
+      "explanation": "P and R cancel along QS; Q (out) and S (into) combine along OP towards P."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 2000 Paper IIA - 27",
+      "question": "A beam of charged particles passes through a region of crossed uniform electric and magnetic fields without deflection. Which of the following quantities must be the same for the particles making up this beam?",
+      "options": [
+        "A. charge to mass ratio",
+        "B. velocity",
+        "C. mass",
+        "D. sign of charge"
+      ],
+      "answer": "B",
+      "explanation": "qE = Bqv => v = E/B, so all undeflected particles must have the same velocity."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKAL 2002 Paper IIA - 29",
+      "question": "Three long straight parallel wires P, Q and R carrying currents of the same magnitude are situated at the vertices of an equilateral triangle as shown. The currents in wires P and R are directed out of the paper. Which of the following indicates the direction of the resultant magnetic force acting on the wire P?",
+      "images": [
+        "images/q58.png",
+        "images/q58_opts.png"
+      ],
+      "options": [
+        "A. right",
+        "B. down",
+        "C. up",
+        "D. up-right"
+      ],
+      "answer": "A",
+      "explanation": "Q repels P (up-right) and R attracts P (down-right). Their vertical components cancel, leaving a net force to the right."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 31",
+      "question": "A charged particle enters a region of uniform magnetic field whose direction is normal to the initial velocity of the particle. The subsequent path of the particle is as shown in the figure. Which of the following may be the reason to account for this shape of the path?\n(1) The magnitude of the magnetic field decreases gradually.\n(2) The particle loses its charge gradually.\n(3) The particle loses its kinetic energy gradually.",
+      "image": "images/q59.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "r = mv / (Bq) decreases gradually, which occurs when the particle loses kinetic energy (speed v decreases)."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKAL 2003 Paper IIA - 30",
+      "question": "In the above figure, AB and CD are two parallel long wires with separation 20 cm carrying currents I_1 and I_2 respectively. The resultant magnetic field at the point P 10 cm from wire CD is zero. If I_2 is equal to 0.6 A, determine the magnitude and direction of the current I_1 in the wire AB.",
+      "image": "images/q60.png",
+      "options": [
+        "A. 0.2 A flows in the same direction as I_2",
+        "B. 0.2 A flows in the opposite direction as I_2",
+        "C. 1.8 A flows in the same direction as I_2",
+        "D. 1.8 A flows in the opposite direction as I_2"
+      ],
+      "answer": "D",
+      "explanation": "I_1 / 30 = 0.6 / 10 => I_1 = 1.8 A, in the opposite direction to I_2 so the fields cancel at P."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKAL 2004 Paper IIA - 29",
+      "question": "Three long, parallel, straight current-carrying wires P, Q and R are placed in the same plane as shown in the figure. For two long, parallel, straight wires placed a distance d apart and each carrying a current of 1 A, the magnetic force per unit length is F. What is the resultant magnetic force per unit length acting on the wire R shown in the above figure?",
+      "image": "images/q61.png",
+      "options": [
+        "A. 0",
+        "B. F",
+        "C. 2 F",
+        "D. 3 F"
+      ],
+      "answer": "D",
+      "explanation": "Force on R by P = (1*2)/2 F = F (upwards). Force on R by Q = (2*2)/1 F = 4F (downwards). Net force = 4F - F = 3F.",
+      "marking_scheme_images": [
+        "images/q61_ms.png"
+      ]
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 18",
+      "question": "A proton and an alpha-particle move in a uniform magnetic field as shown in the above figure. The magnetic field is directed out of the plane of the paper. Within a square region WXYZ, the proton takes time t_1 to complete a half circle from X to Y while the alpha-particle follows a quarter circle from X to Z in time t_2. What is the ratio t_1 : t_2? (Given: mass ratio of an alpha-particle to a proton is 4 : 1; charge ratio of an alpha-particle to a proton is 2 : 1.)",
+      "image": "images/q62.png",
+      "options": [
+        "A. 1 : 2",
+        "B. 1 : 1",
+        "C. 2 : 1",
+        "D. It cannot be determined as the ratio of their speeds is not given."
+      ],
+      "answer": "B",
+      "explanation": "t_1 = (1/2) * (2πm/(BQ)) = πm/(BQ). t_2 = (1/4) * (2π(4m)/(B(2Q))) = πm/(BQ). Thus t_1 : t_2 = 1 : 1."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 17",
+      "question": "In a vacuum, an electron moves in a circle with speed v in a uniform magnetic field of flux density 1 mT. If an alpha-particle with speed (1/4)v is to follow the same path, what magnetic flux density in the opposite direction is required? (Given: mass ratio of an alpha-particle to an electron is 7200 : 1; charge ratio of an alpha-particle to an electron is 2 : 1.)",
+      "options": [
+        "A. 0.9 T",
+        "B. 1.8 T",
+        "C. 3.6 T",
+        "D. 7.2 T"
+      ],
+      "answer": "A",
+      "explanation": "B = mv/(Qr). B_α / B_e = (7200/1) * (1/4) * (1/2) = 900 => B_α = 900 mT = 0.9 T."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 18",
+      "question": "A long straight wire carrying a current I is placed at a distance r from the point P. Both the wire and point P are in the plane of the paper. When the current I increases by 0.5 A, the magnetic flux density B at point P increases by 5.0 x 10^-6 T. Find r.",
+      "image": "images/q64.png",
+      "options": [
+        "A. 1 cm",
+        "B. 2 cm",
+        "C. 4 cm",
+        "D. 8 cm"
+      ],
+      "answer": "B",
+      "explanation": "ΔB = μ_0 ΔI / (2 π r) => 5.0 x 10^-6 = (4π x 10^-7 * 0.5) / (2π r) => r = 0.02 m = 2 cm."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKAL 2006 Paper IIA - 16",
+      "question": "Two long, parallel wires PQ and RS are connected to a sinusoidal a.c. supply as shown in the figure. Which of the following graph best shows the time variation of the magnetic force F between the two wires?",
+      "images": [
+        "images/q65.png",
+        "images/q65_opts.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "Currents in PQ and RS are always opposite (always repulsive, F >= 0) and F ∝ I^2, which varies as sin^2(ωt) as in C.",
+      "marking_scheme_images": [
+        "images/q65_ms.png"
+      ]
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 20",
+      "question": "A beam of charged particles passes through crossed uniform electric and magnetic fields without deflection. If the electric field is removed, the particles will split up into several beams. This splitting may be due to the particles having different\n(1) charges\n(2) masses\n(3) incident velocities",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Undeflected particles all have the same velocity v = E/B. With only B present, r = mv/(BQ) differs for different masses or charges."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 18",
+      "question": "Four long straight wires perpendicular to the plane of the paper are placed at the four corners of a square PQRS as shown in the figure. Same current I flows in the wires at P, Q and S directed into the paper while the current flowing along the wire at R is in the opposite direction. If the wire at P experiences no net magnetic force, find the current flowing in the wire at R.",
+      "image": "images/q67.png",
+      "options": [
+        "A. I / √2",
+        "B. I / 2",
+        "C. √2 I",
+        "D. 2 I"
+      ],
+      "answer": "D",
+      "explanation": "Resultant of B_Q and B_S at P is √2 B, which balances B_R = μ_0 I' / (2π √2 r), giving I' = 2 I.",
+      "marking_scheme_images": [
+        "images/q67_ms1.png",
+        "images/q67_ms2.png"
+      ]
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKAL 2007 Paper IIA - 19",
+      "question": "A segment of a vertical wire 0.50 m long carrying a current of 8.0 A is placed in the Earth's magnetic field. The direction of the field dips at an angle of 20° to the horizontal. If the magnetic force acting on the wire is 7.5 x 10^-5 N, find the magnitude of the Earth's magnetic field.",
+      "image": "images/q68.png",
+      "options": [
+        "A. 6.4 x 10^-6 T",
+        "B. 1.8 x 10^-5 T",
+        "C. 2.0 x 10^-5 T",
+        "D. 5.5 x 10^-5 T"
+      ],
+      "answer": "C",
+      "explanation": "F = B cos(20°) * I * L => 7.5 x 10^-5 = (B cos 20°) * 8.0 * 0.5 => B = 2.0 x 10^-5 T."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 29",
+      "question": "The data about two coaxial long solenoids X and Y are tabulated below:\nsolenoid X: radius 5 cm, turn density 1200 m^-1, current 1.0 A (clockwise as viewed from E)\nsolenoid Y: radius 3 cm, turn density 2400 m^-1, current 0.5 A (anticlockwise as viewed from E)\nPoint P is on the common axis while point Q is 4 cm from the axis. Both P and Q are well inside the two solenoids. Which of the following statements is/are correct?\n(1) The resultant magnetic field at P is zero.\n(2) The magnetic field at Q is 1.5 mT.\n(3) The magnetic field at Q points to the left.",
+      "image": "images/q69.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) At P, B = μ_0(1200*1 - 2400*0.5) = 0. (2) Q is outside Y and inside X, so B = μ_0 * 1200 * 1 = 1.5 mT. (3) By right-hand grip rule, B due to X points to the left."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 30",
+      "question": "A square coil PQRS, each side has a length of 0.15 m is placed in a uniform magnetic field of 0.4 T as shown in the figure. The number of turns in the coil is 20 and the current in the coil is 1.2 A. The magnetic field is parallel to the plane of the coil. The side PQ makes an angle of 30° with the magnetic field. Find the magnetic force acting on the side PQ of the coil.",
+      "image": "images/q70.png",
+      "options": [
+        "A. 0.7 N out of the paper",
+        "B. 0.7 N into the paper",
+        "C. 1.3 N out of the paper",
+        "D. 1.3 N into the paper"
+      ],
+      "answer": "A",
+      "explanation": "F = N B I L sin 30° = 20 * 0.4 * 1.2 * 0.15 * sin 30° = 0.72 N ≈ 0.7 N, out of the paper by Fleming's left-hand rule."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 28",
+      "question": "When moving charged particles enter a uniform magnetic field at right angle, they are deflected. This deflection can be increased by\n(1) increasing the mass m of the particles\n(2) increasing the charge Q of the particles\n(3) increasing the magnitude B of the magnetic field",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "r = mv / (BQ). Increasing Q or B decreases r, increasing the deflection."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 25",
+      "question": "Two long straight parallel wires, X and Y, carry equal currents in the same direction as shown in the figure. Wire X experiences a magnetic force of 0.1 N. If now a uniform magnetic field pointing into the paper is applied to both wires (NOT shown in figure), the resultant magnetic force acting on wire X becomes 0.5 N. Find the resultant magnetic force acting on the wire Y. (Neglect the Earth's magnetic field.)",
+      "image": "images/q72.png",
+      "options": [
+        "A. 0.3 N m^-1 to the left",
+        "B. 0.3 N m^-1 to the right",
+        "C. 0.6 N m^-1 to the left",
+        "D. 0.6 N m^-1 to the right"
+      ],
+      "answer": "B",
+      "explanation": "External field exerts 0.4 N to the right on both X and Y. On Y, attractive force from X is 0.1 N to the left, so net force on Y = 0.4 - 0.1 = 0.3 N to the right.",
+      "marking_scheme_images": [
+        "images/q72_ms.png"
+      ]
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKAL 2011 Paper IIA - 30",
+      "question": "A positively charged particle enters a uniform magnetic field B with a speed v making an angle θ (0° < θ < 90°) with the boundary of the field. The magnetic field points out of the paper and the particle leaves the field at the same boundary as shown. The time of transit for the particle inside the magnetic field is\n(1) proportional to the angle θ.\n(2) dependent on the speed v.\n(3) inversely proportional to the field strength B.",
+      "image": "images/q73.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "t = (2θ / 360°) * (2πm / (BQ)) ∝ θ / B, independent of v.",
+      "marking_scheme_images": [
+        "images/q73_ms.png"
+      ]
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 23",
+      "question": "Two long straight parallel wires carrying currents I_1 and I_2 (with I_2 > I_1) is shown in the figure. The separation between the two wires is r. If now another wire carrying a current I in the same direction is placed midway between the two wires, what would be the magnetic force per unit length experienced by this wire, in both magnitude and direction?",
+      "image": "images/q74.png",
+      "options": [
+        "A. μ_0 I (I_2 - I_1) / (π r) to the right",
+        "B. μ_0 I (I_2 - I_1) / (π r) to the left",
+        "C. μ_0 I (I_1 + I_2) / (π r) to the right",
+        "D. μ_0 I (I_1 + I_2) / (π r) to the left"
+      ],
+      "answer": "A",
+      "explanation": "F/L = μ_0 I I_2 / (π r) (right) - μ_0 I I_1 / (π r) (left) = μ_0 I (I_2 - I_1) / (π r) to the right."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "HKAL 2013 Paper IIA - 28",
+      "question": "The magnitude of the magnetic field B inside a very long solenoid can be increased by\n(1) increasing the current through the solenoid\n(2) increasing the number of turns per unit length of the solenoid\n(3) decreasing the cross-sectional area of the solenoid",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "B = μ_0 n I, proportional to I and n, independent of cross-sectional area."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 29",
+      "question": "Which diagram shows the magnetic field pattern formed around a flat circular current-carrying coil, in the plane shown?",
+      "images": [
+        "images/q76.png",
+        "images/q76_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "A",
+      "explanation": "By the right-hand grip rule, the magnetic field line at the centre of the loop points into the loop as indicated in A."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 28",
+      "question": "The figure shows a simple motor. Which of the following changes would increase the turning effect of the coil?\n(1) using a stronger magnet\n(2) reducing the resistance of the rheostat\n(3) using a coil with a smaller number of turns",
+      "image": "images/q77.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) Stronger magnet and (2) larger current increase the turning effect; (3) fewer turns decreases it."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 31",
+      "question": "The figure shows a current of 1.0 A flowing in a metal rod of length 0.5 m. The rod is placed inside a region with a uniform magnetic field of strength 5 mT. What is the direction and the magnitude of magnetic force acting on the rod?",
+      "image": "images/q78.png",
+      "options": [
+        "A. Direction: into the paper | Magnitude: 1.25 x 10^-3 N",
+        "B. Direction: out of the paper | Magnitude: 1.25 x 10^-3 N",
+        "C. Direction: into the paper | Magnitude: 2.17 x 10^-3 N",
+        "D. Direction: out of the paper | Magnitude: 2.17 x 10^-3 N"
+      ],
+      "answer": "A",
+      "explanation": "F = B sin(30°) I L = (5 x 10^-3) sin 30° * 1.0 * 0.5 = 1.25 x 10^-3 N, into the paper by Fleming's left-hand rule.",
+      "marking_scheme_images": [
+        "images/q78_ms.png"
+      ]
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 29",
+      "question": "In the above figure shown, X, Y and Z are three long straight parallel wires with Z placed midway between X and Y. X and Z carry currents of 1 A in the same direction while Y carries a current of 3 A in the opposite direction. The magnetic force per unit length experienced by wire X due to wire Z is of magnitude F. The magnetic force per unit length acting on wire Z due to both X and Y is",
+      "image": "images/q79.png",
+      "options": [
+        "A. 2F to the right.",
+        "B. 2F to the left.",
+        "C. 4F to the right.",
+        "D. 4F to the left."
+      ],
+      "answer": "D",
+      "explanation": "X attracts Z (F to the left) and Y repels Z (3F to the left), giving 4F to the left."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 30",
+      "question": "An electron enters a region in which both a uniform electric field E and a uniform magnetic field B exist. The magnetic field B is pointing into the paper. In which direction should the electric field be applied so that the electron could be undeflected?",
+      "image": "images/q80_opts.png",
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "C",
+      "explanation": "Magnetic force on the electron is downward, so the electric force must be upward. Since the electron is negatively charged, E must point downward (C)."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 27",
+      "question": "In the figure, four long straight wires P, Q, R and S in the same plane carry equal currents in the directions shown. The wires are insulated from each other. O is a point on the same plane and is equidistant from each wire. Removing which wire would increase the magnetic field strength at O?",
+      "image": "images/q81.png",
+      "options": [
+        "A. wire P",
+        "B. wire Q",
+        "C. wire R",
+        "D. wire S"
+      ],
+      "answer": "C",
+      "explanation": "P, Q, and S produce B-fields out of the paper at O, while R produces B into the paper. Removing R increases the net magnetic field at O."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 26",
+      "question": "A straight wire carrying current I pointing into the paper is placed in a magnetic field between pole pieces X and Y. The figure shows the resultant field line pattern. What is the polarity of pole piece X and in what direction is the magnetic force acting on the wire? Ignore the effect of the Earth's magnetic field.",
+      "image": "images/q82.png",
+      "options": [
+        "A. polarity of X: N | direction of magnetic force: to right",
+        "B. polarity of X: N | direction of magnetic force: to left",
+        "C. polarity of X: S | direction of magnetic force: to right",
+        "D. polarity of X: S | direction of magnetic force: to left"
+      ],
+      "answer": "C",
+      "explanation": "From the catapult field pattern, force is to the right. With current into the paper, B points upwards (from Y to X), so X is South.",
+      "marking_scheme_images": [
+        "images/q82_ms.png"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 28",
+      "question": "A copper rod XY is placed on a pair of smooth inclined conducting rails which are located in a magnetic field applied vertically downward. The rails make an angle θ to the horizontal and a battery is connected to the rails as shown above. Which diagram shown below represents the magnetic force F_B acting on the rod when viewed from end Y?",
+      "images": [
+        "images/q83.png",
+        "images/q83_opts.png"
+      ],
+      "options": [
+        "A. Diagram A",
+        "B. Diagram B",
+        "C. Diagram C",
+        "D. Diagram D"
+      ],
+      "answer": "C",
+      "explanation": "Current flows from Y to X (into paper when viewed from Y) and B is downward, so by Fleming's left-hand rule F_B points horizontally to the left (C).",
+      "marking_scheme_images": [
+        "images/q83_ms.png"
+      ]
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 26",
+      "question": "Four long straight parallel wires P, Q, R and S carrying currents of equal magnitude are situated at the vertices of a square as shown. P, Q and R each carries a current directed into the paper while S carries a current directed out of the paper. The direction of the resultant magnetic field at the centre O of the square is along",
+      "image": "images/q84.png",
+      "options": [
+        "A. OP.",
+        "B. OQ.",
+        "C. OR.",
+        "D. OS."
+      ],
+      "answer": "A",
+      "explanation": "B-fields from P and R cancel; B-fields from Q and S both point along OP.",
+      "marking_scheme_images": [
+        "images/q84_ms.png"
+      ]
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 28",
+      "question": "The figure shows a closely packed long solenoid of cross-sectional area A and length L having a total of N turns. If the solenoid carries a constant direct current throughout, which of the following changes can increase the magnetic flux density B at its central cross-section?",
+      "image": "images/q85.png",
+      "options": [
+        "A. length: 2L | cross-sectional area: 2A | total number of turns: 2N",
+        "B. length: L | cross-sectional area: 2A | total number of turns: N",
+        "C. length: 2L | cross-sectional area: A | total number of turns: N",
+        "D. length: L | cross-sectional area: A | total number of turns: 2N"
+      ],
+      "answer": "D",
+      "explanation": "B = μ_0 N I / L. Doubling N while keeping L constant doubles B."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 26",
+      "question": "The figure shows a simple d.c. motor, the coil ABCD is mounted between the poles of two slab-shaped magnets. Which of the following statements is correct?",
+      "image": "images/q86.png",
+      "options": [
+        "A. The turning effect is zero when the coil is vertical.",
+        "B. The magnetic force acting on BC is the greatest when the coil is horizontal.",
+        "C. The direction of the magnetic force acting on AB remains constant.",
+        "D. The direction of the current in the coil remains unchanged."
+      ],
+      "answer": "A",
+      "explanation": "When the coil is vertical, the magnetic forces on AB and CD have zero moment about the axis, so turning effect is zero."
+    },
+    {
+      "id": 87,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 27",
+      "question": "A straight wire carrying a current I pointing out of the paper is placed in a uniform magnetic field between two pole pieces as shown. At which point, P, Q, R or S, can the resultant magnetic field be zero? Neglect the effect of the Earth's magnetic field.",
+      "image": "images/q87.png",
+      "options": [
+        "A. P",
+        "B. Q",
+        "C. R",
+        "D. S"
+      ],
+      "answer": "C",
+      "explanation": "The magnet's field points to the left (N to S). At R, the wire's anticlockwise field points to the right, cancelling the magnet's field."
+    },
+    {
+      "id": 88,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 28",
+      "question": "P and Q are two particles carrying the same amount of charge but of different masses. They travel with the same speed and enter a uniform magnetic field pointing out of the paper as shown. Semi-circular paths with different radii are described before they emerge from the field. Which descriptions below are correct?\n(1) Both P and Q are positively charged.\n(2) P and Q emerge from the field with the same speed.\n(3) The mass of Q is greater than that of P.",
+      "image": "images/q88.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) Correct by left-hand rule. (2) Correct: magnetic force does no work. (3) Correct: r = mv/(Bq), larger radius for Q means greater mass."
+    },
+    {
+      "id": 89,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 26",
+      "question": "The figure below shows the magnetic field pattern on a horizontal surface around a long vertical straight wire carrying a steady current I pointing out of the paper. The Earth's magnetic field is NOT neglected. What are the directions of the horizontal component of the Earth's magnetic field and the magnetic force experienced by the current-carrying wire?",
+      "image": "images/q89.png",
+      "options": [
+        "A. Earth's magnetic field: left | magnetic force: down",
+        "B. Earth's magnetic field: left | magnetic force: up",
+        "C. Earth's magnetic field: right | magnetic force: down",
+        "D. Earth's magnetic field: right | magnetic force: up"
+      ],
+      "answer": "A",
+      "explanation": "Far from the wire, the resultant field is dominated by the Earth's field, pointing left (since the neutral point is below the wire where the wire's anticlockwise field points right). By Fleming's left-hand rule (I out of paper, B left), the magnetic force on the wire is downward."
+    },
+    {
+      "id": 90,
+      "type": "mc",
+      "year": "HKDSE 2020 Paper IA - 27",
+      "question": "A negatively charged particle goes undeflected through a region in which a uniform electric field and a uniform magnetic field are set up as shown. The electric field is set up by the potential difference across the two parallel metal plates. Which of the following changes may cause the charged particle to deflect downward? Neglect the effects of gravity.\n(1) increasing the potential difference across the plates\n(2) increasing the magnitude of the charge on the particle\n(3) increasing the particle's speed entering the region",
+      "image": "images/q90.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Top plate is (+), bottom is (-), so electric force on the negative particle is upward and magnetic force (by left-hand rule) is downward. Increasing speed v increases magnetic force Bqv > qE, causing downward deflection."
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 9",
+      "question": "Two small metal spheres are attached to the ends of an insulating rod of length 5.0 cm. They carry charges +Q and -Q respectively of equal magnitude as shown in Figure 9.1. The insulating rod is suspended horizontally between two parallel metal plates, A and B, which are connected to an E.H.T. (extra high tension) supply. The rod is parallel to the metal plates when the E.H.T. is off. After the E.H.T. is switched on, an electric field is set up between the plates and the rod is twisted by an angle of 20° as shown in Figure 9.2.\n(a) On Figure 9.2, sketch the electric field lines due to the potential difference across the plates. (2 marks)\n(b) The potential difference across A and B is 5.0 kV and the separation between the metal plates is 10 cm. The force due to the electric field acting on each sphere is 2.0 x 10^-5 N, find\n(i) the moment acting on the rod as shown in Figure 9.2 due to the electric forces on the charged spheres. (2 marks)\n(ii) the strength of the electric field E due to the potential difference across the metal plates.\n(iii) the magnitude of the charge Q on the spheres.",
+      "images": [
+        "images/q91_1.png",
+        "images/q91_2.png"
+      ],
+      "marking_scheme": "(a) Parallel, evenly spaced straight lines pointing from plate B (+) to plate A (-). [2]\n(b)(i) Moment = F * d * cos(20°) = (2.0 x 10^-5) * (0.05) * cos(20°) [1] = 9.40 x 10^-7 N m [1]\n(ii) E = V / d = 5000 / 0.10 = 5.0 x 10^4 V m^-1\n(iii) Q = F / E = (2.0 x 10^-5) / (5.0 x 10^4) = 4.0 x 10^-10 C"
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 8",
+      "question": "The figure above shows a simple experimental set-up to study the motion of a motor. AB and CD are solenoids connected to a battery V. F and G are connected to an external voltage supply. Its variation with time is shown in the following figure. (Positive voltage V indicates the current flows from F to G via the coil.)\n(a) What is the polarity of the solenoids (i) at B, and (ii) at C? (2 marks)\n(b) What is the direction of rotation of the coil PQRS (i) in the first minute, (ii) in the second minute, and (iii) in the third minute? (3 marks)\n(c) What would happen to the rotation of the coil PQRS if the input voltage supply reversed at a high frequency (e.g. 50 Hz)? (2 marks)\n(d) Suppose that instead of being connected to the battery V, the terminal of the solenoid at A is connected to F and the terminal of the solenoids at D is connected to G. F and G remain connected to the external voltage supply as indicated in the above voltage-time graph.\n(i) What is the direction of rotation of the coil PQRS (1) in the first minute, (2) in the second minute, and (3) in the third minute? (3 marks)\n(ii) What would happen to the rotation of the coil PQRS if the input voltage reversed at high frequency (e.g. 50 Hz)? (2 marks)\n(e) State 3 methods to increase the turning speed of this motor. (3 marks)",
+      "images": [
+        "images/q92_1.png",
+        "images/q92_2.png"
+      ],
+      "marking_scheme": "(a)(i) S-pole [1] (ii) N-pole [1]\n(b)(i) clockwise [1] (ii) anticlockwise [1] (iii) clockwise [1]\n(c) No rotation [2]\n(d)(i)(1) clockwise [1] (2) clockwise [1] (3) clockwise [1]\n(ii) The coil would rotate continuously. [2]\n(e) Any THREE of: Increase the voltage supply / Increase the number of turns in PQRS / Increase the number of turns in the solenoids / Insert iron rods into the two solenoids. [3]"
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 5",
+      "question": "A student designs a simple door bell as shown in the below figure. When switch S is pressed and then released, two notes 'ding-ding' are heard.\n(a) State the polarities at the two ends of the soft-iron core P and Q. (2 marks)\n(b) Explain how the two notes are produced. (4 marks)\n(c) Explain why soft iron is used as the core in the above design. (2 marks)\n(d) Suggest one way to modify the bell so that two notes of different frequencies 'ding-dong' are produced. (2 marks)\n(e) Comment on the following two statements:\nStatement 1: The bell does not work if the spring is made of copper.\nStatement 2: The bell does not work if the polarities of the battery are reversed. (4 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a) P is S-pole [1]; Q is N-pole [1]\n(b) When S is pressed, current flows through the coil and the soft iron core is magnetized. [1] It attracts the iron spring towards the left. [1] The hammer strikes the left metal plate to produce the first note. [1] When S is released, the iron core is demagnetized and the hammer springs back to strike the right metal plate to produce the second note. [1]\n(c) Soft iron is a magnetic material [1] and can increase the strength of the magnetic field. [1]\n(d) Any ONE of: Replace one metal plate with another made of a different metal / Change the length of one of the metal plates / Change the thickness of one of the metal plates / Stick a lump of plasticine to one plate. [2]\n(e) Statement 1 is correct. [1] Copper is not a magnetic material, it cannot be attracted by the electromagnet. [1]\nStatement 2 is not correct. [1] If the polarities of the battery are reversed, the soft iron core can still be magnetized and attract the iron spring. [1]"
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 1993 Paper I - 5 (Solenoid)",
+      "question": "The figure below shows a solenoid passing through a piece of horizontal cardboard. A direct current passes through the solenoid from A to B to produce a magnetic field.\n(a) Describe a method to find the magnetic field pattern on the cardboard using iron filings. (3 marks)\n(b) Draw a diagram to show the pattern and direction of the magnetic field on the cardboard. (2 marks)",
+      "images": [
+        "images/q94_1.png",
+        "images/q94_2.png"
+      ],
+      "marking_scheme": "(a) Sprinkle some iron filings on the board. [1] Tap the board gently. [1] The magnetic field pattern is shown by the pattern of the iron filings. [1]\n(b) <Direction of magnetic field lines correct> [1] <Pattern of magnetic field lines correct> [1]",
+      "marking_scheme_images": [
+        "images/q94_ms.png"
+      ]
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 2000 Paper I - 6",
+      "question": "A rectangular coil can rotate in a magnetic field as shown in the above figure. Initially the coil lies horizontally. The switch is now closed.\n(a) State the initial direction of rotation of the coil as seen by the observer. (1 mark)\n(b) The coil turns, oscillates a few times about the vertical position and then comes to a rest. Explain the motion of the coil. (4 marks)",
+      "images": [
+        "images/q95.png"
+      ],
+      "marking_scheme": "(a) The coil rotates in clockwise direction. [1]\n(b) When the switch is closed, current flows through the coil and magnetic forces act on the wires to rotate the coil clockwise. [1] When the coil turns to the vertical position, the turning effect becomes zero; due to inertia, the coil shoots through the vertical position to the other side. [1] The direction of the turning effect reverses and the coil rotates back in the opposite direction (anticlockwise); this process repeats. [1] As energy is lost against friction during the motion, the coil will finally stop in the vertical position. [1]"
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 11",
+      "question": "Figure 1 shows a simple hairdryer designed by Joseph. He makes use of a motor-driven fan and a heating element to generate warm air. Figure 2 shows the circuit diagram of the dryer. The motor and the heating element are connected to the 220 V mains. The switch S can be connected to either contact P or Q.\n(a) Carmen uses the dryer to dry her wet hair. Explain, in terms of molecular motion, how the dryer can speed up the rate of evaporation of water from wet hair. (2 marks)\n(b) Switch S is connected to contact P and the following data are given: Resistance of the heating element = 50 Ω; Rate of air flowing through the dryer = 0.05 kg s^-1; Temperature of air flowing into the dryer = 20°C; Specific heat capacity of air = 1000 J kg^-1 °C^-1. Estimate the temperature of the air flowing out of the dryer, and state one assumption in your calculation. (4 marks)\n(c) If switch S is connected to contact Q instead, explain whether the temperature of the air flowing out of the dryer would be higher than when S is connected to contact P. (3 marks)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a) More water molecules gain enough energy to escape from the water surface. [1] The water molecules after escaping from the water surface would be blown away by the wind from the dryer. [1]\n(b) Power given out by the heating element: P = V^2 / R = 220^2 / 50 = 968 W [1]. Assume no heat lost to the surroundings. [1] E = Pt = mcΔT [1] => (968)(1) = (0.05)(1000)(θ - 20) => θ = 39.4°C (<accept 39.36°C>) [1].\n(c) If S is connected to contact Q, the current flowing through the motor is reduced. [1] The speed of rotation of the fan is decreased. [1] As the rate of air flowing through the dryer is reduced, the temperature of air flowing out would be higher. [1]"
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 7",
+      "question": "In a physics lesson, you are asked by the teacher to investigate the relationship between the strength of an electromagnet and the number of turns of its coil by using the apparatus shown in the above Figure. Describe the procedure for the experiment you should conduct. State clearly how you can measure the strength of the electromagnet. (5 marks)",
+      "images": [
+        "images/q97.png"
+      ],
+      "marking_scheme": "Use the electromagnet to attract the iron clips. [1] Record the number of iron clips when the chain just falls down. [1] Change the number of turns of the coil and repeat the above procedure. [1] Record the change of the number of iron clips when the chain just falls down. [1] In each trial, the current should be kept constant. [1]"
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 2007 Paper I - 11",
+      "question": "A copper rod PQ is hung at rest by insulating threads in a uniform magnetic field pointing into the paper as shown in the below Figure. The other ends of the threads are connected to a spring balance fixed on the ceiling. The two contacts P and Q at the ends of the copper rod can slide smoothly along two fixed vertical conducting rails AB and CD. The rails AB and CD are connected to the positive and the negative terminals of a d.c. power supply respectively. As a result, a current I passes through the copper rod. Assume that the copper rod always remains horizontal and does not leave the magnetic field throughout the experiment.\n(a) (i) In the above Figure, indicate the direction of the force F acting on the copper rod due to the current passing from P to Q. (1 mark)\n(ii) Suggest THREE methods to increase the force F. (3 marks)\n(iii) Express the magnitude of force F in terms of the reading R of the spring balance and the weight W of the copper rod. (1 mark)\n(b) A teacher conducts an experiment with the setup in the above Figure to find out how the reading R of the spring balance changes with the current I. The Table below shows the data collected.\n(i) Plot a graph of R against I in the below Figure. A scale of 1 cm representing 0.25 N and 0.25 A is used. (4 marks)\n(ii) Find the weight of the copper rod. (1 mark)\n(iii) Find the maximum value of I such that the insulating threads remain taut. (1 mark)\n(iv) If the experiment is repeated with a heavier copper rod, sketch a graph of R against I you would expect to obtain in the above Figure, and label it as L. (2 marks)",
+      "images": [
+        "images/q98_1.png",
+        "images/q98_2.png",
+        "images/q98_3.png"
+      ],
+      "marking_scheme": "(a)(i) Force F is vertically upwards. [1]\n(ii) Increase the strength of the magnetic field. [1] Increase the current. [1] Widen the magnetic field so that the length of the rod in the magnetic field is increased. [1]\n(iii) F = W - R [1]\n(b)(i) <Correct labelled axes with units> [1] <Correct scale> [1] <Correct points plotted> [1] <Correct straight line through the points> [1]\n(ii) W = 1.4 N (<accept 1.35 N to 1.45 N>) [1]\n(iii) When R = 0, I = 2.35 A (<accept 2.3 A to 2.4 A>) [1]\n(iv) <The line is above the original line> [1] <The line is parallel to the original line> [1]",
+      "marking_scheme_images": [
+        "images/q98_ms1.png",
+        "images/q98_ms2.png"
+      ]
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 8",
+      "question": "Figure 1 shows the simplified structure of a motor with the plane of the coil at horizontal position. At this moment, it carries a current in the direction indicated by the arrow.\n(a) Mark the direction of the magnetic force acting on the side AB in Figure 2. (1 mark)\n(b) Explain how the commutator helps to keep the coil rotating in one direction. (2 marks)\n(c) When the coil reaches the vertical position, the current is zero. Explain why the coil keeps on turning even no magnetic force is acting on it. (1 mark)\n(d) If the coil is not fully inserted between the magnets as shown in Figure 2, describe and explain how this would affect the motion of the coil. Assume the current is the same as before. (3 marks)",
+      "images": [
+        "images/q99_1.png",
+        "images/q99_2.png"
+      ],
+      "marking_scheme": "(a) Upward arrow on side AB. [1]\n(b) Commutator can reverse the direction of the current through the coil [1] whenever the coil has rotated half cycle. [1]\n(c) due to inertia [1]\n(d) Since length of wire inside the magnetic field is decreased, [1] magnetic force acting on the wire decreases, [1] thus the rotation speed of the motor decreases. [1]",
+      "marking_scheme_images": [
+        "images/q99_ms.png"
+      ]
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 8",
+      "question": "The Figure below shows two long resistance wires X and Y which are connected in series to a d.c. power supply. X and Y are made of the same material but X is thinner than Y.\n(a) State the direction of the magnetic field at Y due to the current passing through X. (1 mark)\n(b) There are magnetic forces F_X and F_Y acting on X and Y respectively due to the current passing through them.\n(i) Indicate the direction of F_Y in the Figure below. (1 mark)\n(ii) Compare the magnitudes of F_X and F_Y and explain briefly. (2 marks)\n(c) Explain whether X and Y will attract and repel each other alternatively when the d.c. power supply is replaced by an a.c. power supply. (2 marks)",
+      "images": [
+        "images/q100_1.png",
+        "images/q100_2.png"
+      ],
+      "marking_scheme": "(a) out of paper [1]\n(b)(i) F_Y points to the right (repulsive). [1]\n(ii) The magnitudes of the two forces are equal (OR F_X = F_Y) [1] because they are an action-reaction pair. [1]\n(c) The directions of the current in X and Y are always opposite. [1] The forces are always repulsive (will not attract and repel alternately). [1]",
+      "marking_scheme_images": [
+        "images/q100_ms.png"
+      ]
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 12",
+      "question": "Figure 1 shows a simple motor that contains two electromagnets.\n(a) State the polarities (north / south) of the electromagnets at Q and R and the direction (up / down) of the electromagnetic force acting on side AB of the coil at the instant shown. (2 marks)\n(b) Figure 2 shows the instant when the coil has rotated by 180°. By considering the electromagnetic force acting on side AB, explain why the coil can continue to rotate in the same direction. (4 marks)\n(c) Suggest two methods to increase the speed of rotation of the motor. (2 marks)",
+      "images": [
+        "images/q101_1.png",
+        "images/q101_2.png"
+      ],
+      "marking_scheme": "(a) Q: north <accept N>, R: south <accept S> [1]; AB: down [1]\n(b) The current in the coil is reversed [1] due to the commutator. [1] But the direction of magnetic field produced remains unchanged. [1] So the force acting on side AB points up and the coil continues to rotate. [1]\n(c) Any TWO of: Use a battery of higher voltage (or increase current) / Increase number of turns of the coil / Increase area of coil in magnetic field / Insert a soft iron core in the coil / Increase number of turns of winding in the solenoid. [2]"
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 6",
+      "question": "The magnetic field between two slab-shaped magnets with unlike poles facing each other is uniform. Describe how to use the apparatus in the Figure below to illustrate this. (4 marks)",
+      "images": [
+        "images/q102.png"
+      ],
+      "marking_scheme": "Put the cardboard on top of the magnets. [1] Sprinkle some iron filings onto the cardboard. [1] Tap the cardboard gently to show the magnetic field pattern. [1] The iron filings will form evenly spaced parallel lines between the magnets. [1]"
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKAL 1996 Paper I - 8",
+      "question": "The above figure shows a simple current balance consisting of a horizontal rectangular metal loop ABCD pivoting on the axis XY which is at the middle between AB and CD. Part of the current balance is inside a flat solenoid such that CD is perpendicular to the axis of the solenoid. The length of CD is 20 cm. When current I flows through the current balance YCDX and then to the solenoid, a rider of mass 0.1 g has to be placed on AB to restore equilibrium. The length, l, and the number of turns, N, of the flat solenoid are 50 cm and 600 respectively.\n(a) Indicate on the Figure below the direction of the magnetic field inside the solenoid. (1 mark)\n(b) (i) Express, in terms of I, an expression of the magnetic field strength inside the solenoid. Hence, find the magnetic force acting on arm CD in terms of I. (3 marks)\n(ii) By considering the equilibrium of the current balance, deduce the value of the current I. (3 marks)",
+      "images": [
+        "images/q103_1.png",
+        "images/q103_2.png"
+      ],
+      "marking_scheme": "(a) Magnetic field B points into the solenoid (along the axis towards the back-right). [1]\n(b)(i) B = (4π x 10^-7 x 600 x I) / 0.5 [1]; F = B I L = ((4π x 10^-7 x 600 x I) / 0.5) * I * (0.2) [1] = 3.02 x 10^-4 I^2 (<accept 3.0 x 10^-4 I^2>) [1]\n(ii) F = mg [1] => 3.02 x 10^-4 I^2 = (0.1 x 10^-3)(9.81) [1] => I = 1.80 A (<accept 1.81 A>) [1]",
+      "marking_scheme_images": [
+        "images/q103_ms.png"
+      ]
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKAL 2006 Paper I - 4",
+      "question": "In a vacuum, a beam of electrons with a horizontal velocity 3.7 x 10^7 m s^-1 enters midway into a region of electric field between two horizontal square metal plates as shown in the Figure below. The length of the side of the plates is 10 cm. A voltage of 320 V is applied across the plates and the separation between them is 1.6 cm.\n(a) Find the electric field strength between the plates. (2 marks)\n(b) A uniform magnetic field normal to the paper is applied between the two plates so as to make the electron beam travel horizontally. Find the magnitude of the magnetic field applied. (Neglect the weight of the electron.) (2 marks)",
+      "images": [
+        "images/q104.png"
+      ],
+      "marking_scheme": "(a) E = V / d = 320 / 0.016 [1] = 2 x 10^4 V m^-1 [1]\n(b) B Q v = Q E [1] => B = E / v = (2 x 10^4) / (3.7 x 10^7) = 5.41 x 10^-4 T [1]"
+    },
+    {
+      "id": 105,
+      "type": "long",
+      "year": "HKAL 2007 Paper I - 3",
+      "question": "The Figure below shows a current balance which consists of a copper wire loop PQRS balanced on two razor blades. Two identical solenoids, each of 1500 turns, are placed coaxially such that one arm RS of the current balance is in the narrow gap between the two solenoids. Each solenoid is 30 cm long and has a square cross-section of 3 cm x 3 cm. When a current of 2.0 A flows in the arm RS of the current balance, and the same current flows in the two solenoids in the same direction (not shown in the figure), placing a rider of mass 72 mg on the arm RS can restore the balance.\n(a) Indicate in the above Figure the direction of the magnetic force acting on the arm RS and the direction of the current in the solenoids. (2 marks)\n(b) (i) By considering the equilibrium of the current balance, find the average magnetic field B in the gap between the two solenoids. (2 marks)\n(ii) By considering the current flowing in the two solenoids, calculate the magnitude B' of the magnetic field at the gap produced by the two solenoids. (2 marks)\n(iii) State TWO possible reasons to account for the discrepancy between the two values of B and B'. (2 marks)",
+      "images": [
+        "images/q105.png"
+      ],
+      "marking_scheme": "(a) <Magnetic force F is upwards> [1] <Current I is anticlockwise when viewed from left> [1]\n(b)(i) F = mg = B I L => (72 x 10^-6)(9.81) = B(2)(0.03) [1] => B = 0.0118 T [1]\n(ii) B' = μ_0 n I = (4π x 10^-7)(1500 / 0.3)(2) [1] = 0.0126 T [1]\n(iii) Any TWO of: The solenoids are not infinitely long / There is air gap between the two solenoids / The Earth's magnetic field may affect the result / The arm RS may not be exactly perpendicular to the magnetic field / Difficulty in balancing may cause error in rider mass. [2]",
+      "marking_scheme_images": [
+        "images/q105_ms.png"
+      ]
+    },
+    {
+      "id": 106,
+      "type": "long",
+      "year": "HKAL 2010 Paper I - 4",
+      "question": "(a) Particles with the speed v of 1.63 x 10^7 m s^-1 are directed into an evacuated region with a uniform magnetic field B of 0.5 T perpendicular to the initial velocity of the particles as shown in the Figure below. Given that the charge to mass ratio of a particle is 4.82 x 10^7 C kg^-1, find the radius of the path described by the particles in the field region. (2 marks)\n(b) Explain whether the particles would emerge with a greater speed from the region of magnetic field. (2 marks)",
+      "images": [
+        "images/q106.png"
+      ],
+      "marking_scheme": "(a) B Q v = m v^2 / r => (Q/m) B r = v [1] => (4.82 x 10^7)(0.5) r = 1.63 x 10^7 => r = 0.676 m [1]\n(b) No. Since the magnetic force acting on the particle is always perpendicular to its velocity, [1] no work is done on the particle by the magnetic force. [1]"
+    },
+    {
+      "id": 107,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 4",
+      "question": "An electron moving with speed 1.2 x 10^7 m s^-1 enters a square region ABCD with a uniform magnetic field of 0.01 T pointing into the paper as shown in the figure below. The electron describes a quarter circle from A to C and it emerges from C with the same speed. Neglect the effects of gravity.\n(a) (i) Find the magnitude of the magnetic force acting on the electron at point P on its path. (2 marks)\n(ii) Indicate in the above Figure the direction of the electron's acceleration at the point P. (1 mark)\n(b) Although the electron accelerates due to the magnetic force, explain why it emerges from the magnetic field with the same speed. (2 marks)\n(c) Deduce the speed of the electron when entering the magnetic field such that it would describe a semi-circle from A to D instead. (2 marks)",
+      "images": [
+        "images/q107.png"
+      ],
+      "marking_scheme": "(a)(i) F = B Q v = (0.01)(1.6 x 10^-19)(1.2 x 10^7) [1] = 1.92 x 10^-14 N [1]\n(ii) <direction of a: towards the centre of the circular arc> [1]\n(b) F is always perpendicular to the velocity of the electron, [1] thus no work is done and the kinetic energy remains unchanged. [1]\n(c) F = B Q v = m v^2 / r [1] => v = (B Q / m) r. Since BQ/m is constant, if r is halved, v is also halved => v = 0.6 x 10^7 m s^-1 (<accept 6 x 10^6 m s^-1>). [1]",
+      "marking_scheme_images": [
+        "images/q107_ms.png"
+      ]
+    },
+    {
+      "id": 108,
+      "type": "long",
+      "year": "HKDSE 2015 Paper IB - 9",
+      "question": "Figure (a) shows a set-up for demonstrating one of Faraday's discoveries. A light metal rod is free to rotate about point P while its lower end just touches some conducting liquid in a metallic container. A uniform magnetic field pointing into the paper is applied over the region ABCD containing part of the rod. When switch S is closed, the rod 'kicks' out and leaves the liquid surface.\n(a) State the direction (to the left / to the right / out of the paper) that the rod 'kicks' and describe the subsequent motion of the rod. (3 marks)\n(b) When switch S is closed, the initial moment about point P that makes the rod 'kick' out is 7.2 x 10^-4 N m. Assume that the magnetic force acts at the midpoint of the part of the rod within the magnetic field,\n(i) Calculate the magnetic force acting on the rod at that instant. (2 marks)\n(ii) Hence, find the strength B of the magnetic field if the current flowing through the rod is 3.2 A when the circuit is closed. (2 marks)\n(c) Now the uniform magnetic field is removed and a bar magnet is placed underneath the container as shown in Figure (b). The rod is held tilted at an angle to the vertical but with its lower end still in the conducting liquid.\n(i) Sketch on Figure (b) the field lines around the rod due to the bar magnet. (1 mark)\n(ii) After closing switch S and the rod is released from rest, describe its subsequent motion viewed from above. (1 mark)",
+      "images": [
+        "images/q108_1.png",
+        "images/q108_2.png"
+      ],
+      "marking_scheme": "(a) The rod 'kicks' to the right. [1] The rod then leaves the liquid and the circuit is not complete; therefore, current stops flowing and the rod swings back to the original position. [1] The above process then repeats so the rod continually kicks out and then returns. [1]\n(b)(i) Moment = F x d => 7.2 x 10^-4 = F x (0.06 + 0.03) [1] => F = 8 x 10^-3 N [1]\n(ii) By F = B I L => 8 x 10^-3 = B(3.2)(0.06) [1] => B = 0.0417 T (<accept 0.042 T>) [1]\n(c)(i) Field lines pointing upward/outward from S-pole/magnet around the rod. [1]\n(ii) The rod rotates in anticlockwise direction. [1]",
+      "marking_scheme_images": [
+        "images/q108_ms.png"
+      ]
+    },
+    {
+      "id": 109,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 9",
+      "question": "(a) Two long straight current carrying wires, P and Q, are parallel to each other and lie on the plane of the paper as shown in Figure 1. The currents in the wires, I_P and I_Q, flow in the same direction.\n(i) State the direction (to the left / to the right / into the paper / out of the paper) of the magnetic field at Q due to P. (1 mark)\n(ii) In Figure 1, draw the direction of the magnetic force acting on Q due to P. (1 mark)\n(iii) Show that the magnitude of the magnetic force per unit length F_l acting on Q due to P is F_l = μ_0 I_P I_Q / (2 π r) where μ_0 is the permeability of free space and r is the separation between the two wires. (3 marks)\n(iv) For the magnetic force acting on Q due to P and the magnetic force acting on P due to Q, if I_P != I_Q, briefly explain whether the two forces are equal in magnitude. (2 marks)\n(b) Figure 2 shows a metal slinky spring.\n(i) If a direct current passes through the spring, briefly explain whether the spring will be compressed or stretched due to magnetic force. (2 marks)\n(ii) A student suggests that the spring will be compressed and stretched alternately due to magnetic force when an alternating current passes through. Briefly explain why he is wrong. (1 mark)",
+      "images": [
+        "images/q109_1.png",
+        "images/q109_2.png"
+      ],
+      "marking_scheme": "(a)(i) The magnetic field at Q due to P points out of the paper. [1]\n(ii) Arrow on wire Q pointing to the left. [1]\n(iii) Magnetic field at Q due to P: B_Q = μ_0 I_P / (2 π r) [1]. Magnetic force on Q with length l: F = B_Q I_Q l = (μ_0 I_P I_Q l) / (2 π r) [1]. Magnetic force per length: F_l = F / l = μ_0 I_P I_Q / (2 π r) [1].\n(iv) The two forces form an action and reaction pair, [1] thus they are equal in magnitude. [1]\n(b)(i) As current passes in the same direction between two adjacent turns, [1] the turns attract each other, thus the spring is compressed. [1]\n(ii) Currents between two adjacent turns always flow in the same direction at any instant, [1] thus the spring will always be compressed.",
+      "marking_scheme_images": [
+        "images/q109_ms.png"
+      ]
+    },
+    {
+      "id": 110,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 3",
+      "question": "Read the following passage about a magnetically levitated (maglev) train and answer the questions that follow.\n'A maglev train car is just a box with magnets on the four corners,' says Jesse Powell, the son of the maglev train inventor. The electromagnets employed have superconducting coils (i.e. coils with extremely low resistance). They therefore can generate magnetic fields 10 times stronger than ordinary electromagnets, enough to levitate and propel a train.\nTwo sets of magnetic fields are set up for different functions. One is to make the train float a few centimetres above magnetic poles P and Q as shown while the other is a propulsion system run by an alternating current for moving the train car along the guideway by magnetic attraction and repulsion. This floating design enables a smooth movement of the train. Even when the train travels up to 600 km per hour, passengers inside experience less vibration than travelling on traditional trains.\n(a) Explain why electromagnets employing superconducting coils can produce much stronger magnetic fields. (2 marks)\n(b) State the polarities of the magnetic poles P and Q and explain how this arrangement enables the train to float. (2 marks)\n(c) Referring to the resistive forces experienced by the train, explain why a maglev train ride is (i) smoother and (ii) faster. (2 marks)",
+      "images": [
+        "images/q110.png"
+      ],
+      "marking_scheme": "(a) Superconducting coils have extremely low (near-zero) resistance, [1] so a much larger current can flow through the coils without overheating, producing a much stronger magnetic field. [1]\n(b) Both P and Q are North poles. [1] Like poles repel each other, providing an upward magnetic repulsive force to balance the weight of the train. [1]\n(c)(i) Since the train floats above the guideway, there is no solid-to-solid contact friction/vibration from rails. [1]\n(ii) Without rail friction, the net resistive force is much smaller (mainly air resistance), allowing higher speeds. [1]"
+    }
+  ]
+}

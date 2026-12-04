@@ -1,0 +1,1684 @@
+{
+  "topic": "FM4 : Work, Energy & Power",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1980 Paper II - 5",
+      "question": "An object is thrown vertically upwards with initial speed u. Which of the following graphs represents the variation of its kinetic energy E_k with time t?",
+      "image": "images/q1.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "At t = 0, KE is maximum. At the topmost point, the object is instantaneously at rest so KE = 0. As it falls back down, KE increases again. KE varies quadratically with time."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 2",
+      "question": "Two masses m₁ and m₂ (m₁ > m₂) are hung over a smooth pulley as shown. If the system is released from rest, what is the kinetic energy of the system after the mass m₁ has descended through a distance h?",
+      "image": "images/q2.png",
+      "options": [
+        "A. m₁gh",
+        "B. m₂gh",
+        "C. (m₁ − m₂)gh",
+        "D. (m₂ − m₁)gh"
+      ],
+      "answer": "C",
+      "explanation": "Loss of PE of m₁ = Gain of PE of m₂ + Gain of KE of system ⇒ m₁gh = m₂gh + KE ⇒ KE = (m₁ − m₂)gh."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1981 Paper II - 7",
+      "question": "A vehicle moves up a road inclined at an angle θ to the horizontal with a constant velocity of 10 m s⁻¹. If the forces resisting the movement of the vehicle are uniform, the power developed by the vehicle engine is",
+      "options": [
+        "A. constant.",
+        "B. increasing uniformly.",
+        "C. decreasing uniformly.",
+        "D. increasing, but not uniformly."
+      ],
+      "answer": "A",
+      "explanation": "By P = Fv, both velocity v and driving force F (balancing weight component + constant resistive force) are constant, so power P is constant."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 6",
+      "question": "Which of the following statements concerning the energy of a body falling freely under the action of gravity is/are correct?\n(1) It gains kinetic energy while falling.\n(2) Its total energy at any point in the flight is equal to the work done in raising it from ground level to that point.\n(3) Its kinetic energy at the end of the flight is all converted into potential energy.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Gravitational PE converts into KE.\n(2) False: Work done in raising it to that point equals PE only, not total energy (which includes KE).\n(3) False: PE is converted into KE, not vice versa."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 3",
+      "question": "A vehicle moving with uniform speed travels up a road of constant gradient. The power developed by the vehicle's engine is",
+      "options": [
+        "A. uniformly increasing.",
+        "B. increasing, but not uniformly.",
+        "C. constant.",
+        "D. uniformly decreasing."
+      ],
+      "answer": "C",
+      "explanation": "By P = Fv, as velocity is constant and the driving force required is constant, power P is constant."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 2",
+      "question": "Two balls X and Y, of the same mass, are released from rest simultaneously at A. X falls vertically downwards while Y runs downwards along the smooth plane AC as shown in the figure. Which of the following statements is/are correct?\n(1) X reaches B at the same time as Y reaches C.\n(2) The velocity of X at B is the same as that of Y at C.\n(3) The kinetic energy possessed by X at B is the same as that of Y at C.",
+      "image": "images/q6.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) False: Y has smaller acceleration (g sin θ) and longer path, so Y takes longer.\n(2) False: Velocities have different directions.\n(3) True: Both lose the same PE, so both gain the same KE."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 14",
+      "question": "When 40 kg of water falls through a certain distance, its temperature is increased by 0.2°C. What is the height through which it has fallen? Given: Specific heat capacity of water = 4200 J kg⁻¹ °C⁻¹",
+      "options": [
+        "A. 20 m",
+        "B. 22 m",
+        "C. 42 m",
+        "D. 86 m"
+      ],
+      "answer": "D",
+      "explanation": "Loss of PE = Gain in internal energy ⇒ mgh = mcΔT ⇒ 9.81h = 4200 × 0.2 ⇒ h = 85.6 m ≈ 86 m."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 6",
+      "question": "A student of weight 500 N runs up a flight of stairs 15 m high in 20 s. The average power developed by the student is",
+      "options": [
+        "A. 37.5 W",
+        "B. 375 W",
+        "C. 750 W",
+        "D. 7500 W"
+      ],
+      "answer": "B",
+      "explanation": "P = W / t = mgh / t = (500 × 15) / 20 = 375 W."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 3",
+      "question": "A bullet of mass 0.01 kg travelling horizontally at 100 m s⁻¹ is stopped by 0.1 m of concrete. What retarding force is applied to the bullet by the concrete?",
+      "options": [
+        "A. 0.1 N",
+        "B. 10 N",
+        "C. 500 N",
+        "D. 1000 N"
+      ],
+      "answer": "C",
+      "explanation": "Loss of KE = Work done against retarding force ⇒ ½mv² = Fs ⇒ ½(0.01)(100)² = F(0.1) ⇒ F = 500 N."
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 8",
+      "question": "A cannon ball is fired so that it hits the wall at the top of a 10 m tower. If the energy needed to destroy the wall is 49000 J and the mass of the cannon ball is 10 kg, the minimum initial velocity of the cannon ball required to break the tower wall is",
+      "options": [
+        "A. 100 m s⁻¹",
+        "B. 200 m s⁻¹",
+        "C. 300 m s⁻¹",
+        "D. 400 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "½mv² = mgh + E ⇒ ½(10)v² = (10)(9.81)(10) + 49000 ⇒ v ≈ 100 m s⁻¹."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 9",
+      "question": "A bullet hits a target at a speed of 200 m s⁻¹. If 50% of the kinetic energy has been converted into the internal energy of the bullet, what is the rise in temperature of the bullet? (Specific heat capacity of the bullet = 100 J kg⁻¹ °C⁻¹)",
+      "options": [
+        "A. 10°C",
+        "B. 20°C",
+        "C. 100°C",
+        "D. 200°C"
+      ],
+      "answer": "C",
+      "explanation": "½mv² × 50% = mcΔT ⇒ ½(200)² × 0.5 = 100 ΔT ⇒ ΔT = 100°C."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 8",
+      "question": "A block is moving with uniform velocity along a rough horizontal plane. Which of the following statements is/are true?\n(1) The kinetic energy of the block is increasing.\n(2) The potential energy of the block is increasing.\n(3) The resultant force acting on the block is zero.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Uniform velocity on a horizontal plane means both KE and PE are constant, acceleration is zero, and resultant force is zero."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 6",
+      "question": "An object is projected vertically upwards. Which of the graphs below correctly describes the variation of the kinetic energy E of the object with height h?",
+      "image": "images/q13.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Since E + mgh = constant, E decreases linearly with h from its maximum at h = 0."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 14",
+      "question": "The difference in water temperature between the top and the bottom of a waterfall is 0.15°C. Assuming no heat is lost from the water to the surroundings, what is the height of the waterfall? (The specific heat capacity of water is 4200 J kg⁻¹ °C⁻¹.)",
+      "options": [
+        "A. 3.6 m",
+        "B. 28 m",
+        "C. 64 m",
+        "D. 360 m"
+      ],
+      "answer": "C",
+      "explanation": "mgh = mcΔT ⇒ 9.81h = 4200 × 0.15 ⇒ h = 64 m."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 9",
+      "question": "A diver jumps up at A from a high platform into water at the point B as shown. The diver descends to C and then floats up to the water surface. Assume that the potential energy at point B is taken to be zero. Which of the following statements is/are true concerning the diver at point C?\n(1) The kinetic energy of the diver is at a maximum.\n(2) The kinetic energy of the diver is at a minimum.\n(3) The sum of the kinetic energy and potential energy of the diver is zero.",
+      "image": "images/q15.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "At the lowest point C, the diver is momentarily at rest so KE = 0 (minimum). Since C is below B, PE < 0, so KE + PE < 0."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 4",
+      "question": "An escalator is said to be able to carry 120 passengers to a height of 10 m in one minute. Assuming each passenger has a weight of 500 N, the possible power output by the escalator must be at least",
+      "options": [
+        "A. 1000 W",
+        "B. 5000 W",
+        "C. 10000 W",
+        "D. 50000 W"
+      ],
+      "answer": "C",
+      "explanation": "P = n m g h / t = (120 × 500 × 10) / 60 = 10000 W."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 5",
+      "question": "An object is projected vertically upwards. Which of the graphs below correctly describes the variation of its kinetic energy (KE) with height (h)?",
+      "image": "images/q17.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "KE = E_total − mgh, which is a straight line with negative slope starting from maximum KE at h = 0."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 4",
+      "question": "The figure shows a trolley of mass 1 kg being released from rest from point X of a rough slope. Its speed at Y is 3 m s⁻¹. What is the loss in energy by the trolley when it is moving from X to Y? (Take g = 10 m s⁻².)",
+      "image": "images/q18.png",
+      "options": [
+        "A. 1.0 J",
+        "B. 4.5 J",
+        "C. 5.5 J",
+        "D. 9.0 J"
+      ],
+      "answer": "C",
+      "explanation": "Initial PE = (1)(10)(1) = 10 J. Final KE = ½(1)(3)² = 4.5 J. Loss in energy = 10 − 4.5 = 5.5 J."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 5",
+      "question": "The figure above shows a mass m connected to another mass M by a string passing over a smooth pulley. The system is moving freely under gravity. Assuming that the table is smooth, which of the following statements is/are correct?\n(1) m and M move with the same acceleration in magnitude.\n(2) The loss in potential energy of m is equal to the gain in kinetic energy of M.\n(3) If the mass of M is doubled, its acceleration is halved.",
+      "image": "images/q19.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Connected by an inextensible string.\n(2) False: Loss in PE of m = gain in KE of M + gain in KE of m.\n(3) False: a = mg / (M + m), which is not halved when M is doubled."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 8",
+      "question": "The figure shows a smooth inclined plane with Y being midway between XZ. Two particles A and B of the same mass are released from rest at X and Y respectively. Which of the following statements about A and B is/are true?\n(1) The time required for A to reach Z is double that for B to reach Z.\n(2) The potential energy for A at Z is double that for B at Z.\n(3) The kinetic energy for A at Z is double that for B at Z.",
+      "image": "images/q20.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: s = ½at² ⇒ t ∝ √s, so t_A = √2 t_B.\n(2) False: Both are at the same level Z, so same PE.\n(3) True: A starts at double the height of B, so it loses double the PE and gains double the KE."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 4",
+      "question": "Two equal masses A and B are connected by a light string passing over a smooth pulley as shown in the below figure. The inclined plane is smooth. Which of the following is/are correct?\n(1) The potential energy lost by A is equal to the potential energy gained by B.\n(2) The kinetic energy gained by A is equal to the kinetic energy gained by B.\n(3) The potential energy lost by A is equal to the sum of kinetic energies gained by A and B.",
+      "image": "images/q21.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1) & (2) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: B moves up an incline, so its height gain is less than A's drop.\n(2) True: Equal mass and equal speed ⇒ equal KE.\n(3) False: PE lost by A = KE gained by A + KE gained by B + PE gained by B."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 6",
+      "question": "An object slides down a smooth plane from rest as shown in the figure above. Which of the following graphs best shows the variation of kinetic energy with time?",
+      "images": [
+        "images/q22a.png",
+        "images/q22b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "Since v = at and KE = ½mv² = ½ma²t², KE is proportional to t² (an upward-opening parabola starting at the origin)."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 6",
+      "question": "Two objects P and Q, of mass 0.1 kg and 0.5 kg respectively, are thrown vertically upwards with the same speed from the same level. Neglecting air resistance, which of the following is true?",
+      "options": [
+        "A. P will reach a point higher than that of Q.",
+        "B. Q will take a shorter time to reach its highest point.",
+        "C. Both will have the same kinetic energy on returning to the starting point.",
+        "D. Both rise with the same deceleration."
+      ],
+      "answer": "D",
+      "explanation": "Both experience the same gravitational acceleration g downwards, so they rise with the same deceleration, reach the same height in the same time, and have different KEs due to different masses."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 2",
+      "question": "A block of mass 5 kg is moving horizontally on a smooth surface along a straight line at 6 m s⁻¹. In order to change its speed to 10 m s⁻¹, the work done would need to be",
+      "options": [
+        "A. 40 J",
+        "B. 90 J",
+        "C. 160 J",
+        "D. 400 J"
+      ],
+      "answer": "C",
+      "explanation": "W = ΔKE = ½(5)(10)² − ½(5)(6)² = 250 − 90 = 160 J."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 6",
+      "question": "A block is pulled along a horizontal bench at a constant velocity of 10 m s⁻¹ by a force of 5 N. What is the work done against friction in 4 s?",
+      "options": [
+        "A. 200 J",
+        "B. 50 J",
+        "C. 20 J",
+        "D. 12.5 J"
+      ],
+      "answer": "A",
+      "explanation": "Since velocity is constant, friction f = 5 N. Distance s = vt = 10 × 4 = 40 m. W = fs = 5 × 40 = 200 J."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 3",
+      "question": "For a body falling freely under gravity, Y has a linear relationship with the displacement of the body as shown in the above figure. Y may represent",
+      "image": "images/q26.png",
+      "options": [
+        "A. the potential energy of the body.",
+        "B. the kinetic energy of the body.",
+        "C. the velocity of the body.",
+        "D. the speed of the body."
+      ],
+      "answer": "A",
+      "explanation": "As a falling body's downward displacement s increases, its height decreases linearly, so its gravitational potential energy decreases linearly to zero."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 7",
+      "question": "Which of the following involve(s) an energy transfer of 100 J?\n(1) A mass of 10 kg is raised vertically by 10 m.\n(2) A mass of 2 kg gains a speed of 10 m s⁻¹ from rest.\n(3) A 10 W heater is switched on for 10 s.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) E = mgh = 10 × 9.81 × 10 = 981 J.\n(2) E = ½(2)(10)² = 100 J.\n(3) E = Pt = 10 × 10 = 100 J."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 6",
+      "question": "A ball is released from rest from one end of a smooth curved rail as shown in the above diagram. Neglecting air resistance and friction, which of the following statements about the motion of the ball is/are correct?\n(1) The ball has maximum kinetic energy at point B.\n(2) The speed of the ball at point C is the same as that at point A.\n(3) The ball would not rise to a level higher than point D.",
+      "image": "images/q28.png",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three statements follow from conservation of mechanical energy."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 6",
+      "question": "A pendulum bob is released from rest from a point P 0.8 m above its lowest position Q, as shown in the diagram. Neglecting air resistance, find the speed of the bob when it reaches Q. (Take g = 10 m s⁻².)",
+      "image": "images/q29.png",
+      "options": [
+        "A. 2.8 m s⁻¹",
+        "B. 4 m s⁻¹",
+        "C. 8 m s⁻¹",
+        "D. 16 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "mgh = ½mv² ⇒ (10)(0.8) = ½v² ⇒ v = 4 m s⁻¹."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 4",
+      "question": "The figure shows the variation of the force acting on an object. What physical quantity does the area of the shaded portion represent?",
+      "image": "images/q30.png",
+      "options": [
+        "A. Velocity",
+        "B. Acceleration",
+        "C. Power",
+        "D. Work"
+      ],
+      "answer": "D",
+      "explanation": "Area under a Force–Displacement graph = F × s = Work."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 10",
+      "question": "Two blocks X and Y are connected by a light string passing over a smooth pulley as shown. The mass of X is greater than that of Y. The two blocks are released from rest. Which of the following statements is/are correct?\n(1) The potential energy lost by X is equal to the potential energy gained by Y.\n(2) The kinetic energy gained by X is greater than the kinetic energy gained by Y.\n(3) The potential energy lost by X is equal to the sum of kinetic energies gained by X and Y.",
+      "image": "images/q31.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) False: m_X > m_Y, so PE lost by X > PE gained by Y.\n(2) True: Same speed, m_X > m_Y ⇒ KE_X > KE_Y.\n(3) False: PE lost by X = KE_X + KE_Y + PE gained by Y."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 9",
+      "question": "A stone is projected vertically upwards. Neglecting air resistance, which of the following graphs shows the variation of the kinetic energy KE of the stone with the distance travelled s during its upward motion?",
+      "image": "images/q32.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "KE = E_total − mgs, a straight line decreasing linearly with distance s."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 10",
+      "question": "A trolley runs down a friction-compensated runway as shown above. Which of the following statements is true?",
+      "image": "images/q33.png",
+      "options": [
+        "A. The kinetic energy of the trolley increases with time.",
+        "B. The sum of kinetic and potential energies of the trolley remains unchanged.",
+        "C. The frictional force acting on the trolley is zero.",
+        "D. The resultant force acting on the trolley is zero."
+      ],
+      "answer": "D",
+      "explanation": "On a friction-compensated runway, the trolley moves with constant velocity, so acceleration and resultant force are zero."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 1995 Paper II - 9",
+      "question": "A bullet of mass 0.02 kg travelling at 450 m s⁻¹ enters a wooden block as shown in Figure (a) and leaves it with a speed 400 m s⁻¹. In figure (b), what is the maximum number of identical blocks that the same bullet can pass through?",
+      "image": "images/q34.png",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 5",
+        "D. 9"
+      ],
+      "answer": "B",
+      "explanation": "Work done per block W = ½(0.02)(450² − 400²) = 425 J. Initial KE = ½(0.02)(450)² = 2025 J. Number of blocks = 2025 / 425 = 4.76 ⇒ maximum 4 complete blocks."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 7",
+      "question": "A motor car of mass 2500 kg accelerates from rest to a speed of 20 m s⁻¹ in 5 s on a level road. Find the average power of the car.",
+      "options": [
+        "A. 10 kW",
+        "B. 50 kW",
+        "C. 100 kW",
+        "D. 200 kW"
+      ],
+      "answer": "C",
+      "explanation": "P = ΔKE / t = [½(2500)(20)²] / 5 = 100000 W = 100 kW."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 7",
+      "question": "A pendulum bob is suspended by a light inextensible string. The bob is released from rest at point A. When the bob reaches the lowest point B, the string hits a fixed pin. Neglect air resistance. Which of the following statements is/are correct?\n(1) The bob has maximum kinetic energy at B.\n(2) The highest level that the bob can reach is the level of the pin.\n(3) The work done by the tension of the string is zero throughout the motion.",
+      "image": "images/q36.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) True: Lowest point B has minimum PE and maximum KE.\n(2) False: By conservation of energy, it rises to the same height as A.\n(3) True: Tension is always perpendicular to the motion."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 8",
+      "question": "A machine lifts up a load of 1200 N to a height of 1.5 m in 2 s. Find the average output power of the machine.",
+      "options": [
+        "A. 400 W",
+        "B. 900 W",
+        "C. 1800 W",
+        "D. 3600 W"
+      ],
+      "answer": "B",
+      "explanation": "P = W / t = (1200 × 1.5) / 2 = 900 W."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 1",
+      "question": "Which of the following units does not represent energy?",
+      "options": [
+        "A. N m",
+        "B. W s",
+        "C. J",
+        "D. kg m s⁻²"
+      ],
+      "answer": "D",
+      "explanation": "kg m s⁻² is the unit of force (N), whereas N m, W s, and J all represent energy."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 10",
+      "question": "A smooth inclined plane makes an angle 30° with the horizontal as shown. A man pulls a 50 kg block up the inclined plane with uniform velocity. The inclined plane is 6 m long and the block is pulled from the bottom of the inclined plane to the top in 30 s. Find the average power of the man. Take the acceleration due to gravity to be 10 m s⁻².",
+      "image": "images/q39.png",
+      "options": [
+        "A. 5 W",
+        "B. 10 W",
+        "C. 50 W",
+        "D. 87 W"
+      ],
+      "answer": "C",
+      "explanation": "W = mgh = 50 × 10 × (6 sin 30°) = 1500 J. P = 1500 / 30 = 50 W."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 7",
+      "question": "A motor car of mass 2000 kg accelerates from rest at 3 m s⁻² for 4 s on a straight road. Find the average useful output power of the engine of the car.",
+      "options": [
+        "A. 24 kW",
+        "B. 36 kW",
+        "C. 72 kW",
+        "D. 144 kW"
+      ],
+      "answer": "B",
+      "explanation": "v = 0 + 3 × 4 = 12 m s⁻¹. P = ΔKE / t = [½(2000)(12)²] / 4 = 36000 W = 36 kW."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 11",
+      "question": "A 2 kg block is initially at rest on the ground. A man uses a force to pull up the block as shown above. If the tension in the string is kept at 24 N and the block reaches a height of 4 m in 2 s, which of the following statements is/are correct?\n(1) The potential energy of the block is increasing when the block is rising.\n(2) The kinetic energy of the block is increasing when the block is rising.\n(3) The average power developed by the man during the two seconds is 40 W.",
+      "image": "images/q41.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) True: Height increases.\n(2) True: Tension (24 N) > weight (19.62 N), so the block accelerates upwards.\n(3) False: P = Fs / t = (24 × 4) / 2 = 48 W."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 10",
+      "question": "A man is pulling a suitcase along the horizontal ground as shown below. If the rope is inclined at an angle θ to the horizontal and the tension in the rope is 100 N, find the work done by the man in pulling the suitcase for a distance of 5 m along the ground.",
+      "image": "images/q42.png",
+      "options": [
+        "A. 500 sin θ J",
+        "B. 500 cos θ J",
+        "C. 500 / sin θ J",
+        "D. 500 / cos θ J"
+      ],
+      "answer": "B",
+      "explanation": "W = F cos θ × s = 100 cos θ × 5 = 500 cos θ J."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 3",
+      "question": "A stone is thrown vertically upwards. Assuming air resistance is negligible, which of the following statements is/are correct?\n(1) The acceleration of the stone decreases throughout the upward motion.\n(2) The net force acting on the stone becomes zero when the stone reaches the highest point.\n(3) The total energy of the stone remains unchanged throughout the motion.",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Acceleration is constant at g.\n(2) False: Weight mg still acts at the highest point.\n(3) True: Mechanical energy is conserved."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 8",
+      "question": "A block is projected up a smooth inclined plane. Which of the graphs below shows the variation of the kinetic energy (K.E.) of the block with its potential energy (P.E.) during the upward motion?",
+      "images": [
+        "images/q44a.png",
+        "images/q44b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "K.E. + P.E. = E (constant) ⇒ K.E. = −P.E. + E, a straight line with slope −1."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 10",
+      "question": "The figure above shows a flying wheel in an amusement park. The wheel is of diameter 18 m and carries eight cages. There is only one passenger of mass 60 kg inside one of the cages. The wheel rotates with uniform speed and it takes 80 s for the passenger to travel from the bottom to the top of the wheel. Find the average useful power output of the motor of the wheel.",
+      "image": "images/q45.png",
+      "options": [
+        "A. (60 × 9.81 × 18) W",
+        "B. ((60 × 9.81 × 18) / 80) W",
+        "C. ((60 × 9.81 × π × 9) / 80) W",
+        "D. (60 × 9.81 × π × 9 × 80) W"
+      ],
+      "answer": "B",
+      "explanation": "Useful work = gain in PE = mgh = 60 × 9.81 × 18 J. Average power = (60 × 9.81 × 18) / 80 W."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 12",
+      "question": "The photograph shows a baby sitting on a push-chair and her mother Amy is pushing the push-chair with a uniform velocity v along the horizontal ground. Let F = horizontal force exerted by Amy on the push-chair, and m = total mass of the baby and the push-chair. Which of the following expressions denotes the average output power of Amy in pushing the push-chair?",
+      "image": "images/q46.png",
+      "options": [
+        "A. Fv",
+        "B. mgv",
+        "C. (F − mg)v",
+        "D. (F + mg)v"
+      ],
+      "answer": "A",
+      "explanation": "Power = applied force × velocity in the same direction = Fv."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 6",
+      "question": "The diagram shows Edmund riding the 'Ferris Wheel' in an amusement park. If the wheel is rotating at a uniform speed, which of the following physical quantities of Edmund would remain unchanged?",
+      "image": "images/q47.png",
+      "options": [
+        "A. velocity",
+        "B. kinetic energy",
+        "C. potential energy",
+        "D. total mechanical energy"
+      ],
+      "answer": "B",
+      "explanation": "Direction of velocity changes continuously, and height (hence PE and total mechanical energy) changes, while speed is constant so kinetic energy (a scalar) remains unchanged."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 5",
+      "question": "The diagram shows a weight-lifter lifting a weight of mass 80 kg from the floor to a height of 2 m. Find the work done by the weight-lifter.",
+      "image": "images/q48.png",
+      "options": [
+        "A. 160 J",
+        "B. 785 J",
+        "C. 1570 J",
+        "D. 3140 J"
+      ],
+      "answer": "C",
+      "explanation": "W = mgh = 80 × 9.81 × 2 = 1570 J."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 3",
+      "question": "John releases a marble from the top of a smooth rail A placed at the edge of a table as shown above. He repeats the same process by using another smooth rail B. Which of the following statements about the marble is/are correct?\n(1) The marble has the same velocity when it reaches the ends of both rails.\n(2) The marble has the same kinetic energy when it reaches the ends of both rails.\n(3) It takes the same time for the marble to travel through both rails.",
+      "image": "images/q49.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Different directions at the ends.\n(2) True: Same PE lost ⇒ same KE gained.\n(3) False: Rail A has greater acceleration and shorter path, so shorter time."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 4",
+      "question": "A car stopped after emergency braking. The skid mark left by the car was 22.3 m long. Assume that the friction between the road and tyres was 0.65 times that of the weight of the car. Estimate the speed of the car when it began to skid.",
+      "options": [
+        "A. 5.38 m s⁻¹",
+        "B. 11.8 m s⁻¹",
+        "C. 16.1 m s⁻¹",
+        "D. 16.9 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "½mv² = fs = 0.65mgs ⇒ v = √(2 × 0.65 × 9.81 × 22.3) = 16.9 m s⁻¹."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 5",
+      "question": "A high-diver jumps up into the air from a spring board and then falls into a swimming pool. Which of the following graphs best shows the variation of her kinetic energy K with time t from the time she just leaves the board up to the moment just before she enters the water? (Neglect air resistance.)",
+      "image": "images/q51.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "She leaves the board with initial KE > 0, reaches KE = 0 at the highest point, then increases quadratically to a higher KE before entering the water (lower than the board)."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 31",
+      "question": "An electrical toy car of mass m goes up an inclined plane of inclination 30° with constant speed v. The air resistance acting on the car is half of the weight of the car. What is the average power of the car?",
+      "options": [
+        "A. ½ mgv",
+        "B. mgv",
+        "C. 3/2 mgv",
+        "D. 2 mgv"
+      ],
+      "answer": "B",
+      "explanation": "F = mg sin 30° + ½mg = ½mg + ½mg = mg. P = Fv = mgv."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 32",
+      "question": "A block of mass 1 kg is sliding down with constant speed along an inclined plane of inclination 30° to the horizontal. What are the gain in kinetic energy and the work done against friction by the block after travelling a distance of 2 m along the plane? (Take the acceleration due to gravity to be 10 m s⁻².)",
+      "image": "images/q53.png",
+      "options": [
+        "A. Gain in KE: 0 J | Work done against friction: 10 J",
+        "B. Gain in KE: 10 J | Work done against friction: 10 J",
+        "C. Gain in KE: 0 J | Work done against friction: 20 J",
+        "D. Gain in KE: 10 J | Work done against friction: 30 J"
+      ],
+      "answer": "A",
+      "explanation": "Constant speed ⇒ ΔKE = 0. Work done against friction = mg sin 30° × s = 1 × 10 × 0.5 × 2 = 10 J."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 4",
+      "question": "A skier slides down a slope as shown in the diagram above. Assume constant friction along the slope, which of the following graphs best describes the change of energy of the skier with distance down the slope?",
+      "images": [
+        "images/q54a.png",
+        "images/q54b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "D",
+      "explanation": "Both PE and KE vary linearly with distance. Because of work done against friction, gain in KE < loss in PE."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 3",
+      "question": "A car is travelling at a constant speed of 15 m s⁻¹ along a horizontal straight road. The total resisting force acting on the car is 500 N. Which of the following statements are correct?\n(1) The car travels a distance 120 m in 8 s.\n(2) The work done by the car in overcoming the resisting force in 8 s is 60 kJ.\n(3) The output power of the car is 7.5 kW.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "(1) s = 15 × 8 = 120 m.\n(2) W = Fs = 500 × 120 = 60 kJ.\n(3) P = Fv = 500 × 15 = 7.5 kW."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 1",
+      "question": "A fish jumps up vertically to a maximum height of 0.5 m above the water surface. What is the speed when it just leaves the surface?",
+      "options": [
+        "A. 3.13 m s⁻¹",
+        "B. 4.47 m s⁻¹",
+        "C. 6.32 m s⁻¹",
+        "D. 9.81 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "½mv² = mgh ⇒ v = √(2 × 9.81 × 0.5) = 3.13 m s⁻¹."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 4",
+      "question": "The figure above shows the velocity-time graph of a car travelling on a horizontal straight road. Which of the following statements is/are correct?\n(1) Area under the graph is equal to the total displacement of the car.\n(2) The acceleration of the car is maximum at time t₁.\n(3) The kinetic energy of the car remains unchanged throughout the whole journey.",
+      "image": "images/q57.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Area under v-t graph = displacement.\n(2) False: Slope at t₁ is zero, so acceleration is zero.\n(3) False: Speed changes, so KE changes."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 8",
+      "question": "An object is released from rest. Which of the following graphs best describes the variation of the kinetic energy of the object with time during falling? (Neglect air resistance.)",
+      "image": "images/q58.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "v = gt ⇒ KE = ½mg²t² ∝ t², an upward-opening parabola from the origin."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 32",
+      "question": "John performs a bungee jump from a bridge above a river. He (assumed to be a particle) is tied to the bridge at A with an elastic cord. He falls from rest at A. When he reaches B, the elastic cord starts to stretch. John is momentarily at rest at C and then bounces up. Which of the following descriptions about the motion of John is/are correct? (Neglect the air resistance.)\n(1) From A to B, John is under free falling.\n(2) From B to C, the gravitational potential energy of John increases.\n(3) At C, there is no net force acting on John.",
+      "image": "images/q59.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) and (2) only",
+        "D. (2) and (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: Cord is slack from A to B.\n(2) False: Height decreases, so GPE decreases.\n(3) False: At C, upward tension > weight so John accelerates upwards."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKCE 2008 Paper II - 28",
+      "question": "When a skydiver falls steadily in air under no net force, which of the following descriptions about his gravitational potential energy, kinetic energy and power in overcoming air resistance is correct?",
+      "options": [
+        "A. GPE: decreases | KE: increases | Power: increases",
+        "B. GPE: decreases | KE: increases | Power: remains unchanged",
+        "C. GPE: decreases | KE: remains unchanged | Power: remains unchanged",
+        "D. GPE: remains unchanged | KE: increases | Power: increases"
+      ],
+      "answer": "C",
+      "explanation": "Falling steadily means constant speed ⇒ KE and power P = Fv remain unchanged, while height and GPE decrease."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 3",
+      "question": "A ball of mass 0.5 kg resting on a horizontal ground is kicked by a player. The ball travels along a straight path and comes to rest after travelling a horizontal distance of 10 m. If the average resistive force acting on the ball during the motion is 3 N, what is its initial speed?",
+      "options": [
+        "A. 3.2 m s⁻¹",
+        "B. 7.7 m s⁻¹",
+        "C. 11.0 m s⁻¹",
+        "D. 15.0 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "½mu² = fs ⇒ ½(0.5)u² = 3 × 10 ⇒ u = √120 = 11.0 m s⁻¹."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 6",
+      "question": "A constant force F is applied to an object which is initially at rest on a horizontal smooth surface. Which of the graphs below best represents the variation of the power P developed by the force F with time t?",
+      "images": [
+        "images/q62a.png",
+        "images/q62b.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "B",
+      "explanation": "v = at = (F/m)t ⇒ P = Fv = (F²/m)t ∝ t, a straight line through the origin."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 31",
+      "question": "A tram of mass 1500 kg is being pulled by a steel cable. It goes up a 30° slope with a uniform speed. The average resistive force along the tram is 200 N. What is the energy required for the tram to move 100 m up along the slope?",
+      "image": "images/q63.png",
+      "options": [
+        "A. 20 kJ",
+        "B. 736 kJ",
+        "C. 756 kJ",
+        "D. 1500 kJ"
+      ],
+      "answer": "C",
+      "explanation": "Energy required = mgh + fs = (1500)(9.81)(100 sin 30°) + (200)(100) = 735750 + 20000 = 755750 J ≈ 756 kJ."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 32",
+      "question": "An object is released from rest at the top of a building of height h. At time t₁, the object is at the half of the height of the building as shown in the figure. At time t₂, the object just reaches the ground. Which of the following is/are correct? (Neglect air resistance.)\n(1) velocity of the object at t₂ = 2 × velocity of the object at t₁\n(2) t₂ = 2 × t₁\n(3) K.E. of the object at t₂ = 2 × K.E. of the object at t₁",
+      "image": "images/q64.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Since v² = 2gs and s₂ = 2s₁, v₂ = √2 v₁ and t₂ = √2 t₁. By conservation of energy, KE at t₂ = mgh = 2 × KE at t₁."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 6",
+      "question": "Questions 65 and 66: A car is travelling along a straight horizontal path at 16 m s⁻¹ initially. The driver sees an obstacle and applies the brake. The velocity-time graph of his car is shown below.\nWhat is the magnitude of the deceleration of the car during braking?",
+      "image": "images/q65_66.png",
+      "options": [
+        "A. 3.56 m s⁻²",
+        "B. 4.85 m s⁻²",
+        "C. 13.3 m s⁻²",
+        "D. 26.4 m s⁻²"
+      ],
+      "answer": "B",
+      "explanation": "Deceleration = 16 / (4.5 − 1.2) = 16 / 3.3 = 4.85 m s⁻²."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 7",
+      "question": "Questions 65 and 66: A car is travelling along a straight horizontal path at 16 m s⁻¹ initially. The driver sees an obstacle and applies the brake. The velocity-time graph of his car is shown below.\nWhich of the following graphs best represents the variation of the kinetic energy (K.E.) of the car with distance s travelled?",
+      "images": [
+        "images/q65_66.png",
+        "images/q66.png"
+      ],
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "A",
+      "explanation": "For the first 1.2 s, speed and KE are constant. During braking, KE = KE₀ − fs, decreasing linearly with distance s."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 5",
+      "question": "Horizontal force F is applied to a block of mass 4 kg which is initially at rest on a horizontal smooth surface. The variation of the magnitude of F with displacement s is shown in the graph. The direction of F remains unchanged throughout the motion. What is the work done on the block by F from s = 2 m to 5 m?",
+      "images": [
+        "images/q67a.png",
+        "images/q67b.png"
+      ],
+      "options": [
+        "A. 16 J",
+        "B. 24 J",
+        "C. 32 J",
+        "D. 40 J"
+      ],
+      "answer": "B",
+      "explanation": "Work done = area under F–s graph from s = 2 m to 5 m = (5 − 2) × 8 = 24 J."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 29",
+      "question": "A block of mass 5 kg is projected up along a smooth inclined plane of inclination θ as shown in the figure above. The graph shows the variation of kinetic energy of the block with the distance travelled s up along the plane. Find the angle θ. Take g to be 10 m s⁻².",
+      "images": [
+        "images/q68a.png",
+        "images/q68b.png"
+      ],
+      "options": [
+        "A. 5.7°",
+        "B. 11.5°",
+        "C. 23.6°",
+        "D. 26.7°"
+      ],
+      "answer": "B",
+      "explanation": "Initial KE = 24 J, maximum distance s = 2.4 m. Loss of KE = gain of PE ⇒ 24 = (5)(10)(2.4) sin θ ⇒ sin θ = 0.2 ⇒ θ = 11.5°."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 7",
+      "question": "A car of mass 1500 kg is accelerating from rest along a straight road. The above figure shows the variation of its kinetic energy (K.E.) with the square of time t. What is the acceleration of the car?",
+      "image": "images/q69.png",
+      "options": [
+        "A. 0.89 m s⁻²",
+        "B. 1.41 m s⁻²",
+        "C. 2.00 m s⁻²",
+        "D. 4.00 m s⁻²"
+      ],
+      "answer": "C",
+      "explanation": "KE = ½ma²t². At t² = 5 s², KE = 15000 J ⇒ 15000 = ½(1500)a²(5) ⇒ a² = 4 ⇒ a = 2.00 m s⁻²."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 2",
+      "question": "A ball moves along a smooth curved rail and passed P at a certain speed as shown in the figure above. Neglecting air resistance and friction, which of the following statements about the motion of the ball are correct?\n(1) The ball has maximum kinetic energy at R.\n(2) The speed of the ball at S is the same as that at Q.\n(3) The ball can never reach T.",
+      "image": "images/q70.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "(1) True: R is the lowest point.\n(2) True: Q and S are at the same height.\n(3) False: Since the ball has initial KE at P, it can reach T if KE_P ≥ mg(h_T − h_P)."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 31",
+      "question": "In the above figure, a mass is released from rest at P from a high platform into a swimming pool. After a while, the mass reaches the water surface at Q and enters the water. Finally, it reaches a maximum depth at R. Which of the following descriptions about the motion of the mass is/are correct?\n(1) From P to Q, the acceleration of the mass is increasing.\n(2) From Q to R, the net force acting on the mass is pointing upward.\n(3) From P to R, the gravitational potential energy loss of the mass equals to its kinetic energy gain.",
+      "image": "images/q71.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Acceleration is constant at g.\n(2) True: Decelerating from Q to R, so net force is upwards.\n(3) False: At R, KE = 0; GPE loss equals work done against water resistance."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 7",
+      "question": "When a body falls freely in air with air resistance negligible, its total mechanical energy",
+      "options": [
+        "A. increases during the fall.",
+        "B. decreases during the fall.",
+        "C. remains constant during the fall.",
+        "D. is zero at the beginning of the fall."
+      ],
+      "answer": "C",
+      "explanation": "With no air resistance, only gravity does work, so total mechanical energy (PE + KE) remains constant."
+    },
+    {
+      "id": 73,
+      "type": "mc",
+      "year": "HKAL 1995 Paper IIA - 2",
+      "question": "Two small balls X and Y of masses 1 kg and 2 kg respectively are released from rest at heights 4h and h above the ground as shown. If air resistance is negligible, which of the following statements is/are correct?\n(1) The acceleration of ball X doubles that of ball Y.\n(2) The time taken for ball X to reach the ground is double that of ball Y.\n(3) The kinetic energy of ball X when reaching the ground is double that of ball Y.",
+      "image": "images/q73.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) False: Both accelerate at g.\n(2) True: t ∝ √s, so √(4h/h) = 2 ⇒ t_X = 2t_Y.\n(3) True: KE_X = (1)g(4h) = 4gh, KE_Y = (2)gh = 2gh ⇒ KE_X = 2 KE_Y."
+    },
+    {
+      "id": 74,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Questions 74 and 75: Three toy cars P, Q and R move along a straight line. The velocity-time (v-t) graphs of the three toy cars are shown below.\nWhich of the toy cars experience(s) an increase in kinetic energy during the motion?",
+      "image": "images/q74_75.png",
+      "options": [
+        "A. P only",
+        "B. R only",
+        "C. P & Q only",
+        "D. Q & R only"
+      ],
+      "answer": "A",
+      "explanation": "Only Car P shows an increasing speed, so only Car P experiences an increase in kinetic energy."
+    },
+    {
+      "id": 75,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Questions 74 and 75: Three toy cars P, Q and R move along a straight line. The velocity-time (v-t) graphs of the three toy cars are shown below.\nWhich of the toy cars has/have an unbalanced force acting on it/them during the motion?",
+      "image": "images/q74_75.png",
+      "options": [
+        "A. P only",
+        "B. R only",
+        "C. P & Q only",
+        "D. Q & R only"
+      ],
+      "answer": "C",
+      "explanation": "Cars P and Q are accelerating/decelerating (non-zero slope), so unbalanced forces act on them. Car R moves at constant velocity."
+    },
+    {
+      "id": 76,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "An electric motor is used to lift a 10 N load through a vertical distance of 3 m. The total amount of electrical energy supplied to the motor is 54 J. What amount of energy is wasted by the motor?",
+      "options": [
+        "A. 18 J",
+        "B. 24 J",
+        "C. 30 J",
+        "D. 44 J"
+      ],
+      "answer": "B",
+      "explanation": "Useful work = 10 × 3 = 30 J. Energy wasted = 54 − 30 = 24 J."
+    },
+    {
+      "id": 77,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A windmill is used to raise water from a well. The depth of the well is 12 m. The windmill raises 270 kg of water every day. What is the useful power extracted from the wind? (Take g = 10 m s⁻².)",
+      "options": [
+        "A. 0.375 W",
+        "B. 0.9375 W",
+        "C. 9.375 W",
+        "D. 135 W"
+      ],
+      "answer": "A",
+      "explanation": "E = mgh = 270 × 10 × 12 = 32400 J. P = 32400 / (24 × 3600) = 0.375 W."
+    },
+    {
+      "id": 78,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "David exerts a horizontal force of 500 N on a block placed on a rough horizontal surface. The friction between the block and the surface is 100 N. After the box has moved a horizontal distance of 3 m, what is the gain of kinetic energy of the block?",
+      "options": [
+        "A. 300 J",
+        "B. 1200 J",
+        "C. 1500 J",
+        "D. 1800 J"
+      ],
+      "answer": "B",
+      "explanation": "Gain in KE = net work done = (500 − 100) × 3 = 1200 J."
+    },
+    {
+      "id": 79,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Peter pushes a cart along a level road and then lets it go. As the cart is slowing down, the main energy change of the cart is",
+      "options": [
+        "A. from chemical energy to internal energy.",
+        "B. from chemical energy to kinetic energy.",
+        "C. from kinetic energy to internal energy.",
+        "D. from kinetic energy to potential energy."
+      ],
+      "answer": "C",
+      "explanation": "Friction slows the cart down, converting its kinetic energy into internal energy."
+    },
+    {
+      "id": 80,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "When a wooden block is rubbed against sand-paper, which of the following statements is/are correct?\n(1) Friction acts on the wooden block by the sand paper.\n(2) Work done against friction is converted into internal energy.\n(3) The temperature of the rubbed surface of the block rises.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "Friction acts on the block, work done against friction becomes internal energy, and the temperature rises."
+    },
+    {
+      "id": 81,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "Which of the following physical quantities is not a vector?",
+      "options": [
+        "A. acceleration",
+        "B. displacement",
+        "C. weight",
+        "D. work"
+      ],
+      "answer": "D",
+      "explanation": "Work (energy transfer) is a scalar quantity, while acceleration, displacement, and weight are vectors."
+    },
+    {
+      "id": 82,
+      "type": "mc",
+      "year": "Supplemental Exercise",
+      "question": "A student pushes a block of mass 0.25 kg which is initially at rest on a smooth horizontal surface. The variation of the applied force F with the displacement s is shown in the figure. What is the speed of the block after it has been pushed for 6 m?",
+      "images": [
+        "images/q82a.png",
+        "images/q82b.png"
+      ],
+      "options": [
+        "A. 12.5 m s⁻¹",
+        "B. 15.5 m s⁻¹",
+        "C. 17.5 m s⁻¹",
+        "D. 25.5 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "Work done = area under F–s graph = ½(10)(6) = 30 J. ½(0.25)v² = 30 ⇒ v = √240 = 15.5 m s⁻¹."
+    },
+    {
+      "id": 83,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 9",
+      "question": "An object of mass 0.5 kg is raised vertically from the ground by a motor. The object is raised 2.5 m in 1.5 s with uniform speed. Estimate the output power of the motor. Neglect air resistance.",
+      "options": [
+        "A. 5.5 W",
+        "B. 8.2 W",
+        "C. 11.0 W",
+        "D. 16.4 W"
+      ],
+      "answer": "B",
+      "explanation": "P = mgh / t = (0.5 × 9.81 × 2.5) / 1.5 = 8.2 W."
+    },
+    {
+      "id": 84,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 12",
+      "question": "A bullet of mass 50 g is fired from a gun with a speed of 400 m s⁻¹ and passes right through a fixed wooden block of 6 cm thickness as shown. Find the average resistive force acting on the bullet due to the block if it emerges with a speed of 250 m s⁻¹. Neglect air resistance and the effects of gravity.",
+      "image": "images/q84.png",
+      "options": [
+        "A. 4.06 × 10⁴ N",
+        "B. 1.02 × 10⁴ N",
+        "C. 125 N",
+        "D. Answer cannot be found as the time of travel of the bullet within the block is not known."
+      ],
+      "answer": "A",
+      "explanation": "½(0.050)(400² − 250²) = F(0.06) ⇒ F = 4.06 × 10⁴ N."
+    },
+    {
+      "id": 85,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 6",
+      "question": "Two small identical blocks slide down from rest on smooth incline planes from the same height H as shown in Figure (a) and Figure (b) above. Their respective speeds at the bottom of the incline planes are denoted by v₁ and v₂ and the respective times taken to reach the bottom are t₁ and t₂. Which of the following is correct? Neglect air resistance.",
+      "image": "images/q85.png",
+      "options": [
+        "A. v₁ > v₂ and t₁ = t₂",
+        "B. v₁ > v₂ and t₁ < t₂",
+        "C. v₁ = v₂ and t₁ = t₂",
+        "D. v₁ = v₂ and t₁ < t₂"
+      ],
+      "answer": "D",
+      "explanation": "Same height H ⇒ same PE lost and same speed at bottom (v₁ = v₂). Figure (a) is steeper (larger acceleration g sin θ and shorter path), so t₁ < t₂."
+    },
+    {
+      "id": 86,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 8",
+      "question": "An object is released from rest and falls from P to Q as shown below. Throughout the motion, air resistance increases with the speed of the object. Which of the following description is/are correct?\n(1) The net force acting on the object is constant throughout the motion.\n(2) The magnitude of the object's acceleration decreases from P to Q.\n(3) The kinetic energy gained by the object from P to Q is equal to its loss in gravitational potential energy.",
+      "image": "images/q86.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: Air resistance R increases with speed, so net force mg − R decreases.\n(2) True: Decreasing net force ⇒ decreasing acceleration.\n(3) False: Some GPE is lost to work done against air resistance."
+    },
+    {
+      "id": 87,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 8",
+      "question": "An object at a certain height falls freely from rest under gravity. Which of the below graphs correctly shows the variation of its gravitational potential energy U with time t? Neglect air resistance and take U = 0 at the ground.",
+      "image": "images/q87.png",
+      "options": [
+        "A. Graph A",
+        "B. Graph B",
+        "C. Graph C",
+        "D. Graph D"
+      ],
+      "answer": "C",
+      "explanation": "Since KE = ½mg²t² increases as a parabola opening upwards, U = E_total − KE is a parabola opening downwards."
+    },
+    {
+      "id": 88,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 9",
+      "question": "A crane moves a load of weight W steadily from point P to point Q as shown. The work done on the load by the crane is",
+      "image": "images/q88.png",
+      "options": [
+        "A. Wy.",
+        "B. W(x + y).",
+        "C. Wz.",
+        "D. Wz cos θ."
+      ],
+      "answer": "A",
+      "explanation": "Work done = gain in gravitational potential energy = mgh = Wy."
+    },
+    {
+      "id": 89,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 11",
+      "question": "A machine is fixed at the top of a smooth inclined plane. Two methods, (I) and (II), are used to lift a block from the ground to the top of the inclined plane by the machine.\n(I) Pull the block vertically upward at a uniform speed v.\n(II) Pull the block up along the inclined plane at the same uniform speed v.\nWhich of the following statements correctly compare(s) the two methods?\n(1) The tension in the string is the same.\n(2) The average output power of the machine is the same.\n(3) The work done by the machine on the block is the same.",
+      "image": "images/q89.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "(1) False: T₁ = mg while T₂ = mg sin θ.\n(2) False: P = Tv differs since T₁ ≠ T₂.\n(3) True: Both lift the block to the same height, so work done = mgh is the same."
+    },
+    {
+      "id": 90,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 10",
+      "question": "Blocks X and Y are connected by a light inextensible string passing over a fixed frictionless light pulley as shown. The mass of X and Y are 0.5 kg and 1 kg respectively. Initially, Y is 1 m above the ground and the string is taut. The system is then released from rest. What is the speed of Y just before it reaches the ground?",
+      "image": "images/q90.png",
+      "options": [
+        "A. 3.62 m s⁻¹",
+        "B. 4.43 m s⁻¹",
+        "C. 6.26 m s⁻¹",
+        "D. 9.81 m s⁻¹"
+      ],
+      "answer": "A",
+      "explanation": "Loss of PE of Y = gain of KE of X and Y ⇒ (1)(9.81)(1) = ½(0.5 + 1)v² ⇒ v = 3.62 m s⁻¹."
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKCE 1980 Paper I - 1",
+      "question": "A block of wood of mass 3.0 kg slides on a rough horizontal surface of uniform friction with an initial speed of 0.8 m s⁻¹. It is brought to rest after travelling a distance of 2.0 m.\n(a) Find the work done by the block in overcoming friction. (3 marks)\n(b) What is the frictional force acting on the block? (3 marks)\n(c) Find the time taken by the block for the journey. (4 marks)\n(d) In your answer book, roughly sketch a graph of the kinetic energy (E) of the block against the distance travelled (s) by the block. Write down the equation of the graph. (5 marks)",
+      "images": [
+        "images/q91.png"
+      ],
+      "marking_scheme": "(a) E = ½mv² [1] = ½ × 3 × (0.8)² [1] = 0.96 J [1]\n\n(b) W = fs [1] ⇒ 0.96 = f × 2 [1] ⇒ f = 0.48 N [1]\n\n(c) By f = ma: −0.48 = 3a [1] ⇒ a = −0.16 m s⁻² [1]\nBy v = u + at: 0 = 0.8 + (−0.16)t [1] ⇒ t = 5 s [1]\n\n(d) Straight line from (0, 0.96) to (2, 0) [3].\nEquation: KE = 0.96 − 0.48 s [2].",
+      "marking_scheme_images": [
+        "images/q91_ms.png"
+      ]
+    },
+    {
+      "id": 92,
+      "type": "long",
+      "year": "HKCE 1983 Paper I - 2",
+      "question": "A block of mass 2 kg is projected up a smooth inclined plane. After moving a certain distance up the plane it then slides back to its point of projection. The graph below shows how the kinetic energy (KE) of the block varies with the distance (s) moved during its upward motion.\n(a) Read from the above graph the initial kinetic energy of the block and hence deduce its initial velocity of projection. (4 marks)\n(b) What is the greatest distance moved by the block up the inclined plane? (2 marks)\n(c) (i) Find the slope of the graph and state its unit. (3 marks)\n  (ii) What physical quantity does the slope of the graph represent? (1 mark)\n(d) What is the deceleration of the block during its upward motion? (2 marks)\n(e) On the graph above, draw the graph of potential energy against distance up the slope. (Take the potential energy at the starting point as 0.) (3 marks)",
+      "images": [
+        "images/q92.png"
+      ],
+      "marking_scheme": "(a) Initial kinetic energy = 36 J [1]\nKE = ½mv² [1] ⇒ 36 = ½(2)v² [1] ⇒ v = 6 m s⁻¹ [1]\n\n(b) Greatest distance = 3.6 m [2]\n\n(c)(i) Slope = −36 / 3.6 = −10 [2]; unit of slope = J m⁻¹ (or N) [1]\n(c)(ii) Resultant force acting on the block (accept mg sin θ) [1]\n\n(d) Deceleration = 10 / 2 [1] = 5 m s⁻² [1]\n\n(e) Straight line drawn [1], starting from the origin [1], with PE = 36 J at s = 3.6 m [1].",
+      "marking_scheme_images": [
+        "images/q92_ms.png"
+      ]
+    },
+    {
+      "id": 93,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 3",
+      "question": "A man of mass 60 kg jumps down from a tower using a parachute. The velocity-time graph of the man for the first few seconds is as shown in the figure below. (Velocity in the downward direction is taken to be positive.)\n(a) Sketch the acceleration-time graph from the figure above. (4 marks)\n(b) Find the resultant force acting on the man at time\n  (i) t = 1 s, and\n  (ii) t = 4 s. (3 marks)\n(c) Find the height the man falls in the first 4 seconds. (3 marks)\n(d) Find\n  (i) the potential energy lost, and\n  (ii) the kinetic energy gained\nby the man in the first 4 seconds. Account for the difference in (i) and (ii), if any. (5 marks)",
+      "images": [
+        "images/q93.png"
+      ],
+      "marking_scheme": "(a) Correct shape [2], initially a = 5 m s⁻² [1], at t = 2 s, a drops to 0 [1].\n\n(b)(i) At t = 1 s, a = 5 m s⁻² [1] ⇒ F = ma = 60 × 5 = 300 N [1]\n(b)(ii) At t = 4 s, a = 0 ⇒ F = 0 N [1]\n\n(c) h = area of the graph [1] = ½(10)(2) + (10)(2) [1] = 30 m [1]\n\n(d)(i) PE lost = mgh = 60 × 9.81 × 30 [1] = 17658 J ≈ 17700 J [1]\n(d)(ii) KE gained = ½mv² = ½(60)(10)² [1] = 3000 J [1]\nSome energy is lost due to work done against air resistance [1].",
+      "marking_scheme_images": [
+        "images/q93_ms.png"
+      ]
+    },
+    {
+      "id": 94,
+      "type": "long",
+      "year": "HKCE 1985 Paper I - 3",
+      "question": "The figure above shows an experimental set-up to study the relationship between the kinetic energy of a trolley and its speed. A catapult is set up using two upright posts and a rubber band. A trolley is drawn back to a position marked by the line XY and then released. The motion is recorded using the tape of the ticker timer which produces 50 dots per second.\n(a) A strip as shown above is selected.\n  (i) What is the time interval represented by the strip? (2 marks)\n  (ii) What is the velocity of the trolley producing this strip? (2 marks)\n  (iii) In this experiment, what kind of energy is converted to the kinetic energy of the trolley? (2 marks)\n(b) The experiment is repeated with two, three and four identical rubber bands used in parallel and the graph of velocity squared (v²) against the number of rubber bands (n) used is shown in the figure shown.\n  (i) How does v² vary with n? (1 mark)\n  (ii) State the conclusion about the relationship between the kinetic energy of the trolley and its speed. (2 marks)\n(c) What precaution(s) should be taken in order to\n  (i) compensate for friction in the motion, and\n  (ii) ensure that the rubber bands used are identical? (4 marks)\n(d) The strip should not be selected from the first portion of the tape when the trolley began its motion. Explain briefly. (2 marks)",
+      "images": [
+        "images/q94a.png",
+        "images/q94b.png",
+        "images/q94c.png"
+      ],
+      "marking_scheme": "(a)(i) Time = 20 × (1/50) = 0.4 s [2]\n(a)(ii) v = 8.6 / 0.4 = 21.5 cm s⁻¹ [2]\n(a)(iii) Elastic potential energy stored in the rubber band [2]\n\n(b)(i) v² ∝ n [1]\n(b)(ii) KE ∝ v² [2]\n\n(c)(i) Set up a friction-compensated runway by inclining the runway at an angle [1] so that the trolley when given a slight push will move down with uniform velocity [1].\n(c)(ii) The rubber bands should have same length and same thickness [2].\n\n(d) The energy stored in the rubber band is not completely transferred to the trolley in the initial strip [2]. (OR: There is acceleration in the initial strip, thus the velocity has not reached the final value [2].)"
+    },
+    {
+      "id": 95,
+      "type": "long",
+      "year": "HKCE 1986 Paper I - 3",
+      "question": "A diver of mass 50 kg climbs up a flight of 30 steps to reach a spring board by the side of a swimming pool as shown above. Each step is of height 0.15 m.\n(a) (i) Find the potential energy gained by the diver after he has climbed the flight of steps. (2 marks)\n  (ii) If the diver takes 10 s to climb up the flight of steps, what is his average power? (3 marks)\n  (iii) Which type of energy stored inside the body of the diver is transformed in climbing the steps? (1 mark)\n  (iv) Is the energy in (iii) greater than, equal to or smaller than the potential energy gained by the diver? Explain briefly. (2 marks)\n(b) The diver jumps up into the air, reaches a height of 6 m above the water surface and then falls down again.\n  (i) Sketch a graph of the kinetic energy possessed by the diver against time, starting from the moment he leaves the spring board till the moment he reaches the water surface. (3 marks)\n  (ii) If the average resisting force due to water on the diver is 1500 N upwards, what is the maximum depth he can reach in the water? (4 marks)",
+      "images": [
+        "images/q95.png"
+      ],
+      "marking_scheme": "(a)(i) Gain in PE = mgh = 50 × 9.81 × (30 × 0.15) [1] = 2210 J [1]\n(a)(ii) Power = E / t [1] = 2210 / 10 [1] = 221 W [1]\n(a)(iii) Chemical energy (or food energy) stored in the diver [1]\n(a)(iv) It is greater than the potential energy gained because other forms of energy, such as internal energy and kinetic energy, are produced [1].\n\n(b)(i) Curve [1], B touches the time axis [1], C higher than A [1].\n(b)(ii) By mgh = Fs [1]: 50 × 9.81 × (6 + d) = 1500d [2] ⇒ d = 2.92 m (accept 2.90 m to 3.00 m) [1].",
+      "marking_scheme_images": [
+        "images/q95_ms.png"
+      ]
+    },
+    {
+      "id": 96,
+      "type": "long",
+      "year": "HKCE 1987 Paper I - 2",
+      "question": "A bob of mass 0.1 kg is suspended by a light inextensible string as shown in the figure below. The bob is released from rest at A, which is 0.2 m higher than B, the lowest point of suspension.\n(a) (i) Find the potential energy loss of the bob when it swings from A to B. (2 marks)\n  (ii) Find the speed of the bob at B. (2 marks)\n  (iii) Is there any work done by the tension of the string when the bob moves from A to B? Explain briefly. (3 marks)\n(b) The swing is interrupted by a pin P when the bob reaches B. The highest point then reached by the bob on the other side is C (not shown in the diagram).\n  (i) What is the height of C above B? (2 marks)\n  (ii) If the string breaks when the bob is at C, sketch a diagram to show the path of the subsequent motion of the bob. In your diagram, indicate the position of C. (2 marks)",
+      "images": [
+        "images/q96.png"
+      ],
+      "marking_scheme": "(a)(i) PE loss = mgh = 0.1 × 9.81 × 0.2 [1] = 0.1962 J (accept 0.196 J) [1]\n(a)(ii) mgh = ½mv² [1] ⇒ 0.1962 = ½(0.1)v² ⇒ v = 1.98 m s⁻¹ [1]\n(a)(iii) No work is done [1], since the force is always perpendicular to the motion (velocity) [2].\n\n(b)(i) 0.2 m [2]\n(b)(ii) C marked correctly at the top [1], a vertical line with arrow pointing downwards [1].",
+      "marking_scheme_images": [
+        "images/q96_ms.png"
+      ]
+    },
+    {
+      "id": 97,
+      "type": "long",
+      "year": "HKCE 1988 Paper I - 1",
+      "question": "Figure 1 above shows an experimental set-up to study the motion of a bob hanging on an inelastic string. The bob is pulled aside to A which is h above the lowest point B. The bob is then released to swing to C through B and the motion is recorded through the ticker-tape of a ticker-tape timer with known frequency. The experiment is repeated with different values of h.\n(a) Draw a rough diagram to show one of the ticker-tape obtained from the experiment. (3 marks)\n(b) Describe briefly how the speed v of the bob at B can be obtained from this experiment. (3 marks)\n(c) The variation of v² with h is as shown in Figure 2 above.\n  (i) Find the slope of the graph. (2 marks)\n  (ii) Write down the equation relating v² and h from the graph. (1 mark)\n  (iii) Find the acceleration due to gravity from this experiment. Explain briefly why it is different from the commonly-used value of 9.81 m s⁻². (4 marks)\n  (iv) State ONE precaution that should be taken so as to get a more accurate result of g. (2 marks)",
+      "images": [
+        "images/q97a.png",
+        "images/q97b.png"
+      ],
+      "marking_scheme": "(a) Dots closer near ends, widest spacing in the middle [3].\n(b) Find the time interval t for two dots [1]. Choose two dots having the greatest separation and measure the distance d between them [1]. Calculate the speed by v = d / t [1].\n(c)(i) Slope = 5.4 / 0.3 [1] = 18 m s⁻² (17.5 to 18.3 acceptable) [1]\n(c)(ii) v² = 18h [1]\n(c)(iii) mgh = ½mv² ⇒ v² = 2gh [1] ⇒ 2g = 18 [1] ⇒ g = 9 m s⁻² [1].\nThe smaller g is due to work done against friction (or air resistance) [1].\n(c)(iv) Use a heavier pendulum bob so that air resistance is negligible [2].",
+      "marking_scheme_images": [
+        "images/q97_ms.png"
+      ]
+    },
+    {
+      "id": 98,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 2",
+      "question": "A lifting system consists of a lift pulled by a motor through a cable. The figure above shows the velocity-time graph of the lift moving upwards. The total mass of the passengers is 200 kg.\n(a) (i) What is the total distance travelled by the lift? (2 marks)\n  (ii) What is the average power output by the system? (3 marks)\n(b) As a safety measure, when the downward speed of the lift reaches 10 m s⁻¹, a braking device would stop the lift in 6 m. If the total mass of the lift and its passengers is 1000 kg, what should be the average value of the braking force? (5 marks)\n(c) Suggest another safety measure other than that in (b)? (2 marks)",
+      "images": [
+        "images/q98.png"
+      ],
+      "marking_scheme": "(a)(i) Total distance = area under the graph = ½ × [(20 − 10) + 25] × 7.5 [1] = 131.25 m [1]\n(a)(ii) Average power output = W / t = (200 × 9.81 × 131.25) / 25 [1+1] = 10.3 kW [1]\n\n(b) Loss in KE + Loss in PE = Work done against braking force [1]\n½(1000)(10)² + (1000)(9.81)(6) = F(6) [3] ⇒ F = 18100 N [1]\n\n(c) Attach a strong spring on the ground under the lift / Use thicker cable (or more cables) [2]."
+    },
+    {
+      "id": 99,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 2",
+      "question": "The figure below shows part of the route of a roller-coaster in an amusement park. A cart full of passengers with total mass 1200 kg runs down from rest at the starting point H to the terminal platform. H is 30 m above the terminal platform. The track provides an average frictional force of 300 N throughout the journey.\n(a) The cart travels a distance of 150 m to reach the highest point A of the vertical loop, which is 20 m above the platform.\n  (i) In moving from H to A, calculate (5 marks)\n    (1) the loss in potential energy,\n    (2) the work done against friction, and\n    (3) the gain in kinetic energy of the cart.\n  (ii) Find the speed of the cart at A. (2 marks)\n(b) The cart reaches the terminal platform at a speed of 10 m s⁻¹. A braking device at the platform stops the car in 2 seconds. Find the average force on the cart exerted by the device. (3 marks)\n(c) Suggest one safety device for passengers riding on the roller-coaster. Explain briefly its function. (2 marks)\n(d) In the design of the roller-coaster do you think the summit B can be higher than point A? Explain briefly. (3 marks)",
+      "images": [
+        "images/q99.png"
+      ],
+      "marking_scheme": "(a)(i)(1) Loss in PE = mgh = 1200 × 9.81 × 10 = 117720 J ≈ 118000 J [1]\n(2) Work done against friction = Fs = 300 × 150 = 45000 J [1]\n(3) Gain in KE = 117720 − 45000 = 72720 J ≈ 72700 J (accept 73000 J) [1]\n(a)(ii) KE = ½mv² ⇒ 72720 = ½(1200)v² [1] ⇒ v = 11.0 m s⁻¹ [1]\n\n(b) v = u + at ⇒ 0 = 10 + a(2) ⇒ a = −5 m s⁻² [1]\nF + f = ma ⇒ F + 300 = 1200 × 5 [1] ⇒ F = 5700 N [1]\n\n(c) Use a safety belt (or seat-belt) [1] to prevent passengers from being thrown out of the cart (or to increase impact time and reduce impact force) [1].\n\n(d) Yes [1], the cart can move up a summit higher than A, provided the height of the summit is lower than that of H [2]."
+    },
+    {
+      "id": 100,
+      "type": "long",
+      "year": "HKCE 1991 Paper I - 2",
+      "question": "The diagram shows a simplified lift system. The lift consists of a car connected to a counterweight over a drum. The weights of the car and the counterweight are 6500 N and 6000 N respectively. A motor connected to the drum is used to drive the car up with a uniform speed of 2 m s⁻¹. A passenger of weight 750 N is inside the car.\n(a) (i) Find the tension T₁ in the part of the cable connected to the car. (1 mark)\n  (ii) Find the tension T₂ in the part of the cable connected to the counterweight. (1 mark)\n  (iii) Explain why the two tensions are different. (1 mark)\n(b) Calculate the power output by the motor to raise the car. (2 marks)\n(c) What is the function of the counterweight? (1 mark)\n(d) Explain why a frictionless drum cannot be used. (2 marks)",
+      "images": [
+        "images/q100.png"
+      ],
+      "marking_scheme": "(a)(i) T₁ = 6500 + 750 = 7250 N [1]\n(a)(ii) T₂ = 6000 N [1]\n(a)(iii) There is friction between the drum and the cable [1].\n\n(b) Useful power output = Fv = (7250 − 6000) × 2 [1] = 2500 W [1]\n\n(c) To reduce the force exerted by the motor (or to reduce power output from the motor) [1].\n\n(d) The lift cannot work (or car cannot be raised) [1] as slipping between the cable and the drum occurs [1]."
+    },
+    {
+      "id": 101,
+      "type": "long",
+      "year": "HKCE 1992 Paper I - 2",
+      "question": "(a) Figure 1 shows an inclined plane of length 5 m. A block of weight 800 N is pushed up the plane slowly from the ground to a height of 2 m by a force parallel to the inclined plane. The frictional force between the block and the inclined plane is 80 N.\n  (i) Find the potential energy gained by the block. (2 marks)\n  (ii) Find the work done against friction. (2 marks)\n  (iii) Find the total energy supplied by the force, assuming no energy loss other than that in (ii). (2 marks)\n(b) The process in (a) is repeated by using a longer inclined plane as shown in Figure 2 above. Assume that the frictional force between the block and the inclined plane remains unchanged. A student says that the force required to push the block in (b) is smaller than that in (a). State whether he is right or wrong and explain briefly. (3 marks)",
+      "images": [
+        "images/q101a.png",
+        "images/q101b.png"
+      ],
+      "marking_scheme": "(a)(i) P.E. gained = mgh = 800 × 2 [1] = 1600 J [1]\n(a)(ii) Work done against friction = Fs = 80 × 5 [1] = 400 J [1]\n(a)(iii) Total energy supplied = 1600 + 400 [1] = 2000 J [1]\n\n(b) He is right [1]. The component of the weight, mg sin θ, in (b) is smaller [2]."
+    },
+    {
+      "id": 102,
+      "type": "long",
+      "year": "HKCE 1995 Paper I - 1",
+      "question": "The figure above shows a rough track. The highest point C of the circular loop is 0.5 m above its lowest point D and DE is horizontal. A small object of mass 0.1 kg slides down from rest at A, completes the circular loop and finally stops at E. The speed of the object at C is 3 m s⁻¹. When it comes down to D after completing the loop, its speed becomes 4 m s⁻¹.\n(a) Describe the energy changes when the object travels from A to C. (3 marks)\n(b) Find\n  (i) the kinetic energy of the object at C, (1 mark)\n  (ii) the potential energy of the object at C (taking the potential energy at D as zero), (1 mark)\n  (iii) the work done against friction as the object travels from C to D. (3 marks)\n(c) The object travels with uniform deceleration along DE.\n  (i) Sketch the displacement-time graph of the object as it travels from D to E, starting from the moment it passes through D. (2 marks)\n  (ii) The figure above shows a strobe photograph of the object as it travels along DE. The stroboscopic lamp is flashing at a frequency of 5 Hz. Find the deceleration of the object. (4 marks)",
+      "images": [
+        "images/q102a.png",
+        "images/q102b.png"
+      ],
+      "marking_scheme": "(a) From A to B, PE changes to KE and work is done against friction (internal energy) [1+1]. From B to C, KE changes to PE and work is done against friction [1].\n\n(b)(i) KE = ½mv² = ½(0.1)(3)² = 0.45 J [1]\n(b)(ii) PE = (0.1)(9.81)(0.5) = 0.4905 J (accept 0.491 J) [1]\n(b)(iii) KE_C + PE_C = KE_D + W ⇒ 0.45 + 0.4905 = ½(0.1)(4)² + W [2] ⇒ W = 0.1405 J (accept 0.141 J) [1]\n\n(c)(i) Concave-down curve levelling off as velocity reaches zero [2].\n(c)(ii) Time between 2 dots = 0.2 s [1]. u = 0.76 / 0.2 = 3.8 m s⁻¹; v = 0.60 / 0.2 = 3.0 m s⁻¹ [1]. a = (3.8 − 3.0) / (2 × 0.2) = 2 m s⁻² [1+1].",
+      "marking_scheme_images": [
+        "images/q102_ms.png"
+      ]
+    },
+    {
+      "id": 103,
+      "type": "long",
+      "year": "HKCE 1997 Paper I - 3",
+      "question": "The Figure above shows a trolley running down a friction compensated runway. The trolley is connected to a hanging weight by means of a light inelastic string. A card of width 0.03 m is attached to the trolley. Light sources S and light detectors D are fixed at two positions A and B along the runway. Each light detector is connected to a timer, which can measure the time taken by the card to pass the light detector.\n(a) The timers record that it takes 0.050 s and 0.025 s for the 0.03 m card to pass the light detectors at A and B respectively.\n  (i) Calculate the average speed of the trolley as it passes (1) position A, and (2) position B. (3 marks)\n  (ii) If the mass of the trolley is 1.5 kg and the distance between A and B is 0.4 m, calculate (1) the acceleration of the trolley, (2) the tension in the string, and (3) the gain in kinetic energy of the trolley as it travels from A to B. Where does this gain in kinetic energy come from? (7 marks)\n(b) Describe how you can use a data-logger to check whether the runway is friction compensated. (3 marks)\n(c) If the string suddenly breaks, describe the subsequent motion of the trolley along the runway. (1 mark)",
+      "images": [
+        "images/q103.png"
+      ],
+      "marking_scheme": "(a)(i)(1) v_A = 0.03 / 0.05 = 0.6 m s⁻¹ [2]\n(a)(i)(2) v_B = 0.03 / 0.025 = 1.2 m s⁻¹ [1]\n(a)(ii)(1) v² = u² + 2as ⇒ 1.2² = 0.6² + 2a(0.4) [1] ⇒ a = 1.35 m s⁻² [1]\n(2) T = ma = 1.5 × 1.35 [1] = 2.025 N [1]\n(3) Gain in KE = ½(1.5)(1.2)² − ½(1.5)(0.6)² [1] = 0.81 J [1]. Comes from the loss in PE of the hanging weight [1].\n\n(b) Place a motion sensor connected to a data-logger at the top of the runway [1]. Give the trolley a slight push down the runway [1]. The v-t graph should be a horizontal line if friction-compensated [1].\n\n(c) The trolley will travel along the runway with a uniform speed [1]."
+    },
+    {
+      "id": 104,
+      "type": "long",
+      "year": "HKCE 1998 Paper I - 1",
+      "question": "Figure 1 shows the layout of a runway ABC in an amusement park. AB is an icy smooth inclined plane and BC is a rough horizontal surface. At time t = 0, a boy sitting on a sledge slides down from rest at A along the runway. At t = 5 s, the sledge reaches B with a speed of 8 m s⁻¹. The sledge then decelerates uniformly along BC and finally stops at point D at t = 15 s.\n(a) Sketch the graph of the speed of the sledge against time from t = 0 to 15 s. (3 marks)\n(b) Consider the sledge and the boy as one body. Draw a labelled diagram to show all the forces acting on the body as it slides along AB. (2 marks)\n(c) Given: Total mass of the sledge and the boy = 60 kg. Find (6 marks)\n  (i) the acceleration of the sledge as it slides along AB;\n  (ii) the stopping distance BD;\n  (iii) the frictional force acting on the sledge as the sledge travels along BC.\n(d) Suppose the angle of inclination of the smooth plane is increased. (See Figure 2.) Then the boy sitting on the sledge slides down from rest at point P on this runway, where P is at the same height as point A in the original runway. Would there be any change in the stopping distance along BC when compared with (c)(ii)? Explain your answer. (3 marks)",
+      "images": [
+        "images/q104a.png",
+        "images/q104b.png"
+      ],
+      "marking_scheme": "(a) Straight line from (0,0) to (5, 8) [1], straight line from (5, 8) to (15, 0) [1], both axes labelled with units [1].\n\n(b) Weight vertically downwards [1], Normal reaction force perpendicular to AB [1].\n\n(c)(i) a = 8 / 5 = 1.6 m s⁻² [1]\n(c)(ii) Stopping distance = ½ × 8 × (15 − 5) [1] = 40 m [1]\n(c)(iii) Deceleration = 8 / (15 − 5) = 0.8 m s⁻² [1]; Frictional force = Ma = 60 × 0.8 [1] = 48 N [1].\n\n(d) Unchanged [1], because the sledge is released from the same height (same PE), so it acquires the same speed / KE at B [1+1].",
+      "marking_scheme_images": [
+        "images/q104a_ms.png",
+        "images/q104b_ms.png"
+      ]
+    },
+    {
+      "id": 105,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 7",
+      "question": "In a road test, John drives his car along a straight horizontal road (see Figure 1). The car takes 9.3 s to accelerate from rest to 100 km h⁻¹. The total mass of John and his car is 1400 kg.\n(a) Show that a speed of 100 km h⁻¹ is approximately equal to 27.8 m s⁻¹. (1 mark)\n(b) Find the total kinetic energy of John and his car when travelling at 100 km h⁻¹. Hence estimate the average output power of the car when it is accelerating to 100 km h⁻¹. (3 marks)\n(c) A similar road test is conducted on an inclined road. The car now takes 16.2 s to accelerate from rest to 100 km h⁻¹ along the road (see Figure 2). Assume the output power of the car remains unchanged.\n  (i) Explain why it takes a longer time for the car to accelerate up an inclined road than along a horizontal road. (2 marks)\n  (ii) Find the increase in height of the car after accelerating for 16.2 s along the inclined road. (3 marks)\n(d) On a certain day, the car was involved in a traffic accident. John braked hard to stop the car and skid marks were left on a horizontal road (see Figure 3). Investigation by the police revealed: length of skid marks = 30.5 m; average frictional force = 11 200 N.\n  (i) Describe the energy change involved when the car was braking. (2 marks)\n  (ii) John claimed that he was driving at a speed below 70 km h⁻¹ before the accident. Explain whether John was telling the truth or not. (4 marks)",
+      "images": [
+        "images/q105a.png",
+        "images/q105b.png",
+        "images/q105c.png"
+      ],
+      "marking_scheme": "(a) 100 km h⁻¹ = (100 × 1000 m) / 3600 s = 27.8 m s⁻¹ [1]\n\n(b) KE = ½(1400)(27.8)² = 541000 J (or 541 kJ) [1]\nP = E / t = 541000 / 9.3 [1] = 58200 W (58.2 kW) [1]\n\n(c)(i) On an inclined road, a component of weight mg sin θ acts along the road so acceleration is smaller (OR: potential energy is also increasing while power is unchanged) [2].\n(c)(ii) Pt = ½mv² + mgh [1] ⇒ (58200)(16.2) = 541000 + (1400)(9.81)h [1] ⇒ h = 29.3 m [1]\n\n(d)(i) Kinetic energy of the car [1] changes to internal energy [1].\n(d)(ii) ½mv² = fs [1] ⇒ ½(1400)v² = (11200)(30.5) [1] ⇒ v = 22.09 m s⁻¹ = 79.5 km h⁻¹ [1]. Since 79.5 km h⁻¹ > 70 km h⁻¹, John was not telling the truth [1]."
+    },
+    {
+      "id": 106,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 2",
+      "question": "Kenneth, of mass 60 kg, falls vertically from rest from a 10 m platform into a swimming pool (see the above Figure). In the following calculations, you may neglect the size of Kenneth.\n(a) Find the potential energy of Kenneth when he stands on the platform, taking potential energy at the water surface as zero. (1 mark)\n(b) Find the speed of Kenneth at the instant he reaches the water surface. (2 marks)\n(c) If Kenneth reaches a maximum depth of 3 m in the water, estimate the average resistive force exerted by the water on Kenneth. (3 marks)",
+      "images": [
+        "images/q106.png"
+      ],
+      "marking_scheme": "(a) PE = mgh = 60 × 9.81 × 10 = 5886 J (accept 5890 J) [1]\n\n(b) mgh = ½mv² [1] ⇒ 5886 = ½(60)v² ⇒ v = 14.0 m s⁻¹ [1]\n\n(c) mgh = Fs [1] ⇒ (60)(9.81)(10 + 3) = F(3) [1] ⇒ F = 2550 N (accept 2500 to 2560 N) [1]"
+    },
+    {
+      "id": 107,
+      "type": "long",
+      "year": "HKCE 2006 Paper I - 3",
+      "question": "A student releases a book of mass 0.154 kg from rest under a motion sensor as shown in the Figure below. The velocity-time graph is also recorded as shown.\n(a) From the graph shown above, estimate the distance travelled by the book. (2 marks)\n(b) Find the loss in potential energy of the book during the journey in (a). (1 mark)\n(c) From the above graph, find the maximum kinetic energy of the book. (2 marks)\n(d) Account for the difference in the values obtained in (b) and (c). (1 mark)",
+      "images": [
+        "images/q107a.png",
+        "images/q107b.png"
+      ],
+      "marking_scheme": "(a) s = area of the graph = ½ × 2.95 × (9.25 − 8.90) [1] = 0.516 m [1]\n(b) ΔPE = mgh = 0.154 × 9.81 × 0.516 = 0.780 J [1]\n(c) KE = ½mv² = ½(0.154)(2.95)² [1] = 0.670 J [1]\n(d) There is air resistance acting on the book [1]."
+    },
+    {
+      "id": 108,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 1",
+      "question": "The figure below shows an athlete lifting a barbell of mass 115 kg by a vertical distance of 1.8 m from the ground.\n(a) Find the potential energy gained by the barbell after it is lifted up. (1 mark)\n(b) The mass of the athlete is 70 kg. Find the normal reaction acting by the ground on the athlete when she has lifted the barbell and stands still. (2 marks)\n(c) After finishing the lifting, the athlete releases the barbell. It falls from rest to the ground freely. Find the time required for the barbell to reach the ground. (2 marks)",
+      "images": [
+        "images/q108.png"
+      ],
+      "marking_scheme": "(a) PE = mgh = 115 × 9.81 × 1.8 = 2030 J [1]\n(b) R = (115 × 9.81) + (70 × 9.81) [1] = 1810 N [1]\n(c) s = ut + ½at² [1] ⇒ 1.8 = 0 + ½(9.81)t² ⇒ t = 0.606 s [1]"
+    },
+    {
+      "id": 109,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 2",
+      "question": "An electric toy boat of mass 1.2 kg shown in the figure below is moving horizontally in still water with a constant velocity of 1.5 m s⁻¹. The water resistance on the boat is 0.45 N.\n(a) (i) Find the magnitude of the propelling force acting on the boat. (1 mark)\n  (ii) Find the power developed by this force. (2 marks)\n(b) (i) Find the kinetic energy of the boat. (1 mark)\n  (ii) Using the result in (b)(i), find the distance travelled by the boat before it comes to rest after the propeller is turned off. Assume the water resistance on the boat remains constant throughout the motion. (2 marks)",
+      "images": [
+        "images/q109.png"
+      ],
+      "marking_scheme": "(a)(i) F = 0.45 N [1]\n(a)(ii) P = Fv = 0.45 × 1.5 [1] = 0.675 W [1]\n(b)(i) KE = ½mv² = ½(1.2)(1.5)² = 1.35 J [1]\n(b)(ii) 1.35 = 0.45 × s [1] ⇒ s = 3 m [1]"
+    },
+    {
+      "id": 110,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 2",
+      "question": "A fire breaks out in a building. A 60 kg man in the building falls vertically from rest from a height of 15 m. He is rescued by a cushion of thickness 3.5 m (see the Figure below). Neglect the size of the man.\n(a) Find the kinetic energy of the man just before reaching the cushion. (2 marks)\n(b) The man is stopped by the cushion when he is 0.5 m above the ground. Find the average resistive force acting on the man by the cushion. (3 marks)\n(c) If a thicker cushion is used and the man is again stopped when he is 0.5 m above the ground, explain why the thicker cushion is better for rescuing the man. (3 marks)",
+      "images": [
+        "images/q110.png"
+      ],
+      "marking_scheme": "(a) KE = loss of PE = mgh = 60 × 9.81 × (15 − 3.5) [1] = 6770 J [1]\n\n(b) Loss of PE = Work done against resistive force:\n60 × 9.81 × (15 − 0.5) = F × (3.5 − 0.5) [2] ⇒ F = 2850 N (accept 2840 N) [1]\n\n(c) Loss of PE is the same [1], distance travelled in the cushion is larger [1], so the average resistive force by the cushion is smaller [1]."
+    },
+    {
+      "id": 111,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 2",
+      "question": "The Figure below shows an experimental setup used to find the gravitational acceleration. A heavy ball is hung from a fixed point O by a long inextensible light string. It is released from rest at a height h above the ground. The speed v of the ball is measured when it passes the lowest position, which is at a height h₀ above the ground. The experiment is repeated with different values of h and the results obtained are:\nh / m: 0.1, 0.3, 0.5, 0.7 | v / m s⁻¹: 0.949, 2.214, 2.966, 3.578\n(a) Plot a graph of v² against h. Use a scale of 1 cm representing 1 m² s⁻² and 0.1 m. (4 marks)\n(b) (i) By the law of conservation of energy, show that v² = 2g(h − h₀). (1 mark)\n  (ii) From the slope of the graph plotted in (a), find the value of gravitational acceleration. (2 marks)\n(c) Give one reason why the ball used should be heavy. (1 mark)",
+      "images": [
+        "images/q111.png"
+      ],
+      "marking_scheme": "(a) Correct labels with units [1], correct scale [1], any 3 points plotted correctly [1], correct straight line [1].\n\n(b)(i) ½mv² = mg(h − h₀) [1] ⇒ v² = 2g(h − h₀)\n(b)(ii) Slope = (10 − 2) / (0.56 − 0.15) = 19.5 (accept 19.2 to 20.4) [1]. Slope = 2g ⇒ g = 9.75 m s⁻² (accept 9.6 to 10.2 m s⁻²) [1].\n\n(c) The effect of air resistance is smaller (can be neglected) [1].",
+      "marking_scheme_images": [
+        "images/q111_ms.png"
+      ]
+    },
+    {
+      "id": 112,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 11",
+      "question": "The Figure below shows an experimental setup, which is used to find the friction between a block and a table. A weight is connected to the block through a frictionless pulley with a light inextensible string. The masses of the weight and the block are 0.02 kg and 1 kg respectively. The weight and the block are initially at rest. The weight is released at P and falls with uniform acceleration. The time taken for the weight to fall a certain distance h (from P to Q) is measured. When h = 0.7 m, the time taken is 2.95 s. Neglect air resistance.\n(a) Determine the acceleration of the weight. (2 marks)\n(b) Find the speed of the weight at Q. (2 marks)\n(c) By the law of conservation of energy, or otherwise, find the friction acting on the block. (4 marks)",
+      "images": [
+        "images/q112.png"
+      ],
+      "marking_scheme": "(a) s = ut + ½at² ⇒ 0.7 = 0 + ½a(2.95)² [1] ⇒ a = 0.161 m s⁻² [1]\n(b) v = u + at = 0 + (0.161)(2.95) [1] = 0.475 m s⁻¹ [1]\n(c) Loss of PE of weight = gain of KE of weight + gain of KE of block + work done against friction:\n(0.02)(9.81)(0.7) = ½(0.02)(0.475)² + ½(1)(0.475)² + f(0.7) [3] ⇒ f = 0.0318 N (accept 0.0316 to 0.0320 N) [1]"
+    },
+    {
+      "id": 113,
+      "type": "long",
+      "year": "Supplemental Exercise",
+      "question": "The above figure shows a water chute in a swimming pool. A boy of mass 50 kg slides down from rest at point A and reaches point B with a speed 12 m s⁻¹, where A is 10 m above B.\n(a) Find\n  (i) the potential energy of the boy at A (taking the potential energy at B as zero),\n  (ii) the kinetic energy of the boy at B. (2 marks)\n(b) Describe the energy changes as the boy slides from A to B. (2 marks)",
+      "images": [
+        "images/q113.png"
+      ],
+      "marking_scheme": "(a)(i) PE = mgh = 50 × 9.81 × 10 = 4905 J (accept 4910 J) [1]\n(a)(ii) KE = ½mv² = ½(50)(12)² = 3600 J [1]\n(b) Some potential energy is changed into kinetic energy of the boy [1] and some is changed into internal energy (used to do work against friction) [1]."
+    },
+    {
+      "id": 114,
+      "type": "long",
+      "year": "Supplemental Exercise",
+      "question": "(a) A lift raises a passenger of mass 75 kg at a uniform speed of 2 m s⁻¹. Calculate the useful power output of the lift given to the passenger. (2 marks)\n(b) What is the force acting on the passenger of mass 75 kg by the floor of a lift when it is rising with\n  (i) an acceleration of 0.25 m s⁻²; and\n  (ii) a uniform speed of 1 m s⁻¹? (4 marks)",
+      "marking_scheme": "(a) Power output = Fv = (75 × 9.81) × 2 [1] = 1470 W [1]\n(b)(i) R − mg = ma [1] ⇒ R − (75)(9.81) = (75)(0.25) ⇒ R = 755 N (accept 754.5 N) [1]\n(b)(ii) R = mg [1] = 75 × 9.81 = 736 N [1]"
+    },
+    {
+      "id": 115,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 2",
+      "question": "A parcel of mass 4 kg is being raised from the ground by a light string connected to a motor at the rooftop of a building as shown in Figure (a). The speed-time graph of the parcel for the first 5 s is shown in Figure (b). Neglect air resistance.\n(a) Find the tension in the string at time t = 1 s. (3 marks)\n(b) Calculate the output power of the motor between t = 2 s and 5 s. (2 marks)\n(c) At t = 5 s, the string suddenly breaks. Describe the subsequent motion of the parcel. (2 marks)",
+      "images": [
+        "images/q115a.png",
+        "images/q115b.png"
+      ],
+      "marking_scheme": "(a) a = slope = 3 / 2 = 1.5 m s⁻² [1]\nT − mg = ma ⇒ T − 4(9.81) = 4(1.5) [1] ⇒ T = 45.2 N (accept 45.24 N) [1]\n(b) P = Fv = (4 × 9.81) × 3 [1] = 118 W (accept 117.72 W) [1]\n(c) The parcel rises with deceleration and comes to rest momentarily at the highest point [1]. It then falls freely with acceleration due to gravity [1]."
+    },
+    {
+      "id": 116,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 5",
+      "question": "A bow and arrow is a kind of projectile weapon. The string of a bow is drawn taut by a hunter with a force of 60 N and an arrow of mass 0.2 kg is held stationary as shown in the Figure below.\n(a) Find the tension of the string. Neglect the weight of the arrow. (2 marks)\n(b) Estimate the energy stored in the taut string if the initial speed of the arrow is 45 m s⁻¹ when released. Assume that the bow is rigid and neglect the mass of the string. (2 marks)",
+      "images": [
+        "images/q116.png"
+      ],
+      "marking_scheme": "(a) 2T cos 75° = 60 [1] ⇒ T = 116 N [1]\n(b) Energy stored in the string = KE of the arrow = ½(0.2)(45)² [1] = 202.5 J (accept 203 J) [1]"
+    },
+    {
+      "id": 117,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 5",
+      "question": "The Figure below shows a smooth sloping track ABC firmly fixed in a vertical plane with its horizontal part BC resting on a bench surface. You are given a toy skier, a metre rule and a long rough paper strip with adhesive tape on the bottom surface.\nUsing the apparatus provided, describe an experiment to study how the stopping distance of the toy skier depends on its height of release. Your description should include the physical quantities to be measured and the result expected. (5 marks)",
+      "images": [
+        "images/q117.png"
+      ],
+      "marking_scheme": "Stick the paper strip onto the horizontal part BC of the track [1]. Release the toy from a certain height h from the bench surface and measure the corresponding stopping distance d from the beginning of BC using the metre rule [1]. Repeat with the toy released at different heights h and measure the corresponding d [1]. Plot a graph of d against h [1]. The graph should be a straight line passing through the origin (d ∝ h) [1]."
+    },
+    {
+      "id": 118,
+      "type": "long",
+      "year": "HKDSE 2013 Paper IB - 3",
+      "question": "A lift car of weight 8000 N is going up with constant speed 2 m s⁻¹ as shown in Figure (a). The upward force raising the lift car is provided by the cable wound on a drum which is driven by a motor. The other end of the cable is firmly attached to the drum at P. Neglect air resistance and the mass of the cable.\n(a) (i) Calculate the mechanical power delivered to the rising lift car by the motor. (2 marks)\n  (ii) The total mechanical power output of the motor is 20 kW. How much power is lost due to overcoming friction between the movable parts? (1 mark)\n(b) Now a 7000 N counterweight is installed at the other end of the cable as shown in Figure (b). The counterweight always moves in the opposite direction to the lift car which again moves up at 2 m s⁻¹. Assume that there is no slipping between the cables and the drum.\n  (i) Calculate the total mechanical power output of the motor required in this case, assuming the same power loss in overcoming friction between movable parts as found in (a). (2 marks)\n  (ii) State the advantage of having the counterweight installed. (1 mark)\n  (iii) A claim is made that as power is lost due to friction, a drum with frictionless surface can further reduce the power required from the motor. Comment on this claim. (2 marks)",
+      "images": [
+        "images/q118.png"
+      ],
+      "marking_scheme": "(a)(i) P = Fv = 8000 × 2 [1] = 16000 W (or 16 kW) [1]\n(a)(ii) P_loss = 20000 − 16000 = 4000 W (or 4 kW) [1]\n\n(b)(i) Power to move up lift car = (8000 − 7000) × 2 = 2000 W [1]. Total power output = 2000 + 4000 = 6000 W (or 6 kW) [1].\n(b)(ii) Output power required from the motor is smaller (or force exerted by motor is smaller) [1].\n(b)(iii) No, the lift system could not work [1] as slipping would occur (the drum cannot exert a force on the cable) [1]."
+    },
+    {
+      "id": 119,
+      "type": "long",
+      "year": "HKDSE 2014 Paper IB - 3",
+      "question": "Two cars A and B initially at the same position, start to travel along the same straight horizontal road. The graph below shows how their velocities vary with time.\n(a) Describe the motion of car A along the whole journey from t = 0 to t = 80 s. (2 marks)\n(b) (i) Which car attained the greatest acceleration throughout the journey? Find this acceleration. (2 marks)\n  (ii) Sketch the acceleration-time (a-t) graph of car B from t = 0 to t = 80 s. (2 marks)\n(c) (i) At t = 20 s, what is the separation between cars A and B? (2 marks)\n  (ii) Deduce the time at which car B catches up with car A. (2 marks)\n(d) Both cars are of similar size and shape. It is known that the total resistive force experienced by each car is proportional to the square of its velocity. Determine the ratio of power output of the engine of car A to that of car B within the period t = 20 s to t = 60 s. (2 marks)",
+      "images": [
+        "images/q119a.png",
+        "images/q119b.png"
+      ],
+      "marking_scheme": "(a) From t = 0 to 10 s, car A accelerates uniformly [1]. From t = 10 to 80 s, car A travels with uniform velocity [1].\n\n(b)(i) Car B attained the greater acceleration [1]; a = (20 − 0) / (20 − 10) = 2 m s⁻² [1].\n(b)(ii) 0 from 0–10 s, +2 from 10–20 s, 0 from 20–60 s, −1 from 60–80 s [2].\n\n(c)(i) Displacement of A at 20 s = ½(10 + 20)(15) = 225 m; Displacement of B at 20 s = ½(10)(20) = 100 m [1]. Separation = 225 − 100 = 125 m [1].\n(c)(ii) B travels faster than A by 5 m s⁻¹ ⇒ Δt = 125 / 5 = 25 s [1] ⇒ catches up at t = 45 s [1].\n\n(d) F ∝ v² ⇒ P = Fv ∝ v³ [1]. P_A / P_B = (15 / 20)³ = (3/4)³ = 27/64 (accept 27 : 64) [1].",
+      "marking_scheme_images": [
+        "images/q119_ms.png"
+      ]
+    },
+    {
+      "id": 120,
+      "type": "long",
+      "year": "HKDSE 2020 Paper IB - 4",
+      "question": "A small sphere is released from rest at point A and runs along a smooth track ABC as shown in Figure 4.1. The track around the lowest point B is approximately circular in shape. The sphere leaves the track at point C where the track makes an angle of 60° with the horizontal. It finally reaches point E on the ground. Neglect air resistance. (g = 9.81 m s⁻²)\n(a) Arrange the speeds of the sphere at points A, B, C and D respectively in descending order. (1 mark)\n(b) On Figure 4.1, use arrows to indicate the acceleration of the sphere, if any, at point B and at point D respectively. (2 marks)\n(c) (i) Describe the energy conversion of the sphere when it goes along the track ABC. (2 marks)\n  (ii) Hence find the speed of the sphere at point C.\n(d) If the horizontal distance between points C and E is 2.55 m, calculate the time of flight of the sphere before reaching point E. (3 marks)",
+      "images": [
+        "images/q120.png"
+      ],
+      "marking_scheme": "（此題官方評分準則未附於 PDF 中，以下為參考解答）\n(a) B, C, D, A [1]\n(b) At B: arrow pointing vertically upwards (centripetal acceleration) [1]. At D: arrow pointing vertically downwards (acceleration due to gravity) [1].\n(c)(i) From A to B, gravitational potential energy is converted into kinetic energy [1]. From B to C, kinetic energy is converted into gravitational potential energy [1].\n(c)(ii) By conservation of energy from A to C: mg(2.2 − 1.0) = ½mv_C² ⇒ v_C = √(2 × 9.81 × 1.2) = 4.85 m s⁻¹.\n(d) Horizontal speed v_x = v_C cos 60° = 4.85 × 0.5 = 2.426 m s⁻¹. Time of flight t = 2.55 / 2.426 = 1.05 s."
+    }
+  ]
+}

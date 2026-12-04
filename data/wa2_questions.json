@@ -1,0 +1,1374 @@
+{
+  "topic": "WA2 : Wave Phenomena",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 12",
+      "question": "A train of water waves is travelling from a deep water region to a shallow water region. Which of the following properties of the water waves will be changed ?\n(1) wavelength\n(2) frequency\n(3) velocity",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "From deep to shallow water, velocity and wavelength decrease while frequency remains unchanged."
+    },
+    {
+      "id": 2,
+      "type": "mc",
+      "year": "HKCE 1982 Paper II - 13",
+      "question": "A stationary wave is obtained by attaching one end of a string to a 50 Hz vibrator as shown in the diagram. The velocity of the waves propagated in the string is",
+      "image": "images/q2.png",
+      "options": [
+        "A. 0.1 m s⁻¹",
+        "B. 0.2 m s⁻¹",
+        "C. 5 m s⁻¹",
+        "D. 10 m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "λ = 0.1 × 2 = 0.2 m. v = fλ = 50 × 0.2 = 10 m s⁻¹."
+    },
+    {
+      "id": 3,
+      "type": "mc",
+      "year": "HKCE 1983 Paper II - 23",
+      "question": "A stationary wave is set up along a string by a vibrator as shown in the diagram. If the frequency of the vibrator is 5 Hz, what is the velocity of the wave set up in the string ?",
+      "image": "images/q3.png",
+      "options": [
+        "A. 25 cm s⁻¹",
+        "B. 50 cm s⁻¹",
+        "C. 75 cm s⁻¹",
+        "D. 100 cm s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "4 loops = 2λ = 20 cm, so λ = 10 cm. v = fλ = 5 × 10 = 50 cm s⁻¹."
+    },
+    {
+      "id": 4,
+      "type": "mc",
+      "year": "HKCE 1984 Paper II - 22",
+      "question": "In a ripple tank experiment, a series of plane water waves are sent through a narrow slit. Which of the following will have changed when the water waves emerge from the slits ?\n(1) wave speed\n(2) wave pattern\n(3) frequency",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Diffraction changes the wave pattern (circular wavefronts), while wave speed and frequency remain unchanged."
+    },
+    {
+      "id": 5,
+      "type": "mc",
+      "year": "HKCE 1985 Paper II - 25",
+      "question": "A stationary wave is produced in a string by a vertical vibrator as shown in the diagram. If P is at the crest of an antinode at a certain instant, what is the direction of motion of the point A at that instant ?",
+      "image": "images/q5.png",
+      "options": [
+        "A. upwards",
+        "B. downwards",
+        "C. to the right",
+        "D. momentarily at rest"
+      ],
+      "answer": "D",
+      "explanation": "When P is at the crest, all particles in the stationary wave are at their extreme positions and are momentarily at rest."
+    },
+    {
+      "id": 6,
+      "type": "mc",
+      "year": "HKCE 1986 Paper II - 24",
+      "question": "Straight waves in a ripple tank are observed using a hand stroboscope with a single slit. The maximum frequency of rotation of the stroboscope where a stationary pattern can be observed is 2 revolutions per second. The distance between the first crest and the eleventh crest is found to be 0.2 m. What is the speed of the wave ?",
+      "options": [
+        "A. (0.2/11) m s⁻¹",
+        "B. (0.2/10) m s⁻¹",
+        "C. (0.4/11) m s⁻¹",
+        "D. (0.4/10) m s⁻¹"
+      ],
+      "answer": "D",
+      "explanation": "f = 2 Hz, 10λ = 0.2 m → λ = 0.2/10 m. v = fλ = 2 × (0.2/10) = 0.4/10 m s⁻¹."
+    },
+    {
+      "id": 7,
+      "type": "mc",
+      "year": "HKCE 1987 Paper II - 12",
+      "question": "The figure shows a stationary water wave at its maximum vibration. What is the direction of the motion of a particle P at this instant ?",
+      "image": "images/q7.png",
+      "options": [
+        "A. towards the right",
+        "B. upwards",
+        "C. downwards",
+        "D. momentarily at rest"
+      ],
+      "answer": "D",
+      "explanation": "At maximum vibration, every particle is at its extreme displacement and is momentarily at rest."
+    },
+    {
+      "id": 8,
+      "type": "mc",
+      "year": "HKCE 1988 Paper II - 24",
+      "question": "In a ripple tank, when water waves pass through a narrow gap in a barrier, what happens to its frequency and wavelength ?",
+      "options": [
+        "A. Frequency: increases, Wavelength: decreases",
+        "B. Frequency: decreases, Wavelength: increases",
+        "C. Frequency: decreases, Wavelength: remains unchanged",
+        "D. Frequency: remains unchanged, Wavelength: remains unchanged"
+      ],
+      "answer": "D",
+      "explanation": "During diffraction in uniform depth, both frequency and speed (and hence wavelength) remain unchanged."
+    },
+    {
+      "id": 9,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 25",
+      "question": "The figure above shows the wave pattern in a ripple tank from coherent point sources S₁ and S₂. What kind of interference occurs at X, Y and Z ?",
+      "image": "images/q9.png",
+      "options": [
+        "A. X: destructive, Y: constructive, Z: constructive",
+        "B. X: no interference, Y: constructive, Z: constructive",
+        "C. X: no interference, Y: destructive, Z: no interference",
+        "D. X: no interference, Y: destructive, Z: constructive"
+      ],
+      "answer": "B",
+      "explanation": "Actually let's check key: 9 is B (X: no interference, Y: constructive, Z: constructive) because X has only 1 wave reaching it? Yes!"
+    },
+    {
+      "id": 10,
+      "type": "mc",
+      "year": "HKCE 1989 Paper II - 26",
+      "question": "A stationary wave is formed in a string. The above diagram shows the string at the instant of maximum displacement. What will be the shape of the wave pattern one quarter of a period later ?",
+      "images": [
+        "images/q10.png",
+        "images/q10_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "B",
+      "explanation": "After T/4, all particles reach their equilibrium positions simultaneously, forming a straight horizontal line."
+    },
+    {
+      "id": 11,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 26",
+      "question": "In a ripple tank experiment, a series of plane water waves passes through a narrow slit. Which of the following properties of the waves will remain unchanged ?\n(1) speed\n(2) direction of travel\n(3) frequency",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "During diffraction in the same medium, speed and frequency remain unchanged while the direction of travel spreads out."
+    },
+    {
+      "id": 12,
+      "type": "mc",
+      "year": "HKCE 1990 Paper II - 23",
+      "question": "A straight pulse AB is travelling towards a straight barrier PQ in a ripple tank as shown above. Which of the following figures best shows the reflected pulse ?",
+      "images": [
+        "images/q12.png",
+        "images/q12_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "By law of reflection, the reflected pulse makes an angle of 30° with PQ on the right side."
+    },
+    {
+      "id": 13,
+      "type": "mc",
+      "year": "HKCE 1991 Paper II - 24",
+      "question": "A series of water waves, generated in water of uniform depth, is travelling towards an obstacle as shown above. Which of the following diagrams best shows the wave pattern after passing the obstacle ?",
+      "images": [
+        "images/q13.png",
+        "images/q13_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "B",
+      "explanation": "The waves diffract around the edge of the obstacle with unchanged wavelength since the depth is uniform."
+    },
+    {
+      "id": 14,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 24",
+      "question": "In a ripple tank experiment, the pattern of plane water waves is frozen by using a stroboscopic lamp flashing at a frequency of 50 Hz as shown in the above diagram. If the frequency of the vibrator is 50 Hz, find the wavelength and speed of the waves.",
+      "image": "images/q14.png",
+      "options": [
+        "A. Wavelength: 4 cm, Speed: 2 m s⁻¹",
+        "B. Wavelength: 4 cm, Speed: 12.5 m s⁻¹",
+        "C. Wavelength: 5 cm, Speed: 2.5 m s⁻¹",
+        "D. Wavelength: 5 cm, Speed: 10 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "4λ = 20 cm → λ = 5 cm = 0.05 m. v = fλ = 50 × 0.05 = 2.5 m s⁻¹."
+    },
+    {
+      "id": 15,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 25",
+      "question": "In a double-slit experiment, a source S sends waves towards two slits P and Q, which are equidistant from S. The distances of a point M from P and Q are 53 cm and 50 cm respectively. If constructive interference occurs at M, the possible wavelength of the waves is",
+      "image": "images/q15.png",
+      "options": [
+        "A. 1 cm.",
+        "B. 2 cm.",
+        "C. 4 cm.",
+        "D. 6 cm."
+      ],
+      "answer": "A",
+      "explanation": "Path difference Δ = 53 - 50 = 3 cm = nλ. Among the options, only λ = 1 cm (n = 3) gives constructive interference."
+    },
+    {
+      "id": 16,
+      "type": "mc",
+      "year": "HKCE 1992 Paper II - 26",
+      "question": "The figure above shows a series of plane water waves travelling in a shallow region of water. The waves pass through a small slit to a deep region of water. Which of the following diagrams shows the wave pattern in the deep region ?",
+      "images": [
+        "images/q16.png",
+        "images/q16_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "A",
+      "explanation": "The waves diffract into circular wavefronts and speed up in the deep region, increasing the wavelength."
+    },
+    {
+      "id": 17,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 25",
+      "question": "Two vibrators P and Q are set to vibrate in phase in a ripple tank. MN is the perpendicular bisector of PQ as shown above. Which of the following statements is/are true ?\n(1) Constructive interference occurs along MN.\n(2) Destructive interference occurs along PQ.\n(3) A crest is always formed at M.",
+      "image": "images/q17.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Path difference along MN is 0, so constructive interference occurs. (2) Alternate constructive and destructive interference occurs along PQ. (3) Both crests and troughs are formed at M."
+    },
+    {
+      "id": 18,
+      "type": "mc",
+      "year": "HKCE 1993 Paper II - 23",
+      "question": "Plane water waves travel towards a straight barrier PQ as shown in the figure above. Which of the following diagrams best shows the reflected waves ?",
+      "images": [
+        "images/q18.png",
+        "images/q18_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "B",
+      "explanation": "Reflection preserves wavelength and speed; the reflected wavefronts travel downwards and to the left (perpendicular to the reflected ray)."
+    },
+    {
+      "id": 19,
+      "type": "mc",
+      "year": "HKCE 1994 Paper II - 20",
+      "question": "A vibrator generates a stationary wave on a string. The diagram shows the string at an instant of maximum displacement. Which of the following statement is correct ?",
+      "image": "images/q19.png",
+      "options": [
+        "A. Particle P is moving towards the right.",
+        "B. Particle Q is moving upwards.",
+        "C. Particle R always remains at rest.",
+        "D. All particles in the string move with the same amplitude."
+      ],
+      "answer": "C",
+      "explanation": "R is a node, so it always remains at rest."
+    },
+    {
+      "id": 20,
+      "type": "mc",
+      "year": "HKCE 1996 Paper II - 25",
+      "question": "A vibrator generates continuous plane waves in a ripple tank (see Figure (a)). Figure (b) shows the wave pattern observed.\nNow the ripple tank is tilted as shown in Figure (c). Which of the following diagrams best shows the wave pattern observed ?",
+      "images": [
+        "images/q20.png",
+        "images/q20_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "B",
+      "explanation": "Tilting makes water shallower on the left (shorter wavelength) and deeper on the right (longer wavelength)."
+    },
+    {
+      "id": 21,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 25",
+      "question": "A vibrator generates continuous plane waves in a ripple tank. The waves undergo diffraction when they pass through a slit. Which of the following can increase the degree of diffraction of the waves ?\n(1) Increasing the width the slit\n(2) Placing the vibrator closer to the slit\n(3) Increasing the wavelength of the water waves",
+      "image": "images/q21.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Increasing the wavelength (or narrowing the slit) increases the degree of diffraction."
+    },
+    {
+      "id": 22,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 23",
+      "question": "Questions 22 and 23 : A vibrator generates a stationary wave on a string. The diagram below shows the string at a certain instant.\nWhich of the following statements is incorrect ?",
+      "image": "images/q22.png",
+      "options": [
+        "A. The distance between X and Y is equal to half the wavelength of the stationary wave.",
+        "B. All particles between X and Y on the string vibrate in the same direction.",
+        "C. All particles between X and Y on the string vibrate with the same frequency.",
+        "D. All particles between X and Y on the string vibrate with the same amplitude."
+      ],
+      "answer": "D",
+      "explanation": "In a stationary wave, different particles between adjacent nodes X and Y vibrate with different amplitudes."
+    },
+    {
+      "id": 23,
+      "type": "mc",
+      "year": "HKCE 1997 Paper II - 24",
+      "question": "The vibrating string also sets the neighbouring air into vibration. Which of the following statements about the waves on the string and those in air must be correct ?",
+      "image": "images/q22.png",
+      "options": [
+        "A. They are both stationary.",
+        "B. They have the same speed.",
+        "C. They have the same wavelength.",
+        "D. They have the same frequency."
+      ],
+      "answer": "D",
+      "explanation": "Since both waves come from the same vibrating source, they must have the same frequency."
+    },
+    {
+      "id": 24,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 27",
+      "question": "A vibrator generates a stationary wave on a string. The above diagram shows the string at the instant of maximum displacement. Which of the following statements is incorrect ?",
+      "image": "images/q24.png",
+      "options": [
+        "A. Particles P and Q move with the same amplitude.",
+        "B. The motions of particles P and Q are in phase.",
+        "C. Particle Q is momentarily at rest at this instant.",
+        "D. The wavelength of the stationary wave is 0.4 m."
+      ],
+      "answer": "A",
+      "explanation": "P is at an antinode (maximum amplitude) while Q is not, so Q has a smaller amplitude than P."
+    },
+    {
+      "id": 25,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 26",
+      "question": "A series of plane water waves travel towards an obstacle in a ripple tank. When the waves pass the obstacle, they bend around the corners of the obstacle. Which of the following statements is/are correct ?\n(1) The phenomenon is called diffraction.\n(2) The speed of the waves remains unchanged as they bend round the corners.\n(3) The degree of bending of the waves depends on the size of the obstacle relative to the wavelength of the waves.",
+      "options": [
+        "A. (1) only",
+        "B. (1) & (2) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "All three statements correctly describe diffraction in uniform water depth."
+    },
+    {
+      "id": 26,
+      "type": "mc",
+      "year": "HKCE 1998 Paper II - 25",
+      "question": "The diagram above shows a series of plane water waves travelling from a shallow region to a deep region of water. Which of the following diagrams best shows the wave pattern in the deep region ?",
+      "images": [
+        "images/q26.png",
+        "images/q26_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "A",
+      "explanation": "From shallow to deep water, speed and wavelength increase, and the wavefront bends away from the normal (making a larger angle with the boundary)."
+    },
+    {
+      "id": 27,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 22",
+      "question": "A series of straight water waves travels towards the right in a ripple tank as shown above. In order to obtain the waves as shown in the right hand side, what kinds of phenomenon have the straight waves undergone ?",
+      "image": "images/q27.png",
+      "options": [
+        "A. reflection only",
+        "B. refraction only",
+        "C. diffraction only",
+        "D. refraction and diffraction only"
+      ],
+      "answer": "D",
+      "explanation": "The wavelength decreases (refraction) and the waves bend around the corner (diffraction)."
+    },
+    {
+      "id": 28,
+      "type": "mc",
+      "year": "HKCE 1999 Paper II - 23",
+      "question": "A plane water wave travels from a deep region to a shallow region of water. If the wavelength, frequency and speed of the wave in the deep region are λ₁, f₁ and v₁ respectively, while the corresponding values in the shallow region are λ₂, f₂ and v₂ respectively. Which of the following relations is/are correct ?\n(1) λ₁ > λ₂\n(2) v₁ > v₂\n(3) f₁ > f₂",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "In deep water v₁ > v₂ and λ₁ > λ₂, while frequency remains unchanged (f₁ = f₂)."
+    },
+    {
+      "id": 29,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 26",
+      "question": "A water wave of frequency 30 Hz travels in a deep region of water. When the wave enters a shallow region, its wavelength is reduced to one-third of its original value. Find the frequency of the water wave in the shallow region.",
+      "options": [
+        "A. 30 Hz",
+        "B. 60 Hz",
+        "C. 90 Hz",
+        "D. It cannot be determined since the speed of the water wave is not given."
+      ],
+      "answer": "A",
+      "explanation": "Frequency depends only on the source and remains unchanged at 30 Hz during refraction."
+    },
+    {
+      "id": 30,
+      "type": "mc",
+      "year": "HKCE 2000 Paper II - 27",
+      "question": "A straight pulse PQ travels towards a V-shaped barrier in a ripple tank as shown above. Which of the following diagrams best shows the reflected pulse(s) ?",
+      "images": [
+        "images/q30.png",
+        "images/q30_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "The pulse reflects twice off the two 45° walls of the V-shaped barrier and travels backwards."
+    },
+    {
+      "id": 31,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 26",
+      "question": "Water waves of wavelength λ are diffracted as they pass through a gap of width d as shown in the figure above. Which of the following changes would produce the most significant diffraction effect ?",
+      "image": "images/q31.png",
+      "options": [
+        "A. λ: remains unchanged, d: halved",
+        "B. λ: remains unchanged, d: doubled",
+        "C. λ: halved, d: halved",
+        "D. λ: halved, d: doubled"
+      ],
+      "answer": "A",
+      "explanation": "The ratio λ/d is greatest when λ remains unchanged and d is halved."
+    },
+    {
+      "id": 32,
+      "type": "mc",
+      "year": "HKCE 2001 Paper II - 25",
+      "question": "In the above diagram, XY represents a boundary between a deep region and a shallow region of water in a ripple tank. A series of straight water waves in the deep region travels towards XY. Which of the following diagrams best shows the wave pattern in the shallow region ?",
+      "images": [
+        "images/q32.png",
+        "images/q32_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "A",
+      "explanation": "In the shallow region, speed and wavelength decrease, so the wavefronts become closer and bend towards the boundary (ray bends towards normal)."
+    },
+    {
+      "id": 33,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 24",
+      "question": "In a ripple tank experiment, a series of water waves travels towards a barrier. Which of the following quantities would remain unchanged after the waves are reflected by the barrier ?\n(1) wavelength\n(2) frequency\n(3) speed",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "During reflection in the same medium, wavelength, frequency, and speed all remain unchanged."
+    },
+    {
+      "id": 34,
+      "type": "mc",
+      "year": "HKCE 2002 Paper II - 26",
+      "question": "Which of the following phenomena would be observed when the water waves pass through the opening in the above set-up ?",
+      "image": "images/q34.png",
+      "options": [
+        "A. reflection",
+        "B. refraction",
+        "C. diffraction",
+        "D. interference"
+      ],
+      "answer": "C",
+      "explanation": "Diffraction occurs when water waves pass through a small opening."
+    },
+    {
+      "id": 35,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 27",
+      "question": "Plane water waves travel towards an L-shaped barrier in a ripple tank as shown above. Which of the following diagrams best shows the reflected wave pattern ?",
+      "images": [
+        "images/q35.png",
+        "images/q35_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "The waves reflect twice (90° each time) off the L-shaped barrier and travel backwards."
+    },
+    {
+      "id": 36,
+      "type": "mc",
+      "year": "HKCE 2003 Paper II - 28",
+      "question": "Plane water waves travel from a deep region to a shallow region of water through a narrow gap as shown above. Which of the following properties of the waves remains unchanged ?",
+      "image": "images/q36.png",
+      "options": [
+        "A. direction of travel",
+        "B. speed",
+        "C. wavelength",
+        "D. frequency"
+      ],
+      "answer": "D",
+      "explanation": "Frequency remains unchanged during both diffraction and refraction."
+    },
+    {
+      "id": 37,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 23",
+      "question": "A student uses the above set-up to study the diffraction of water waves. Which of the following changes can make the diffraction effect more significant ?\n(1) reducing the width of the gap between the obstacles\n(2) increasing the frequency of the vibrator\n(3) adding more water to the ripple tank",
+      "image": "images/q37.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Reducing gap width increases diffraction. (2) Increasing frequency shortens wavelength, decreasing diffraction. (3) Adding water increases depth, speed, and wavelength, increasing diffraction."
+    },
+    {
+      "id": 38,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 25",
+      "question": "Two dippers S₁ and S₂ are connected to the same vibrator and produce identical waves in a ripple tank. P is a point such that S₁P – S₂P = λ, where λ is the wavelength of the water waves generated. Which of the following statements is/are correct ?\n(1) Constructive interference occurs at P.\n(2) A crest is always formed at P.\n(3) If the wavelength of the waves generated by the dippers is doubled, destructive interference will occur at P.",
+      "image": "images/q38.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "(1) Path difference = λ gives constructive interference. (2) Both crests and troughs are formed at P. (3) If λ' = 2λ, path difference = 0.5λ', giving destructive interference."
+    },
+    {
+      "id": 39,
+      "type": "mc",
+      "year": "HKCE 2004 Paper II - 21",
+      "question": "The figure shows the waveform of a transverse stationary wave at a certain instant. If particle P is at its lowest position at this instant, what will be the instantaneous motion of particles P and Q after a quarter of a period ?",
+      "image": "images/q39.png",
+      "options": [
+        "A. P: moving upwards, Q: at rest",
+        "B. P: moving upwards, Q: moving upwards",
+        "C. P: at rest, Q: at rest",
+        "D. P: at rest, Q: moving upwards"
+      ],
+      "answer": "A",
+      "explanation": "P is an antinode; after T/4 it passes equilibrium moving upwards. Q is a node and is always at rest."
+    },
+    {
+      "id": 40,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 36",
+      "question": "An interference pattern is formed by two coherent point sources of water waves. Which of the following variations can change the positions of constructive interference ?\n(1) changing the amplitude of the waves\n(2) changing the wavelength of the waves\n(3) changing the separation between the point sources",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "C",
+      "explanation": "Changing wavelength or source separation changes the positions of nodal/antinodal lines; amplitude does not."
+    },
+    {
+      "id": 41,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 14",
+      "question": "Straight water waves travel towards a barrier as shown above. Which of the following diagrams best shows the reflected wave pattern ?",
+      "images": [
+        "images/q41.png",
+        "images/q41_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "Angle of incidence = angle of reflection = 60°, so the reflected wavefronts make 30° with the barrier on the other side, matching D (150°)."
+    },
+    {
+      "id": 42,
+      "type": "mc",
+      "year": "HKCE 2005 Paper II - 15",
+      "question": "A cork floats in water and a dropper is used to produce circular waves as shown in the diagram. Which of the following describes the motion of the cork when the waves pass through it ?",
+      "image": "images/q42.png",
+      "options": [
+        "A. moves towards the dropper",
+        "B. moves away from the dropper",
+        "C. vibrates vertically about its original position",
+        "D. moves away from the dropper and vibrates vertically at the same time"
+      ],
+      "answer": "C",
+      "explanation": "Water waves are transverse waves, so the cork vibrates vertically about its original position without net horizontal drift."
+    },
+    {
+      "id": 43,
+      "type": "mc",
+      "year": "HKCE 2006 Paper II - 15",
+      "question": "A series of plane waves travel from medium A into medium B. The figure above shows the positions, PQ and P'Q', of a wavefront before and after entering the medium B. What would happen to the speed and the wavelength of the wave when it travels from medium A to medium B ?",
+      "image": "images/q43.png",
+      "options": [
+        "A. Speed: increases, Wavelength: increases",
+        "B. Speed: increases, Wavelength: remains unchanged",
+        "C. Speed: decreases, Wavelength: decreases",
+        "D. Speed: decreases, Wavelength: remains unchanged"
+      ],
+      "answer": "A",
+      "explanation": "Since θ_B > θ_A, the wave bends away from the normal, meaning v_B > v_A and λ_B > λ_A."
+    },
+    {
+      "id": 44,
+      "type": "mc",
+      "year": "HKCE 2007 Paper II - 16",
+      "question": "Light travels from air to water through a slit as shown above. Which of the properties of the light in water remain(s) unchanged ?\n(1) direction of travel\n(2) speed\n(3) frequency",
+      "image": "images/q44.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Direction changes due to diffraction, speed changes due to refraction, and only frequency remains unchanged."
+    },
+    {
+      "id": 45,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 14",
+      "question": "A cork is floating on a calm water surface as shown in the above figure. At time t = 0, a water wave is travelling towards the cork with a speed of 0.2 m s⁻¹. When will the cork rise to its highest position for the first time ?",
+      "image": "images/q45.png",
+      "options": [
+        "A. 3.00 s",
+        "B. 3.50 s",
+        "C. 3.75 s",
+        "D. 4.00 s"
+      ],
+      "answer": "C",
+      "explanation": "Distance from the nearest crest to the cork d = 0.15 + 0.6 = 0.75 m. t = d/v = 0.75 / 0.2 = 3.75 s."
+    },
+    {
+      "id": 46,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 38",
+      "question": "The figure above shows the circular wavefronts produced by two identical dot vibrators, S₁ and S₂, in a ripple tank at time t = 0. Solid lines represent crests. A cork is placed at point P on the water surface. Which of the following graphs best represents the variation of the displacement s of the cork with time t ? (Take upward as the positive direction.)",
+      "images": [
+        "images/q46.png",
+        "images/q46_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "At t = 0, P is at a trough of both waves (constructive interference), so its displacement starts at the lowest negative value."
+    },
+    {
+      "id": 47,
+      "type": "mc",
+      "year": "HKCE 2009 Paper II - 37",
+      "question": "A musical note is produced by a guitar string. Which of the following properties about the sound wave produced and the wave in the string is/are the same ?\n(1) wavelength\n(2) frequency\n(3) wave speed",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Both waves originate from the same vibrating string, so they have the same frequency, while speed and wavelength differ in different media."
+    },
+    {
+      "id": 48,
+      "type": "mc",
+      "year": "HKCE 2010 Paper II - 36",
+      "question": "Two point sources S₁ and S₂ are producing circular water waves in a ripple tank. The figure shows the wave pattern at a certain instant. Solid lines represent crests and dotted lines represent troughs. Which of the following statements is/are correct ?\n(1) The water particle at A is always at rest.\n(2) The water particle at B is always at a crest.\n(3) The interference at C is neither constructive nor destructive.",
+      "image": "images/q48.png",
+      "options": [
+        "A. (1) only",
+        "B. (2) only",
+        "C. (1) & (3) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) At A, crest meets trough (destructive interference), so A is always at rest. (2) B oscillates between crest and trough. (3) At C, path difference = 2.25λ - 1.25λ = λ, so constructive interference occurs."
+    },
+    {
+      "id": 49,
+      "type": "mc",
+      "year": "HKCE 2011 Paper II - 37",
+      "question": "The figure above shows the wavefronts formed in a ripple tank. Solid lines represent crests. S₁ and S₂ are two narrow gaps allowing water waves to pass through and interfere. Which of the following statements is correct ?",
+      "image": "images/q49.png",
+      "options": [
+        "A. Refraction occurs when water waves pass through S₁ and S₂.",
+        "B. The displacement of the water particles at P and Q are the same at the moment shown above.",
+        "C. Constructive interference occurs at Q.",
+        "D. The water particle at P is always at a crest."
+      ],
+      "answer": "C",
+      "explanation": "At Q, trough meets trough (path difference = 3.5λ - 2.5λ = λ), so constructive interference occurs."
+    },
+    {
+      "id": 50,
+      "type": "mc",
+      "year": "HKAL 1990 Paper I - 16",
+      "question": "The figure shows wave crests moving in the direction of the arrow towards the interface PQ between a shallow region and a deep region as shown in the figure. Which of the lines shown may represent one of the wave crests in the deep region ?",
+      "image": "images/q50.png",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "C",
+      "explanation": "Water waves move faster in the deep region, bending the wavefront away from the boundary (angle < 90°), so III is possible."
+    },
+    {
+      "id": 51,
+      "type": "mc",
+      "year": "HKAL 1994 Paper IIA - 20",
+      "question": "In the above figure, a stationary wave is set up on an elastic string by adjusting the frequency f of the vibrator. Which of the following statements is/are correct ?\n(1) If f increases so that another stationary wave is set up, the number of antinodes in the wave pattern increases.\n(2) If f increases, the speed of the waves on the string increases.\n(3) The waves produced in air by the string have the same speed as the waves on the string.",
+      "image": "images/q51.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Increasing f decreases λ, increasing the number of loops/antinodes. (2) Wave speed on the same string at fixed tension is constant. (3) Air and string have different wave speeds."
+    },
+    {
+      "id": 52,
+      "type": "mc",
+      "year": "HKAL 1996 Paper IIA - 12",
+      "question": "The waves from two coherent sources must have\n(1) the same amplitude\n(2) the same wavelength\n(3) a constant phase relationship",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "Coherent sources must have the same frequency (and wavelength in the same medium) and a constant phase relationship."
+    },
+    {
+      "id": 53,
+      "type": "mc",
+      "year": "HKAL 2001 Paper IIA - 12",
+      "question": "In which of the following cases can the principle of superposition be applied to two overlapping waves of the same nature ?\n(1) Two waves that have the same amplitude.\n(2) Two waves that travel in opposite directions.\n(3) Two waves that are coherent.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "D",
+      "explanation": "The principle of superposition applies to any two overlapping waves of the same nature regardless of amplitude, direction, or coherence."
+    },
+    {
+      "id": 54,
+      "type": "mc",
+      "year": "HKAL 2005 Paper IIA - 29",
+      "question": "Two identical transverse waves, travelling in opposite directions along string XY fixed at both ends, form a stationary wave. The separation between X and Y is 45 cm. Particle P is an antinode with an amplitude of 2 cm. The above figure shows the shape of the string at an instant when P is at its maximum displacement from the equilibrium position. What is the amplitude and the wavelength of each of the travelling waves on the string ?",
+      "image": "images/q54.png",
+      "options": [
+        "A. Amplitude: 1 cm, Wavelength: 30 cm",
+        "B. Amplitude: 1 cm, Wavelength: 15 cm",
+        "C. Amplitude: 2 cm, Wavelength: 30 cm",
+        "D. Amplitude: 2 cm, Wavelength: 15 cm"
+      ],
+      "answer": "A",
+      "explanation": "Amplitude of each travelling wave = 2/2 = 1 cm. 3 loops = 1.5λ = 45 cm → λ = 30 cm."
+    },
+    {
+      "id": 55,
+      "type": "mc",
+      "year": "HKAL 2009 Paper IIA - 15",
+      "question": "The diagram shows the wavefronts of a wave passing the boundary of two different media. Which of the following combinations about the type of wave and the two media is/are possible ?\n(1) light waves: air (medium 1), water (medium 2)\n(2) sound waves: water (medium 1), air (medium 2)\n(3) water waves: shallow water (medium 1), deep water (medium 2)",
+      "image": "images/q55.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "C",
+      "explanation": "Wavelength is longer in medium 1, so v₁ > v₂. This holds for light (air to water) and sound (water to air), but not water waves (shallow to deep)."
+    },
+    {
+      "id": 56,
+      "type": "mc",
+      "year": "HKAL 2010 Paper IIA - 14",
+      "question": "In a ripple tank, S₁ and S₂ are two coherent sources vibrating with the same frequency. Figure (a) shows the pattern of water waves at time t = 0. The solid lines represent the crests of the water waves. Figure (b) shows the displacement-time graph of the particle P. Which of the following displacement-time graphs is correct for the particle R at mid-way between PQ as shown ?",
+      "images": [
+        "images/q56.png",
+        "images/q56_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "C",
+      "explanation": "P is a crest-on-crest (constructive) and Q is a trough-on-trough (constructive), so at t = 0, R is at the trough position (negative displacement) or wait: at t = 0, P is at crest (+), Q is at trough (-), and R is mid-way on a nodal/trough? In Figure (a), R is at trough-on-trough (negative displacement at t = 0), matching C."
+    },
+    {
+      "id": 57,
+      "type": "mc",
+      "year": "HKAL 2012 Paper IIA - 15",
+      "question": "The principle of superposition can be applied to two overlapping waves of the same nature :\n(1) only if they have the same frequency.\n(2) only if they have the same amplitude.\n(3) only if they travel in the same direction.",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. None of the above conditions is necessary."
+      ],
+      "answer": "D",
+      "explanation": "None of these conditions is necessary; any two waves of the same nature can superpose."
+    },
+    {
+      "id": 58,
+      "type": "mc",
+      "year": "HKDSE Sample Paper IA - 19",
+      "question": "String XY is fixed at both ends. The distance between X and Y is 45 cm. Two identical sinusoidal waves travel along XY in opposite directions and form a stationary wave with an antinode at point P. The figure shows the string when P is 2 mm, its maximum displacement, from the equilibrium position. What is the amplitude and wavelength of each of the travelling waves on the string ?",
+      "image": "images/q58.png",
+      "options": [
+        "A. Amplitude: 1 mm, Wavelength: 30 cm",
+        "B. Amplitude: 1 mm, Wavelength: 15 cm",
+        "C. Amplitude: 2 mm, Wavelength: 30 cm",
+        "D. Amplitude: 2 mm, Wavelength: 15 cm"
+      ],
+      "answer": "A",
+      "explanation": "Amplitude of each travelling wave = 2/2 = 1 mm. 1.5λ = 45 cm → λ = 30 cm."
+    },
+    {
+      "id": 59,
+      "type": "mc",
+      "year": "HKDSE Practice Paper IA - 19",
+      "question": "A stationary wave is set up along a string by a vibrator. The waveform at a certain instant is shown. If the frequency of the vibrator is 50 Hz, what is the wave speed along the string ?",
+      "image": "images/q59.png",
+      "options": [
+        "A. 15 m s⁻¹",
+        "B. 30 m s⁻¹",
+        "C. 45 m s⁻¹",
+        "D. 55 m s⁻¹"
+      ],
+      "answer": "B",
+      "explanation": "3 loops = 1.5λ = 90 cm → λ = 60 cm = 0.6 m. v = fλ = 50 × 0.6 = 30 m s⁻¹."
+    },
+    {
+      "id": 60,
+      "type": "mc",
+      "year": "HKDSE 2012 Paper IA - 18",
+      "question": "A stationary wave is formed on string fixed at both ends X and Y. The above figure is a snapshot of the string at time t = 0. The amplitude of vibration at an antinode is A. If upward displacement is taken as positive, which of the following shows the displacement-time graph of point P on the string for one period ?",
+      "images": [
+        "images/q60.png",
+        "images/q60_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "At t = 0, P is at its maximum positive displacement +A (an antinode crest), so the cosine graph starting at +A (D) is correct."
+    },
+    {
+      "id": 61,
+      "type": "mc",
+      "year": "HKDSE 2013 Paper IA - 18",
+      "question": "A vibrator generates a stationary wave on a string which is fixed at one end. The figure shows the appearance of the string at a certain instant. Which of the following descriptions about the motion of particles P, Q and R must be correct ?\n(1) P and Q are momentarily at rest at this instant.\n(2) Q and R take the same time to reach their respective equilibrium positions.\n(3) P and R are always in antiphase.",
+      "image": "images/q61.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "D",
+      "explanation": "(1) The string may not be at maximum displacement. (2) All particles in a stationary wave reach equilibrium at the same time. (3) P and R are in adjacent loops, so they are always in antiphase."
+    },
+    {
+      "id": 62,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 16",
+      "question": "The photograph shows a series of plane sea waves travelling through a gap in a sea wall which exhibits diffraction. Assuming that the frequency of the waves remains unchanged, which of the following will increase the degree of diffraction ?\n(1) The gap in the sea wall becomes narrower.\n(2) The wavelength of the waves increases.\n(3) The amplitude of the waves becomes larger.",
+      "image": "images/q62.png",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "A",
+      "explanation": "A narrower gap or a longer wavelength increases diffraction; amplitude has no effect."
+    },
+    {
+      "id": 63,
+      "type": "mc",
+      "year": "HKDSE 2014 Paper IA - 13",
+      "question": "The above figure shows two circular pulses produced by drops of water falling in a ripple tank. The pulses are then reflected by a straight barrier. Which diagram best shows the reflected pulses ?",
+      "images": [
+        "images/q63.png",
+        "images/q63_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "B",
+      "explanation": "Reflecting the portion of the circular pulses behind the barrier gives the reflected arcs shown in B."
+    },
+    {
+      "id": 64,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 13",
+      "question": "Two waves P and Q travel in the same direction and meet at a point. The graph shows the variation of the displacement of each wave with time at that point. Which of the following statements is/are correct ?\n(1) P and Q have the same frequency.\n(2) The oscillation due to P is in anti-phase with that due to Q.\n(3) The amplitude of the resultant wave at that point is four times the amplitude of P.",
+      "image": "images/q64.png",
+      "options": [
+        "A. (1) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (2) & (3) only"
+      ],
+      "answer": "A",
+      "explanation": "(1) Both P and Q have a period of 4 divisions, so they have the same frequency. (2) They are not in anti-phase. (3) Since they are not in phase, resultant amplitude < 1 + 3 = 4 divisions."
+    },
+    {
+      "id": 65,
+      "type": "mc",
+      "year": "HKDSE 2015 Paper IA - 18",
+      "question": "A string is set to vibrate at frequency f such that a standing wave is formed between two fixed supports X and Y as shown in the above figure.\nIf the tension in the string is increased by adding weight gradually while the frequency is kept at f, which of the following is a possible mode of vibration at a steady state ?",
+      "images": [
+        "images/q65.png",
+        "images/q65_opts.png"
+      ],
+      "options": [
+        "A. See diagram A",
+        "B. See diagram B",
+        "C. See diagram C",
+        "D. See diagram D"
+      ],
+      "answer": "D",
+      "explanation": "Increasing tension increases wave speed v. With f constant, λ = v/f increases, so fewer loops form (3 loops → 2 loops in D)."
+    },
+    {
+      "id": 66,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 16",
+      "question": "The surfer in the figure reaches a crest at the moment shown. The crests of the water wave are 20 m apart and the surfer descends a vertical distance of 4 m from a crest to a trough in a time interval of 2 s. What is the speed of the wave ?",
+      "image": "images/q66.png",
+      "options": [
+        "A. 1 m s⁻¹",
+        "B. 2 m s⁻¹",
+        "C. 5 m s⁻¹",
+        "D. 10 m s⁻¹"
+      ],
+      "answer": "C",
+      "explanation": "From crest to trough takes T/2 = 2 s → T = 4 s. v = λ/T = 20/4 = 5 m s⁻¹."
+    },
+    {
+      "id": 67,
+      "type": "mc",
+      "year": "HKDSE 2016 Paper IA - 18",
+      "question": "A string is tied to a vibrator while the other end is fixed to a wall. A stationary wave is formed as shown.\nWhich statement is correct when the frequency of the vibrator doubles ?",
+      "image": "images/q67.png",
+      "options": [
+        "A. The wavelength will double.",
+        "B. The wave speed will double.",
+        "C. The amplitude will be halved.",
+        "D. Particles X and Y will become vibrating in phase."
+      ],
+      "answer": "D",
+      "explanation": "Doubling f halves λ, doubling the number of loops from 4 to 8. X is in the 5th loop and Y is in the 7th loop, so they vibrate in phase."
+    },
+    {
+      "id": 68,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 16",
+      "question": "The figure shows plane water waves travelling from region X to region Y. The wavelengths of the water waves in regions X and Y are 4 cm and 5 cm respectively.\nWhich of the following statements is correct ?",
+      "image": "images/q68.png",
+      "options": [
+        "A. The speed of the water waves in region X is higher than that in region Y.",
+        "B. The direction of travel of the water waves bends towards the normal as they enter region Y.",
+        "C. The frequency of the water waves is the same in both regions.",
+        "D. If plane water waves of wavelength 5 cm travel from region Y to region X, the wavelength becomes 6 cm after the waves enter region X."
+      ],
+      "answer": "C",
+      "explanation": "Frequency remains unchanged during refraction."
+    },
+    {
+      "id": 69,
+      "type": "mc",
+      "year": "HKDSE 2017 Paper IA - 17",
+      "question": "In which of the following situations MUST the direction of travel of a wave change ?\n(1) when a wave is reflected by a barrier\n(2) when a wave enters from one medium to another medium\n(3) when a wave travels through a gap smaller than its wavelength",
+      "options": [
+        "A. (1) & (2) only",
+        "B. (1) & (3) only",
+        "C. (2) & (3) only",
+        "D. (1), (2) & (3)"
+      ],
+      "answer": "B",
+      "explanation": "Reflection and diffraction always change the direction of travel; refraction does not change direction when incidence is along the normal (0°)."
+    },
+    {
+      "id": 70,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 16",
+      "question": "Light undergoes diffraction round an obstacle.\nThe angle of diffraction would increase when\n(1) the amplitude of the incident light is increased.\n(2) the width of the obstacle is increased.\n(3) the wavelength of the incident light is increased.",
+      "image": "images/q70.png",
+      "options": [
+        "A. (2) only",
+        "B. (3) only",
+        "C. (1) & (2) only",
+        "D. (1) & (3) only"
+      ],
+      "answer": "B",
+      "explanation": "Increasing wavelength increases the angle of diffraction; amplitude has no effect and increasing obstacle width decreases diffraction."
+    },
+    {
+      "id": 71,
+      "type": "mc",
+      "year": "HKDSE 2018 Paper IA - 18",
+      "question": "The figure shows a string with one end fixed and the other end tied to a vibrator. A stationary wave is formed as shown at a certain frequency.\nIf the speed of the wave along the string is 7 m s⁻¹, what is the frequency of the wave ?",
+      "image": "images/q71.png",
+      "options": [
+        "A. 2.8 Hz",
+        "B. 7 Hz",
+        "C. 17.5 Hz",
+        "D. 35 Hz"
+      ],
+      "answer": "C",
+      "explanation": "5 loops = 2.5λ = 1 m → λ = 0.4 m. f = v/λ = 7 / 0.4 = 17.5 Hz."
+    },
+    {
+      "id": 72,
+      "type": "mc",
+      "year": "HKDSE 2019 Paper IA - 16",
+      "question": "The figure shows the circular water waves generated by two dippers S₁ and S₂ vibrating in phase. The lines represent wave crests. What is the number of nodal lines (i.e. minimum amplitude) formed ?",
+      "image": "images/q72.png",
+      "options": [
+        "A. 3",
+        "B. 4",
+        "C. 6",
+        "D. 7"
+      ],
+      "answer": "A",
+      "explanation": "Counting the nodal lines (where crests from one source meet midpoints/troughs between crests of the other, or path difference = 0.5λ, 1.5λ, ...): there are 3 nodal lines shown (answer A)."
+    },
+    {
+      "id": 73,
+      "type": "long",
+      "year": "HKCE 1979 Paper I - 6",
+      "question": "(a) What are the uses of the following parts of a ripple tank in wave experiments ?\n(i) a dot vibrator, (1 mark)\n(ii) the shallow portion of the tank, (1 mark)\n(iii) the spongy lining around the edges of the tank. (1 mark)\n(b) In a ripple tank experiment, waves are generated by a straight vibrator as shown below.\n(i) In the above figure, sketch the wave pattern at the shallow portion of the tank. (3 marks)\n(ii) What phenomena occur in the shallow portion of the tank ? (2 marks)",
+      "images": [
+        "images/q73.png"
+      ],
+      "marking_scheme": "(a) (i) To act as a point source for producing circular wavefront. [1]\n(ii) To show the phenomenon of refraction. [1]\n(iii) To absorb the waves and prevent the rebounding of waves at the edges. [1]\n(b) (i) <wavefronts closer together> [1], <waves spread out> [1], <circular wavefronts shown> [1] (See marking scheme diagram)\n(ii) Diffraction and refraction occur [2]",
+      "marking_scheme_images": [
+        "images/q73_ms.png"
+      ]
+    },
+    {
+      "id": 74,
+      "type": "long",
+      "year": "HKCE 1984 Paper I - 5",
+      "question": "In a ripple tank experiment, a generator produces a train of straight waves travelling towards a barrier with two narrow slits. The distance between two successive wave crests is found to be 2 cm.\n(a) The ripple tank is illuminated by a stroboscope lamp. The wave motion appears to be stationary when the frequency of the stroboscope lamp is 10 Hz. What is the speed of the train of waves ? (3 marks)\n(b) Two sources S₁ and S₂ vibrating in phase give out water waves. The above figure shows the pattern of water waves at a certain instant.\n(i) Explain why the energy of the water waves is at a maximum at points A and E and is at a minimum at points B and D. (4 marks)\n(ii) Since very little or no wave motion is seen at points B and D, a student concludes that energy disappears there. Explain briefly where the energy goes. (2 marks)\n(iii) Sketch the water level along the line XC at the above instant. (2 marks)\n(iv) How would the separation between A and C change if\n(1) the frequency of the generator increases, and\n(2) the separation between the two sources increases ? (2 marks)",
+      "images": [
+        "images/q74.png"
+      ],
+      "marking_scheme": "(a) f = 10 Hz [1], v = fλ = 10 × 2 [1] = 20 cm s⁻¹ [1]\n(b) (i) At A and E, constructive interference occurs [2]. At B and D, destructive interference occurs [2].\n(ii) Energy goes to the points of constructive interference [2].\n(iii) See marking scheme diagram [2].\n(iv) (1) separation would decrease [1]\n(2) separation would decrease [1]",
+      "marking_scheme_images": [
+        "images/q74_ms.png"
+      ]
+    },
+    {
+      "id": 75,
+      "type": "long",
+      "year": "HKCE 1985 Paper I - 5",
+      "question": "In a ripple tank experiment, a train of water waves are produced by a straight vibrator of frequency 10 Hz. The train of waves goes from region A to another region B through a straight boundary PQ as shown in the figure below. The two regions are of different depths. The distance between two successive crests of the waves in region A is 0.03 m while that of the waves in region B is 0.02 m.\n(a) Describe briefly how to set up two regions of different depths in a ripple tank. (2 marks)\n(b) Describe briefly how to measure the distance between the crests of two successive wavefronts. (4 marks)\n(c) Find the speeds of the trains of water waves in\n(i) region A, and\n(ii) region B. (4 marks)\n(d) Which of the regions, A or B, is deeper ? (1 mark)\n(e) If a barrier X is now placed in position RS as shown in the figure, which wave phenomenon would occur ? Sketch the wave pattern that you expect to observe. (2 marks)",
+      "images": [
+        "images/q75a.png",
+        "images/q75b.png"
+      ],
+      "marking_scheme": "(a) Place a transparent plastic sheet totally immersed in water to give a shallow region [2]\n(b) Freeze the wave pattern using a stroboscope [1]. Place a metre rule close to the ripple tank [1]. The position of 2 successive crests is marked on the metre rule [1]. The length between the two marks is the wavelength [1].\n(c) (i) v = fλ = 10 × 0.03 = 0.3 m s⁻¹ [2]\n(ii) v = 10 × 0.02 = 0.2 m s⁻¹ [2]\n(d) Region A [1]\n(e) Diffraction occurs [1] (See marking scheme diagram [1])",
+      "marking_scheme_images": [
+        "images/q75_ms.png"
+      ]
+    },
+    {
+      "id": 76,
+      "type": "long",
+      "year": "HKCE 1989 Paper I - 5",
+      "question": "A glass tank is filled with a liquid. A cork is placed at the mid-point of the tank as shown above. A vibrator X is moving up and down at the surface producing straight waves.\n(a) Describe the motion of the cork. (1 mark)\n(b) Suggest a simple method of measuring the wavelength of the wave using a stroboscope. (3 marks)\n(c) It takes 2 s for the waves generated by X to reach the opposite end AD of the tank. During this time interval, the vibrator makes 5 'up' and 'down'. Find\n(i) the frequency,\n(ii) the wavelength, and\n(iii) the speed of the wave. (6 marks)\n(d) If another vibrator placed at the opposite end AD is also moving in exactly the same way as X, what will be the change in the amplitude of the movements of the cork ? Explain briefly. (3 marks)\n(e) If the tank is tilted so that A is higher than B and X is moving as before, sketch a diagram to show the wave form that would be observed when viewed from the side ABCD. (2 marks)",
+      "images": [
+        "images/q76.png"
+      ],
+      "marking_scheme": "(a) The cork moves up and down. [1]\n(b) The wave motion can be frozen by viewing through a stroboscope. [1] A metre rule is placed close to the tank. [1] The wavelength is measured by marking the position of 2 successive wave crests on the metre rule. [1]\n(c) (i) f = 5/2 = 2.5 Hz [2]\n(ii) λ = 1/5 = 0.2 m [2]\n(iii) v = fλ = 2.5 × 0.2 = 0.5 m s⁻¹ (OR v = d/t = 1/2 = 0.5 m s⁻¹) [2]\n(d) Since the path difference at the cork is zero, [1] constructive interference occurs. [1] The cork will move up and down with greater amplitude. [1]\n(e) See marking scheme diagram [2].",
+      "marking_scheme_images": [
+        "images/q76_ms.png"
+      ]
+    },
+    {
+      "id": 77,
+      "type": "long",
+      "year": "HKCE 1990 Paper I - 5",
+      "question": "A vertical vibrator generates waves on a string. It takes 0.25 s to produce a complete wave of wavelength 0.8 m on the string.\n(a) Find the frequency and speed of the waves on the string. (3 marks)\n(b) The figure below shows the shape of the string at the instant when the vibrator has made one complete vibration.\n(i) At the instant shown, which of the particles A, B, C, D is/are\n(1) moving downwards,\n(2) at rest ? (2 marks)\n(ii) Sketch the shape of the string after 0.125 s. In your figure show the positions of the particles A, B, C and D. (4 marks)\n(c) A certain point P on the string is fixed to the wall so that a stationary wave is formed. The figure below shows the string at the instant of maximum displacement.\n(i) Describe the motion of particles X and Y at this instant.\n(ii) Sketch the shape of the string after one quarter of a cycle. (4 marks)\n(d) The vibrating string in (c) also sets the neighbouring air vibrating. List two differences between the waves in air and those on the string. (2 marks)",
+      "images": [
+        "images/q77a.png",
+        "images/q77b.png"
+      ],
+      "marking_scheme": "(a) Frequency = 4 Hz [1]; v = 0.8/0.25 = 3.2 m s⁻¹ OR v = fλ = 4 × 0.8 = 3.2 m s⁻¹ [2]\n(b) (i) (1) A [1]; (2) B and D [1]\n(ii) <For wave form> [2], <0.5 mark for each particle> [2] (See marking scheme diagram)\n(c) (i) X and Y are both at rest. [2]\n(ii) Straight horizontal line (See marking scheme diagram) [2]\n(d) Any TWO of: Waves in air are longitudinal waves vs transverse on string; Waves in air are travelling waves vs stationary on string; Different wavelengths/speeds. [2]",
+      "marking_scheme_images": [
+        "images/q77_ms1.png",
+        "images/q77_ms2.png"
+      ]
+    },
+    {
+      "id": 78,
+      "type": "long",
+      "year": "HKCE 1994 Paper I - 5",
+      "question": "A train of straight waves is generated in a ripple tank. The figure above shows the displacement-time graph of a cork placed in the water. The waves take 0.5 s to travel a distance of 12 cm.\n(a) Find the amplitude, frequency, speed and wavelength of the waves. (5 marks)\n(b) Suggest one method to prevent water waves from bouncing back at the edges of the tank. (2 marks)\n(c) A barrier with an opening is placed in the ripple tank and the waves travel towards it as shown in the figure below.\n(i) On the above figure, sketch the wave pattern formed on the other side of the barrier. (2 marks)\n(ii) Name this wave phenomenon. (1 mark)\n(d) The barrier in (c) is replaced by one with two smaller openings.\n(i) The figure above shows the wave pattern at a certain instant. Among the 4 points A, B, C and D, state a point of constructive interference and a point of destructive interference. (2 marks)\n(ii) A student says that at a point of constructive interference, a crest is always formed. Is the student correct ? Explain briefly. (3 marks)",
+      "images": [
+        "images/q78a.png",
+        "images/q78b.png",
+        "images/q78c.png"
+      ],
+      "marking_scheme": "(a) Amplitude = 0.2 cm [1]; Frequency = 1/0.1 = 10 Hz [1]; Speed = 0.12/0.5 = 0.24 m s⁻¹ [2]; Wavelength λ = 0.24/10 = 0.024 m [1]\n(b) Insert spongy plastic (cotton wool) around the edge of the tank OR use water tanks with sloping edges. [2]\n(c) (i) See marking scheme diagram [2]\n(ii) Diffraction. [1]\n(d) (i) A (or C) is a point of constructive interference [1]. D is a point of destructive interference [1].\n(ii) No [1]. A trough can also be formed at points of constructive interference [2].",
+      "marking_scheme_images": [
+        "images/q78_ms.png"
+      ]
+    },
+    {
+      "id": 79,
+      "type": "long",
+      "year": "HKCE 1996 Paper I - 4",
+      "question": "A string is fixed at one end to a wall and a vibrator generates a stationary wave on the string. The distance between the vibrator and the wall is 0.6 m. The figure above shows the string at the instant of maximum displacement.\n(a) Find the wavelength of the stationary wave. (1 mark)\n(b) Describe the motion of particles P and Q at this instant. (2 marks)\n(c) In the below figure, mark in the positions of the nodes (labelled as N) and antinodes (labelled as A). (2 marks)\n(d) The figure below shows the displacement-time graph of particle P. In the above figure, sketch the displacement-time graph of particle Q. (2 marks)\n(e) The vibrating string also sets the neighbouring air into vibration. State two differences between the waves on the string and those in air. (2 marks)",
+      "images": [
+        "images/q79a.png",
+        "images/q79b.png",
+        "images/q79c.png"
+      ],
+      "marking_scheme": "(a) λ = 0.4 m [1]\n(b) Both P and Q are at rest at this instant. [2]\n(c) See marking scheme diagram [2]\n(d) See marking scheme diagram (<Q and P are in opposite phase> [1], <Amplitude of Q less than that of P> [1])\n(e) Any TWO of: travelling vs stationary; longitudinal vs transverse; different wavelengths/speeds. [2]",
+      "marking_scheme_images": [
+        "images/q79_ms1.png",
+        "images/q79_ms2.png"
+      ]
+    },
+    {
+      "id": 80,
+      "type": "long",
+      "year": "HKCE 1997 Paper I - 2",
+      "question": "Two dippers S₁ and S₂ vibrate in phase producing identical circular water waves in a ripple tank. The Figure above shows the wave pattern at a certain instant. (Note : The dark lines represent crests.) The distance between S₁ and S₂ is 0.06 m and it is known that the water waves travel with a speed of 0.4 m s⁻¹.\n(a) Find the wavelength and frequency of the water waves. (3 marks)\n(b) The ripple tank has a spongy lining at its edges. Explain the function of the spongy lining. (2 marks)\n(c) P and Q are two points at the water surface as shown in the above Figure. Find the path difference at\n(i) point P, and\n(ii) point Q\nfrom S₁ and S₂, giving the answers in terms of the wavelength λ of the water waves. Hence state the types of interference occurring at P and Q. (4 marks)\n(d) How would the interference at Q be affected if the frequency of vibration of the two dippers is doubled ? Explain your answer. (Note : You may assume that the speed of the water waves remains unchanged.) (3 marks)\n(e) If only one dipper is available, suggest a method of producing an interference pattern in the ripple tank. Illustrate your answer with a diagram. (2 marks)",
+      "images": [
+        "images/q80.png"
+      ],
+      "marking_scheme": "(a) Wavelength = 0.02 m [1]; Frequency = 0.4 / 0.02 = 20 Hz [2]\n(b) To prevent water waves from bouncing back at the edges of the tank (OR to absorb the water waves). [2]\n(c) (i) Path difference at P = 2λ → Constructive interference occurs at P. [2]\n(ii) Path difference at Q = 1.5λ → Destructive interference occurs at Q. [2]\n(d) Wavelength becomes halved [1]. Path difference at Q becomes 3λ' [1], so interference at Q becomes constructive [1].\n(e) Place a barrier with two small openings in front of the dipper. [1] (See marking scheme diagram [1])",
+      "marking_scheme_images": [
+        "images/q80_ms.png"
+      ]
+    },
+    {
+      "id": 81,
+      "type": "long",
+      "year": "HKCE 2001 Paper I - 4",
+      "question": "A dipper S₁ is connected to a vibrator and produces circular water waves in a ripple tank. A cork is placed at a point P on the water surface as shown in the above figure.\n(a) Describe the motion of the cork as the water waves pass through it. (1 mark)\n(b) Suppose another dipper S₂ is connected to the same vibrator and produces identical water waves. It is known that S₁P = 6.0 cm, S₂P = 7.8 cm and the wavelength of the water waves is 1.2 cm.\n(i) Name the wave phenomenon that occurs when both dippers vibrate. (1 mark)\n(ii) How would the motion of the cork be affected ? Explain your answer. (3 marks)",
+      "images": [
+        "images/q81.png"
+      ],
+      "marking_scheme": "(a) The cork will move up and down. [1]\n(b) (i) It is called interference. [1]\n(ii) Path difference at P = S₂P – S₁P = 7.8 – 6.0 = 1.8 cm [1] = 1.5λ [1]. Since destructive interference occurs at P, the amplitude of vibration would decrease (OR become zero). [1]"
+    },
+    {
+      "id": 82,
+      "type": "long",
+      "year": "HKCE 2004 Paper I - 5",
+      "question": "Figure 1 above shows a sectional view of a beach. Two boats are located at positions P and Q as shown, where PQ = 20 m. Straight water waves travel towards the beach. The waves take 4 s to travel from P to Q.\n(a) Find the average speed of the waves between P and Q. (2 marks)\n(b) Figure 2 shows the view of the beach from above. In Figure 2, draw the wave pattern observed when the waves travel towards the beach. (2 marks)\n(c) Name the wave phenomenon that occurs as the waves travel towards the beach. (1 mark)",
+      "images": [
+        "images/q82a.png",
+        "images/q82b.png"
+      ],
+      "marking_scheme": "(a) v = d/t = 20/4 = 5 m s⁻¹ [2]\n(b) <wavelength shorter at right hand side> [1], <correct pattern> [1] (See marking scheme diagram)\n(c) Refraction [1]",
+      "marking_scheme_images": [
+        "images/q82_ms.png"
+      ]
+    },
+    {
+      "id": 83,
+      "type": "long",
+      "year": "HKCE 2005 Paper I - 5",
+      "question": "Figure 1 shows a ripple tank with a deep region P and a shallow region Q.\n(a) Suppose that two obstacles are added in the ripple tank as shown in Figure 1.\n(i) Name two wave phenomena that may occur if water waves travel from P to Q. (2 marks)\n(ii) Figure 2 shows the wave pattern observed when straight water waves are generated in P. Compare the wavelength and speed of the waves travelling in Q with those in P. (2 marks)\n(b) Suggest one method of obtaining the wave pattern in Q as shown in Figure 3. Illustrate your answer by completing Figure 3. (2 marks)",
+      "images": [
+        "images/q83a.png",
+        "images/q83b.png"
+      ],
+      "marking_scheme": "(a) (i) diffraction and refraction [2]\n(ii) wavelength in Q is smaller than that in P [1]; speed in Q is smaller than that in P [1]\n(b) Add an obstacle into the ripple tank. [1] (See marking scheme diagram [1])",
+      "marking_scheme_images": [
+        "images/q83_ms.png"
+      ]
+    },
+    {
+      "id": 84,
+      "type": "long",
+      "year": "HKCE 2008 Paper I - 5",
+      "question": "Figure 1 shows a plastic box floating on the water surface of a pool which has a deep region and a shallow region. A boy tries to get the box back. He throws a stone into the water to produce waves and he expects that the water waves will \"push\" the box towards the poolside.\n(a) According to the direction of motion of the water molecules, state the kind of wave produced on the water surface. (1 mark)\n(b) Explain whether the water waves can \"push\" the box to the poolside. (2 marks)\n(c) Figure 2 shows a continuous water wave traveling towards the poolside. Deduce the relationship between the velocity of the water wave and the depth of water on the pool. Show your reasoning. (3 marks)",
+      "images": [
+        "images/q84a.png",
+        "images/q84b.png"
+      ],
+      "marking_scheme": "(a) transverse wave [1]\n(b) As the water wave travels to the pool deck, the water particles only move up and down. [1] Therefore, the water wave cannot push the box to the pool deck. [1]\n(c) The wavelength decreases as the wave travels to the shallow region. [1] As the frequency remains unchanged, [1] the velocity of the water wave decreases as the depth decreases. [1]"
+    },
+    {
+      "id": 85,
+      "type": "long",
+      "year": "HKCE 2009 Paper I - 10",
+      "question": "In a ripple tank, initially five tiny plastic beads (P, Q, R, S, T) float on the calm water surface. A vibrator begins to produce straight waves at time t = 0. Figure 1 shows the positions of beads on the waves at t = 7 s. Figure 2 shows the displacement-time graph of S.\n(a) (i) Find the wavelength of the wave. (1 mark)\n(ii) Find the frequency of the wave. (2 marks)\n(iii) Find the distance between the vibrator and S. (3 marks)\n(b) State the bead(s) that is/are moving\n(i) in the same direction with T at time t = 7 s, (1 mark)\n(ii) in the opposite direction with T at time t = 7 s. (1 mark)\n(c) In Figure 1, sketch the waveform between P and T at a quarter of period after t = 7 s. Mark the position of S. (2 marks)",
+      "images": [
+        "images/q85a.png",
+        "images/q85b.png"
+      ],
+      "marking_scheme": "(a) (i) λ = 9 / 2.25 = 4 cm [1]\n(ii) T = (7 - 3)/5 = 0.8 s [1]; f = 1/T = 1.25 Hz [1]\n(iii) v = fλ = 1.25 × 4 = 5 cm s⁻¹ [1]; d = vt = 5 × 3 = 15 cm [2]\n(b) (i) Q [1]; (ii) S [1]\n(c) <correct waveform> [1], <correct position of S> [1] (See marking scheme diagram)",
+      "marking_scheme_images": [
+        "images/q85_ms.png"
+      ]
+    },
+    {
+      "id": 86,
+      "type": "long",
+      "year": "HKCE 2010 Paper I - 11",
+      "question": "Figure 1 shows three points, A, B and X, in a ripple tank where AX = 15 cm and BX = 25 cm. A dipper placed at A vibrates and produces circular water waves of wavelength 10 cm. Figure 2 shows the displacement-time graph for a water particle at X. (Take displacement upward as positive.)\n(a) (i) Find the amplitude of the water wave at X. (1 mark)\n(ii) Find the speed of the water wave. (3 marks)\n(iii) In Figure 3, sketch the waveform along the straight line AX at time t = 0.2 s. (Take displacement upward as positive.) (2 marks)\n(b) Another dipper is now placed at B and always moves in the same direction as the dipper at A. Determine the type of interference occurring at X. (3 marks)",
+      "images": [
+        "images/q86a.png",
+        "images/q86b.png",
+        "images/q86c.png"
+      ],
+      "marking_scheme": "(a) (i) Amplitude = 0.4 cm [1]\n(ii) T = 0.4 s, f = 1/0.4 = 2.5 Hz [1], v = fλ = 2.5 × 0.1 = 0.25 m s⁻¹ (accept 25 cm s⁻¹) [2]\n(iii) <zero displacement at A, X> [1], <1.5 waves drawn correctly> [1] (See marking scheme diagram)\n(b) Path difference = 25 - 15 = 10 cm = 1λ [2]. Constructive interference occurs at X. [1]",
+      "marking_scheme_images": [
+        "images/q86_ms.png"
+      ]
+    },
+    {
+      "id": 87,
+      "type": "long",
+      "year": "HKCE 2011 Paper I - 3",
+      "question": "Read the following passage about tsunamis and answer the questions that follow.\nWhen earthquakes occur under the sea, the water above is vertically displaced and waves are formed as water attempts to regain equilibrium. When large areas of sea floor rise or sink, a tsunami can be produced. Other than earthquakes, landslides and undersea volcanic eruptions can also cause tsunamis.\nTsunamis are different from wind-generated waves. Wind-generated waves we usually see at beaches may have a wavelength of 150 m and a period of about 10 s. A tsunami, however, can have a wavelength exceeding 100 km and a period of a few hours.\nAs a result of their long wavelengths, tsunamis behave as shallow-water waves. Shallow-water waves move at a speed given by the equation v = √(gd) where g is the acceleration due to gravity and d is water depth.\nTsunamis can travel great distances with limited energy losses. As tsunamis leave the deep water of the open sea and approach the coast, their wave speed decreases but their height grows. Tsunamis may reach a height onshore above sea level of 20 m or more and cause serious destruction.\n(a) Name two natural phenomena that can cause tsunamis. (2 marks)\n(b) The typical water depth is about 4000 m in the Pacific Ocean. Estimate the speed of a tsunami generated there. (1 mark)\n(c) As shown in the map in the figure below, an undersea earthquake occurs at S and produces tsunamis. Both islands Q and R are struck by the tsunamis.\n(i) Although island R is sheltered from S by island Q, why is it still struck by the tsunamis ? (1 mark)\n(ii) When the undersea earthquake occurs, a ship is at point P which is in the open sea deep water area as shown in the above figure. On receiving the tsunami warning, the captain of the ship decides to stay at P rather than going back to island Q. Referring to the given passage, comment on whether the captain's decision is correct or not. (2 marks)",
+      "images": [
+        "images/q87.png"
+      ],
+      "marking_scheme": "(a) Any TWO of: earthquakes, landslides, volcanic eruptions [1+1]\n(b) v = √(gd) = √(9.81 × 4000) = 198 m s⁻¹ [1]\n(c) (i) The tsunamis undergo diffraction and get around island Q. [1]\n(ii) The height of the tsunami is small in open sea (and grows as it travels near to the coast, causing serious damage near the shore) [1]. So, the captain's decision is correct [1]."
+    },
+    {
+      "id": 88,
+      "type": "long",
+      "year": "HKDSE Practice Paper IB - 5",
+      "question": "(a) Two rectangular barriers are put into a ripple tank. A vibrator vibrating at 25 Hz produces water waves with straight wavefronts. The wavelength of the water waves is 0.8 cm. Circular wavefronts are observed after the water waves pass through the opening between the two barriers. Figure (a) shows the top view of the set-up.\n(i) Name the wave phenomenon that takes place when the water waves pass through the opening. (1 mark)\n(ii) Calculate the speed of the water waves in the ripple tank. (2 marks)\n(iii) If the experiment is repeated using a higher vibrator frequency, describe the changes, if any, in the wave pattern shown in Figure (a). (2 marks)\n(b) Figure (b) shows three points, P, Q and R, in a ripple tank such that PR = 8 cm and QR = 10 cm. A dipper is put at P to produce circular water waves of wavelength 0.8 cm.\nAnother identical dipper, vibrating in phase with the one at P, is later put at Q. Explain the change, if any, in the amplitude of the water wave at R. (3 marks)",
+      "images": [
+        "images/q88a.png",
+        "images/q88b.png"
+      ],
+      "marking_scheme": "(a) (i) Diffraction [1]\n(ii) v = fλ = 25 × 0.8 = 20 cm s⁻¹ [2]\n(iii) The wavelength of the water wave decreases. [1] The degree of diffraction decreases. [1]\n(b) Path difference at R = 2.0 cm = 2.5λ [1]. Destructive interference occurs at R [1]. Amplitude of the water wave at R decreases when another dipper is placed at Q [1]."
+    },
+    {
+      "id": 89,
+      "type": "long",
+      "year": "HKDSE 2012 Paper IB - 6",
+      "question": "In a ripple tank, circular water waves are produced by two vibrators S₁ and S₂ of the same frequency vibrating in phase. Their separation is 3.5λ, where λ is the wavelength of the waves. Figure (a) shows the two circular waves propagating on the water surface at a certain moment. Line L is a line connecting all points P which have path difference S₁P – S₂P = 0.\n(a) (i) Draw and label a line in Figure (a) connecting all points P which have path difference\n(1) S₁P – S₂P = λ (label it as L₁)\n(2) S₁P – S₂P = -(3/2)λ (label it as L₂) (2 marks)\n(ii) What would happen to L₁ and L₂ if the separation between S₁ and S₂ is reduced slightly ? (1 mark)\n(b) Figure (b) shows the profile of the water level along line L at a certain instant. Sketch on the same figure the profile at a time (1/2)T later, where T is the period of the water waves. (1 mark)\n(c) Q is a point on the line joining S₁ and S₂ as shown in Figure (a). State the kind of interference that occurs at Q and give a reason for this occurrence. (2 marks)",
+      "images": [
+        "images/q89a.png",
+        "images/q89b.png"
+      ],
+      "marking_scheme": "(a) (i) See marking scheme diagram [2]\n(ii) L₁ and L₂ will be further away from L. [1]\n(b) See marking scheme diagram (inverted wave at t = T/2) [1]\n(c) The path difference at Q is 3.5λ (QS₁ = 4λ and QS₂ = 7.5λ) [1]. Thus, destructive interference occurs at Q [1].",
+      "marking_scheme_images": [
+        "images/q89_ms1.png",
+        "images/q89_ms2.png"
+      ]
+    },
+    {
+      "id": 90,
+      "type": "long",
+      "year": "HKDSE 2017 Paper IB - 6",
+      "question": "(a) A dipper vibrating with a frequency of 5 Hz is put in a water tank. Figure 1 shows the displacement-distance graph of the water wave at time t = 0. Y is a particle in the water tank.\n(i) Determine the wave speed of the water wave. (2 marks)\n(ii) State the direction of motion of particle Y at t = 0. (1 mark)\n(iii) Sketch the displacement-time graph of particle Y between t = 0 and t = 0.4 s in Figure 2. (2 marks)\n(b) In Figure 3, A and B are two dippers vibrating in phase in a water tank. The distance between A and B is 6 cm. OP is the perpendicular bisector of AB. Q is a second minimum from P, where AQ = 12 cm and BQ = 15 cm.\n(i) Explain why a minimum occurs at Q. (2 marks)\n(ii) Determine the wavelength of the water wave. (2 marks)\n(iii) Sketch in Figure 4 how the AMPLITUDE of the water wave varies along the line OP. (1 mark)",
+      "images": [
+        "images/q90a.png",
+        "images/q90b.png",
+        "images/q90c.png",
+        "images/q90d.png"
+      ],
+      "marking_scheme": "(a) (i) v = fλ = 5 × 4 = 20 cm s⁻¹ (accept 0.2 m s⁻¹) [2]\n(ii) Y is moving upwards [1]\n(iii) <Two waves drawn> [1], <All the shapes are correct> [1] (See marking scheme diagram)\n(b) (i) The water waves from A and B meeting at Q are in opposite phase (OR path difference at Q is 1.5λ) [1]. Thus, destructive interference occurs to form a minimum [1].\n(ii) Path difference at Q = 1.5λ = 3 cm [1] → Wavelength λ = 2 cm [1]\n(iii) <a line (curve or straight line) gradually decreases in amplitude> [1] (See marking scheme diagram)",
+      "marking_scheme_images": [
+        "images/q90_ms1.png",
+        "images/q90_ms2.png"
+      ]
+    },
+    {
+      "id": 91,
+      "type": "long",
+      "year": "HKDSE 2019 Paper IB - 5",
+      "question": "A ripple tank has a shallow region P and a deep region Q. Straight water wave of frequency 10 Hz is travelling in the shallow region as shown in Figure 5.1 when viewed from above.\n(a) The separation between seven crests in the shallow region is found to be 6 cm as shown.\n(i) Find the wavelength of the wave in the shallow region. (1 mark)\n(ii) What is the wave speed in the shallow region ?\n(b) The water wave then propagates into the deep region where the wavelength of the wave is double that in the shallow region.\n(i) State the frequency of the water wave in the deep region. (1 mark)\n(ii) On Figure 5.1, sketch the wave pattern in the deep region. (2 marks)\n(iii) Name the phenomenon occurred across the boundary and explain its cause. (2 marks)",
+      "images": [
+        "images/q91.png"
+      ],
+      "marking_scheme": "(a) (i) wavelength λ = 0.06 / (7 - 1) = 0.01 m (= 1 cm) [1]\n(ii) speed v = fλ = 10 × 0.01 = 0.1 m s⁻¹ (= 10 cm s⁻¹) [2]\n(b) (i) frequency = 10 Hz [1]\n(ii) See marking scheme diagram [2]\n(iii) Refraction [1]. It is due to the change in wavelengths / wave speeds in different media / depths [1].",
+      "marking_scheme_images": [
+        "images/q91_ms.png"
+      ]
+    }
+  ]
+}
